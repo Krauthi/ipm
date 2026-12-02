@@ -88,9 +88,11 @@ namespace iPMCloud.Mobile
                 'geschlossen' - Geschlossen
          */
         public string t { get; set; } = ""; // Text/Nachricht
+        public string tLang { get; set; } = ""; // Text/Nachricht
         public int del { get; set; } = 0;
         public string personname { get; set; } = "";
         public string info { get; set; } = "";
+        public string infoLang { get; set; } = "";
         public string updateat { get; set; } = DateTime.Now.ToString("yyyy-MM-dd HH:mm:ss");
         public bool intern { get; set; } = true;
         public string besitzerStatus { get; set; } = "";
@@ -99,6 +101,63 @@ namespace iPMCloud.Mobile
         public string guid { get; set; } = Guid.NewGuid().ToString();
 
         public TicketChat() { }
+
+
+        public string GetMobileText()
+        {
+            if (this != null)
+            {
+                if (!String.IsNullOrWhiteSpace(this.t))
+                {
+                    // Anweisung gefüllt
+                    if (!String.IsNullOrWhiteSpace(this.tLang) && AppModel.Instance.AppControll.translation)
+                    {
+                        // Übersetzter Text gefüllt
+                        return AppModel.Instance.Lang.lang == "de" ? this.t : this.tLang;
+                    }
+                    else
+                    {
+                        return this.t;
+                    }
+                }
+                else
+                {
+                    return "NO TEXT";
+                }
+            }
+            return "NO TEXT";
+        }
+
+        public string GetMobileInfo()
+        {
+            if (this != null)
+            {
+                if (!String.IsNullOrWhiteSpace(this.info))
+                {
+                    // Anweisung gefüllt
+                    if (!String.IsNullOrWhiteSpace(this.infoLang) && AppModel.Instance.AppControll.translation)
+                    {
+                        // Übersetzter Text gefüllt
+                        return AppModel.Instance.Lang.lang == "de" ? this.info : this.infoLang;
+                    }
+                    else
+                    {
+                        return this.info;
+                    }
+                }
+                else
+                {
+                    return "NO INFO";
+                }
+            }
+            return "NO INFO";
+        }
+
+
+
+
+
+
 
         public TicketChat(int ticketid, int personid, string personname, string text)
         {
@@ -679,12 +738,12 @@ namespace iPMCloud.Mobile
             set => updateat = value?.ToString("yyyy-MM-dd HH:mm:ss") ?? DateTime.Now.ToString("yyyy-MM-dd HH:mm:ss");
         }
 
-        [JsonIgnore]
-        public string beschreibung
-        {
-            get => text;
-            set => text = value;
-        }
+        //[JsonIgnore]
+        //public string beschreibung
+        //{
+        //    get => text;
+        //    set => text = value;
+        //}
 
         public Ticket()
         {
@@ -692,15 +751,15 @@ namespace iPMCloud.Mobile
             start = ConvertDateTimeToString(DateTime.Now);
         }
 
-        public Ticket(string titel, string beschreibung, int erstellerId, string erstellerName)
-        {
-            this.titel = titel;
-            this.text = beschreibung;
-            this.erstellerid = erstellerId;
-            this.erstellername = erstellerName;
-            this.start = ConvertDateTimeToString(DateTime.Now);
-            this.updateat = DateTime.Now.ToString("yyyy-MM-dd HH:mm:ss");
-        }
+        //public Ticket(string titel, string text, int erstellerId, string erstellerName)
+        //{
+        //    this.titel = titel;
+        //    this.text = text;
+        //    this.erstellerid = erstellerId;
+        //    this.erstellername = erstellerName;
+        //    this.start = ConvertDateTimeToString(DateTime.Now);
+        //    this.updateat = DateTime.Now.ToString("yyyy-MM-dd HH:mm:ss");
+        //}
 
 
         public string GetMobileText()
@@ -727,8 +786,6 @@ namespace iPMCloud.Mobile
             }
             return "NO TEXT";
         }
-
-
 
         public string GetMobileTitel()
         {
@@ -874,7 +931,7 @@ namespace iPMCloud.Mobile
             // Titel
             var titleLabel = new Label
             {
-                Text = ticket.titel ?? "Ohne Titel",
+                Text = ticket.GetMobileTitel() ?? "Ohne Titel",
                 FontSize = 14,
                 FontAttributes = FontAttributes.Bold,
                 TextColor = Color.FromArgb("#ffffff"),
@@ -1158,7 +1215,7 @@ namespace iPMCloud.Mobile
             // Objektadresse (wenn eine Objekt-ID im Ticket vorhanden ist) - unter ENDE
             if (ticket.objektid > 0 && ticket.objekt != null)
             {
-                string adresseText = string.Join(", ", new[] { ticket.objekt.adresse, $"{ticket.objekt.plz} {ticket.objekt.ort}".Trim() }
+                string adresseText = string.Join("\n", new[] { ticket.objekt.adresse, $"{ticket.objekt.plz} {ticket.objekt.ort}".Trim() }
                     .Where(s => !string.IsNullOrWhiteSpace(s)));
 
                 if (!string.IsNullOrWhiteSpace(adresseText))
@@ -1167,12 +1224,12 @@ namespace iPMCloud.Mobile
                     {
                         FontSize = 11,
                         LineBreakMode = LineBreakMode.WordWrap,
-                        WidthRequest = screenWidthDp - 120,
+                        HorizontalOptions = LayoutOptions.Fill,
                         FormattedText = new FormattedString
                         {
                             Spans =
                             {
-                                new Span { Text = "OBJEKT: ", TextColor = Color.FromArgb("#ffffff"), FontAttributes = FontAttributes.Bold },
+                                //new Span { Text = "", TextColor = Color.FromArgb("#ffffff"), FontAttributes = FontAttributes.Bold },
                                 new Span { Text = adresseText, TextColor = Color.FromArgb("#dddddd") }
                             }
                         }
@@ -1322,6 +1379,21 @@ namespace iPMCloud.Mobile
             }
         }
 
+        /// <summary>
+        /// Kodiert einen (RTF/HTML-)Text als Base64, damit er wieder im selben Format wie
+        /// z.B. Ticket.text oder TicketChat.t gespeichert werden kann.
+        /// </summary>
+        public static string EncodeBase64RichText(string text)
+        {
+            if (string.IsNullOrEmpty(text))
+            {
+                return string.Empty;
+            }
+
+            byte[] bytes = System.Text.Encoding.UTF8.GetBytes(text);
+            return Convert.ToBase64String(bytes);
+        }
+
 
         public static async Task<TicketResponse> LoadTicketsFromBackendAsync()
         {
@@ -1395,11 +1467,7 @@ namespace iPMCloud.Mobile
         {
             if (tickets == null || tickets.Count == 0)
                 return tickets;
-            foreach (var ticket in tickets)
-            {
-                //ticket.titelLang = AppModel.Instance.AppControll.TranslateText(ticket.titel, "de", AppModel.Instance.Lang.lang);
-                //ticket.textLang = AppModel.Instance.AppControll.TranslateText(ticket.text, "de", AppModel.Instance.Lang.lang);
-            }
+            //_ = TranslateTickets(AppModel.Instance.AppControll.lang, tickets, AppModel.Instance.Lang.lang != AppModel.Instance.AppControll.lang);
             return tickets;
         }
 
@@ -1409,6 +1477,233 @@ namespace iPMCloud.Mobile
                 return ticket;
             return Translate(new List<Ticket> { ticket })[0];
         }
+
+
+
+        
+        public static async Task<List<Ticket>> TranslateTickets(string lang, List<Ticket> tickets, bool isChangeLang = false)
+        {
+            long allSigns = 0;
+            try
+            {
+                if ((!isChangeLang && lang == "de") || !AppModel.Instance.AppControll.translation 
+                    || tickets == null || tickets.Count == 0)
+                {
+                    return tickets;
+                }
+                
+                List<string> tiTitels = new List<string>();
+                List<string> tiTexts = new List<string>();
+                List<string> tiChTexts = new List<string>();
+                List<string> tiChInfos = new List<string>();
+
+                var req = new TransRequest { list = new List<TransListItem>(), to = AppModel.Instance.Lang.lang };
+                tickets.ForEach(ti =>
+                {
+                    // übersetzen wenn Sprache sich ändert oder Objekt nicht existiert oder der Auftrag noch garnicht existiert
+                    if (isChangeLang)
+                    {
+                        tiTitels.Add(ti.titel);
+                    }
+                    // übersetzen wenn Auf.t. noch gar nicht übersetzt
+                    else if (!isChangeLang && String.IsNullOrWhiteSpace(ti.titelLang))
+                    {
+                        tiTitels.Add(ti.titel);
+                    }
+                    // übersetzen wenn Auf.t. sich geändert hat
+                    else if (!isChangeLang && !String.IsNullOrWhiteSpace(ti.titelLang) && ti.titel != ti.titelLang)
+                    {
+                        tiTitels.Add(ti.titel);
+                    }
+                    // Einfach übernehmen aus voeherigen Datensatz , so das die vorherige Übersetzung übernommen wird
+                    else if (!isChangeLang && !String.IsNullOrWhiteSpace(ti.titelLang) && ti.titel == ti.titelLang)
+                    {
+                        ti.titel = ti.titelLang;
+                    }
+
+                    // Ticket.text kann Base64-kodiertes RTF/HTML sein und muss vor der Übersetzung dekodiert werden
+                    string tiTextDecoded = DecodeBase64RichText(ti.text);
+                    // übersetzen wenn Sprache sich ändert oder Objekt nicht existiert oder der Auftrag noch garnicht existiert
+                    if (isChangeLang)
+                    {
+                        tiTexts.Add(tiTextDecoded);
+                    }
+                    // übersetzen wenn Auf.t. noch gar nicht übersetzt
+                    else if (!isChangeLang && String.IsNullOrWhiteSpace(ti.textLang))
+                    {
+                        tiTexts.Add(tiTextDecoded);
+                    }
+                    // übersetzen wenn Auf.t. sich geändert hat
+                    else if (!isChangeLang && !String.IsNullOrWhiteSpace(ti.textLang) && ti.text != ti.textLang)
+                    {
+                        tiTexts.Add(tiTextDecoded);
+                    }
+                    // Einfach übernehmen aus voeherigen Datensatz , so das die vorherige Übersetzung übernommen wird
+                    else if (!isChangeLang && !String.IsNullOrWhiteSpace(ti.textLang) && ti.text == ti.textLang)
+                    {
+                        ti.text = ti.textLang;
+                    }
+                    
+                    //Vergleiche firsches Objekt vom Backend mit gespeichertem Objekt wenn vorhanden
+                    ti.chats.ForEach(tic =>
+                    {
+                        if (tic.del == 0)
+                        {
+                            // TicketChat.t kann Base64-kodiertes RTF/HTML sein und muss vor der Übersetzung dekodiert werden
+                            string ticTDecoded = DecodeBase64RichText(tic.t);
+                            // übersetzen wenn Sprache sich ändert oder Objekt nicht existiert oder der Auftrag noch garnicht existiert
+                            if (isChangeLang)
+                            {
+                                tiChTexts.Add(ticTDecoded);
+                            }
+                            // übersetzen wenn Auf.t. noch gar nicht übersetzt
+                            else if (!isChangeLang && String.IsNullOrWhiteSpace(tic.tLang))
+                            {
+                                tiChTexts.Add(ticTDecoded);
+                            }
+                            // übersetzen wenn Auf.t. sich geändert hat
+                            else if (!isChangeLang && !String.IsNullOrWhiteSpace(tic.tLang) && tic.t != tic.tLang)
+                            {
+                                tiChTexts.Add(ticTDecoded);
+                            }
+                            // Einfach übernehmen aus voeherigen Datensatz , so das die vorherige Übersetzung übernommen wird
+                            else if (!isChangeLang && !String.IsNullOrWhiteSpace(tic.tLang) && tic.t == tic.tLang)
+                            {
+                                tic.t = tic.tLang;
+                            }
+
+
+
+
+                            // übersetzen wenn Sprache sich ändert oder Objekt nicht existiert oder der Auftrag noch garnicht existiert
+                            if (isChangeLang)
+                            {
+                                tiChInfos.Add(tic.info);
+                            }
+                            // übersetzen wenn Auf.t. noch gar nicht übersetzt
+                            else if (!isChangeLang && String.IsNullOrWhiteSpace(tic.infoLang))
+                            {
+                                tiChInfos.Add(tic.info);
+                            }
+                            // übersetzen wenn Auf.t. sich geändert hat
+                            else if (!isChangeLang && !String.IsNullOrWhiteSpace(tic.infoLang) && tic.info != tic.infoLang)
+                            {
+                                tiChInfos.Add(tic.info);
+                            }
+                            // Einfach übernehmen aus voeherigen Datensatz , so das die vorherige Übersetzung übernommen wird
+                            else if (!isChangeLang && !String.IsNullOrWhiteSpace(tic.infoLang) && tic.info == tic.infoLang)
+                            {
+                                tic.info = tic.infoLang;
+                            }
+
+                        }
+                    });
+                });
+
+                var titelList = ListExtensions.ChunkBy(tiTitels.Distinct().ToList(), 100);
+                var textList = ListExtensions.ChunkBy(tiTexts.Distinct().ToList(), 100);
+                var chattextList = ListExtensions.ChunkBy(tiChTexts.Distinct().ToList(), 100);
+                var chatinfoList = ListExtensions.ChunkBy(tiChInfos.Distinct().ToList(), 100);
+
+                ////countFrom = klist.Count + llist.Count;
+                //popupContainer_container_changelang_status.Text = "" + countReady + " von " + countFrom;
+                await Task.Delay(1);
+                var titelTransResults = new List<TranslationResult>();
+                var textTransResults = new List<TranslationResult>();
+                var chatTextTransResult = new List<TranslationResult>();
+                var chatInfoTransResult = new List<TranslationResult>();
+                var service = new TranslateService(new BaseClientService.Initializer { ApiKey = AppModel.Google_Translation_ApiKey });
+                var client = new TranslationClientImpl(service, TranslationModel.ServiceDefault);
+                //var la = JsonConvert.SerializeObject(client.ListLanguages("de"));
+                foreach(var titel in titelList)
+                {
+                    //if (!AppModel.Instance.IsTest)
+                    //{
+                    var re = await client.TranslateTextAsync(titel, lang, "de");
+                        titelTransResults.AddRange(re);
+                    //}
+                }
+                titelTransResults.ForEach(tr => { allSigns = allSigns + long.Parse("" + tr.OriginalText.Length); });
+
+                foreach(var text in textList)
+                {
+                    //if (!AppModel.Instance.IsTest)
+                    //{
+                    var re = await client.TranslateTextAsync(text, lang, "de");
+                    textTransResults.AddRange(re);
+                    //}
+
+                }
+                textTransResults.ForEach(tr => { allSigns = allSigns + long.Parse("" + tr.OriginalText.Length); });
+
+                foreach(var chText in chattextList)
+                {
+                    if (!AppModel.Instance.IsTest)
+                    {
+                        var re = await client.TranslateTextAsync(chText, lang, "de");
+                        chatTextTransResult.AddRange(re);
+                    }
+                }
+                chatTextTransResult.ForEach(tr => { allSigns = allSigns + long.Parse("" + tr.OriginalText.Length); });
+
+                foreach(var chText in chatinfoList)
+                {
+                    if (!AppModel.Instance.IsTest)
+                    {
+                        var re = await client.TranslateTextAsync(chText, lang, "de");
+                        chatInfoTransResult.AddRange(re);
+                    }
+                }
+                chatInfoTransResult.ForEach(tr => { allSigns = allSigns + long.Parse("" + tr.OriginalText.Length); });
+
+                tickets.ForEach(ti =>{
+
+                    var fT = textTransResults.Find(f => f.OriginalText == DecodeBase64RichText(ti.text));
+                    if (fT != null)
+                    {
+                        ti.textLang = EncodeBase64RichText(fT.TranslatedText);
+                    }
+
+                    var fTi = titelTransResults.Find(f => f.OriginalText == ti.titel);
+                    if (fTi != null)
+                    {
+                        ti.titelLang = fTi.TranslatedText;
+                    }
+
+                    ti.chats.ForEach(tic => {
+                        var chfT = chatTextTransResult.Find(f => f.OriginalText == DecodeBase64RichText(tic.t));
+                        if (chfT != null)
+                        {
+                            tic.tLang = EncodeBase64RichText(chfT.TranslatedText);
+                        }
+
+                        var chfi = chatInfoTransResult.Find(f => f.OriginalText == tic.info);
+                        if (chfi != null)
+                        {
+                            tic.infoLang = chfi.TranslatedText;
+                        }
+                    });
+                });
+
+
+                return tickets;
+            }
+            catch (Exception ex)
+            {
+                AppModel.Logger.Error("Error: (translateTickets) - " + ex.Message + "");
+                return tickets;
+            }
+        }
+
+        
+
+
+
+
+
+
+
+
 
         #region Offline-Cache (Tickets/Chats)
 
@@ -1513,307 +1808,128 @@ namespace iPMCloud.Mobile
             return LoadResponseFromCache(GetTicketsCacheFilePath());
         }
 
-        /// <summary>
-        /// Speichert das zuletzt LIVE geholte Einzelticket (inkl. Chats) als Offline-Cache.
-        /// </summary>
-        public static void SaveTicketCache(Int32 ticketId, TicketResponse response)
+
+        public static Ticket GetTicketFromCache(Int32 ticketId)
         {
-            SaveResponseToCache(GetTicketCacheFilePath(ticketId), response);
+            var cached = LoadTicketsCache();
+            if (cached != null)
+            {
+                if (cached.tickets != null && cached.tickets.Count > 0)
+                {
+                    var ticket = cached.tickets.FirstOrDefault(t => t.id == ticketId);
+                    cached.ticket = ticket;
+                }
+                return cached.ticket;
+            }
+            return null;
         }
 
+
+        ///// <summary>
+        ///// Speichert das zuletzt LIVE geholte Einzelticket (inkl. Chats) als Offline-Cache.
+        ///// </summary>
+        //public static void SaveTicketCache(Int32 ticketId, TicketResponse response)
+        //{
+        //    SaveResponseToCache(GetTicketCacheFilePath(ticketId), response);
+        //}
+
+        ///// <summary>
+        ///// Lädt das zuletzt LIVE geholte Einzelticket (inkl. Chats) aus dem Offline-Cache.
+        ///// </summary>
+        //public static TicketResponse LoadTicketCache(Int32 ticketId)
+        //{
+        //    return LoadResponseFromCache(GetTicketCacheFilePath(ticketId));
+        //}
+
         /// <summary>
-        /// Lädt das zuletzt LIVE geholte Einzelticket (inkl. Chats) aus dem Offline-Cache.
+        /// Synchronisiert den Offline-Cache, nachdem ein Ticket lokal bearbeitet wurde
+        /// (z.B. Statuswechsel, Abschliessen, neue Chat-Nachricht). Sucht das Ticket in der
+        /// bestehenden Ticketliste (AppModel.Instance.TicketResponse.tickets) und aktualisiert
+        /// es dort, bzw. entfernt es bei Abschluss (removeFromList = true). Anschliessend wird
+        /// sowohl der Cache der Gesamt-Ticketliste als auch der Cache des Einzeltickets neu
+        /// gespeichert.
         /// </summary>
-        public static TicketResponse LoadTicketCache(Int32 ticketId)
+        public static void UpdateTicketInResponseAfterLocalChange(Ticket ticket, bool removeFromList = false)
         {
-            return LoadResponseFromCache(GetTicketCacheFilePath(ticketId));
-        }
-
-        #endregion
-
-        /*
-        public async Task<List<Ticket>> TranslateTickets(string lang, List<Ticket> tickets, bool isChangeLang = false)
-        {
-            long allSigns = 0;
             try
             {
-                if ((!isChangeLang && lang == "de") || !AppModel.Instance.AppControll.translation || tickets == null || tickets.Count == 0)
+                var response = AppModel.Instance?.TicketResponse;
+                if (response != null)
                 {
-                    return tickets;
+                    if (ticket != null)
+                    {
+                        if (response.tickets == null)
+                        {
+                            response.tickets = new List<Ticket>();
+                        }
+
+                        var existingIndex = response.tickets.FindIndex(t => t.id == ticket.id);
+
+                        if (removeFromList)
+                        {
+                            if (existingIndex >= 0)
+                            {
+                                response.tickets.RemoveAt(existingIndex);
+                            }
+                        }
+                        else if (existingIndex >= 0)
+                        {
+                            response.tickets[existingIndex] = ticket;
+                        }
+                        else
+                        {
+                            response.tickets.Add(ticket);
+                        }
+
+                        if (response.ticket != null && response.ticket.id == ticket.id)
+                        {
+                            response.ticket = removeFromList ? null : ticket;
+                        }
+                    }
+
+                    SaveTicketsCache(response);
                 }
-                //overlay.IsVisible = true;
-                //await Task.Delay(1);
-                int countFrom = 0;
-                int countReady = 0;
-                List<AuftragWSO> al = new List<AuftragWSO>();
-                List<LeistungWSO> ll = new List<LeistungWSO>();
-                List<KategorieWSO> kl = new List<KategorieWSO>();
-                List<string> als = new List<string>();
-                List<string> lls = new List<string>();
-                List<string> kls = new List<string>();
 
-                var req = new TransRequest { list = new List<TransListItem>(), to = AppModel.Instance.Lang.lang };
-                tickets.ForEach(b =>
-                {
-                    var lb = BuildingWSO.LoadBuilding(AppModel.Instance, b.id);
-                    //Vergleiche firsches Objekt vom Backend mit gespeichertem Objekt wenn vorhanden
-                    if (b.del == 0)
-                    {
-                        if (b.ArrayOfAuftrag != null && b.ArrayOfAuftrag.Count > 0)
-                        {
-                            b.ArrayOfAuftrag.ForEach(a =>
-                            {
-                                AuftragWSO lba = null;
-                                KategorieWSO lbk = null;
-                                LeistungWSO lbl = null;
-                                if (lb != null) { lba = lb.ArrayOfAuftrag.Find(f => f.id == a.id); }
-                                if (a.del == 0)
-                                {
-                                    // übersetzen wenn Sprache sich ändert oder Objekt nicht existiert oder der Auftrag noch garnicht existiert
-                                    if (isChangeLang || lb == null || lba == null)
-                                    {
-                                        countFrom++;
-                                        als.Add(a.bezeichnung);
-                                    }
-                                    // übersetzen wenn Auf.Bez. noch gar nicht übersetzt
-                                    else if (!isChangeLang && String.IsNullOrWhiteSpace(lba.bezeichnungLang))
-                                    {
-                                        countFrom++;
-                                        als.Add(a.bezeichnung);
-                                    }
-                                    // übersetzen wenn AufBez sich geändert hat
-                                    else if (!isChangeLang && !String.IsNullOrWhiteSpace(lba.bezeichnungLang) && a.bezeichnung != lba.bezeichnung)
-                                    {
-                                        countFrom++;
-                                        als.Add(a.bezeichnung);
-                                    }
-                                    // Einfach übernehmen aus voeherigen Datensatz , so das die vorherige Übersetzung übernommen wird
-                                    else if (!isChangeLang && !String.IsNullOrWhiteSpace(lba.bezeichnungLang) && a.bezeichnung == lba.bezeichnung)
-                                    {
-                                        a.bezeichnung = lba.bezeichnung;
-                                    }
-                                    if (a.kategorien != null && a.kategorien.Count > 0)
-                                    {
-                                        a.kategorien.ForEach(k =>
-                                        {
-                                            if (lb != null && lba != null) { lbk = lba.kategorien.Find(f => f.id == k.id); }
-                                            if (k.del == 0 && (k.art == "Leistung" || k.art == "Produkt"))
-                                            {
-                                                // übersetzen wenn Sprache sich ändert oder Objekt nicht existiert oder der Auftrag noch garnicht existiert
-                                                // oder die Kategorie nicht existiert
-                                                if (isChangeLang || lb == null || lba == null || lbk == null)
-                                                {
-                                                    countFrom++;
-                                                    kls.Add(k.titel);
-                                                }
-                                                // übersetzen wenn Auf.Bez. noch gar nicht übersetzt
-                                                else if (!isChangeLang && String.IsNullOrWhiteSpace(lbk.titelLang))
-                                                {
-                                                    countFrom++;
-                                                    kls.Add(k.titel);
-                                                }
-                                                // übersetzen wenn KatTit sich geändert hat
-                                                else if (!isChangeLang && !String.IsNullOrWhiteSpace(lbk.titelLang) && k.titel != lbk.titel)
-                                                {
-                                                    countFrom++;
-                                                    kls.Add(k.titel);
-                                                }
-                                                // Einfach übernehmen aus voeherigen Datensatz , so das die vorherige Übersetzung übernommen wird
-                                                else if (!isChangeLang && !String.IsNullOrWhiteSpace(lbk.titelLang) && k.titel == lbk.titel)
-                                                {
-                                                    k.titelLang = lbk.titelLang;
-                                                }
-                                                if (k.leistungen != null && k.leistungen.Count > 0)
-                                                {
-                                                    k.leistungen.ForEach(l =>
-                                                    {
-                                                        if (lb != null && lba != null && lbk != null) { lbl = lbk.leistungen.Find(f => f.id == l.id); }
-                                                        if (l.del == 0 && (l.art == "Leistung" || l.art == "Produkt"))
-                                                        {
-                                                            if (l.ext == null) { l.ext = new LeistungExtWSO(); }
-                                                            // übersetzen wenn Sprache sich ändert oder Objekt nicht existiert oder der Auftrag noch garnicht existiert
-                                                            // oder die Kategorie nicht existiert oder die Leistung noch nicht existiert
-                                                            if (isChangeLang || lb == null || lba == null || lbk == null || lbl == null)
-                                                            {
-                                                                countFrom++;
-                                                                lls.Add(l.GetMobileOriginalText());
-                                                            }
-                                                            // übersetzen wenn Leistungstext noch gar nicht übersetzt
-                                                            else if (!isChangeLang && String.IsNullOrWhiteSpace(lbl.GetMobileLangText()))
-                                                            {
-                                                                countFrom++;
-                                                                lls.Add(l.GetMobileOriginalText());
-                                                            }
-                                                            //AnweisungsText ist Leer
-                                                            else if (!isChangeLang && !String.IsNullOrWhiteSpace(lbl.GetMobileLangText()) && String.IsNullOrWhiteSpace(l.ext.anweisung))
-                                                            {
-                                                                // BESCHREIBUNG verwenden -  übersetzen wenn Leistungstext sich geändert hat
-                                                                if (l.beschreibung != lbl.beschreibung)
-                                                                {
-                                                                    countFrom++;
-                                                                    lls.Add(l.beschreibung);
-                                                                }
-                                                                // BESCHREIBUNG verwenden - Einfach übernehmen aus voeherigen Datensatz , so das die vorherige Übersetzung übernommen wird.
-                                                                else
-                                                                {
-                                                                    l.ext.anweisungLang = lbl.ext.anweisungLang;
-                                                                }
-                                                            }
-                                                            //AnweisungsText ist gefüllt
-                                                            else if (!isChangeLang && !String.IsNullOrWhiteSpace(lbl.GetMobileLangText()) && !String.IsNullOrWhiteSpace(l.ext.anweisung))
-                                                            {
-                                                                // BESCHREIBUNG verwenden -  übersetzen wenn Leistungstext sich geändert hat
-                                                                if (l.ext.anweisung != lbl.ext.anweisung)
-                                                                {
-                                                                    countFrom++;
-                                                                    lls.Add(l.ext.anweisung);
-                                                                }
-                                                                // BESCHREIBUNG verwenden - Einfach übernehmen aus voeherigen Datensatz , so das die vorherige Übersetzung übernommen wird.
-                                                                else
-                                                                {
-                                                                    l.ext.anweisungLang = lbl.ext.anweisungLang;
-                                                                }
-                                                            }
-                                                        }
-                                                    });
-                                                }
-                                            }
-                                        });
-                                    }
-                                }
-                            });
-                        }
-                    }
-                });
-
-                var alist = ListExtensions.ChunkBy(als.Distinct().ToList(), 100);
-                var klist = ListExtensions.ChunkBy(kls.Distinct().ToList(), 100);
-                var llist = ListExtensions.ChunkBy(lls.Distinct().ToList(), 100);
-                ////countFrom = klist.Count + llist.Count;
-                //popupContainer_container_changelang_status.Text = "" + countReady + " von " + countFrom;
-                await Task.Delay(1);
-                var atr = new List<TranslationResult>();
-                var ktr = new List<TranslationResult>();
-                var ltr = new List<TranslationResult>();
-                var service = new TranslateService(new BaseClientService.Initializer { ApiKey = AppModel.Google_Translation_ApiKey });
-                var client = new TranslationClientImpl(service, TranslationModel.ServiceDefault);
-                //var la = JsonConvert.SerializeObject(client.ListLanguages("de"));
-                alist.ForEach(sa =>
-                {
-                    if (!AppModel.Instance.IsTest)
-                    {
-                        atr.AddRange(client.TranslateText(sa, lang, "de"));
-                    }
-                });
-                atr.ForEach(tr => { allSigns = allSigns + long.Parse("" + tr.OriginalText.Length); });
-                klist.ForEach(sk =>
-                {
-                    ktr.AddRange(client.TranslateText(sk, lang, "de"));
-                });
-                ktr.ForEach(tr => { allSigns = allSigns + long.Parse("" + tr.OriginalText.Length); });
-                llist.ForEach(sl =>
-                {
-                    if (!AppModel.Instance.IsTest)
-                    {
-                        ltr.AddRange(client.TranslateText(sl, lang, "de"));
-                    }
-                });
-                ltr.ForEach(tr => { allSigns = allSigns + long.Parse("" + tr.OriginalText.Length); });
-
-                buildings.ForEach(b =>
-                {
-                    if (b.del == 0)
-                    {
-                        if (b.ArrayOfAuftrag != null && b.ArrayOfAuftrag.Count > 0)
-                        {
-                            b.ArrayOfAuftrag.ForEach(a =>
-                            {
-                                if (a.del == 0)
-                                {
-                                    var fa = atr.Find(f => f.OriginalText == a.bezeichnung);
-                                    if (fa != null)
-                                    {
-                                        countReady++;
-                                        a.bezeichnungLang = fa.TranslatedText;
-                                    }
-                                    if (a.kategorien != null && a.kategorien.Count > 0)
-                                    {
-                                        a.kategorien.ForEach(k =>
-                                        {
-                                            if (k.del == 0 && (k.art == "Leistung" || k.art == "Produkt"))
-                                            {
-                                                var fk = ktr.Find(f => f.OriginalText == k.titel);
-                                                if (fk != null)
-                                                {
-                                                    countReady++;
-                                                    k.titelLang = fk.TranslatedText;
-                                                    AppModel.Instance.AddKategorieNames(k);
-                                                }
-                                                if (k.leistungen != null && k.leistungen.Count > 0)
-                                                {
-                                                    k.leistungen.ForEach(l =>
-                                                    {
-                                                        if (l.del == 0 && (l.art == "Leistung" || l.art == "Produkt") && l.ext != null)
-                                                        {
-                                                            var fl = ltr.Find(f => f.OriginalText == l.GetMobileOriginalText());
-                                                            if (fl != null)
-                                                            {
-                                                                countReady++;
-                                                                l.ext.anweisungLang = fl.TranslatedText;
-                                                            }
-                                                        }
-                                                    });
-                                                }
-                                            }
-                                        });
-                                    }
-                                }
-                            });
-                            BuildingWSO.Save(AppModel.Instance, b);
-                            // popupContainer_container_changelang_status.Text = "" + countReady + " von " + countFrom;
-                        }
-                    }
-                });
-
-                //if (allSigns > 0)
+                //if (ticket != null)
                 //{
-                //    // fertig
-                //    var allTransSignsItem = new AllTransSignRequest
+                //    if (removeFromList)
                 //    {
-                //        allTransSign = allSigns,
-                //        ticks = DateTime.Now.Ticks,
-                //        personid = AppModel.Instance.Person.id,
-                //        guid = Guid.NewGuid().ToString(),
-                //        token = AppModel.Instance.SettingModel.SettingDTO.LoginToken
-                //    };
-                //    AllTransSign.ToUploadStack(allTransSignsItem);
-                //    CheckAllSyncFromUpload(); //SyncTransSigns();
+                //        DeleteTicketCache(ticket.id);
+                //    }
+                //    else
+                //    {
+                //        var singleResponse = new TicketResponse
+                //        {
+                //            success = true,
+                //            ticket = ticket,
+                //        };
+                //        SaveTicketCache(ticket.id, singleResponse);
+                //    }
                 //}
-
-                //popupContainer_container_changelang_status.Text = "" + countReady + " von " + countFrom;
-                //popupContainer_quest_changelang.IsVisible = false;
-
-                //Lang.Save(AppModel.Instance.Lang);
-                //lb_settings_sel_trans.Text = lang; // AppModel.Instance.Lang.text.Replace("(Standard)", "");
-
-                //await Task.Delay(1000);
-                //overlay.IsVisible = false;
-                return true;
             }
             catch (Exception ex)
             {
-                //popupContainer_quest_changelang.IsVisible = false;
-                AppModel.Logger.Error("Error: (translateBuildings) - " + ex.Message + "");
-                //await Task.Delay(1);
-                //overlay.IsVisible = false;
-                //await DisplayAlertAsync("Fehler", "Fehler beim Übersetzen: " + ex.Message, "OK");
-                //ShowTranslate_fail();
-                return false;
+                AppModel.Logger?.Error(ex, "ERROR: SyncCacheAfterLocalChange Ticket");
             }
         }
 
-        */
+        //private static void DeleteTicketCache(Int32 ticketId)
+        //{
+        //    try
+        //    {
+        //        string filePath = GetTicketCacheFilePath(ticketId);
+        //        if (filePath != null && File.Exists(filePath))
+        //        {
+        //            File.Delete(filePath);
+        //        }
+        //    }
+        //    catch (Exception ex)
+        //    {
+        //        AppModel.Logger?.Error(ex, "ERROR: DeleteTicketCache Ticket");
+        //    }
+        //}
 
+        #endregion
 
 
 
@@ -2225,7 +2341,7 @@ namespace iPMCloud.Mobile
         /// </summary>
         public bool IsValid()
         {
-            return id > 0 && !string.IsNullOrWhiteSpace(titel);
+            return id > 0 && !string.IsNullOrWhiteSpace(GetMobileTitel());
         }
 
         /// <summary>
@@ -2334,7 +2450,7 @@ namespace iPMCloud.Mobile
         public override string ToString()
         {
             var status = GetCurrentStatus();
-            return $"Ticket #{id}: {titel} [{status.ToString()}] ({GetFormattedAge()})";
+            return $"Ticket #{id}: {GetMobileTitel()} [{status.ToString()}] ({GetFormattedAge()})";
         }
 
         #endregion

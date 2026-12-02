@@ -42,35 +42,24 @@ namespace iPMCloud.Mobile
 
         #region UI Helper Methods
 
-        public static StackLayout GetPersonTimesView(List<PersonTime> pts)
+        public static void GetPersonTimesView(List<PersonTime> pts, VerticalStackLayout vl, double w)
         {
-            var stack = new StackLayout
-            {
-                Padding = new Thickness(0),
-                Margin = new Thickness(0),
-                Spacing = 0,
-                Orientation = StackOrientation.Vertical,
-                HorizontalOptions = LayoutOptions.Fill,
-            };
-
             if (pts != null && pts.Count > 0)
             {
                 pts.ForEach(pt =>
                 {
-                    stack.Children.Add(GetPersonTimesViewItem(pt));
+                    vl.Children.Add(GetPersonTimesViewItem(pt, w));
                 });
             }
             else
             {
-                stack.Children.Add(GetPersonTimesViewEmptyItem());
+                vl.Children.Add(GetPersonTimesViewEmptyItem());
             }
-
-            return stack;
         }
 
-        public static HorizontalStackLayout GetPersonTimesViewItem(PersonTime pt)
+        public static HorizontalStackLayout GetPersonTimesViewItem(PersonTime pt, double w)
         {
-            var w = App.Current.Windows.FirstOrDefault().Width;
+            //var w = App.Current.Windows.FirstOrDefault().Width;
             bool isgleich = pt.start == pt.end;
             bool isMinus = pt.top.Contains("-");
             bool isZero = pt.top.Contains("00:00");
@@ -154,9 +143,9 @@ namespace iPMCloud.Mobile
             return h;
         }
 
-        public static HorizontalStackLayout GetPersonTimesViewHeaderItem()
+        public static HorizontalStackLayout GetPersonTimesViewHeaderItem(double w)
         {
-            var w = App.Current.Windows.FirstOrDefault().Width;
+            //var w = App.Current.Windows.FirstOrDefault().Width;
 
             var day = new Label()
             {
@@ -230,7 +219,7 @@ namespace iPMCloud.Mobile
 
         public static Grid GetPersonTimesViewAllItem(PersonTime pt)
         {
-            var w = App.Current.Windows.FirstOrDefault().Width;
+            //var w = App.Current.Windows.FirstOrDefault().Width;
 
             var day = new Label()
             {                
@@ -276,7 +265,7 @@ namespace iPMCloud.Mobile
                 TextColor = Color.FromArgb("#cccccc"),
                 Margin = new Thickness(5, 0, 5, 1),
                 FontSize = 14,
-                HorizontalOptions = LayoutOptions.StartAndExpand,
+                HorizontalOptions = LayoutOptions.Start,
                 LineBreakMode = LineBreakMode.WordWrap,
             };
 
@@ -286,7 +275,7 @@ namespace iPMCloud.Mobile
                 Margin = new Thickness(0, 0, 0, 0),
                 Spacing = 0,
                 Orientation = StackOrientation.Horizontal,
-                HorizontalOptions = LayoutOptions.FillAndExpand,
+                HorizontalOptions = LayoutOptions.Fill,
                 BackgroundColor = Color.FromArgb("#aa042d53"),
             };
 

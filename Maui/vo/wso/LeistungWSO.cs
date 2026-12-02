@@ -2882,6 +2882,7 @@ namespace iPMCloud.Mobile
                 decimal initAnzahl = decimal.Parse(leiInWork.anzahl, CultureInfo.GetCultureInfo("de-DE")) > 0 ? 
                     decimal.Parse(leiInWork.anzahl, CultureInfo.GetCultureInfo("de-DE")) : 1;
                 decimal defaultAnzahl = isTicket && leistung.nichtpauschal == 1 ? 0 : initAnzahl;
+                leiInWork.anzahl = Utils.formatDEStr(defaultAnzahl);
 
                 var InWorkPosSmallCardEntryAnzahl = new CustomEntry()
                 {

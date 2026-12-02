@@ -126,7 +126,101 @@ namespace iPMCloud.Mobile
             density = di.Density;
             screenWidthDp = di.Width / di.Density;
             screenHeightDp = di.Height / di.Density;
+            if (screenWidthDp > 382) { screenWidthDp = 382; }
+            if (screenHeightDp > 650) { screenHeightDp = 650; }
             //MainPageAgain();
+        }
+
+        /// <summary>
+        /// Wird bei jeder Änderung der tatsächlichen Fenstergröße der Page aufgerufen -
+        /// insbesondere relevant für iPad Split View / Slide Over, bei dem sich die
+        /// Fensterbreite/-höhe ändert, OHNE dass sich die physische Geräteausrichtung
+        /// (Rotation) ändert. DeviceDisplay.MainDisplayInfo liefert in diesem Fall weiterhin
+        /// die volle physische Bildschirmgröße des Geräts, nicht die tatsächliche App-Fenstergröße -
+        /// daher werden screenWidthDp/screenHeightDp hier aus den von MAUI gelieferten,
+        /// bereits in Device-Independent-Units vorliegenden Werten aktualisiert.
+        /// </summary>
+        protected override void OnSizeAllocated(double width, double height)
+        {
+            base.OnSizeAllocated(width, height);
+
+            if (width <= 0 || height <= 0)
+                return;
+
+            if (Math.Abs(screenWidthDp - width) < 0.5 && Math.Abs(screenHeightDp - height) < 0.5)
+                return;
+
+            screenWidthDp = width;
+            screenHeightDp = height;
+            if (screenWidthDp > 382) { screenWidthDp = 382; }
+            if (screenHeightDp > 650) { screenHeightDp = 650; }
+
+            RefreshDynamicLayoutsForSizeChange();
+        }
+
+        /// <summary>
+        /// Aktualisiert die Breiten-/Höhenangaben von aktuell sichtbaren, dynamisch
+        /// aufgebauten Bereichen (Ticketdetails, Check-Popups), die beim Öffnen fest
+        /// anhand von screenWidthDp/screenHeightDp berechnet wurden. Ohne diesen Refresh
+        /// bleiben diese Bereiche bei einer Größenänderung des Fensters (z. B. iPad Split
+        /// View) auf den zuletzt bekannten Werten stehen, was zu abgeschnittenen oder
+        /// überlappenden Inhalten führt.
+        /// </summary>
+        private void RefreshDynamicLayoutsForSizeChange()
+        {
+            try
+            {
+                if (editticket_container != null && editticket_container.IsVisible && currentTicket != null)
+                {
+                    CreateTicketInfoCard(currentTicket);
+                }
+
+                if (CheckPage_Signature_Container != null && CheckPage_Signature_Container.IsVisible)
+                {
+                    CheckPage_position_Container2.WidthRequest = screenWidthDp;
+                    checkQuestStack_signature_scroll.HeightRequest =
+                        screenHeightDp - checkQuestStack_signature_scroll.Y - 13;
+                }
+
+                if (CheckPage_Bem_Container != null && CheckPage_Bem_Container.IsVisible)
+                {
+                    CheckPage_Bem_Container.WidthRequest = screenWidthDp;
+                    CheckPage_Bem_inner_Container.WidthRequest = screenWidthDp;
+                    CheckPage_Bem_inner_Container.HeightRequest = screenHeightDp;
+                }
+
+                if (CheckPage_Container != null && CheckPage_Container.IsVisible)
+                {
+                    CheckPage_Container.WidthRequest = screenWidthDp;
+                    CheckPage_position_Container.WidthRequest = screenWidthDp;
+                }
+
+                if (popupContainer_quest_personpicker != null && popupContainer_quest_personpicker.IsVisible)
+                {
+                    popupContainer_quest_personpicker_inner.HeightRequest = screenHeightDp - 100;
+                    popupContainer_quest_personpicker_inner.WidthRequest = screenWidthDp - 40;
+                }
+
+                if (popupContainer_quest_direktbuchen != null && popupContainer_quest_direktbuchen.IsVisible)
+                {
+                    popupContainer_quest_direktbuchen_st.WidthRequest = screenWidthDp - 20;
+                    popupContainer_quest_direktbuchen_st.HeightRequest = screenHeightDp - 120;
+                }
+
+                if (popupContainer_quest_sendlog != null && popupContainer_quest_sendlog.IsVisible)
+                {
+                    popupContainer_container_sendlog.WidthRequest = screenWidthDp - 40;
+                }
+
+                if (popupContainer_quest_sendlog_fail != null && popupContainer_quest_sendlog_fail.IsVisible)
+                {
+                    popupContainer_container_sendlog_fail.WidthRequest = screenWidthDp - 40;
+                }
+            }
+            catch (Exception ex)
+            {
+                AppModel.Logger?.Error(ex, "ERROR: RefreshDynamicLayoutsForSizeChange");
+            }
         }
 
         public async void MainPageAgain()
@@ -602,9 +696,8 @@ namespace iPMCloud.Mobile
                 }
             }
 
-            double w = screenWidthDp;
-            CheckPage_Container.WidthRequest = w;
-            CheckPage_position_Container.WidthRequest = w;
+            CheckPage_Container.WidthRequest = screenWidthDp;
+            CheckPage_position_Container.WidthRequest = screenWidthDp;
             CheckPage_Container.IsVisible = true;
 
             BuildChecksInfoList();
@@ -624,8 +717,8 @@ namespace iPMCloud.Mobile
                 //tgr_btn_check_ready.Tapped += (object o, TappedEventArgs ev) => { SetReadyCheckA(); };
                 //btn_check_ready.GestureRecognizers.Add(tgr_btn_check_ready);
 
-                btn_info_check_text1.Text = AppModel.Instance.selectedCheckA.bezeichnung;
-                btn_info_check_text2.Text = "Datum: " + JavaScriptDateConverter.Convert(long.Parse(AppModel.Instance.selectedCheckA.datum)).ToString("dd.MM.yyyy");
+                btn_info_check_text1.Text = AppModel.Instance.selectedCheckA.bezeichnung 
+                    + " Datum: " + JavaScriptDateConverter.Convert(long.Parse(AppModel.Instance.selectedCheckA.datum)).ToString("dd.MM.yyyy");
                 frame_info_check_badge.Children.Clear();
                 frame_info_check_badge.Children.Add(Check.GetBadgeFrame(AppModel.Instance.selectedCheckInfo.naeststeFaelligkeitDate, 30));
 
@@ -764,7 +857,7 @@ namespace iPMCloud.Mobile
 
         public void UpdateCheckAState()
         {
-            checkQuestStack_scroll.HeightRequest = this.Height - checkQuestStack_scroll.Y - img_info_check_typ_container.Height - 6;
+            //checkQuestStack_scroll.HeightRequest = this.Height - checkQuestStack_scroll.Y - img_info_check_typ_container.Height - 6;
 
             int antMax = AppModel.Instance.selectedCheckA.antworten.Where(_ => _.required == 1 && _.isReady && _.type != "10").Count();
             int antVon = AppModel.Instance.selectedCheckA.antworten.Where(_ => _.required == 1 && _.type != "10").Count();
@@ -894,8 +987,7 @@ namespace iPMCloud.Mobile
         public void OpenCheckA_Singatureaa(CheckLeistungAntwort quest)
         {
             CheckPage_position_Container2.WidthRequest = screenWidthDp;
-            checkQuestStack_signature_scroll.HeightRequest =
-                screenHeightDp - checkQuestStack_signature_scroll.Y - 13;
+            checkQuestStack_signature_scroll.HeightRequest = screenHeightDp - checkQuestStack_signature_scroll.Y - 13;
             checkQuestStack_signature.Children.Clear();
             quest.signPad = Check.GetSignElement();
             //checkQuestStack_signature.Children.Add(Check.GetQuestMain_7_PopUp(quest));
@@ -2405,6 +2497,12 @@ namespace iPMCloud.Mobile
         {
             if (AppModel.Instance.AppControll.direktBuchenPos)
             {
+                if (AppModel.Instance.allPositionInWork != null &&
+                AppModel.Instance.allPositionInWork.ticket != null)
+                {
+                    ShowBuildingOutScanPageTicket();
+                    return true;
+                }
                 try
                 {
                     string b = "";
@@ -3976,7 +4074,7 @@ namespace iPMCloud.Mobile
 
         public void Init_PlanTabs()
         {
-            var w = screenWidthDp;
+            //var w = screenWidthDp;
             frame_planConA_veroffen.Text = "";//Badge Counter
             frame_planConA_veroffentxt.Text = "Vergangene\r\nOffene";
             frame_planConA_veroffen_count_con.IsVisible = false;
@@ -4012,22 +4110,22 @@ namespace iPMCloud.Mobile
 
 
             //await Task.Delay(1);
-            frame_planListAb.WidthRequest = w;
-            frame_planListAc.WidthRequest = w;
-            frame_planListA.WidthRequest = w;
+            //frame_planListAb.WidthRequest = w;
+            //frame_planListAc.WidthRequest = w;
+            //frame_planListA.WidthRequest = w;
 
-            frame_planListBoffen.WidthRequest = w;
-            frame_planListBerl.WidthRequest = w;
+            //frame_planListBoffen.WidthRequest = w;
+            //frame_planListBerl.WidthRequest = w;
             frame_planListBoffen.IsVisible = false;
             frame_planListBerl.IsVisible = false;
 
-            frame_planListCeoffen.WidthRequest = w;
-            frame_planListCefaellig.WidthRequest = w;
-            frame_planListCeerl.WidthRequest = w;
+            //frame_planListCeoffen.WidthRequest = w;
+            //frame_planListCefaellig.WidthRequest = w;
+            //frame_planListCeerl.WidthRequest = w;
 
-            frame_planListCoffen.WidthRequest = w;
-            frame_planListCwork.WidthRequest = w;
-            //frame_planListCerl.WidthRequest = w;
+            //frame_planListCoffen.WidthRequest = w;
+            //frame_planListCwork.WidthRequest = w;
+            ////frame_planListCerl.WidthRequest = w;
         }
 
         public async void Update_PlanTabs(int xday)
@@ -4497,18 +4595,24 @@ namespace iPMCloud.Mobile
             //var list = ((value as List<Object>)[1] as BuildingWSO).ArrayOfAuftrag;
             var p = ((value as List<Object>)[3] as PlanPersonMobile);
             var obj = ((value as List<Object>)[1] as BuildingWSO);
-            List<AuftragWSO> list = null;
-            if (obj != null)
+            List<AuftragWSO> list = new List<AuftragWSO>();
+            if (obj != null && obj.ArrayOfAuftrag != null && p != null)
             {
                 list = obj.ArrayOfAuftrag.FindAll(_ => _.id == p.auftragid);
                 //list = obj.ArrayOfAuftrag != null ? obj.ArrayOfAuftrag : new List<AuftragWSO>();
             }
-            var overlay = ((value as List<Object>)[2] as AbsoluteLayout);
             selectedDirektbuchenWinterObj = p;
             selectedDirektbuchenWinterObjAuftraege = list;
-
-            overlay.IsVisible = true;
-            await Task.Delay(1);
+            //try
+            //{
+            //    var overlay = ((value as List<Object>)[2] as AbsoluteLayout);
+            //    if (overlay != null)
+            //    {
+            //        overlay.IsVisible = true;
+            //        await Task.Delay(1);
+            //    }
+            //}
+            //catch (Exception){}
 
             double w = screenWidthDp;
             double h = screenHeightDp;
@@ -4557,9 +4661,10 @@ namespace iPMCloud.Mobile
                 btn_quest_direktbuchenwinter.IsVisible = false;
                 btn_quest_direktbuchen_i.IsVisible = false;
             }
-
+            
             await Task.Delay(1);
             overlay.IsVisible = false;
+            
         }
         public void CloseDirektbuchenWinterAusPlanliste()
         {
@@ -4751,7 +4856,7 @@ namespace iPMCloud.Mobile
             {
                 alist = obj.ArrayOfAuftrag;
             }
-            var overlay = ((value as List<Object>)[3] as AbsoluteLayout);
+            //var overlay = ((value as List<Object>)[3] as AbsoluteLayout);
             var p = ((value as List<Object>)[4] as PlanPersonMobile);
             selectedDirektbuchenObj = p;
 
@@ -5717,6 +5822,7 @@ namespace iPMCloud.Mobile
                             SelectedTicket.status = (int)Ticket.TicketStatus.Offen;
                             SelectedTicket.besitzerstatus = (int)Ticket.BesitzerStatus.Gesehen;
                         }
+                        Ticket.UpdateTicketInResponseAfterLocalChange(SelectedTicket);
                     }
                 }
             }
@@ -5867,6 +5973,7 @@ namespace iPMCloud.Mobile
                 AppModel.Logger.Warn($"SetTicketStatusToStarted: SetTicketBesitzerStatus failed for ticket {ticket.id} : {ticket.titel} --- {statusResponse?.message}");
                 TicketBesitzerStatusUpload.ToUploadStack(bt);
             }
+            Ticket.UpdateTicketInResponseAfterLocalChange(ticket);
         }
 
         public async void SetTicketStatusToStarted(Ticket ticket)
@@ -5887,6 +5994,7 @@ namespace iPMCloud.Mobile
                 ticket.status = (int)Ticket.TicketStatus.InArbeit;
                 ticket.besitzerstatus = (int)Ticket.BesitzerStatus.Gestartet;
             }
+            Ticket.UpdateTicketInResponseAfterLocalChange(ticket);
         }
 
         // Ticket ohnen Auftrag starten
@@ -5936,7 +6044,7 @@ namespace iPMCloud.Mobile
             AppModel.Instance.allPositionInWork.ticketLeistung = new LeistungWSO
             {
                 id = 0,
-                beschreibung = SelectedTicket.titel,
+                beschreibung = SelectedTicket.GetMobileTitel(),
                 anzahl = "1",
                 //art = "Ticket",
                 auftragid = 0,
@@ -6168,15 +6276,15 @@ namespace iPMCloud.Mobile
             if (AppModel.Instance.allPositionInWork != null && AppModel.Instance.allPositionInWork.ticket != null)
             {
                 // Ticket in Arbeit!
-                TicketResponse t = await AppModel.Instance.Connections.GetTicket(AppModel.Instance.allPositionInWork.ticket.id);
-                if (t != null)
+                var ti = await AppModel.Instance.Connections.GetTicket(AppModel.Instance.allPositionInWork.ticket.id);
+                if (ti != null)
                 {
                     // Update Ticket in Arbeit
-                    AppModel.Instance.allPositionInWork.ticket = t.ticket;
+                    AppModel.Instance.allPositionInWork.ticket = ti;
                     LeistungPackWSO.Save(AppModel.Instance, AppModel.Instance.allPositionInWork);
-                    if (t.ticket.auftrag != null)
+                    if (ti.auftrag != null)
                     {
-                        AppModel.Instance.UpdateAddTicketAuftragToObjekt(t.ticket.auftrag);
+                        AppModel.Instance.UpdateAddTicketAuftragToObjekt(ti.auftrag);
 
                         ticket_noorderinfo_container.Children.Clear();
                         ticket_noorderinfo_container.IsVisible = false;  // Sync-Button wieder ausblenden
@@ -6194,13 +6302,13 @@ namespace iPMCloud.Mobile
             else {
                 if (SelectedTicket != null)
                 {
-                    TicketResponse t = await AppModel.Instance.Connections.GetTicket(SelectedTicket.id);
-                    if (t != null)
+                    var ti = await AppModel.Instance.Connections.GetTicket(SelectedTicket.id);
+                    if (ti != null)
                     {
                         // Update Ticket in Arbeit
-                        SelectedTicket = t.ticket;
-                        if (t.ticket.auftrag != null) { 
-                            AppModel.Instance.UpdateAddTicketAuftragToObjekt(t.ticket.auftrag);
+                        SelectedTicket = ti;
+                        if (ti.auftrag != null) { 
+                            AppModel.Instance.UpdateAddTicketAuftragToObjekt(ti.auftrag);
                         }
                     }
                     else
@@ -6405,6 +6513,8 @@ namespace iPMCloud.Mobile
                 ticket.status = (int)Ticket.TicketStatus.Abschliessen;
                 ticket.besitzerstatus = (int)Ticket.BesitzerStatus.Erledigt;
             }
+            // Abgeschlossenes Ticket aus der bestehenden Ticketliste entfernen
+            Ticket.UpdateTicketInResponseAfterLocalChange(ticket, removeFromList: true);
         }
 
 
@@ -6694,12 +6804,12 @@ namespace iPMCloud.Mobile
                 // Versuche den Ticket-Chat live vom Backend zu laden.
                 // Ohne Netzverbindung (oder bei Fehler) wird einfach mit dem
                 // übergebenen (lokal vorhandenen) Ticket weitergearbeitet.
-                if (ticket != null && AppModel.Instance.IsInternet)
+                if (ticket != null)
                 {
                     try
                     {
-                        TicketResponse liveResponse = await AppModel.Instance.Connections.GetTicket(ticket.id);
-                        if (liveResponse != null && liveResponse.success && liveResponse.ticket != null)
+                        Ticket ti = await AppModel.Instance.Connections.GetTicket(ticket.id);
+                        if (ti != null)
                         {
                             // Falls es sich um das aktuell in Arbeit befindliche Ticket handelt,
                             // AppModel.Instance.AllPositionInWork aktualisieren und speichern.
@@ -6707,8 +6817,8 @@ namespace iPMCloud.Mobile
                                 && AppModel.Instance.allPositionInWork.ticket != null
                                 && AppModel.Instance.allPositionInWork.ticket.id == ticket.id)
                             {
-                                ticket.chats = liveResponse.ticket.chats;
-                                AppModel.Instance.allPositionInWork.ticket.chats = liveResponse.ticket.chats;
+                                ticket.chats = ti.chats;
+                                AppModel.Instance.allPositionInWork.ticket.chats = ti.chats;
                                 LeistungPackWSO.Save(AppModel.Instance, AppModel.Instance.allPositionInWork);
                             }
                         }
@@ -6716,7 +6826,7 @@ namespace iPMCloud.Mobile
                     catch (Exception loadEx)
                     {
                         // KEIN NETZ oder Backend-Fehler: Mit vorhandenem Ticket weiterarbeiten.
-                        AppModel.Logger?.Warn($"LoadTicketChat: Live-Laden fehlgeschlagen, verwende vorhandenes Ticket. {loadEx.Message}");
+                        AppModel.Logger?.Warn($"LoadTicketChat: Fehlgeschlagen, verwende vorhandenes Ticket. {loadEx.Message}");
                     }
                 }
 
@@ -6732,7 +6842,7 @@ namespace iPMCloud.Mobile
 
                 // Titel mit Ticket-ID setzen
                 editticket_title_label.Text = $"TICKET #{ticket.id}";
-                editticket_subtitle_label.Text = ticket.titel ?? "";
+                editticket_subtitle_label.Text = ticket.GetMobileTitel() ?? "";
 
                 // Theme-abhängige Hintergrundfarben setzen
                 SetThemeColors();
@@ -7004,7 +7114,7 @@ namespace iPMCloud.Mobile
 
 
                 // Lade Beschreibung (Base64 -> HTML/Text)
-                string decodedText = Ticket.DecodeBase64RichText(ticket.text);
+                string decodedText = Ticket.DecodeBase64RichText(ticket.GetMobileText());
 
 
                 if (string.IsNullOrWhiteSpace(decodedText))
@@ -7145,7 +7255,7 @@ namespace iPMCloud.Mobile
 
 
                 // Lade Beschreibung (Base64 -> HTML/Text)
-                string decodedText = Ticket.DecodeBase64RichText(ticket.text);
+                string decodedText = Ticket.DecodeBase64RichText(ticket.GetMobileText());
 
 
                 if (string.IsNullOrWhiteSpace(decodedText))
@@ -7494,16 +7604,16 @@ namespace iPMCloud.Mobile
                 // Titel
                 var titleLabel = new Label
                 {
-                    Text = ticket.titel ?? "Ohne Titel",
+                    Text = ticket.GetMobileTitel() ?? "Ohne Titel",
                     FontSize = 14,
                     FontAttributes = FontAttributes.Bold,
                     TextColor = Color.FromArgb("#ffffff"),
                     LineBreakMode = LineBreakMode.TailTruncation,
                     MaxLines = 2,
-                    WidthRequest = screenWidthDp - 150,
                     VerticalOptions = LayoutOptions.Center,
-                    HorizontalOptions = LayoutOptions.Start
+                    HorizontalOptions = LayoutOptions.Fill
                 };
+                titleStack.HorizontalOptions = LayoutOptions.Fill;
                 titleStack.Children.Add(titleLabel);
 
                 grid.Add(titleStack, 1, 0);
@@ -8301,7 +8411,7 @@ namespace iPMCloud.Mobile
                 AddChatMessageToUI(newMessage);
 
                 // Versuche die Nachricht direkt hochzuladen, ansonsten in den Upload-Stack legen
-                await UploadTicketChatOrQueueAsync(newMessage);
+                await UploadTicketChatOrQueueAsync(newMessage, currentTicket);
 
                 // Leere Editor
                 if (ticketMessageEditor != null)
@@ -8503,7 +8613,7 @@ namespace iPMCloud.Mobile
                 AddChatMessageToUI(newMessage);
 
                 // Versuche das Bild direkt hochzuladen, ansonsten in den Upload-Stack legen
-                await UploadTicketChatOrQueueAsync(newMessage);
+                await UploadTicketChatOrQueueAsync(newMessage, currentTicket);
 
                 // Scrolle zum Ende
                 await Task.Delay(100);
@@ -8529,7 +8639,7 @@ namespace iPMCloud.Mobile
         /// Internetverbindung oder eines Verbindungsabbruchs fehl, wird der Eintrag für einen
         /// späteren, automatischen Wiederholungsversuch auf den Upload-Stack gelegt.
         /// </summary>
-        private async Task UploadTicketChatOrQueueAsync(TicketChat chat)
+        private async Task UploadTicketChatOrQueueAsync(TicketChat chat, Ticket owningTicket = null)
         {
             try
             {
@@ -8551,6 +8661,8 @@ namespace iPMCloud.Mobile
                 {
                     TicketChat.ToUploadStack(chat);
                 }
+
+                Ticket.UpdateTicketInResponseAfterLocalChange(owningTicket);
             }
             catch (Exception ex)
             {
@@ -10841,7 +10953,7 @@ namespace iPMCloud.Mobile
             // stack_persontimes_bottom.Children.Clear(); // moved into PersonTimesPageView
             PersonTimesPageView.ListPersontimes.Children.Clear();
             PersonTimesPageView.StackPersontimesTop.Children.Clear();
-            PersonTimesPageView.StackPersontimesTop.Children.Add(PersonWSO.GetPersonTimesViewHeaderItem());
+            PersonTimesPageView.StackPersontimesTop.Children.Add(PersonWSO.GetPersonTimesViewHeaderItem(screenWidthDp));
             PersonTimesPageView.StackPersontimesBottom.Children.Clear();
 
             PersonTimeResponse pts = await Task.Run(() =>
@@ -10904,7 +11016,7 @@ namespace iPMCloud.Mobile
                     });
                 }
                 // list_persontimes.Children.Add(PersonWSO.GetPersonTimesView(pts.times)); // moved into PersonTimesPageView
-                PersonTimesPageView.ListPersontimes.Children.Add(PersonWSO.GetPersonTimesView(pts.times));
+                PersonWSO.GetPersonTimesView(pts.times, PersonTimesPageView.ListPersontimes, screenWidthDp);
                 if (pts.times != null && pts.times.Count > 0)
                 {
                     allHours = int.Parse("" + (allMin / 60));
@@ -11892,10 +12004,16 @@ namespace iPMCloud.Mobile
             bool isTicketWithOUTAuftragInWork = AppModel.Instance.allPositionInWork != null 
                 && AppModel.Instance.allPositionInWork.ticket != null 
                 && AppModel.Instance.allPositionInWork.ticketLeistung != null;
+
             bool isTicketWithAuftragInWork = AppModel.Instance.allPositionInWork != null 
                 && AppModel.Instance.allPositionInWork.ticket != null 
                 && AppModel.Instance.allPositionInWork.ticket.auftragid > 0;
-            if(isTicketWithAuftragInWork || isTicketWithOUTAuftragInWork)
+
+            bool isTicketWithObjektInWork = AppModel.Instance.allPositionInWork != null
+                && AppModel.Instance.allPositionInWork.ticket != null
+                && AppModel.Instance.allPositionInWork.ticket.objektid > 0;
+
+            if (isTicketWithAuftragInWork || isTicketWithOUTAuftragInWork)
             {
                 SelectedTicket = AppModel.Instance.allPositionInWork.ticket;
             }
@@ -11927,8 +12045,8 @@ namespace iPMCloud.Mobile
                 // Plan zeigen/ ausblenden
                 ObjektPlanWeekMobil_Stack_Spacer.IsVisible = false;
 
-                lastBuilding_info_Container.IsVisible = false; 
-                last_building_addressZipCity.IsVisible = false; 
+                lastBuilding_info_Container.IsVisible = isTicketWithObjektInWork; 
+                last_building_addressZipCity.IsVisible = isTicketWithObjektInWork; 
                 MainView_Container.IsVisible = false;
                 
                 // BTN Aktuelle Leistung in Arbeit (Ticket) zeigen
@@ -11979,8 +12097,8 @@ namespace iPMCloud.Mobile
                 ObjektPlanWeekMobil_Stack_Spacer.IsVisible = true;
 
                 lastBuilding_Container.IsVisible = true;
-                lastBuilding_info_Container.IsVisible = isTicketWithAuftragInWork;
-                last_building_addressZipCity.IsVisible = isTicketWithAuftragInWork;
+                lastBuilding_info_Container.IsVisible = isTicketWithObjektInWork;
+                last_building_addressZipCity.IsVisible = isTicketWithObjektInWork;
                 MainView_Container.IsVisible = true;
 
                 // BTN Aktuelle Leistung in Arbeit (Ticket) zeigen

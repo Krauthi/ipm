@@ -505,7 +505,7 @@ namespace iPMCloud.Mobile
         {
             new ColumnDefinition { Width = GridLength.Auto }, // Badge
             new ColumnDefinition { Width = GridLength.Star }, // Beschreibung
-            new ColumnDefinition { Width = GridLength.Auto }, // Button
+            //new ColumnDefinition { Width = GridLength.Auto }, // Button
         },
                 RowDefinitions =
         {
@@ -526,9 +526,9 @@ namespace iPMCloud.Mobile
             {
                 Padding = new Thickness(0),
                 Text = checkInfo.bezeichnung,
-                TextColor = Color.FromArgb("#ffffff"),
+                TextColor = Color.FromArgb("#eeeeee"),
                 Margin = new Thickness(0),
-                FontSize = 16,
+                FontSize = 13,
                 HorizontalOptions = LayoutOptions.Fill,
                 VerticalOptions = LayoutOptions.Center,
                 LineBreakMode = LineBreakMode.WordWrap,
@@ -555,7 +555,7 @@ namespace iPMCloud.Mobile
                 LineBreakMode = LineBreakMode.NoWrap,
             });
 
-            sth_BadgeDescription.Add(button, 2, 0);
+            //sth_BadgeDescription.Add(button, 2, 0);
 
             if (func != null)
             {
@@ -577,6 +577,7 @@ namespace iPMCloud.Mobile
             };
             mainH.Children.Add(objektInfoPin);
             mainH.Children.Add(sth_BadgeDescription);
+            mainH.Children.Add(button);
 
             return mainH;
         }

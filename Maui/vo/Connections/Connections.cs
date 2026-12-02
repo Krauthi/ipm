@@ -703,9 +703,9 @@ namespace iPMCloud.Mobile.vo
 
                     var json = await resMsg.Content.ReadAsStringAsync();
                     resMsg.Dispose();
+                    // Incl. TicketChats
                     var response = JsonConvert.DeserializeObject<TicketResponse>(json); 
                     response.tickets = Ticket.Translate(response.tickets);
-                    response.ticket = Ticket.Translate(response.ticket);
                     response.success = true;
                     Ticket.SaveTicketsCache(response);
                     return response;
@@ -742,23 +742,14 @@ namespace iPMCloud.Mobile.vo
             }
         }
 
-        public async Task<TicketResponse> GetTicket(Int32 ticketId)
+        public async Task<Ticket> GetTicket(Int32 ticketId)
         {
             if (uri_GetTicket == null) { InitConnections(); }
             HttpResponseMessage resMsg = null;
 
             if (!AppModel.Instance.IsInternet)
             {
-                var cached = Ticket.LoadTicketCache(ticketId);
-                if (cached != null)
-                {
-                    return cached;
-                }
-                return new TicketResponse
-                {
-                    success = false,
-                    message = "Sie brauchen für diese Aktion eine Onlineverbindung!",
-                };
+                return Ticket.GetTicketFromCache(ticketId);
             }
 
             string args = JsonConvert.SerializeObject(new TicketRequest
@@ -784,43 +775,36 @@ namespace iPMCloud.Mobile.vo
 
                     var json = await resMsg.Content.ReadAsStringAsync();
                     resMsg.Dispose();
-                    var response = JsonConvert.DeserializeObject<TicketResponse>(json);
-                    response.tickets = Ticket.Translate(response.tickets);
+                    var response = JsonConvert.DeserializeObject<TicketResponse>(json);                    
                     response.ticket = Ticket.Translate(response.ticket);
+                    Ticket.UpdateTicketInResponseAfterLocalChange(response.ticket);
                     response.success = true;
-                    Ticket.SaveTicketCache(ticketId, response);
-                    return response;
+                    return response.ticket;
                 }
                 else
                 {
                     var m = "Method => GetTickets: httpResponseMessage.StatusCode = " + resMsg.StatusCode + " - " + resMsg.RequestMessage;
                     AppModel.Logger.Warn(m);
                     resMsg?.Dispose();
-                    var cached = Ticket.LoadTicketCache(ticketId);
-                    if (cached != null)
-                    {
-                        return cached;
-                    }
-                    return new TicketResponse { success = false, message = m };
+                    return Ticket.GetTicketFromCache(ticketId);
                 }
             }
             catch (Exception ex)
             {
                 resMsg?.Dispose();
-                var cached = Ticket.LoadTicketCache(ticketId);
-                if (cached != null)
-                {
-                    return cached;
-                }
-                if (ex.Message.ToLower().IndexOf("canceled") > -1)
-                {
-                    AppModel.Logger.Error("Method => GetTicket(canceled): Der Server ist nicht erreichbar oder die Verbindung wurde unterbrochen!\n\n" + ex.Message);
-                    return new TicketResponse { success = false, message = "GetTicket(canceled): Der Server ist nicht erreichbar oder die Verbindung wurde unterbrochen!\n\n" + ex.Message };
-                }
-                AppModel.Logger.Error("Method => GetTicket(catch): " + ex.Message);
-                return new TicketResponse { success = false, message = "GetTicket(catch): " + ex.Message };
+                return Ticket.GetTicketFromCache(ticketId);
+                //if (ex.Message.ToLower().IndexOf("canceled") > -1)
+                //{
+                //    AppModel.Logger.Error("Method => GetTicket(canceled): Der Server ist nicht erreichbar oder die Verbindung wurde unterbrochen!\n\n" + ex.Message);
+                //    return new TicketResponse { success = false, message = "GetTicket(canceled): Der Server ist nicht erreichbar oder die Verbindung wurde unterbrochen!\n\n" + ex.Message };
+                //}
+                //AppModel.Logger.Error("Method => GetTicket(catch): " + ex.Message);
+                //return new TicketResponse { success = false, message = "GetTicket(catch): " + ex.Message };
             }
         }
+
+
+
 
         /// <summary>
         /// Lädt einen neuen TicketChat-Eintrag (Nachricht/Bild) zum Backend hoch

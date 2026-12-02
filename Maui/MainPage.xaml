@@ -1588,12 +1588,12 @@
                                         TextColor="#ffffff"
                                         VerticalOptions="Center" />
                                     <Image
-                                        Margin="3,7,0,2"
-                                        HeightRequest="22"
+                                        Margin="1,6,0,2"
+                                        HeightRequest="12"
                                         HorizontalOptions="Start"
                                         Source="drop_down_image.png"
                                         VerticalOptions="Center"
-                                        WidthRequest="22" />
+                                        WidthRequest="12" />
                                 </HorizontalStackLayout>
                             </Grid>
 
@@ -1616,9 +1616,7 @@
                                     HorizontalOptions="Fill"
                                     VerticalOptions="Fill">
                                     <Grid.ColumnDefinitions>
-                                        <ColumnDefinition Width="Auto" />
-                                        <ColumnDefinition Width="Auto" />
-                                        <ColumnDefinition Width="Auto" />
+                                        <ColumnDefinition Width="*" />
                                     </Grid.ColumnDefinitions>
                                     <Grid
                                         x:Name="frame_planConA_offenGrid"
@@ -1628,7 +1626,7 @@
                                         Padding="0"
                                         HorizontalOptions="Fill"
                                         IsVisible="True"
-                                        RowSpacing="0"
+                                        RowSpacing="0" 
                                         VerticalOptions="Fill">
                                         <Grid.RowDefinitions>
                                             <RowDefinition Height="Auto" />
@@ -1636,6 +1634,7 @@
                                             <RowDefinition Height="*" />
                                             <RowDefinition Height="Auto" />
                                         </Grid.RowDefinitions>
+                                        
 
                                         <Border
                                             Grid.Row="0"
@@ -1666,7 +1665,7 @@
                                         </HorizontalStackLayout>
                                         <ScrollView
                                             Grid.Row="2"
-                                            Margin="0"
+                                            Margin="0" 
                                             Padding="0"
                                             BackgroundColor="#44000000"
                                             HorizontalOptions="Fill"
@@ -1674,7 +1673,7 @@
                                             VerticalOptions="Fill">
                                             <VerticalStackLayout
                                                 x:Name="frame_planListA"
-                                                Margin="0"
+                                                Margin="0" 
                                                 Padding="0"
                                                 HorizontalOptions="Fill"
                                                 IsVisible="True"
@@ -1691,7 +1690,8 @@
                                     </Grid>
                                     <Grid
                                         x:Name="frame_planConA_erlGrid"
-                                        Grid.Column="1"
+                                        Grid.Column="0"
+                                        Grid.Row="0"
                                         Margin="0"
                                         Padding="0"
                                         HorizontalOptions="Fill"
@@ -1737,7 +1737,7 @@
                                             Padding="0"
                                             BackgroundColor="#44000000"
                                             HorizontalOptions="Fill"
-                                            Orientation="Vertical"
+                                            Orientation="Vertical" 
                                             VerticalOptions="Fill">
                                             <VerticalStackLayout
                                                 x:Name="frame_planListAb"
@@ -1757,7 +1757,8 @@
                                     </Grid>
                                     <Grid
                                         x:Name="frame_planConA_veroffenGrid"
-                                        Grid.Column="2"
+                                        Grid.Column="0"
+                                        Grid.Row="0"
                                         Margin="0"
                                         Padding="0"
                                         HorizontalOptions="Fill"
@@ -2075,7 +2076,7 @@
                                 </Grid.ColumnDefinitions>
                                 <Grid
                                     x:Name="tourScrollerB_containerA"
-                                    Grid.Column="1"
+                                    Grid.Column="0"
                                     Margin="0"
                                     Padding="0"
                                     HorizontalOptions="Fill"
@@ -2150,7 +2151,7 @@
                                 </Grid>
                                 <Grid
                                     x:Name="tourScrollerB_containerB"
-                                    Grid.Column="1"
+                                    Grid.Column="0"
                                     Margin="0"
                                     Padding="0"
                                     HorizontalOptions="Fill"
@@ -5265,9 +5266,9 @@
             AbsoluteLayout.LayoutBounds="0,0,1,1"
             AbsoluteLayout.LayoutFlags="All"
             BackgroundColor="#000000"
-            HorizontalOptions="Fill"
-            IsVisible="False"
-            VerticalOptions="Fill">
+            HorizontalOptions="Start"
+            IsVisible="False" 
+            VerticalOptions="Start">
 
             <Image
                 Margin="0,0,0,0"
@@ -5282,23 +5283,109 @@
             <Grid
                 x:Name="CheckPage_position_Container"
                 Margin="0"
+                AbsoluteLayout.LayoutBounds="0,0,1,1"
+                AbsoluteLayout.LayoutFlags="All"
                 Padding="0"
                 HorizontalOptions="Fill"
-                RowSpacing="0"
+                RowSpacing="0" 
                 VerticalOptions="Fill">
                 <Grid.RowDefinitions>
                     <RowDefinition Height="Auto" />
                     <RowDefinition Height="Auto" />
                     <RowDefinition Height="Auto" />
                     <RowDefinition Height="Auto" />
-                    <RowDefinition Height="*" />
                     <RowDefinition Height="Auto" />
+                    <RowDefinition Height="*" />
                 </Grid.RowDefinitions>
+
+
+                <VerticalStackLayout
+                    x:Name="img_info_check_typ_containerxx"
+                    Grid.Row="4"
+                    Padding="0" 
+                    Margin="0,0,0,0"
+                    BackgroundColor="#042d53"
+                    HorizontalOptions="Fill"
+                    Spacing="0">
+                    <Border
+                        Margin="0,0,0,0"
+                        BackgroundColor="#ccc"
+                        HeightRequest="2"
+                        HorizontalOptions="Fill"
+                        VerticalOptions="Start" />
+                    <HorizontalStackLayout
+                        Margin="0,0,0,0"
+                        Padding="10,6,10,5"
+                        HorizontalOptions="Fill"
+                        Spacing="0"
+                        VerticalOptions="End">
+                        <VerticalStackLayout
+                            x:Name="btn_notice_save_check_ready"
+                            Margin="0"
+                            Padding="12,3,12,5"
+                            BackgroundColor="#04532d"
+                            HorizontalOptions="Start"
+                            Spacing="0"
+                            VerticalOptions="Center">
+                            <Label
+                                Margin="0,5,0,0"
+                                Padding="0"
+                                FontSize="20"
+                                Text="FERTIG"
+                                TextColor="#ffffff" />
+                            <Label
+                                Margin="0,-3,0,0"
+                                Padding="0"
+                                FontSize="12"
+                                LineBreakMode="TailTruncation"
+                                Text="Checkliste abgeben"
+                                TextColor="#ffffff" />
+                        </VerticalStackLayout>
+                        <VerticalStackLayout
+                            Margin="0"
+                            Padding="10,0,10,20"
+                            HorizontalOptions="Center"
+                            Spacing="0">
+                            <Label
+                                x:Name="info_check_text1a"
+                                Margin="0"
+                                Padding="0"
+                                FontSize="14"
+                                HorizontalOptions="Start"
+                                LineBreakMode="TailTruncation"
+                                Text="Gesamt"
+                                TextColor="#cccccc"
+                                VerticalOptions="Start" />
+                            <Label
+                                x:Name="info_check_text2a"
+                                Margin="0"
+                                Padding="0"
+                                FontSize="14"
+                                HorizontalOptions="Start"
+                                LineBreakMode="TailTruncation"
+                                Text="0 vom 0 beantwortet"
+                                TextColor="#cccccc"
+                                VerticalOptions="Start" />
+                            <Label
+                                x:Name="info_check_text3a"
+                                Margin="0"
+                                Padding="0"
+                                FontAttributes="Bold"
+                                FontSize="12"
+                                HorizontalOptions="Start"
+                                IsVisible="False"
+                                LineBreakMode="TailTruncation"
+                                Text="Es müssen alle Pflichtfragen beantwortet werden!"
+                                TextColor="#ffcc00"
+                                VerticalOptions="Start" />
+                        </VerticalStackLayout>
+                    </HorizontalStackLayout>
+                </VerticalStackLayout>
 
                 <Grid
                     Grid.Row="0"
                     Margin="0"
-                    Padding="10,10,10,10"
+                    Padding="10,0,10,0"
                     ColumnSpacing="0"
                     HeightRequest="54"
                     HorizontalOptions="Fill">
@@ -5404,33 +5491,17 @@
                         Source="check_symbol.png"
                         VerticalOptions="Start"
                         WidthRequest="30" />
-                    <VerticalStackLayout
-                        Grid.Column="1"
-                        Margin="0"
-                        Padding="10,0,10,5"
-                        HorizontalOptions="Fill"
-                        Spacing="0">
                         <Label
+                        Grid.Column="1"
                             x:Name="btn_info_check_text1"
                             Margin="0"
-                            Padding="0"
+                        Padding="10,0,10,5"
                             FontSize="14"
                             HorizontalOptions="Start"
                             LineBreakMode="WordWrap"
                             Text="Checkliste:"
                             TextColor="#cccccc"
                             VerticalOptions="Start" />
-                        <Label
-                            x:Name="btn_info_check_text2"
-                            Margin="0"
-                            Padding="0"
-                            FontSize="14"
-                            HorizontalOptions="Start"
-                            LineBreakMode="WordWrap"
-                            Text="Bezeichnung:"
-                            TextColor="#cccccc"
-                            VerticalOptions="Start" />
-                    </VerticalStackLayout>
                     <VerticalStackLayout
                         x:Name="frame_info_check_badge"
                         Grid.Column="2"
@@ -5478,104 +5549,19 @@
 
                 <ScrollView
                     x:Name="checkQuestStack_scroll"
-                    Grid.Row="4"
+                    Grid.Row="5"
                     Margin="0,0,0,0"
-                    Padding="0"
+                    Padding="0" 
                     HorizontalOptions="Fill"
                     VerticalOptions="Fill">
                     <VerticalStackLayout
                         x:Name="checkQuestStack"
-                        Margin="0"
+                        Margin="0"  
                         Padding="0,0,0,60"
                         HorizontalOptions="Fill"
                         Spacing="0"
                         VerticalOptions="Fill" />
                 </ScrollView>
-
-
-                <VerticalStackLayout
-                    x:Name="img_info_check_typ_container"
-                    Grid.Row="5"
-                    Margin="{OnPlatform iOS='0,-72,0,0',
-                                        Default='0,-45,0,0'}"
-                    Padding="0"
-                    BackgroundColor="#042d53"
-                    HorizontalOptions="Fill"
-                    Spacing="0">
-                    <Border
-                        Margin="0,0,0,0"
-                        BackgroundColor="#ccc"
-                        HeightRequest="2"
-                        HorizontalOptions="Fill"
-                        VerticalOptions="Start" />
-                    <HorizontalStackLayout
-                        Margin="0,0,0,0"
-                        Padding="10,6,10,5"
-                        HorizontalOptions="Fill"
-                        Spacing="0"
-                        VerticalOptions="End">
-                        <VerticalStackLayout
-                            x:Name="btn_notice_save_check_ready"
-                            Margin="0"
-                            Padding="12,3,12,5"
-                            BackgroundColor="#04532d"
-                            HorizontalOptions="Start"
-                            Spacing="0"
-                            VerticalOptions="Center">
-                            <Label
-                                Margin="0,5,0,0"
-                                Padding="0"
-                                FontSize="20"
-                                Text="FERTIG"
-                                TextColor="#ffffff" />
-                            <Label
-                                Margin="0,-3,0,0"
-                                Padding="0"
-                                FontSize="12"
-                                LineBreakMode="TailTruncation"
-                                Text="Checkliste abgeben"
-                                TextColor="#ffffff" />
-                        </VerticalStackLayout>
-                        <VerticalStackLayout
-                            Margin="0"
-                            Padding="10,0,10,20"
-                            HorizontalOptions="Center"
-                            Spacing="0">
-                            <Label
-                                x:Name="info_check_text1a"
-                                Margin="0"
-                                Padding="0"
-                                FontSize="14"
-                                HorizontalOptions="Start"
-                                LineBreakMode="TailTruncation"
-                                Text="Gesamt"
-                                TextColor="#cccccc"
-                                VerticalOptions="Start" />
-                            <Label
-                                x:Name="info_check_text2a"
-                                Margin="0"
-                                Padding="0"
-                                FontSize="14"
-                                HorizontalOptions="Start"
-                                LineBreakMode="TailTruncation"
-                                Text="0 vom 0 beantwortet"
-                                TextColor="#cccccc"
-                                VerticalOptions="Start" />
-                            <Label
-                                x:Name="info_check_text3a"
-                                Margin="0"
-                                Padding="0"
-                                FontAttributes="Bold"
-                                FontSize="12"
-                                HorizontalOptions="Start"
-                                IsVisible="False"
-                                LineBreakMode="TailTruncation"
-                                Text="Es müssen alle Pflichtfragen beantwortet werden!"
-                                TextColor="#ffcc00"
-                                VerticalOptions="Start" />
-                        </VerticalStackLayout>
-                    </HorizontalStackLayout>
-                </VerticalStackLayout>
 
             </Grid>
         </AbsoluteLayout>

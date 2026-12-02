@@ -140,8 +140,9 @@ namespace iPMCloud.Mobile.vo
                 SettingDTO.CustomerName = "iPD TEST Dev";
                 SettingDTO.CustomerNumber = "1"; // "10074";
                 SettingDTO.ServerUrl = "https://test-hensel.ipmcloud.de";
-                //SettingDTO.ServerUrl = "http://nbkrauthausen:52222";///mservice";
-                //SettingDTO.Autologin = false;
+                SettingDTO.ServerUrl = "http://nbkrauthausen:52222";///mservice";
+                SettingDTO.Autologin = true;
+                SettingDTO.LoginToken = "0123456789JoBaum123[#]16101968";
                 //SettingDTO.ServerUrl = "http://192.168.178.23:52222";
                 ////SettingDTO.ServerUrl = "http://localhost:52222";
 

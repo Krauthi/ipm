@@ -1,0 +1,1466 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>MÉGSE</value>
+  </data>
+  <data name="Login" xml:space="preserve">
+    <value>Bejelentkezés</value>
+  </data>
+  <data name="LoginButton" xml:space="preserve">
+    <value>BEJELENTKEZÉS</value>
+  </data>
+  <data name="Username" xml:space="preserve">
+    <value>Felhasználónév:</value>
+  </data>
+  <data name="Password" xml:space="preserve">
+    <value>Jelszó:</value>
+  </data>
+  <data name="RememberLogin" xml:space="preserve">
+    <value>Bejelentkezés megjegyzése</value>
+  </data>
+  <data name="StartPage_Title1" xml:space="preserve">
+    <value>Egy megoldás</value>
+  </data>
+  <data name="StartPage_Title2" xml:space="preserve">
+    <value>vállalkozása számára</value>
+  </data>
+  <data name="RegisteredAt" xml:space="preserve">
+    <value>Regisztrálva ennél:</value>
+  </data>
+  <data name="AddCompany" xml:space="preserve">
+    <value>Vállalat hozzáadása</value>
+  </data>
+  <data name="AddAnotherCompany" xml:space="preserve">
+    <value>Másik vállalat hozzáadása</value>
+  </data>
+  <data name="SwitchCompany" xml:space="preserve">
+    <value>Vállalat váltása</value>
+  </data>
+  <data name="Settings_Language" xml:space="preserve">
+    <value>Nyelv</value>
+  </data>
+  <data name="Settings_Back" xml:space="preserve">
+    <value>VISSZA</value>
+  </data>
+  <data name="Settings_Title" xml:space="preserve">
+    <value>Beállítások</value>
+  </data>
+  <data name="Settings_OpenUploads_Title" xml:space="preserve">
+    <value>Még fel nem töltött adatok</value>
+  </data>
+  <data name="Settings_Positionen" xml:space="preserve">
+    <value>Tételek: </value>
+  </data>
+  <data name="Settings_OpenUploads_Description" xml:space="preserve">
+    <value>A nem megfelelő hálózati lefedettség miatt még fel nem töltött adatokat itt manuálisan feltöltheti.</value>
+  </data>
+  <data name="Settings_UploadNow" xml:space="preserve">
+    <value>FELTÖLTÉS MOST</value>
+  </data>
+  <data name="Settings_NoOpenUploads" xml:space="preserve">
+    <value>Nincs elérhető adat</value>
+  </data>
+  <data name="Settings_SyncInterval_Title" xml:space="preserve">
+    <value>Szinkronizálási időintervallum</value>
+  </data>
+  <data name="Settings_SyncInterval_Description" xml:space="preserve">
+    <value>Állítsa be saját maga a központi adatok szinkronizálásának időintervallumát.</value>
+  </data>
+  <data name="Settings_Hours" xml:space="preserve">
+    <value>Óra</value>
+  </data>
+  <data name="Settings_Translation_Title" xml:space="preserve">
+    <value>Fordítás</value>
+  </data>
+  <data name="Settings_Translation_Description" xml:space="preserve">
+    <value>Kategóriacímek és szolgáltatásszövegek fordítása a következő nyelvre:</value>
+  </data>
+  <data name="Settings_Translation_ControlledByBackend" xml:space="preserve">
+    <value>A nyelv kiválasztását a központjuk határozta meg!</value>
+  </data>
+  <data name="Settings_SendLog_Title" xml:space="preserve">
+    <value>Naplóadatok küldése a támogatásnak</value>
+  </data>
+  <data name="Settings_SendLog_Description" xml:space="preserve">
+    <value>Probléma esetén ezen keresztül elküldheti nekünk az alkalmazás naplóadatait. Ezekkel az adatokkal elemezni és értékelni tudjuk a problémákat. Ez egyben segít nekünk abban is, hogy stabilabb mobilalkalmazást fejlesszünk az Ön számára.</value>
+  </data>
+  <data name="Settings_SendLog_Now" xml:space="preserve">
+    <value>KÜLDÉS MOST</value>
+  </data>
+  <data name="Settings_SendLog_IncludeCache" xml:space="preserve">
+    <value>Küldés gyorsítótár-adatokkal együtt</value>
+  </data>
+  <data name="Settings_SendLog_ConfirmTitle" xml:space="preserve">
+    <value>Támogatási napló küldése</value>
+  </data>
+  <data name="Settings_SendLog_ConfirmMessage" xml:space="preserve">
+    <value>Szeretné most elküldeni a naplóadatokat a támogatásnak?</value>
+  </data>
+  <data name="Settings_SendLog_ConfirmAccept" xml:space="preserve">
+    <value>Küldés</value>
+  </data>
+  <data name="Settings_SendLog_ConfirmCancel" xml:space="preserve">
+    <value>Mégse</value>
+  </data>
+  <data name="Settings_SendLog_Error" xml:space="preserve">
+    <value>Hiba</value>
+  </data>
+  <data name="Settings_SendLog_ErrorMessage" xml:space="preserve">
+    <value>A naplóadatokat nem sikerült elküldeni.</value>
+  </data>
+  <data name="StartPage_LeftBlock" xml:space="preserve">
+    <value>Az épület körül, az alábbiak számára
+Házfelügyelői szolgáltatás
+Ingatlankarbantartási szolgáltatás
+Épülettakarítók
+Táj- és kertépítés
+Facility Management
+Szolgáltatók
+és még sok más...</value>
+  </data>
+  <data name="StartPage_RightBlock" xml:space="preserve">
+    <value>Nagyobb KONTROLL
+gyors CSELEKVÉS
+kisebb ERŐFESZÍTÉS
+nagy HATÁS
+jobb MEGJELENÉS
+minden EGY KÉZBŐL
+és még mindig van
+több LEHETŐSÉG...</value>
+  </data>
+  <data name="StartPage_ThankYouForInterest" xml:space="preserve">
+    <value>Köszönjük érdeklődését</value>
+  </data>
+  <data name="StartPage_AppUsageInfo" xml:space="preserve">
+    <value>Ez az alkalmazás csak a fő alkalmazásunkkal együtt használható. Az alkalmazás használatához szüksége van egy tőlünk kapott vállalati QR-kódra. Ezt a QR-kódot csak az iPM-Cloud tagjai kapják meg.</value>
+  </data>
+  <data name="StartPage_LearnMore" xml:space="preserve">
+    <value>Tudjon meg többet a www.iPM-Cloud.de oldalon</value>
+  </data>
+  <data name="StartPage_ScanQrCode" xml:space="preserve">
+    <value>Szkennelje be most a QR-kódját</value>
+  </data>
+  <data name="StartPage_MultipleCompanies" xml:space="preserve">
+    <value>Több vállalatnak dolgozik</value>
+  </data>
+  <data name="StartPage_OpenUploadsWarning_Title" xml:space="preserve">
+    <value>Vannak függőben lévő feltöltések!</value>
+  </data>
+  <data name="StartPage_OpenUploadsWarning_Description" xml:space="preserve">
+    <value>Váltás előtt töltse fel!</value>
+  </data>
+  <data name="StartPage_SwitchCompany_Description1" xml:space="preserve">
+    <value>Válasszon egy regisztrált vállalatot, amelynek jelenleg dolgozni szeretne, vagy adjon hozzá egy másik vállalatot.</value>
+  </data>
+  <data name="StartPage_SwitchCompany_Description2" xml:space="preserve">
+    <value>Váltás előtt minden munkát be kell fejezni és fel kell tölteni!</value>
+  </data>
+  <data name="StartPage_RegisteredCompaniesInApp" xml:space="preserve">
+    <value>Az alkalmazásában már regisztrált vállalatok</value>
+  </data>
+  <data name="StartPage_DataImport_Title" xml:space="preserve">
+    <value>Adatimport (egyszeri)</value>
+  </data>
+  <data name="StartPage_DataImport_Description1" xml:space="preserve">
+    <value>A korábbi verzió adatai átkerülnek az új 3.x.x verzióba.</value>
+  </data>
+  <data name="StartPage_DataImport_Description2" xml:space="preserve">
+    <value>Kérjük, várjon, amíg az adatok migrálódnak.</value>
+  </data>
+  <data name="StartPage_PleaseWaitDoNotClose" xml:space="preserve">
+    <value>KÉRJÜK, VÁRJON - NE ZÁRJA BE</value>
+  </data>
+  <data name="StartPage_MigrationWillUnlock" xml:space="preserve">
+    <value>A képernyőt azonnal feloldjuk, amint a migráció befejeződött</value>
+  </data>
+  <data name="StartPage_GpsLocation_Title" xml:space="preserve">
+    <value>GPS-helyadat</value>
+  </data>
+  <data name="StartPage_GpsLocation_Description" xml:space="preserve">
+    <value>Szeretnénk felhívni a figyelmét, hogy ez az alkalmazás GPS-helyadatokat gyűjt, és ezeket a vállalata rendelkezésére bocsátja.
+
+A GPS-helyadatok gyűjtése akkor történik, ha az alkalmazás használatban van, a háttérben fut az alkalmazás bezárása után, vagy akár akkor is, amikor az alkalmazást nem használják.
+
+Vállalatának szüksége van ezekre az adatokra ahhoz, hogy a közelben felmerülő váratlan munkaterületekre tudja Önt beosztani.
+
+A GPS-adatok a teendők listájáról a munkahelyre történő navigálásra is szolgálnak.
+
+Ezeket a helyadatokat SOHA nem használjuk fel hirdetésre vagy támogatási hirdetés/támogatási reklám céljára.</value>
+  </data>
+  <data name="StartPage_QrInvalid_Title" xml:space="preserve">
+    <value>A QR-kód érvénytelen!</value>
+  </data>
+  <data name="StartPage_QrInvalid_RegisterCompany" xml:space="preserve">
+    <value>Ez a QR-kód nem használható vállalat regisztrálására az iPM-Cloud alkalmazással.</value>
+  </data>
+  <data name="StartPage_QrInvalid_AddCompany" xml:space="preserve">
+    <value>Ez a QR-kód nem használható egy másik vállalat regisztrálására az iPM-Cloud alkalmazással.</value>
+  </data>
+  <data name="StartPage_QrNotRecognized_Title" xml:space="preserve">
+    <value>A QR-kódot nem sikerült felismerni!</value>
+  </data>
+  <data name="StartPage_QrNotRecognizedOrExists_Title" xml:space="preserve">
+    <value>A QR-kódot nem sikerült felismerni, vagy már létezik!</value>
+  </data>
+  <data name="Common_OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="Common_Cancel" xml:space="preserve">
+    <value>MÉGSE</value>
+  </data>
+  <data name="StartPage_RemoveCompany_Title" xml:space="preserve">
+    <value>Törli a vállalatot?</value>
+  </data>
+  <data name="StartPage_RemoveCompany_Message" xml:space="preserve">
+    <value>
+
+Valóban törölni szeretné a kiválasztott vállalatot az alkalmazásából?</value>
+  </data>
+  <data name="StartPage_RemoveCompany_Accept" xml:space="preserve">
+    <value>TÖRLÉS MOST</value>
+  </data>
+  <data name="StartPage_NoInternet_Title" xml:space="preserve">
+    <value>NINCS INTERNET!</value>
+  </data>
+  <data name="StartPage_NoInternet_Message" xml:space="preserve">
+    <value>Ehhez a művelethez internetkapcsolat szükséges!</value>
+  </data>
+  <data name="StartPage_LoginError_Title" xml:space="preserve">
+    <value>HIBA!</value>
+  </data>
+  <data name="StartPage_LoginError_Message" xml:space="preserve">
+    <value>Hiba történt a bejelentkezés során. Kérjük, próbálja újra!</value>
+  </data>
+  <data name="StartPage_AddCompany_Title" xml:space="preserve">
+    <value>Vállalat hozzáadása?</value>
+  </data>
+  <data name="StartPage_AddCompany_Message" xml:space="preserve">
+    <value>Valóban szeretne regisztrálni egy másik vállalatot?
+
+Több regisztrált vállalat esetén kiválaszthatja, hogy éppen melyiknek dolgozik.
+
+Azonban ügyelnie kell arra, hogy egy vállalatnál a munkákat/szolgáltatásokat be kell fejezni, mielőtt egy másik regisztrált vállalatnál dolgozna.</value>
+  </data>
+  <data name="StartPage_DeleteRegistration_Title" xml:space="preserve">
+    <value>Törli a regisztrációt?</value>
+  </data>
+  <data name="StartPage_DeleteRegistration_Message" xml:space="preserve">
+    <value>Biztosan törölni szeretné ezt a regisztrációt?
+
+</value>
+  </data>
+  <data name="StartPage_DeleteRegistration_Accept" xml:space="preserve">
+    <value>TÖRLÉS MOST</value>
+  </data>
+  <data name="StartPage_LoginFailed_Title" xml:space="preserve">
+    <value>A bejelentkezés nem lehetséges!</value>
+  </data>
+  <data name="StartPage_LoginFailed_MustGoOnline" xml:space="preserve">
+    <value>HIBA: Online kell lennie, de ez nem lehetséges!</value>
+  </data>
+  <data name="Common_Back" xml:space="preserve">
+    <value>Vissza</value>
+  </data>
+  <data name="MainPage_TextColon" xml:space="preserve">
+    <value>Szöveg:</value>
+  </data>
+  <data name="MainPage_Orders" xml:space="preserve">
+    <value>Megrendelések</value>
+  </data>
+  <data name="MainPage_LogFileSendFailedDetail" xml:space="preserve">
+    <value>Megpróbáltunk elküldeni egy naplófájlt az iPM-Cloud támogatásának. Sajnos ez nem sikerült. Kérjük, ellenőrizze, hogy online van-e, vagy el tudja-e érni az internetet.</value>
+  </data>
+  <data name="MainPage_MyTimes" xml:space="preserve">
+    <value>Saját idők</value>
+  </data>
+  <data name="MainPage_Max3Images" xml:space="preserve">
+    <value>Legfeljebb 3 kép</value>
+  </data>
+  <data name="MainPage_Todos" xml:space="preserve">
+    <value>Teendők</value>
+  </data>
+  <data name="MainPage_FinishOpenExecutionsQuestion" xml:space="preserve">
+    <value>Szeretné most befejezni a nyitott végrehajtásokat?</value>
+  </data>
+  <data name="MainPage_Checklists" xml:space="preserve">
+    <value>Ellenőrzőlisták</value>
+  </data>
+  <data name="MainPage_Synchronize" xml:space="preserve">
+    <value>Szinkronizálás</value>
+  </data>
+  <data name="MainPage_ChoosePositions" xml:space="preserve">
+    <value>Tételek kiválasztása</value>
+  </data>
+  <data name="MainPage_Select" xml:space="preserve">
+    <value>Kiválasztás</value>
+  </data>
+  <data name="MainPage_ViewSelection" xml:space="preserve">
+    <value>Kiválasztás megtekintése</value>
+  </data>
+  <data name="MainPage_StayInNetworkRange" xml:space="preserve">
+    <value>Kérjük, maradjon a hálózat vagy WLAN hatótávolságán belül!</value>
+  </data>
+  <data name="MainPage_Since" xml:space="preserve">
+    <value>Óta</value>
+  </data>
+  <data name="MainPage_SelectPersonForPlannedWorks" xml:space="preserve">
+    <value>Válassza ki azt a személyt, akinek a tervezett munkáit meg szeretné tekinteni:</value>
+  </data>
+  <data name="MainPage_PleaseMakeSelection" xml:space="preserve">
+    <value>Kérjük, válasszon!</value>
+  </data>
+  <data name="MainPage_EndOfWork" xml:space="preserve">
+    <value>Munkaidő vége</value>
+  </data>
+  <data name="MainPage_Ticket_Upper" xml:space="preserve">
+    <value>JEGY</value>
+  </data>
+  <data name="MainPage_All" xml:space="preserve">
+    <value>Összes</value>
+  </data>
+  <data name="MainPage_Paused" xml:space="preserve">
+    <value>Szüneteltetve</value>
+  </data>
+  <data name="MainPage_Apply_Upper" xml:space="preserve">
+    <value>ALKALMAZ</value>
+  </data>
+  <data name="MainPage_SettingsAndMore" xml:space="preserve">
+    <value>Beállítások és egyéb</value>
+  </data>
+  <data name="MainPage_BookNow_Upper" xml:space="preserve">
+    <value>FOGLALÁS MOST</value>
+  </data>
+  <data name="MainPage_AboutIpmCloud" xml:space="preserve">
+    <value>Az iPM-Cloud(c)-ról</value>
+  </data>
+  <data name="MainPage_DecideWhatToDo" xml:space="preserve">
+    <value>Döntse el itt, hogy mit fog valójában tenni.</value>
+  </data>
+  <data name="MainPage_Finish_Upper" xml:space="preserve">
+    <value>BEFEJEZÉS</value>
+  </data>
+  <data name="MainPage_SubmitChecklist" xml:space="preserve">
+    <value>Ellenőrzőlista beküldése</value>
+  </data>
+  <data name="MainPage_Login" xml:space="preserve">
+    <value>Bejelentkezés</value>
+  </data>
+  <data name="MainPage_Rebook" xml:space="preserve">
+    <value>Utólagos könyvelés</value>
+  </data>
+  <data name="MainPage_Done" xml:space="preserve">
+    <value>Kész</value>
+  </data>
+  <data name="MainPage_Complete" xml:space="preserve">
+    <value>Befejezés</value>
+  </data>
+  <data name="MainPage_ChooseCategory" xml:space="preserve">
+    <value>Kategória kiválasztása</value>
+  </data>
+  <data name="MainPage_AllMandatoryQuestionsRequired" xml:space="preserve">
+    <value>Minden kötelező kérdésre válaszolni kell!</value>
+  </data>
+  <data name="MainPage_MyBookedTimes" xml:space="preserve">
+    <value>Foglalt időim</value>
+  </data>
+  <data name="MainPage_More" xml:space="preserve">
+    <value>Továbbiak</value>
+  </data>
+  <data name="MainPage_DeleteChecklistQuestion" xml:space="preserve">
+    <value>Törli az ellenőrzőlistát?</value>
+  </data>
+  <data name="MainPage_AddPhotosFromGalleryOrCamera" xml:space="preserve">
+    <value>Adjon hozzá itt fotókat a galériából vagy közvetlenül a kamerán keresztül.</value>
+  </data>
+  <data name="MainPage_FinishExecutionsQuestion" xml:space="preserve">
+    <value>Valóban be szeretné fejezni most a munkáit?</value>
+  </data>
+  <data name="MainPage_Craftsman" xml:space="preserve">
+    <value>Szakember</value>
+  </data>
+  <data name="MainPage_SyncColon" xml:space="preserve">
+    <value>SZINKRONIZÁLÁS:</value>
+  </data>
+  <data name="MainPage_MayTakeMinutesDoNotTurnOff" xml:space="preserve">
+    <value>Ez néhány percet igénybe vehet! Kérjük, ne kapcsolja ki!</value>
+  </data>
+  <data name="MainPage_Document_Upper" xml:space="preserve">
+    <value>DOKUMENTÁLÁS</value>
+  </data>
+  <data name="MainPage_StartExecutionQuestion" xml:space="preserve">
+    <value>Valóban el szeretné kezdeni a kiválasztottak végrehajtását?</value>
+  </data>
+  <data name="MainPage_FinishTicket_Upper" xml:space="preserve">
+    <value>JEGY LEZÁRÁSA</value>
+  </data>
+  <data name="MainPage_Optional" xml:space="preserve">
+    <value>Opcionális</value>
+  </data>
+  <data name="MainPage_CurrentlyWorkingOn" xml:space="preserve">
+    <value>Itt dolgozik jelenleg</value>
+  </data>
+  <data name="MainPage_ScanQrCode" xml:space="preserve">
+    <value>QR-kód beolvasása</value>
+  </data>
+  <data name="MainPage_Last" xml:space="preserve">
+    <value>Utolsó</value>
+  </data>
+  <data name="MainPage_Settings" xml:space="preserve">
+    <value>Beállítások</value>
+  </data>
+  <data name="MainPage_Current" xml:space="preserve">
+    <value>Jelenlegi</value>
+  </data>
+  <data name="MainPage_PointCameraAtQrCode" xml:space="preserve">
+    <value>Irányítsa a kamerát a QR-kódra.</value>
+  </data>
+  <data name="MainPage_OpenPlural" xml:space="preserve">
+    <value>Nyitott</value>
+  </data>
+  <data name="MainPage_Monday" xml:space="preserve">
+    <value>Hétfő</value>
+  </data>
+  <data name="MainPage_DeleteNow_Upper" xml:space="preserve">
+    <value>TÖRLÉS MOST</value>
+  </data>
+  <data name="MainPage_OnDemand" xml:space="preserve">
+    <value>Igény szerint</value>
+  </data>
+  <data name="MainPage_Positions" xml:space="preserve">
+    <value>Tételek</value>
+  </data>
+  <data name="MainPage_InProgress" xml:space="preserve">
+    <value>Folyamatban</value>
+  </data>
+  <data name="MainPage_BackToLogin" xml:space="preserve">
+    <value>Vissza a bejelentkezéshez</value>
+  </data>
+  <data name="MainPage_OpenDue" xml:space="preserve">
+    <value>Nyitott/Esedékes</value>
+  </data>
+  <data name="MainPage_Open" xml:space="preserve">
+    <value>Nyitott</value>
+  </data>
+  <data name="MainPage_SelectPerson" xml:space="preserve">
+    <value>Személy kiválasztása</value>
+  </data>
+  <data name="MainPage_WorksServices" xml:space="preserve">
+    <value>Munkák/Szolgáltatások</value>
+  </data>
+  <data name="MainPage_OpenExecutionsWarning" xml:space="preserve">
+    <value>Még vannak be nem fejezett munkái. Mielőtt elhagyná az épületet, fontos, hogy a kapcsolódó épületnél a nyitott tételeket befejezze!</value>
+  </data>
+  <data name="MainPage_MyTour" xml:space="preserve">
+    <value>Útvonalam</value>
+  </data>
+  <data name="MainPage_EditChecklist" xml:space="preserve">
+    <value>Ellenőrzőlista szerkesztése</value>
+  </data>
+  <data name="MainPage_LastObject" xml:space="preserve">
+    <value>Utolsó épület:</value>
+  </data>
+  <data name="MainPage_LeaveObject_Upper" xml:space="preserve">
+    <value>ÉPÜLET ELHAGYÁSA</value>
+  </data>
+  <data name="MainPage_CounterReadings" xml:space="preserve">
+    <value>Óraállások</value>
+  </data>
+  <data name="MainPage_ControlTasks" xml:space="preserve">
+    <value>Ellenőrzési feladatok</value>
+  </data>
+  <data name="MainPage_Products" xml:space="preserve">
+    <value>Termékek</value>
+  </data>
+  <data name="MainPage_SendLogDataQuestion" xml:space="preserve">
+    <value>Ezzel elküldi a LOG-adatokat a problémaelemzéshez az iPM-Cloud támogatásának. Valóban el szeretné küldeni most ezeket a LOG-adatokat?</value>
+  </data>
+  <data name="MainPage_Order_Upper" xml:space="preserve">
+    <value>MEGRENDELÉS</value>
+  </data>
+  <data name="MainPage_FinishNowQuestion" xml:space="preserve">
+    <value>Befejezi most?</value>
+  </data>
+  <data name="MainPage_OneMomentPlease" xml:space="preserve">
+    <value>Egy pillanat</value>
+  </data>
+  <data name="MainPage_AllAnswersLost" xml:space="preserve">
+    <value>Minden eddig feldolgozott kérdés elvész!</value>
+  </data>
+  <data name="MainPage_ReadToday" xml:space="preserve">
+    <value>Ma leolvasva</value>
+  </data>
+  <data name="MainPage_FinishTicketQuestion" xml:space="preserve">
+    <value>Valóban le szeretné zárni most ezt a jegyet?</value>
+  </data>
+  <data name="MainPage_PlannedTasks" xml:space="preserve">
+    <value>Tervezett feladatok</value>
+  </data>
+  <data name="MainPage_Status0Of0" xml:space="preserve">
+    <value>STÁTUSZ: 0 / 0</value>
+  </data>
+  <data name="MainPage_PutOut_Upper" xml:space="preserve">
+    <value>KIRAKÁS</value>
+  </data>
+  <data name="MainPage_TicketsTrailingSpace" xml:space="preserve">
+    <value>Jegyek </value>
+  </data>
+  <data name="MainPage_ChecklistTimeTrackedInfo" xml:space="preserve">
+    <value>Ha elindítja az ellenőrzőlistát, a munkaidőt is mérik hozzá. Ezért egy munkamenetben kell elvégezni.</value>
+  </data>
+  <data name="MainPage_SendToSupport" xml:space="preserve">
+    <value>Küldés a támogatásnak (iPM-Cloud)</value>
+  </data>
+  <data name="MainPage_Categories" xml:space="preserve">
+    <value>Kategóriák</value>
+  </data>
+  <data name="MainPage_Close_Upper" xml:space="preserve">
+    <value>BEZÁRÁS</value>
+  </data>
+  <data name="MainPage_ChangeWastePosition_Upper" xml:space="preserve">
+    <value>HULLADÉKTÉTEL MÓDOSÍTÁSA</value>
+  </data>
+  <data name="MainPage_DueWithin7Days" xml:space="preserve">
+    <value>7 napon belül esedékes</value>
+  </data>
+  <data name="MainPage_PutIn_Upper" xml:space="preserve">
+    <value>BERAKÁS</value>
+  </data>
+  <data name="MainPage_EgWinterService" xml:space="preserve">
+    <value>pl. téli szolgáltatás</value>
+  </data>
+  <data name="MainPage_ChecklistColon" xml:space="preserve">
+    <value>Ellenőrzőlista:</value>
+  </data>
+  <data name="MainPage_PastOpen" xml:space="preserve">
+    <value>Korábbi nyitott</value>
+  </data>
+  <data name="MainPage_ObjectSelection" xml:space="preserve">
+    <value>Épület kiválasztása</value>
+  </data>
+  <data name="MainPage_Reload" xml:space="preserve">
+    <value>Újratöltés</value>
+  </data>
+  <data name="MainPage_StartNow_Upper" xml:space="preserve">
+    <value>INDÍTÁS MOST</value>
+  </data>
+  <data name="MainPage_CraftsmanListForObjects" xml:space="preserve">
+    <value>Szakember lista az épületekhez</value>
+  </data>
+  <data name="MainPage_Object" xml:space="preserve">
+    <value>Épület</value>
+  </data>
+  <data name="MainPage_ToSelectedObject" xml:space="preserve">
+    <value>a kiválasztott épülethez</value>
+  </data>
+  <data name="MainPage_SelectDay" xml:space="preserve">
+    <value>Nap kiválasztása</value>
+  </data>
+  <data name="MainPage_SelectWorks" xml:space="preserve">
+    <value>Munkák kiválasztása</value>
+  </data>
+  <data name="MainPage_FinishNow_Upper" xml:space="preserve">
+    <value>BEFEJEZÉS MOST</value>
+  </data>
+  <data name="MainPage_CorrectWastePosition" xml:space="preserve">
+    <value>Ha a hulladéktétel eltér a vártól, itt javíthatja a tételt.</value>
+  </data>
+  <data name="MainPage_EditChecklistNowQuestion" xml:space="preserve">
+    <value>Szeretné most szerkeszteni az ellenőrzőlistát?</value>
+  </data>
+  <data name="MainPage_PrivacyImprint" xml:space="preserve">
+    <value>GDPR jogi nyilatkozat</value>
+  </data>
+  <data name="MainPage_AdditionalInformation" xml:space="preserve">
+    <value>További információk</value>
+  </data>
+  <data name="MainPage_Description" xml:space="preserve">
+    <value>Leírás</value>
+  </data>
+  <data name="MainPage_UploadBeforeCompanySwitch" xml:space="preserve">
+    <value>Vállalatváltás előtt töltse fel!</value>
+  </data>
+  <data name="MainPage_DataSyncing" xml:space="preserve">
+    <value>Adatok szinkronizálása folyamatban</value>
+  </data>
+  <data name="MainPage_Done_Upper" xml:space="preserve">
+    <value>KÉSZ</value>
+  </data>
+  <data name="MainPage_DoNotCloseWaitForSync" xml:space="preserve">
+    <value>Ne zárja be, várjon, amíg a szinkronizálási folyamat befejeződik.</value>
+  </data>
+  <data name="MainPage_CounterColon" xml:space="preserve">
+    <value>Mérőóra:</value>
+  </data>
+  <data name="MainPage_RebookNow_Upper" xml:space="preserve">
+    <value>UTÓLAGOS KÖNYVELÉS MOST</value>
+  </data>
+  <data name="MainPage_CompletedToday" xml:space="preserve">
+    <value>Ma befejezve</value>
+  </data>
+  <data name="MainPage_InfoNote" xml:space="preserve">
+    <value>Tájékoztatásul!</value>
+  </data>
+  <data name="MainPage_SyncFailed" xml:space="preserve">
+    <value>A SZINKRONIZÁLÁS SIKERTELEN!</value>
+  </data>
+  <data name="MainPage_ShowAll" xml:space="preserve">
+    <value>Összes megjelenítése</value>
+  </data>
+  <data name="MainPage_DirectBookWithoutScan_Upper" xml:space="preserve">
+    <value>KÖZVETLEN KÖNYVELÉS SZKENNELÉS NÉLKÜL</value>
+  </data>
+  <data name="MainPage_CancelDeleteChecklistQuestion" xml:space="preserve">
+    <value>Valóban meg szeretné szakítani és törölni a nyitott ellenőrzőlistát?</value>
+  </data>
+  <data name="MainPage_BookDirectServiceInfo" xml:space="preserve">
+    <value>Itt foglalhat olyan szolgáltatást, amelynél közvetlen foglalás lehetséges, anélkül, hogy az épületnél be- és kiszkennelne.</value>
+  </data>
+  <data name="MainPage_YourSelection_Upper" xml:space="preserve">
+    <value>AZ ÖN VÁLASZTÁSA</value>
+  </data>
+  <data name="MainPage_PhotoNote" xml:space="preserve">
+    <value>Fotó/Megjegyzés</value>
+  </data>
+  <data name="MainPage_CurrentWorks" xml:space="preserve">
+    <value>Aktuális munkák</value>
+  </data>
+  <data name="MainPage_DoNotCloseAppDuringDownload" xml:space="preserve">
+    <value>Ne zárja be az alkalmazást, és ne helyezze háttérbe! Ennek a letöltésnek hibátlanul le kell futnia!</value>
+  </data>
+  <data name="MainPage_SendNow_Upper" xml:space="preserve">
+    <value>KÜLDÉS MOST</value>
+  </data>
+  <data name="MainPage_CancelScan" xml:space="preserve">
+    <value>Szkennelés megszakítása</value>
+  </data>
+  <data name="MainPage_StartChecklistNowQuestion" xml:space="preserve">
+    <value>Elindítja most az ellenőrzőlistát?</value>
+  </data>
+  <data name="MainPage_RestartNow_Upper" xml:space="preserve">
+    <value>ÚJRAINDÍTÁS MOST</value>
+  </data>
+  <data name="MainPage_SearchResultLimited30" xml:space="preserve">
+    <value>Az épületkeresési találatok maximum 30 épületre korlátozva</value>
+  </data>
+  <data name="MainPage_Cancel_Upper" xml:space="preserve">
+    <value>MÉGSE</value>
+  </data>
+  <data name="MainPage_Next_Upper" xml:space="preserve">
+    <value>TOVÁBB</value>
+  </data>
+  <data name="MainPage_AndSave" xml:space="preserve">
+    <value>és Mentés</value>
+  </data>
+  <data name="MainPage_Worker" xml:space="preserve">
+    <value>Munkás</value>
+  </data>
+  <data name="MainPage_DueTasks" xml:space="preserve">
+    <value>Esedékes feladatok</value>
+  </data>
+  <data name="MainPage_AddedToQuestion" xml:space="preserve">
+    <value>Hozzáadásra kerül a következő kérdéshez:</value>
+  </data>
+  <data name="MainPage_DataTranslating" xml:space="preserve">
+    <value>Adatok fordítása folyamatban</value>
+  </data>
+  <data name="MainPage_CurrentTicket" xml:space="preserve">
+    <value>Jelenlegi jegy</value>
+  </data>
+  <data name="MainPage_ToCurrentExecutions" xml:space="preserve">
+    <value>a jelenlegi végrehajtásokhoz</value>
+  </data>
+  <data name="MainPage_Total" xml:space="preserve">
+    <value>Összesen</value>
+  </data>
+  <data name="MainPage_Counter" xml:space="preserve">
+    <value>Mérőóra</value>
+  </data>
+  <data name="MainPage_Menu_Upper" xml:space="preserve">
+    <value>MENÜ</value>
+  </data>
+  <data name="MainPage_ScanObject" xml:space="preserve">
+    <value>Épület szkennelése</value>
+  </data>
+  <data name="MainPage_SendToSupportFailed" xml:space="preserve">
+    <value>Az iPM-Cloud támogatásának küldése nem sikerült!</value>
+  </data>
+  <data name="MainPage_ScanningAutomatic" xml:space="preserve">
+    <value>A szkennelés automatikusan történik</value>
+  </data>
+  <data name="MainPage_TranslationColon" xml:space="preserve">
+    <value>FORDÍTÁS:</value>
+  </data>
+  <data name="MainPage_SearchObject" xml:space="preserve">
+    <value>Épület keresése:</value>
+  </data>
+  <data name="MainPage_OriginalObjectNotScanned" xml:space="preserve">
+    <value>Az utolsó végrehajtások befejezéséhez nem szkennelték be az eredeti épületet!</value>
+  </data>
+  <data name="MainPage_Signature" xml:space="preserve">
+    <value>Aláírás</value>
+  </data>
+  <data name="MainPage_OpenUploadsExist" xml:space="preserve">
+    <value>Vannak függőben lévő feltöltések!</value>
+  </data>
+  <data name="MainPage_StartManualSync" xml:space="preserve">
+    <value>Manuális szinkronizálás indítása</value>
+  </data>
+  <data name="MainPage_NoneAvailable" xml:space="preserve">
+    <value>Nincs elérhető!</value>
+  </data>
+  <data name="MainPage_MyPlanListNotLoaded" xml:space="preserve">
+    <value>Saját tervlistám: - Nincs betöltve!</value>
+  </data>
+  <data name="MainPage_RebookQuestion" xml:space="preserve">
+    <value>Utólagos könyvelés?</value>
+  </data>
+  <data name="MainPage_Document" xml:space="preserve">
+    <value>Dokumentálás</value>
+  </data>
+  <data name="Common_Back_Upper" xml:space="preserve">
+    <value>VISSZA</value>
+  </data>
+  <data name="MainPage_GenericError_Title" xml:space="preserve">
+    <value>Hiba!</value>
+  </data>
+  <data name="MainPage_GenericError_Message" xml:space="preserve">
+    <value>Hiba történt! Kérjük, küldje el nekünk a mobil naplót a beállításokon keresztül, hogy elemezni tudjuk a problémát.</value>
+  </data>
+  <data name="MainPage_OpenWork_Title" xml:space="preserve">
+    <value>NYITOTT MUNKÁK</value>
+  </data>
+  <data name="MainPage_ChecklistCannotBeEdited_Message" xml:space="preserve">
+    <value>Az ellenőrzőlista nem szerkeszthető! Még vannak aktív nyitott munkák. Ezeket előbb be kell fejeznie.</value>
+  </data>
+  <data name="MainPage_Checklist_Title" xml:space="preserve">
+    <value>ELLENŐRZŐLISTA</value>
+  </data>
+  <data name="MainPage_ChecklistInProgress_Message" xml:space="preserve">
+    <value>Ez az ellenőrzőlista nem indítható el, mert jelenleg egy másik ellenőrzőlistán dolgozik, amelyet előbb be kell fejeznie.</value>
+  </data>
+  <data name="MainPage_NotOnline_Title" xml:space="preserve">
+    <value>Nincs online!</value>
+  </data>
+  <data name="MainPage_NotOnline_ChecklistMessage" xml:space="preserve">
+    <value>Egy ellenőrzőlista elindításához online kell lennie az ellenőrzőlista adatainak letöltéséhez!</value>
+  </data>
+  <data name="MainPage_ChecklistStartError_Title" xml:space="preserve">
+    <value>Hiba az ellenőrzőlista indításakor!</value>
+  </data>
+  <data name="MainPage_ChecklistStartError_Message" xml:space="preserve">
+    <value>Nem sikerült letölteni az ellenőrzőlista adatait! Kérjük, menjen a beállításokhoz, és küldje el nekünk a mobil naplót. Megpróbáljuk elemezni a problémát.</value>
+  </data>
+  <data name="MainPage_LimitReached_Title" xml:space="preserve">
+    <value>A korlát elérve</value>
+  </data>
+  <data name="MainPage_MaxThreePhotos_Message" xml:space="preserve">
+    <value>Legfeljebb 3 fotó engedélyezett</value>
+  </data>
+  <data name="MainPage_Error_Title" xml:space="preserve">
+    <value>Hiba</value>
+  </data>
+  <data name="MainPage_PhotoNotCaptured_Message" xml:space="preserve">
+    <value>Nem sikerült fotót készíteni.</value>
+  </data>
+  <data name="MainPage_CameraNotAvailable_Message" xml:space="preserve">
+    <value>A kamera nem elérhető</value>
+  </data>
+  <data name="MainPage_BackgroundDataUsage_Title" xml:space="preserve">
+    <value>Háttéradat-használat</value>
+  </data>
+  <data name="MainPage_BackgroundDataUsage_Message" xml:space="preserve">
+    <value>Az iPM-Cloud háttéradat-használata le van tiltva. Ahhoz, hogy a szinkronizálás és az értesítések megbízhatóan működjenek, kérjük, engedélyezze a „Háttéradat-használat engedélyezése” opciót az alkalmazás beállításaiban.</value>
+  </data>
+  <data name="MainPage_OpenSettings" xml:space="preserve">
+    <value>Beállítások megnyitása</value>
+  </data>
+  <data name="MainPage_Later" xml:space="preserve">
+    <value>Később</value>
+  </data>
+  <data name="MainPage_Hint_Title" xml:space="preserve">
+    <value>Megjegyzés</value>
+  </data>
+  <data name="MainPage_DontAskAgainQuestion_Message" xml:space="preserve">
+    <value>Szeretné, hogy a jövőbeli alkalmazásindításkor erről a beállításról ne kapjon tájékoztatást?</value>
+  </data>
+  <data name="MainPage_DontAskAgain" xml:space="preserve">
+    <value>Ne kérdezze újra</value>
+  </data>
+  <data name="MainPage_AskAgain" xml:space="preserve">
+    <value>Kérdezze továbbra is</value>
+  </data>
+  <data name="MainPage_CameraPermissionDenied_Title" xml:space="preserve">
+    <value>A kamerahozzáférés elutasítva</value>
+  </data>
+  <data name="MainPage_CameraPermissionDenied_Message" xml:space="preserve">
+    <value>Kérjük, engedélyezze a kamerahozzáférést a beállításokban.</value>
+  </data>
+  <data name="MainPage_ScanError_Title" xml:space="preserve">
+    <value>Hiba a szkennelés során!</value>
+  </data>
+  <data name="MainPage_ScanError_Message" xml:space="preserve">
+    <value>A QR-kódot nem sikerült beolvasni.</value>
+  </data>
+  <data name="MainPage_SettingsNotLoaded_Message" xml:space="preserve">
+    <value>A beállításokat nem sikerült betölteni.</value>
+  </data>
+  <data name="MainPage_QrNotRecognized_Title" xml:space="preserve">
+    <value>A QR-kódot nem sikerült felismerni!</value>
+  </data>
+  <data name="MainPage_QrWrongCompany_Message" xml:space="preserve">
+    <value>Ez a QR-kód ugyan iPM-Cloud kód, de nem a regisztrált vállalathoz tartozik! Kérjük, próbálja újra, vagy jelentkezzen a központjánál.</value>
+  </data>
+  <data name="MainPage_QrNotUsable_Message" xml:space="preserve">
+    <value>Ez a QR-kód nem használható. Kérjük, próbálja újra.</value>
+  </data>
+  <data name="MainPage_UnexpectedError_Message" xml:space="preserve">
+    <value>Váratlan hiba történt.</value>
+  </data>
+  <data name="MainPage_TicketCloseError_Title" xml:space="preserve">
+    <value>Hiba a jegy lezárásakor!</value>
+  </data>
+  <data name="MainPage_OpenWorkTicketStart_Message" xml:space="preserve">
+    <value>Jelenleg még vannak be nem fejezett munkák folyamatban. Emiatt a jegy nem indítható el. Kérjük, fejezze be előbb a folyamatban lévő munkáit!</value>
+  </data>
+  <data name="MainPage_TicketUpdateFailed_Title" xml:space="preserve">
+    <value>A JEGY FRISSÍTÉSE SIKERTELEN!</value>
+  </data>
+  <data name="MainPage_TicketUpdateFailed_Message" xml:space="preserve">
+    <value>A jegyet nem sikerült frissíteni. Valószínűleg nincs térerő/hálózat. Menjen egy olyan területre, ahol van térerő, és próbálja meg újra frissíteni ezt a jegyet.</value>
+  </data>
+  <data name="MainPage_NoTicketSelected_Message" xml:space="preserve">
+    <value>Nincs kiválasztott jegy</value>
+  </data>
+  <data name="MainPage_MessageNotSent_Message" xml:space="preserve">
+    <value>Az üzenetet nem sikerült elküldeni</value>
+  </data>
+  <data name="MainPage_PermissionRequired_Title" xml:space="preserve">
+    <value>Engedély szükséges</value>
+  </data>
+  <data name="MainPage_CameraPermissionDeniedSettings_Message" xml:space="preserve">
+    <value>A kamerahozzáférés elutasításra került. Kérjük, engedélyezze a kameraengedélyt az alkalmazás beállításaiban.</value>
+  </data>
+  <data name="MainPage_NotAvailable_Title" xml:space="preserve">
+    <value>Nem elérhető</value>
+  </data>
+  <data name="MainPage_CameraNotAvailableOnDevice_Message" xml:space="preserve">
+    <value>Ezen az eszközön nem érhető el kamera</value>
+  </data>
+  <data name="MainPage_NotSupported_Title" xml:space="preserve">
+    <value>Nem támogatott</value>
+  </data>
+  <data name="MainPage_CameraNotSupported_Message" xml:space="preserve">
+    <value>A kamera nem támogatott ezen az eszközön</value>
+  </data>
+  <data name="MainPage_CameraPermissionNeeded_Message" xml:space="preserve">
+    <value>Kameraengedély szükséges</value>
+  </data>
+  <data name="MainPage_PhotoCaptureFailed_Message" xml:space="preserve">
+    <value>Nem sikerült fotót készíteni: {0}</value>
+  </data>
+  <data name="MainPage_PhotoPermissionDeniedSettings_Message" xml:space="preserve">
+    <value>A fotóhozzáférés elutasításra került. Kérjük, engedélyezze a fotóengedélyt az alkalmazás beállításaiban.</value>
+  </data>
+  <data name="MainPage_GalleryNotSupported_Message" xml:space="preserve">
+    <value>A galéria nem támogatott ezen az eszközön</value>
+  </data>
+  <data name="MainPage_PhotoPermissionNeeded_Message" xml:space="preserve">
+    <value>Fotóengedély szükséges</value>
+  </data>
+  <data name="MainPage_PhotoPickFailed_Message" xml:space="preserve">
+    <value>Nem sikerült fotót kiválasztani: {0}</value>
+  </data>
+  <data name="MainPage_ImageProcessingFailed_Message" xml:space="preserve">
+    <value>Nem sikerült feldolgozni a képet: {0}</value>
+  </data>
+  <data name="MainPage_NotAllowed_Title" xml:space="preserve">
+    <value>Nem engedélyezett</value>
+  </data>
+  <data name="MainPage_OwnMessagesOnly_Message" xml:space="preserve">
+    <value>Csak a saját üzeneteit törölheti</value>
+  </data>
+  <data name="MainPage_ConfirmDelete_Title" xml:space="preserve">
+    <value>Törlés megerősítése</value>
+  </data>
+  <data name="MainPage_ConfirmDeleteMessage_Message" xml:space="preserve">
+    <value>Valóban törölni szeretné ezt az üzenetet?</value>
+  </data>
+  <data name="MainPage_Yes" xml:space="preserve">
+    <value>Igen</value>
+  </data>
+  <data name="MainPage_No" xml:space="preserve">
+    <value>Nem</value>
+  </data>
+  <data name="MainPage_MessageDeleteFailedRetry_Message" xml:space="preserve">
+    <value>Az üzenetet nem sikerült törölni. Kérjük, próbálja újra később.</value>
+  </data>
+  <data name="MainPage_MessageDeleteFailed_Message" xml:space="preserve">
+    <value>Az üzenetet nem sikerült törölni</value>
+  </data>
+  <data name="MainPage_ImagePreviewFailed_Message" xml:space="preserve">
+    <value>A képelőnézetet nem sikerült megjeleníteni</value>
+  </data>
+  <data name="MainPage_TranslationError_Message" xml:space="preserve">
+    <value>Hiba a fordítás során: {0}</value>
+  </data>
+  <data name="MainPage_FetchNotPossible_Title" xml:space="preserve">
+    <value>A lekérés nem lehetséges!</value>
+  </data>
+  <data name="MainPage_SelectObjectFirst_Message" xml:space="preserve">
+    <value>Kérjük, először válasszon egy épületet, mielőtt tételeket könyvelne utólag.</value>
+  </data>
+  <data name="MainPage_ObjectHasNoOrders_Message" xml:space="preserve">
+    <value>A kiválasztott épülethez nincsenek megrendelések.</value>
+  </data>
+  <data name="MainPage_RebookOpenFailed_Message" xml:space="preserve">
+    <value>Hiba az utólagos könyvelés megnyitásakor: {0}</value>
+  </data>
+  <data name="MainPage_NoObjectData_Message" xml:space="preserve">
+    <value>Nincs elérhető épületadat. Kérjük, válasszon egy épületet.</value>
+  </data>
+  <data name="MainPage_NoOrdersAvailable_Message" xml:space="preserve">
+    <value>Nincs elérhető megrendelés.</value>
+  </data>
+  <data name="MainPage_RebookListLoadFailed_Message" xml:space="preserve">
+    <value>Hiba az utólagos könyvelési lista betöltésekor: {0}</value>
+  </data>
+  <data name="MainPage_NoOrderSelected_Message" xml:space="preserve">
+    <value>Nincs kiválasztott megrendelés. Kérjük, töltse be újra az adatokat.</value>
+  </data>
+  <data name="MainPage_CategoriesLoadFailed_Message" xml:space="preserve">
+    <value>Hiba a kategóriák betöltésekor: {0}</value>
+  </data>
+  <data name="MainPage_InvalidCategorySelected_Message" xml:space="preserve">
+    <value>Érvénytelen kategória lett kiválasztva.</value>
+  </data>
+  <data name="MainPage_CategorySelectFailed_Message" xml:space="preserve">
+    <value>Hiba a kategória kiválasztásakor: {0}</value>
+  </data>
+  <data name="MainPage_NoCategorySelected_Message" xml:space="preserve">
+    <value>Nincs kiválasztott kategória.</value>
+  </data>
+  <data name="MainPage_PositionsLoadFailed_Message" xml:space="preserve">
+    <value>Hiba a tételek betöltésekor: {0}</value>
+  </data>
+  <data name="MainPage_ObjectCheckNotPossible_Title" xml:space="preserve">
+    <value>Az épület ellenőrzése nem lehetséges!</value>
+  </data>
+  <data name="MainPage_MustGoOnlineError_Message" xml:space="preserve">
+    <value>HIBA: Online kell lennie, de ez nem lehetséges!</value>
+  </data>
+  <data name="MainPage_OnlineConnectionNotPossible_Message" xml:space="preserve">
+    <value>HIBA: Az online kapcsolat nem lehetséges!</value>
+  </data>
+  <data name="MainPage_TicketOrder_Title" xml:space="preserve">
+    <value>JEGY-MEGRENDELÉS!</value>
+  </data>
+  <data name="MainPage_TicketOrderLoadFailed_Message" xml:space="preserve">
+    <value>HIBA: Az online kapcsolat nem lehetséges!
+
+Próbálja meg csatlakoztatni mobilját a hálózathoz, hogy betöltse a megrendelést ehhez a jegyhez.
+
+Ezután nyomja meg újra az „Újratöltés” gombot.</value>
+  </data>
+  <data name="MainPage_Attention_Title" xml:space="preserve">
+    <value>FIGYELEM!</value>
+  </data>
+  <data name="MainPage_WorkStillActive_SelectObject_Message" xml:space="preserve">
+    <value>Még vannak be nem fejezett munkák folyamatban. Kérjük, fejezze be őket, mielőtt közvetlenül kiválasztana egy másik épületet.</value>
+  </data>
+  <data name="MainPage_WorkStillActive_SelectObjectOrChecklist_Message" xml:space="preserve">
+    <value>Még vannak be nem fejezett munkák folyamatban. Kérjük, fejezze be őket, mielőtt közvetlenül kiválasztana egy másik épületet, vagy szerkesztene egy ellenőrzőlistát.</value>
+  </data>
+  <data name="MainPage_TotalQuestions_Format" xml:space="preserve">
+    <value>Összesen {0} kérdés</value>
+  </data>
+  <data name="MainPage_OnlyOptionalPositionsActive_Message" xml:space="preserve">
+    <value>Csak az opcionális tételek és termékek aktívak!</value>
+  </data>
+  <data name="MainPage_OnlyPlannedPositionsActive_Message" xml:space="preserve">
+    <value>Csak a tervezett tételek és termékek aktívak!</value>
+  </data>
+  <data name="MainPage_OnlyProductsSelectedSoFar_Message" xml:space="preserve">
+    <value>Eddig csak termékeket választottak!</value>
+  </data>
+  <data name="MainPage_MyPlan" xml:space="preserve">
+    <value>Saját tervem</value>
+  </data>
+  <data name="MainPage_OtherPlanListNotLoaded_Message" xml:space="preserve">
+    <value>Másik tervlista: - Nem sikerült betölteni!</value>
+  </data>
+  <data name="MainPage_Reload" xml:space="preserve">
+    <value>Újratöltés</value>
+  </data>
+  <data name="MainPage_Worker" xml:space="preserve">
+    <value>Munkás</value>
+  </data>
+  <data name="MainPage_MyPlanListNotLoadedYet_Message" xml:space="preserve">
+    <value>Saját tervlistám: - Még nem sikerült újratölteni!</value>
+  </data>
+  <data name="MainPage_MyPlanListFromCache_Format" xml:space="preserve">
+    <value>Saját tervlistám: ({0}) - gyorsítótárból lekérve!</value>
+  </data>
+  <data name="MainPage_MyPlanListNoData_Message" xml:space="preserve">
+    <value>Saját tervlistám: NINCS ADAT!</value>
+  </data>
+  <data name="MainPage_PastOpen_Text" xml:space="preserve">
+    <value>Korábbi
+Nyitott</value>
+  </data>
+  <data name="MainPage_TodayDone_Text" xml:space="preserve">
+    <value>Ma
+Befejezve</value>
+  </data>
+  <data name="MainPage_Open_Text" xml:space="preserve">
+    <value>Nyitott</value>
+  </data>
+  <data name="MainPage_TodayOpen_Text" xml:space="preserve">
+    <value>Ma
+Nyitott</value>
+  </data>
+  <data name="MainPage_OnDemand_Text" xml:space="preserve">
+    <value>Igény szerint</value>
+  </data>
+  <data name="MainPage_TodayDone2_Text" xml:space="preserve">
+    <value>Ma befejezve</value>
+  </data>
+  <data name="MainPage_Open2_Text" xml:space="preserve">
+    <value>Nyitott</value>
+  </data>
+  <data name="MainPage_InProgress_Text" xml:space="preserve">
+    <value>Folyamatban</value>
+  </data>
+  <data name="MainPage_Paused_Text" xml:space="preserve">
+    <value>Szüneteltetve</value>
+  </data>
+  <data name="MainPage_ServiceCommentCombined_Format" xml:space="preserve">
+    <value>SZOLGÁLTATÁS: {0} 
+MEGJEGYZÉS: {1}</value>
+  </data>
+  <data name="MainPage_ShowAll_Text" xml:space="preserve">
+    <value>Összes megjelenítése</value>
+  </data>
+  <data name="MainPage_ConfirmRebookSelection_Message" xml:space="preserve">
+    <value>Valóban utólag könyvelni szeretné a kiválasztottakat a folyamatban lévő végrehajtáshoz?</value>
+  </data>
+  <data name="MainPage_EndWork_Title" xml:space="preserve">
+    <value>Munka befejezése</value>
+  </data>
+  <data name="MainPage_ConfirmEndWork_Message" xml:space="preserve">
+    <value>Valóban be szeretné fejezni a folyamatban lévő munkát?</value>
+  </data>
+  <data name="MainPage_EndNow_Upper" xml:space="preserve">
+    <value>BEFEJEZÉS MOST</value>
+  </data>
+  <data name="MainPage_PauseWork_Title" xml:space="preserve">
+    <value>Munka szüneteltetése</value>
+  </data>
+  <data name="MainPage_ConfirmPauseWork_Message" xml:space="preserve">
+    <value>Valóban szüneteltetni szeretné a folyamatban lévő munkát?</value>
+  </data>
+  <data name="MainPage_PauseNow_Upper" xml:space="preserve">
+    <value>SZÜNETELTETÉS MOST</value>
+  </data>
+  <data name="MainPage_SearchCraftsman_Label" xml:space="preserve">
+    <value>Szakember keresése:</value>
+  </data>
+  <data name="MainPage_SearchObject_Label" xml:space="preserve">
+    <value>Épület keresése:</value>
+  </data>
+  <data name="MainPage_SyncProgress_Format" xml:space="preserve">
+    <value>SZINKRONIZÁLÁS ({0}%)</value>
+  </data>
+  <data name="MainPage_Comment_Title" xml:space="preserve">
+    <value>Megjegyzés</value>
+  </data>
+  <data name="MainPage_AddImages_Title" xml:space="preserve">
+    <value>Képek hozzáadása</value>
+  </data>
+  <data name="MainPage_ShowMine_Text" xml:space="preserve">
+    <value>Sajátok megjelenítése</value>
+  </data>
+  <data name="MainPage_NoTickets_Text" xml:space="preserve">
+    <value>Nincs jegy</value>
+  </data>
+  <data name="MainPage_ImportantInfo_Text" xml:space="preserve">
+    <value>Fontos információ</value>
+  </data>
+  <data name="MainPage_NoTitle_Text" xml:space="preserve">
+    <value>Nincs cím</value>
+  </data>
+  <data name="MainPage_NoInformation_Text" xml:space="preserve">
+    <value>Nincs adat</value>
+  </data>
+  <data name="MainPage_Immediately_Text" xml:space="preserve">
+    <value>AZONNAL</value>
+  </data>
+  <data name="MainPage_NoData_Text" xml:space="preserve">
+    <value>NINCS ADAT</value>
+  </data>
+  <data name="MainPage_OrderNotFound_Format" xml:space="preserve">
+    <value>A(z) #{0} megrendelés nem található. Kérjük, szinkronizáljon.</value>
+  </data>
+  <data name="MainPage_Order_Title" xml:space="preserve">
+    <value>MEGRENDELÉS</value>
+  </data>
+  <data name="MainPage_NoWork_Text" xml:space="preserve">
+    <value>NINCS MUNKA</value>
+  </data>
+  <data name="MainPage_NoCategoriesForOrder_Message" xml:space="preserve">
+    <value>Ehhez a megrendeléshez nincsenek kategóriák/munkák.</value>
+  </data>
+  <data name="MainPage_Start_Label" xml:space="preserve">
+    <value>KEZDÉS: </value>
+  </data>
+  <data name="MainPage_End_Label" xml:space="preserve">
+    <value>VÉGE: </value>
+  </data>
+  <data name="MainPage_CountdownDays_Format" xml:space="preserve">
+    <value>({0} nap{1} múlva)</value>
+  </data>
+  <data name="MainPage_CountdownDaysPlural_Suffix" xml:space="preserve">
+    <value>on</value>
+  </data>
+  <data name="MainPage_CountdownHours_Format" xml:space="preserve">
+    <value>({0} óra múlva)</value>
+  </data>
+  <data name="MainPage_CountdownMinutes_Format" xml:space="preserve">
+    <value>({0} perc múlva)</value>
+  </data>
+  <data name="MainPage_MyPlanList_Format" xml:space="preserve">
+    <value>Saját tervlistám: {0}</value>
+  </data>
+  <data name="MainPage_OtherPlanList_Format" xml:space="preserve">
+    <value>Másik tervlista: {0}</value>
+  </data>
+  <data name="BuildingWSO_Select_Button" xml:space="preserve">
+    <value>Kiválasztás</value>
+  </data>
+  <data name="BuildingWSO_Objects_Label" xml:space="preserve">
+    <value>Épületek: </value>
+  </data>
+  <data name="BuildingWSO_AsOf_Label" xml:space="preserve">
+    <value> - Állapot ekkor: </value>
+  </data>
+  <data name="BuildingWSO_PermissionProblem_Title" xml:space="preserve">
+    <value>Jogosultsági probléma!</value>
+  </data>
+  <data name="BuildingWSO_GPS_Title" xml:space="preserve">
+    <value>GPS</value>
+  </data>
+  <data name="BuildingWSO_CurrentPositionNotDetermined_Message" xml:space="preserve">
+    <value>A jelenlegi pozíciót nem sikerült meghatározni.</value>
+  </data>
+  <data name="SignatureModalPage_Clear_Label" xml:space="preserve">
+    <value>Törlés</value>
+  </data>
+  <data name="SignatureModalPage_Done_Upper" xml:space="preserve">
+    <value>KÉSZ</value>
+  </data>
+  <data name="MainPage_Delete_Label" xml:space="preserve">
+    <value>Törlés</value>
+  </data>
+  <data name="StartPage_ReadAndUnderstood_Upper" xml:space="preserve">
+    <value>ELOLVASTAM ÉS MEGÉRTETTEM</value>
+  </data>
+  <data name="MainPage_Edit_Label" xml:space="preserve">
+    <value>Szerkesztés</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_NoImage_Message" xml:space="preserve">
+    <value>Nincs elérheto kép!</value>
+  </data>
+  <data name="NoticeModalPage_BemerkungColon_Label" xml:space="preserve">
+    <value>Megjegyzés:</value>
+  </data>
+  <data name="DayOverPage_Title" xml:space="preserve">
+    <value>Szünet / muszak vége</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_Title" xml:space="preserve">
+    <value>Méro fotója</value>
+  </data>
+  <data name="MainPage_OK_Label" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="MainPage_SampleDate_Label" xml:space="preserve">
+    <value>Dátum: 2023.04.28.</value>
+  </data>
+  <data name="DayOverPage_LastConfirmations_Message" xml:space="preserve">
+    <value>Az utolsó 20 muszakvég-megerosítése:</value>
+  </data>
+  <data name="MainPage_Accept_Label" xml:space="preserve">
+    <value>Elfogadás</value>
+  </data>
+  <data name="DayOverPage_LastEntry_Prefix" xml:space="preserve">
+    <value>Utolsó:</value>
+  </data>
+  <data name="ScanModalPage_Title" xml:space="preserve">
+    <value>QR-kód beolvasása</value>
+  </data>
+  <data name="SignatureModalPage_Clear_Upper" xml:space="preserve">
+    <value>TÃ–RLÃ‰S</value>
+  </data>
+  <data name="NoticeModalPage_Stoermeldung_Title" xml:space="preserve">
+    <value>Hibajelentés</value>
+  </data>
+  <data name="MainPage_PriorityHigh_Label" xml:space="preserve">
+    <value>Prioritás: MAGAS</value>
+  </data>
+  <data name="DayOverPage_FeierabendForToday_Label" xml:space="preserve">
+    <value>Muszak befejezése móra</value>
+  </data>
+  <data name="NoticeModalPage_AddCommentForArea_Message" xml:space="preserve">
+    <value>Megjegyzés hozzÃ¡adÃ¡sa a kiválasztott területhez</value>
+  </data>
+  <data name="MainPage_NewMessages_Title" xml:space="preserve">
+    <value>Új üzenetek</value>
+  </data>
+  <data name="MainPage_Instruction_Label" xml:space="preserve">
+    <value>Utasítás</value>
+  </data>
+  <data name="NoticeModalPage_InternalComment_Label" xml:space="preserve">
+    <value>Belso megjegyzés</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_Cancel_Label" xml:space="preserve">
+    <value>Mégse</value>
+  </data>
+  <data name="NoticeModalPage_AddNow_Upper" xml:space="preserve">
+    <value>HOZZÃADÃS MOST</value>
+  </data>
+  <data name="NoticeModalPage_MaxPhotosAllowed_Format" xml:space="preserve">
+    <value>Legfeljebb {0} fÃ©nykÃ©p engedélyezett</value>
+  </data>
+  <data name="MainPage_Reject_Label" xml:space="preserve">
+    <value>Elutasítás</value>
+  </data>
+  <data name="SignatureModalPage_Title" xml:space="preserve">
+    <value>AlÃ¡Ã­rÃ¡s</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_TakePhoto_Title" xml:space="preserve">
+    <value>Méro fÃ©nykÃ©pezÃ©se</value>
+  </data>
+  <data name="MainPage_Reply_Label" xml:space="preserve">
+    <value>Válasz</value>
+  </data>
+  <data name="MainPage_LoadCompletedServiceError_Message" xml:space="preserve">
+    <value>Hiba a befejezett szolgáltatás betöltésekor:</value>
+  </data>
+  <data name="NoticeModalPage_Intro_Message" xml:space="preserve">
+    <value>Hozzon létre jelentést az objektumhoz. Adjon hozzá fotókat a galériából vagy a kamerával.</value>
+  </data>
+  <data name="DayOverPage_Back_Upper" xml:space="preserve">
+    <value>VISSZA</value>
+  </data>
+  <data name="ScanModalPage_CancelScan_Label" xml:space="preserve">
+    <value>Beolvasás megszakítása</value>
+  </data>
+  <data name="NoticeModalPage_ForPosition_Message" xml:space="preserve">
+    <value>A megjegyzés a következo pozícióhoz lesz hozzáadva:</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_SendNow_Label" xml:space="preserve">
+    <value>Küldés most</value>
+  </data>
+  <data name="SignatureModalPage_Back_Upper" xml:space="preserve">
+    <value>VISSZA</value>
+  </data>
+  <data name="NoticeModalPage_MaxFiveImages_Message" xml:space="preserve">
+    <value>Legfeljebb 5 kép</value>
+  </data>
+  <data name="DayOverPage_ConfirmInfo_Message" xml:space="preserve">
+    <value>Ezzel megerosíti, hogy most leállítja a munkaidejét. Ez egy végpontot hoz létre az idovonalán. Ha ma késobb újra dolgozni kezd, rés jelenik meg az idovonalán.</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_Comment_Label" xml:space="preserve">
+    <value>Megjegyzés a mérohöz:</value>
+  </data>
+  <data name="ScanModalPage_Info_Message" xml:space="preserve">
+    <value>Olvassa be a cég QR-kódját az alkalmazáshoz adáshoz.</value>
+  </data>
+  <data name="TicketPage_Title" xml:space="preserve">
+    <value>Jegyek</value>
+  </data>
+  <data name="SignatureModalPage_PleaseSign_Label" xml:space="preserve">
+    <value>Kérjük, írja alá</value>
+  </data>
+  <data name="ObjektDataWSO_Standort_Prefix" xml:space="preserve">
+    <value>Helysz?n: </value>
+  </data>
+  <data name="ObjektDataWSO_Eichjahr_Prefix" xml:space="preserve">
+    <value>Hiteles?t?si ?v: </value>
+  </data>
+  <data name="ObjektDataWSO_Zuletzt_Prefix" xml:space="preserve">
+    <value>Utols?:  </value>
+  </data>
+  <data name="ObjektDataWSO_Jahresendablesung_Label" xml:space="preserve">
+    <value>?ves z?r? leolvas?s</value>
+  </data>
+  <data name="ObjektDataWSO_Ablesung_Label" xml:space="preserve">
+    <value>Leolvas?s</value>
+  </data>
+  <data name="ObjektDataWSO_Erstablesung_Label" xml:space="preserve">
+    <value>Kezdo leolvas?s</value>
+  </data>
+  <data name="ObjektDataWSO_Zwischenstand_Label" xml:space="preserve">
+    <value>K?zbenso leolvas?s</value>
+  </data>
+  <data name="ObjektDataWSO_Zaehlerwechsel_Label" xml:space="preserve">
+    <value>M?rocsere</value>
+  </data>
+  <data name="ObjektDataWSO_Auffuellung_Label" xml:space="preserve">
+    <value>Felt?lt?s</value>
+  </data>
+  <data name="ObjektDataWSO_MieterNutzerwechsel_Label" xml:space="preserve">
+    <value>B?rlo-/felhaszn?l?v?lt?s</value>
+  </data>
+  <data name="ObjektDataWSO_Kontrolle_Label" xml:space="preserve">
+    <value>Ellenorz?s</value>
+  </data>
+  <data name="ObjektDataWSO_JetztUebernehmen_Upper" xml:space="preserve">
+    <value>ALKALMAZ?S MOST</value>
+  </data>
+  <data name="LeistungWSO_Direkterfassung_Prefix" xml:space="preserve">
+	<value>Direct recording: </value>
+  </data>
+  <data name="LeistungWSO_NotKnown_Text" xml:space="preserve">
+	<value>Not known!</value>
+  </data>
+  <data name="LeistungWSO_Zuletzt_Prefix" xml:space="preserve">
+	<value> --- Last: </value>
+  </data>
+  <data name="LeistungWSO_Remove_Text" xml:space="preserve">
+	<value>Remove</value>
+  </data>
+  <data name="LeistungWSO_Count_Prefix" xml:space="preserve">
+	<value>Count (</value>
+  </data>
+  <data name="LeistungWSO_Count_Suffix" xml:space="preserve">
+	<value>):</value>
+  </data>
+  <data name="LeistungWSO_CountInputHint_Text" xml:space="preserve">
+	<value>Enter the quantity when finishing!</value>
+  </data>
+  <data name="LeistungWSO_OnDemand_Text" xml:space="preserve">
+	<value>On demand!</value>
+  </data>
+  <data name="LeistungWSO_Change_Upper" xml:space="preserve">
+	<value>CHANGE</value>
+  </data>
+  <data name="LeistungWSO_NoPositionsInProgress_Text" xml:space="preserve">
+	<value>No positions in progress.</value>
+  </data>
+  <data name="LeistungWSO_NoOrder_Text" xml:space="preserve">
+	<value>Order: No order</value>
+  </data>
+  <data name="LeistungWSO_Order_Prefix" xml:space="preserve">
+	<value>Order: </value>
+  </data>
+  <data name="LeistungWSO_Category_Prefix" xml:space="preserve">
+	<value>Category: </value>
+  </data>
+  <data name="LeistungWSO_CountSimple_Prefix" xml:space="preserve">
+	<value>Count: </value>
+  </data>
+  <data name="LeistungWSO_CurrentlyInProgress_Text" xml:space="preserve">
+	<value>Currently in progress!</value>
+  </data>
+  <data name="LeistungWSO_Execution_Prefix" xml:space="preserve">
+	<value>Execution </value>
+  </data>
+  <data name="LeistungWSO_Optional_Suffix" xml:space="preserve">
+	<value> (Optional)</value>
+  </data>
+  <data name="LeistungWSO_NotExecutedYet_Text" xml:space="preserve">
+	<value>Has not been executed yet!</value>
+  </data>
+  <data name="LeistungWSO_Overdue_Prefix" xml:space="preserve">
+	<value>Overdue since (days): </value>
+  </data>
+  <data name="LeistungWSO_DueToday_Text" xml:space="preserve">
+	<value>Due today! </value>
+  </data>
+  <data name="LeistungWSO_DueInDays_Prefix" xml:space="preserve">
+	<value>Due in (days) </value>
+  </data>
+  <data name="KategorieWSO_NoCategorySync_Text" xml:space="preserve">
+	<value>No category - please synchronize manually!</value>
+  </data>
+  <data name="KategorieWSO_Direkterfassung_Text" xml:space="preserve">
+	<value>Direct recording</value>
+  </data>
+  <data name="KategorieWSO_Type_Prefix" xml:space="preserve">
+	<value>Type: </value>
+  </data>
+  <data name="KategorieWSO_Season_Summer_Text" xml:space="preserve">
+	<value>Season: Summer</value>
+  </data>
+  <data name="KategorieWSO_Season_Winter_Text" xml:space="preserve">
+	<value>Season: Winter</value>
+  </data>
+  <data name="KategorieWSO_Season_Custom_Text" xml:space="preserve">
+	<value>Season: Custom</value>
+  </data>
+  <data name="WSO_OrderNumber_Prefix" xml:space="preserve">
+	<value>No.: </value>
+  </data>
+  <data name="AuftragWSO_Type_Prefix" xml:space="preserve">
+	<value>Type: </value>
+  </data>
+  <data name="AuftragWSO_UpTo_Text" xml:space="preserve">
+	<value>to</value>
+  </data>
+  <data name="AuftragWSO_NoOrdersAvailable_Suffix" xml:space="preserve">
+	<value> :: No orders available. Please synchronize the data.</value>
+  </data>
+  <data name="AuftragWSO_NoOrdersNoBuilding_Text" xml:space="preserve">
+	<value>No object/orders available. Please synchronize the data.</value>
+  </data>
+  <data name="PersonWSO_Day_Label" xml:space="preserve">
+	<value>Day</value>
+  </data>
+  <data name="PersonWSO_Times_Label" xml:space="preserve">
+	<value>Times</value>
+  </data>
+  <data name="PersonWSO_Pause_Label" xml:space="preserve">
+	<value>Break</value>
+  </data>
+  <data name="Ticket_Priority_Low" xml:space="preserve">
+	<value>Low</value>
+  </data>
+  <data name="Ticket_Priority_Normal" xml:space="preserve">
+	<value>Normal</value>
+  </data>
+  <data name="Ticket_Priority_High" xml:space="preserve">
+	<value>High</value>
+  </data>
+  <data name="Ticket_Priority_Emergency" xml:space="preserve">
+	<value>EMERGENCY</value>
+  </data>
+  <data name="Ticket_Start_Prefix" xml:space="preserve">
+	<value>START: </value>
+  </data>
+  <data name="Ticket_End_Prefix" xml:space="preserve">
+	<value>END: </value>
+  </data>
+  <data name="PersonWSO_NoTimesRetrieved_Text" xml:space="preserve">
+	<value>No times could be retrieved!</value>
+  </data>
+  <data name="MainPage_Pause" xml:space="preserve">
+	<value>SZ?NET</value>
+  </data>
+  <data name="MainPage_FinishNow" xml:space="preserve">
+	<value>BEFEJEZÉS MOST</value>
+  </data>
+</root>

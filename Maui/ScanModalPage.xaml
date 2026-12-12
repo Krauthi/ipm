@@ -5,7 +5,8 @@
     xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
     xmlns:zxing="clr-namespace:ZXing.Net.Maui.Controls;assembly=ZXing.Net.Maui.Controls"
     xmlns:zxingOptions="clr-namespace:ZXing.Net.Maui;assembly=ZXing.Net.Maui"
-    Title="QR-Code scannen">
+    xmlns:loc="clr-namespace:iPMCloud.Mobile.Services"
+    Title="{loc:Translate Key=ScanModalPage_Title}">
 
 
     <Grid
@@ -53,7 +54,7 @@
                     HorizontalOptions="Fill"
                     HorizontalTextAlignment="Start"
                     LineBreakMode="TailTruncation"
-                    Text="Scan abbrechen"
+                    Text="{loc:Translate Key=ScanModalPage_CancelScan_Label}"
                     TextColor="#4fa4ed"
                     VerticalOptions="Center" />
             </HorizontalStackLayout>
@@ -68,7 +69,7 @@
             HeightRequest="100"
             HorizontalOptions="Fill"
             HorizontalTextAlignment="Start"
-            Text="Scannen Sie den QR-Code des Unternehmens, um es zu Ihrer App hinzuzufügen. "
+            Text="{loc:Translate Key=ScanModalPage_Info_Message}"
             TextColor="#ffffff"
             VerticalOptions="Start" />
 

@@ -1,0 +1,1466 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="OK" xml:space="preserve">
+    <value>Në rregull</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>ANULO</value>
+  </data>
+  <data name="Login" xml:space="preserve">
+    <value>Hyrje</value>
+  </data>
+  <data name="LoginButton" xml:space="preserve">
+    <value>HYR</value>
+  </data>
+  <data name="Username" xml:space="preserve">
+    <value>Emri i përdoruesit:</value>
+  </data>
+  <data name="Password" xml:space="preserve">
+    <value>Fjalëkalimi:</value>
+  </data>
+  <data name="RememberLogin" xml:space="preserve">
+    <value>Më kujto</value>
+  </data>
+  <data name="StartPage_Title1" xml:space="preserve">
+    <value>Zgjidhja</value>
+  </data>
+  <data name="StartPage_Title2" xml:space="preserve">
+    <value>për kompaninë tuaj</value>
+  </data>
+  <data name="RegisteredAt" xml:space="preserve">
+    <value>Regjistruar te:</value>
+  </data>
+  <data name="AddCompany" xml:space="preserve">
+    <value>Shto kompani</value>
+  </data>
+  <data name="AddAnotherCompany" xml:space="preserve">
+    <value>Shto një kompani tjetër</value>
+  </data>
+  <data name="SwitchCompany" xml:space="preserve">
+    <value>Ndrysho kompaninë</value>
+  </data>
+  <data name="Settings_Language" xml:space="preserve">
+    <value>Gjuha</value>
+  </data>
+  <data name="Settings_Back" xml:space="preserve">
+    <value>PRAPA</value>
+  </data>
+  <data name="Settings_Title" xml:space="preserve">
+    <value>Cilësimet</value>
+  </data>
+  <data name="Settings_OpenUploads_Title" xml:space="preserve">
+    <value>Të dhëna ende të patransferuara</value>
+  </data>
+  <data name="Settings_Positionen" xml:space="preserve">
+    <value>Pozicionet: </value>
+  </data>
+  <data name="Settings_OpenUploads_Description" xml:space="preserve">
+    <value>Të dhënat që ende nuk janë transferuar për shkak të mbulimit të pamjaftueshëm të rrjetit mund të ngarkohen këtu manualisht.</value>
+  </data>
+  <data name="Settings_UploadNow" xml:space="preserve">
+    <value>NGARKO TANI</value>
+  </data>
+  <data name="Settings_NoOpenUploads" xml:space="preserve">
+    <value>Asnjë e dhënë</value>
+  </data>
+  <data name="Settings_SyncInterval_Title" xml:space="preserve">
+    <value>Intervali i sinkronizimit</value>
+  </data>
+  <data name="Settings_SyncInterval_Description" xml:space="preserve">
+    <value>Caktoni vetë intervalin kohor për sinkronizimin e të dhënave qendrore.</value>
+  </data>
+  <data name="Settings_Hours" xml:space="preserve">
+    <value>Orë</value>
+  </data>
+  <data name="Settings_Translation_Title" xml:space="preserve">
+    <value>Përkthimi</value>
+  </data>
+  <data name="Settings_Translation_Description" xml:space="preserve">
+    <value>Përkthe emrat e kategorive dhe tekstet e shërbimeve në këtë gjuhë:</value>
+  </data>
+  <data name="Settings_Translation_ControlledByBackend" xml:space="preserve">
+    <value>Zgjedhja e gjuhës është përcaktuar nga zyra juaj qendrore!</value>
+  </data>
+  <data name="Settings_SendLog_Title" xml:space="preserve">
+    <value>Dërgo të dhënat e regjistrit te mbështetja</value>
+  </data>
+  <data name="Settings_SendLog_Description" xml:space="preserve">
+    <value>Në rast problemi, mund të na dërgoni të dhënat e regjistrit të aplikacionit. Me këto të dhëna mund të analizojmë dhe vlerësojmë problemet. Kështu na ndihmoni të krijojmë një aplikacion celular më të qëndrueshëm.</value>
+  </data>
+  <data name="Settings_SendLog_Now" xml:space="preserve">
+    <value>DËRGO TANI</value>
+  </data>
+  <data name="Settings_SendLog_IncludeCache" xml:space="preserve">
+    <value>Përfshi të dhënat e memories gjatë dërgimit</value>
+  </data>
+  <data name="Settings_SendLog_ConfirmTitle" xml:space="preserve">
+    <value>Dërgimi i të dhënave të regjistrit te mbështetja</value>
+  </data>
+  <data name="Settings_SendLog_ConfirmMessage" xml:space="preserve">
+    <value>Dëshironi të dërgoni tani të dhënat e regjistrit te mbështetja?</value>
+  </data>
+  <data name="Settings_SendLog_ConfirmAccept" xml:space="preserve">
+    <value>Dërgo</value>
+  </data>
+  <data name="Settings_SendLog_ConfirmCancel" xml:space="preserve">
+    <value>Anulo</value>
+  </data>
+  <data name="Settings_SendLog_Error" xml:space="preserve">
+    <value>Gabim</value>
+  </data>
+  <data name="Settings_SendLog_ErrorMessage" xml:space="preserve">
+    <value>Dërgimi i të dhënave të regjistrit dështoi.</value>
+  </data>
+  <data name="StartPage_LeftBlock" xml:space="preserve">
+    <value>Gjithçka rreth objektit 
+për shërbime të përkujdesjes shtëpiake 
+për shërbime të përkujdesjes së pronave 
+për pastrimin e ndërtesave 
+për bujqësi dhe kopshtari 
+për menaxhimin e objekteve 
+për ofruesit e shërbimeve 
+dhe shumë më tepër...</value>
+  </data>
+  <data name="StartPage_RightBlock" xml:space="preserve">
+    <value>Më shumë KONTROLL 
+veprim i SHPEJTË
+pak PËRPJEKJE
+ndikim i MADH
+praninë e MIRË
+gjithçka në DORË
+dhe shumë MË TEPËR 
+e mundur...</value>
+  </data>
+  <data name="StartPage_ThankYouForInterest" xml:space="preserve">
+    <value>Faleminderit për interesin</value>
+  </data>
+  <data name="StartPage_AppUsageInfo" xml:space="preserve">
+    <value>Ky aplikacion mund të përdoret vetëm së bashku me aplikacionin tonë kryesor. Për të përdorur këtë aplikacion, nevojitet një kod QR i kompanisë i marrë nga ne. Këtë kod QR e merrni vetëm si anëtar i iPM-Cloud.</value>
+  </data>
+  <data name="StartPage_LearnMore" xml:space="preserve">
+    <value>Mësoni më shumë në www.iPM-Cloud.de</value>
+  </data>
+  <data name="StartPage_ScanQrCode" xml:space="preserve">
+    <value>Skanoni kodin tuaj QR tani</value>
+  </data>
+  <data name="StartPage_MultipleCompanies" xml:space="preserve">
+    <value>Punoni për disa kompani</value>
+  </data>
+  <data name="StartPage_OpenUploadsWarning_Title" xml:space="preserve">
+    <value>Ka ngarkime të papërfunduara!</value>
+  </data>
+  <data name="StartPage_OpenUploadsWarning_Description" xml:space="preserve">
+    <value>Ngarkoni para se të ndryshoni!</value>
+  </data>
+  <data name="StartPage_SwitchCompany_Description1" xml:space="preserve">
+    <value>Zgjidhni kompaninë e regjistruar për të cilën dëshironi të punoni tani, ose shtoni një kompani tjetër.</value>
+  </data>
+  <data name="StartPage_SwitchCompany_Description2" xml:space="preserve">
+    <value>Para ndryshimit, të gjitha punët duhet të jenë përfunduar dhe ngarkuar!</value>
+  </data>
+  <data name="StartPage_RegisteredCompaniesInApp" xml:space="preserve">
+    <value>Kompanitë e regjistruara tashmë në aplikacionin tuaj</value>
+  </data>
+  <data name="StartPage_DataImport_Title" xml:space="preserve">
+    <value>Importimi i të dhënave (një herë)</value>
+  </data>
+  <data name="StartPage_DataImport_Description1" xml:space="preserve">
+    <value>Të dhënat nga versioni i mëparshëm do të transferohen në versionin e ri 3.x.x.</value>
+  </data>
+  <data name="StartPage_DataImport_Description2" xml:space="preserve">
+    <value>Ju lutemi prisni derisa të dhënat të transferohen.</value>
+  </data>
+  <data name="StartPage_PleaseWaitDoNotClose" xml:space="preserve">
+    <value>JU LUTEM PRISNI - MOS E MBYLLNI</value>
+  </data>
+  <data name="StartPage_MigrationWillUnlock" xml:space="preserve">
+    <value>Do ta çbllokojmë dritaren sapo migrimi të përfundojë</value>
+  </data>
+  <data name="StartPage_GpsLocation_Title" xml:space="preserve">
+    <value>Vendndodhja GPS</value>
+  </data>
+  <data name="StartPage_GpsLocation_Description" xml:space="preserve">
+    <value>Dëshirojmë t'ju informojmë se ky aplikacion mbledh të dhëna të vendndodhjes GPS dhe ia vë në dispozicion kompanisë suaj.
+
+Të dhënat e vendndodhjes GPS mblidhen kur aplikacioni përdoret, në sfond kur aplikacioni është mbyllur, ose kur aplikacioni nuk përdoret.
+
+Kompania juaj i nevojitet këto të dhëna për disponueshmërinë tuaj në vendet e punës spontane në afërsi.
+
+Të dhënat GPS ju shërbejnë gjithashtu për navigim drejt vendit të punës nga lista e detyrave.
+
+Këto të dhëna vendndodhjeje NUK përdoren për reklama apo promovim mbështetjeje.</value>
+  </data>
+  <data name="StartPage_QrInvalid_Title" xml:space="preserve">
+    <value>Kodi QR nuk është i vlefshëm!</value>
+  </data>
+  <data name="StartPage_QrInvalid_RegisterCompany" xml:space="preserve">
+    <value>Ky kod QR nuk mund të përdoret për regjistrimin e një kompanie me aplikacionin iPM-Cloud.</value>
+  </data>
+  <data name="StartPage_QrInvalid_AddCompany" xml:space="preserve">
+    <value>Ky kod QR nuk mund të përdoret për regjistrimin e një kompanie tjetër me aplikacionin iPM-Cloud.</value>
+  </data>
+  <data name="StartPage_QrNotRecognized_Title" xml:space="preserve">
+    <value>Kodi QR nuk u njoh!</value>
+  </data>
+  <data name="StartPage_QrNotRecognizedOrExists_Title" xml:space="preserve">
+    <value>Kodi QR nuk u njoh ose ekziston tashmë!</value>
+  </data>
+  <data name="Common_OK" xml:space="preserve">
+    <value>Në rregull</value>
+  </data>
+  <data name="Common_Cancel" xml:space="preserve">
+    <value>ANULO</value>
+  </data>
+  <data name="StartPage_RemoveCompany_Title" xml:space="preserve">
+    <value>Të heqë kompania?</value>
+  </data>
+  <data name="StartPage_RemoveCompany_Message" xml:space="preserve">
+    <value>
+
+Jeni i sigurt se dëshironi të hiqni kompaninë e zgjedhur nga aplikacioni juaj?</value>
+  </data>
+  <data name="StartPage_RemoveCompany_Accept" xml:space="preserve">
+    <value>HIQ TANI</value>
+  </data>
+  <data name="StartPage_NoInternet_Title" xml:space="preserve">
+    <value>NUK KA INTERNET!</value>
+  </data>
+  <data name="StartPage_NoInternet_Message" xml:space="preserve">
+    <value>Kjo veprim kërkon lidhje interneti!</value>
+  </data>
+  <data name="StartPage_LoginError_Title" xml:space="preserve">
+    <value>GABIM!</value>
+  </data>
+  <data name="StartPage_LoginError_Message" xml:space="preserve">
+    <value>Ndodhi një gabim gjatë hyrjes. Ju lutem provoni përsëri!</value>
+  </data>
+  <data name="StartPage_AddCompany_Title" xml:space="preserve">
+    <value>Të shtohet kompania?</value>
+  </data>
+  <data name="StartPage_AddCompany_Message" xml:space="preserve">
+    <value>Jeni i sigurt se dëshironi të regjistroni një kompani tjetër? 
+
+Me disa kompani të regjistruara, mund të zgjidhni për cilën po punoni tani. 
+
+Sidoqoftë, duhet të siguroheni që punët/shërbimet në një kompani të jenë përfunduar para se të punoni në një kompani tjetër të regjistruar.</value>
+  </data>
+  <data name="StartPage_DeleteRegistration_Title" xml:space="preserve">
+    <value>Të fshihet regjistrimi?</value>
+  </data>
+  <data name="StartPage_DeleteRegistration_Message" xml:space="preserve">
+    <value>Jeni i sigurt se dëshironi ta fshini këtë regjistrim?
+
+</value>
+  </data>
+  <data name="StartPage_DeleteRegistration_Accept" xml:space="preserve">
+    <value>FSHI TANI</value>
+  </data>
+  <data name="StartPage_LoginFailed_Title" xml:space="preserve">
+    <value>Hyrja nuk është e mundur!</value>
+  </data>
+  <data name="StartPage_LoginFailed_MustGoOnline" xml:space="preserve">
+    <value>GABIM: Duhet të jeni online, por nuk mundeni!</value>
+  </data>
+  <data name="Common_Back" xml:space="preserve">
+    <value>Prapa</value>
+  </data>
+  <data name="MainPage_TextColon" xml:space="preserve">
+    <value>Teksti:</value>
+  </data>
+  <data name="MainPage_Orders" xml:space="preserve">
+    <value>Porositë</value>
+  </data>
+  <data name="MainPage_LogFileSendFailedDetail" xml:space="preserve">
+    <value>U përpoqëm të dërgojmë skedarin e regjistrit te mbështetja e iPM-Cloud. Fatkeqësisht kjo nuk ishte e mundur. Ju lutemi kontrolloni nëse jeni online ose nëse keni qasje në internet.</value>
+  </data>
+  <data name="MainPage_MyTimes" xml:space="preserve">
+    <value>Oraret e mia</value>
+  </data>
+  <data name="MainPage_Max3Images" xml:space="preserve">
+    <value>Maksimumi 3 foto</value>
+  </data>
+  <data name="MainPage_Todos" xml:space="preserve">
+    <value>Detyrat</value>
+  </data>
+  <data name="MainPage_FinishOpenExecutionsQuestion" xml:space="preserve">
+    <value>Dëshironi t'i përfundoni tani ekzekutimet e hapura? </value>
+  </data>
+  <data name="MainPage_Checklists" xml:space="preserve">
+    <value>Listat kontrolluese</value>
+  </data>
+  <data name="MainPage_Synchronize" xml:space="preserve">
+    <value>Sinkronizo</value>
+  </data>
+  <data name="MainPage_ChoosePositions" xml:space="preserve">
+    <value>Zgjidhni pozicionet</value>
+  </data>
+  <data name="MainPage_Select" xml:space="preserve">
+    <value>Zgjidh</value>
+  </data>
+  <data name="MainPage_ViewSelection" xml:space="preserve">
+    <value>Shiko zgjedhjen</value>
+  </data>
+  <data name="MainPage_StayInNetworkRange" xml:space="preserve">
+    <value>Ju lutemi qëndroni brenda rrezes së rrjetit ose WLAN!</value>
+  </data>
+  <data name="MainPage_Since" xml:space="preserve">
+    <value>Që prej</value>
+  </data>
+  <data name="MainPage_SelectPersonForPlannedWorks" xml:space="preserve">
+    <value>Zgjidh</value>
+  </data>
+  <data name="MainPage_PleaseMakeSelection" xml:space="preserve">
+    <value>Ju lutemi bëni një zgjedhje!</value>
+  </data>
+  <data name="MainPage_EndOfWork" xml:space="preserve">
+    <value>Fundi i ditës së punës</value>
+  </data>
+  <data name="MainPage_Ticket_Upper" xml:space="preserve">
+    <value>BILETË</value>
+  </data>
+  <data name="MainPage_All" xml:space="preserve">
+    <value>Të gjitha</value>
+  </data>
+  <data name="MainPage_Paused" xml:space="preserve">
+    <value>Pezulluar</value>
+  </data>
+  <data name="MainPage_Apply_Upper" xml:space="preserve">
+    <value>APLIKO</value>
+  </data>
+  <data name="MainPage_SettingsAndMore" xml:space="preserve">
+    <value>Cilësimet dhe më shumë</value>
+  </data>
+  <data name="MainPage_BookNow_Upper" xml:space="preserve">
+    <value>REZERVO TANI</value>
+  </data>
+  <data name="MainPage_AboutIpmCloud" xml:space="preserve">
+    <value>Rreth iPM-Cloud(c)</value>
+  </data>
+  <data name="MainPage_DecideWhatToDo" xml:space="preserve">
+    <value>Këtu vendosni çfarë dëshironi të bëni me të vërtetë.</value>
+  </data>
+  <data name="MainPage_Finish_Upper" xml:space="preserve">
+    <value>PËRFUNDO</value>
+  </data>
+  <data name="MainPage_SubmitChecklist" xml:space="preserve">
+    <value>Dërgo listën kontrolluese</value>
+  </data>
+  <data name="MainPage_Login" xml:space="preserve">
+    <value>Hyrje</value>
+  </data>
+  <data name="MainPage_Rebook" xml:space="preserve">
+    <value>Rirezervo</value>
+  </data>
+  <data name="MainPage_Done" xml:space="preserve">
+    <value>Përfunduar</value>
+  </data>
+  <data name="MainPage_Complete" xml:space="preserve">
+    <value>Përfundo</value>
+  </data>
+  <data name="MainPage_ChooseCategory" xml:space="preserve">
+    <value>Zgjidhni kategorinë</value>
+  </data>
+  <data name="MainPage_AllMandatoryQuestionsRequired" xml:space="preserve">
+    <value>Duhet t'u përgjigjeni të gjitha pyetjeve të detyrueshme!</value>
+  </data>
+  <data name="MainPage_MyBookedTimes" xml:space="preserve">
+    <value>Oraret e mia të rezervuara</value>
+  </data>
+  <data name="MainPage_More" xml:space="preserve">
+    <value>Më shumë</value>
+  </data>
+  <data name="MainPage_DeleteChecklistQuestion" xml:space="preserve">
+    <value>Të fshihet lista kontrolluese?</value>
+  </data>
+  <data name="MainPage_AddPhotosFromGalleryOrCamera" xml:space="preserve">
+    <value>Këtu shtoni foto nga galeria ose direkt nga kamera.</value>
+  </data>
+  <data name="MainPage_FinishExecutionsQuestion" xml:space="preserve">
+    <value>Jeni i sigurt se dëshironi t'i përfundoni tani ekzekutimet tuaja?</value>
+  </data>
+  <data name="MainPage_Craftsman" xml:space="preserve">
+    <value>Zejtar</value>
+  </data>
+  <data name="MainPage_SyncColon" xml:space="preserve">
+    <value>SINKRONIZIMI:</value>
+  </data>
+  <data name="MainPage_MayTakeMinutesDoNotTurnOff" xml:space="preserve">
+    <value>Kjo mund të zgjasë disa minuta! Ju lutemi mos e fikni!</value>
+  </data>
+  <data name="MainPage_Document_Upper" xml:space="preserve">
+    <value>DOKUMENTO</value>
+  </data>
+  <data name="MainPage_StartExecutionQuestion" xml:space="preserve">
+    <value>Jeni i sigurt se dëshironi të filloni ekzekutimin e zgjedhjes suaj?</value>
+  </data>
+  <data name="MainPage_FinishTicket_Upper" xml:space="preserve">
+    <value>PËRFUNDO BILETËN</value>
+  </data>
+  <data name="MainPage_Optional" xml:space="preserve">
+    <value>Opsionale</value>
+  </data>
+  <data name="MainPage_CurrentlyWorkingOn" xml:space="preserve">
+    <value>Këtu po punoni tani</value>
+  </data>
+  <data name="MainPage_ScanQrCode" xml:space="preserve">
+    <value>Skano kodin QR</value>
+  </data>
+  <data name="MainPage_Last" xml:space="preserve">
+    <value>I fundit</value>
+  </data>
+  <data name="MainPage_Settings" xml:space="preserve">
+    <value>Cilësimet</value>
+  </data>
+  <data name="MainPage_Current" xml:space="preserve">
+    <value>Aktual</value>
+  </data>
+  <data name="MainPage_PointCameraAtQrCode" xml:space="preserve">
+    <value>Drejtoni kamerën drejt kodit QR.</value>
+  </data>
+  <data name="MainPage_OpenPlural" xml:space="preserve">
+    <value>Të hapura</value>
+  </data>
+  <data name="MainPage_Monday" xml:space="preserve">
+    <value>E hënë</value>
+  </data>
+  <data name="MainPage_DeleteNow_Upper" xml:space="preserve">
+    <value>FSHI TANI</value>
+  </data>
+  <data name="MainPage_OnDemand" xml:space="preserve">
+    <value>Sipas kërkesës</value>
+  </data>
+  <data name="MainPage_Positions" xml:space="preserve">
+    <value>Pozicionet</value>
+  </data>
+  <data name="MainPage_InProgress" xml:space="preserve">
+    <value>Në vazhdim</value>
+  </data>
+  <data name="MainPage_BackToLogin" xml:space="preserve">
+    <value>Kthehu te hyrja</value>
+  </data>
+  <data name="MainPage_OpenDue" xml:space="preserve">
+    <value>Të hapura/Afate</value>
+  </data>
+  <data name="MainPage_Open" xml:space="preserve">
+    <value>I hapur</value>
+  </data>
+  <data name="MainPage_SelectPerson" xml:space="preserve">
+    <value>Zgjidh personin</value>
+  </data>
+  <data name="MainPage_WorksServices" xml:space="preserve">
+    <value>Punë/Shërbime</value>
+  </data>
+  <data name="MainPage_OpenExecutionsWarning" xml:space="preserve">
+    <value>Ende keni ekzekutime të papërfunduara. Para se të largoheni nga objekti, është e rëndësishme që pozicionet e hapura të objektit përkatës të përfundohen!</value>
+  </data>
+  <data name="MainPage_MyTour" xml:space="preserve">
+    <value>Itinerari im</value>
+  </data>
+  <data name="MainPage_EditChecklist" xml:space="preserve">
+    <value>Modifiko listën kontrolluese</value>
+  </data>
+  <data name="MainPage_LastObject" xml:space="preserve">
+    <value>Objekti i fundit:</value>
+  </data>
+  <data name="MainPage_LeaveObject_Upper" xml:space="preserve">
+    <value>LARGOHU NGA OBJEKTI</value>
+  </data>
+  <data name="MainPage_CounterReadings" xml:space="preserve">
+    <value>Leximet e matësit</value>
+  </data>
+  <data name="MainPage_ControlTasks" xml:space="preserve">
+    <value>Detyrat e kontrollit</value>
+  </data>
+  <data name="MainPage_Products" xml:space="preserve">
+    <value>Produktet</value>
+  </data>
+  <data name="MainPage_SendLogDataQuestion" xml:space="preserve">
+    <value>Me këtë dërgoni të dhënat tuaja të regjistrit për analizë problemesh te mbështetja e iPM-Cloud. Jeni i sigurt se dëshironi t'i dërgoni tani këto të dhëna regjistri?</value>
+  </data>
+  <data name="MainPage_Order_Upper" xml:space="preserve">
+    <value>POROSIA</value>
+  </data>
+  <data name="MainPage_FinishNowQuestion" xml:space="preserve">
+    <value>Të përfundohet tani?</value>
+  </data>
+  <data name="MainPage_OneMomentPlease" xml:space="preserve">
+    <value>Një moment ju lutem</value>
+  </data>
+  <data name="MainPage_AllAnswersLost" xml:space="preserve">
+    <value>Të gjitha pyetjet e përgjigjura deri tani do të humbasin!</value>
+  </data>
+  <data name="MainPage_ReadToday" xml:space="preserve">
+    <value>Lexuar sot</value>
+  </data>
+  <data name="MainPage_FinishTicketQuestion" xml:space="preserve">
+    <value>Jeni i sigurt se dëshironi ta përfundoni tani këtë biletë?</value>
+  </data>
+  <data name="MainPage_PlannedTasks" xml:space="preserve">
+    <value>Detyrat e planifikuara</value>
+  </data>
+  <data name="MainPage_Status0Of0" xml:space="preserve">
+    <value>STATUSI: 0 nga 0</value>
+  </data>
+  <data name="MainPage_PutOut_Upper" xml:space="preserve">
+    <value>NXIRR JASHTË</value>
+  </data>
+  <data name="MainPage_TicketsTrailingSpace" xml:space="preserve">
+    <value>Biletat </value>
+  </data>
+  <data name="MainPage_ChecklistTimeTrackedInfo" xml:space="preserve">
+    <value>Nëse keni filluar një listë kontrolluese, do të matet edhe koha e punës. Prandaj duhet të kryhet në një cikël pune.</value>
+  </data>
+  <data name="MainPage_SendToSupport" xml:space="preserve">
+    <value>Dërgo te mbështetja (iPM-Cloud)</value>
+  </data>
+  <data name="MainPage_Categories" xml:space="preserve">
+    <value>Kategoritë</value>
+  </data>
+  <data name="MainPage_Close_Upper" xml:space="preserve">
+    <value>MBYLL</value>
+  </data>
+  <data name="MainPage_ChangeWastePosition_Upper" xml:space="preserve">
+    <value>NDRYSHO POZICIONIN E MBETURINAVE</value>
+  </data>
+  <data name="MainPage_DueWithin7Days" xml:space="preserve">
+    <value>Afati brenda 7 ditëve</value>
+  </data>
+  <data name="MainPage_PutIn_Upper" xml:space="preserve">
+    <value>VENDOS BRENDA</value>
+  </data>
+  <data name="MainPage_EgWinterService" xml:space="preserve">
+    <value>p.sh. shërbimi dimëror</value>
+  </data>
+  <data name="MainPage_ChecklistColon" xml:space="preserve">
+    <value>Lista kontrolluese:</value>
+  </data>
+  <data name="MainPage_PastOpen" xml:space="preserve">
+    <value>Të hapura të kaluara</value>
+  </data>
+  <data name="MainPage_ObjectSelection" xml:space="preserve">
+    <value>Zgjedhja e objektit</value>
+  </data>
+  <data name="MainPage_Reload" xml:space="preserve">
+    <value>Ringarko</value>
+  </data>
+  <data name="MainPage_StartNow_Upper" xml:space="preserve">
+    <value>FILLO TANI</value>
+  </data>
+  <data name="MainPage_CraftsmanListForObjects" xml:space="preserve">
+    <value>Lista e zejtarëve për objektet</value>
+  </data>
+  <data name="MainPage_Object" xml:space="preserve">
+    <value>Objekti</value>
+  </data>
+  <data name="MainPage_ToSelectedObject" xml:space="preserve">
+    <value>te objekti i zgjedhur</value>
+  </data>
+  <data name="MainPage_SelectDay" xml:space="preserve">
+    <value>Zgjidh ditën</value>
+  </data>
+  <data name="MainPage_SelectWorks" xml:space="preserve">
+    <value>Zgjidh punët</value>
+  </data>
+  <data name="MainPage_FinishNow_Upper" xml:space="preserve">
+    <value>PËRFUNDO TANI</value>
+  </data>
+  <data name="MainPage_CorrectWastePosition" xml:space="preserve">
+    <value>Nëse pozicioni i mbeturinave ndryshon nga ai i parashikuar, këtu mund ta korrigjoni.</value>
+  </data>
+  <data name="MainPage_EditChecklistNowQuestion" xml:space="preserve">
+    <value>Dëshironi ta modifikoni tani listën kontrolluese?</value>
+  </data>
+  <data name="MainPage_PrivacyImprint" xml:space="preserve">
+    <value>Deklarata e privatësisë GDPR</value>
+  </data>
+  <data name="MainPage_AdditionalInformation" xml:space="preserve">
+    <value>Informacion shtesë</value>
+  </data>
+  <data name="MainPage_Description" xml:space="preserve">
+    <value>Përshkrimi</value>
+  </data>
+  <data name="MainPage_UploadBeforeCompanySwitch" xml:space="preserve">
+    <value>Ngarkoni para se të ndryshoni kompaninë!</value>
+  </data>
+  <data name="MainPage_DataSyncing" xml:space="preserve">
+    <value>Të dhënat po sinkronizohen</value>
+  </data>
+  <data name="MainPage_Done_Upper" xml:space="preserve">
+    <value>PËRFUNDUAR</value>
+  </data>
+  <data name="MainPage_DoNotCloseWaitForSync" xml:space="preserve">
+    <value>Mos mbyllni, prisni derisa procesi i sinkronizimit të përfundojë.</value>
+  </data>
+  <data name="MainPage_CounterColon" xml:space="preserve">
+    <value>Matësi:</value>
+  </data>
+  <data name="MainPage_RebookNow_Upper" xml:space="preserve">
+    <value>RIREZERVO TANI</value>
+  </data>
+  <data name="MainPage_CompletedToday" xml:space="preserve">
+    <value>Përfunduar sot</value>
+  </data>
+  <data name="MainPage_InfoNote" xml:space="preserve">
+    <value>Për dijeni!</value>
+  </data>
+  <data name="MainPage_SyncFailed" xml:space="preserve">
+    <value>SINKRONIZIMI DËSHTOI!</value>
+  </data>
+  <data name="MainPage_ShowAll" xml:space="preserve">
+    <value>Shfaq të gjitha</value>
+  </data>
+  <data name="MainPage_DirectBookWithoutScan_Upper" xml:space="preserve">
+    <value>REZERVIM I DREJTPËRDREJTË PA SKANIM</value>
+  </data>
+  <data name="MainPage_CancelDeleteChecklistQuestion" xml:space="preserve">
+    <value>Jeni i sigurt se dëshironi ta anuloni dhe fshini listën kontrolluese të hapur?</value>
+  </data>
+  <data name="MainPage_BookDirectServiceInfo" xml:space="preserve">
+    <value>Këtu rezervoni një shërbim që mund të rezervohet direkt, pa skanuar hyrjen dhe daljen në objekt.</value>
+  </data>
+  <data name="MainPage_YourSelection_Upper" xml:space="preserve">
+    <value>ZGJEDHJA JUAJ</value>
+  </data>
+  <data name="MainPage_PhotoNote" xml:space="preserve">
+    <value>Foto/Shënim</value>
+  </data>
+  <data name="MainPage_CurrentWorks" xml:space="preserve">
+    <value>Punët aktuale</value>
+  </data>
+  <data name="MainPage_DoNotCloseAppDuringDownload" xml:space="preserve">
+    <value>Mos e mbyllni aplikacionin dhe mos e dërgoni në sfond! Ky shkarkim duhet të kalojë pa ndërprerje!</value>
+  </data>
+  <data name="MainPage_SendNow_Upper" xml:space="preserve">
+    <value>DËRGO TANI</value>
+  </data>
+  <data name="MainPage_CancelScan" xml:space="preserve">
+    <value>Anulo skanimin</value>
+  </data>
+  <data name="MainPage_StartChecklistNowQuestion" xml:space="preserve">
+    <value>Të fillohet lista kontrolluese tani?</value>
+  </data>
+  <data name="MainPage_RestartNow_Upper" xml:space="preserve">
+    <value>RINIS TANI</value>
+  </data>
+  <data name="MainPage_SearchResultLimited30" xml:space="preserve">
+    <value>Rezultati i kërkimit të objekteve është kufizuar në maksimumi 30 objekte</value>
+  </data>
+  <data name="MainPage_Cancel_Upper" xml:space="preserve">
+    <value>ANULO</value>
+  </data>
+  <data name="MainPage_Next_Upper" xml:space="preserve">
+    <value>TJETËR</value>
+  </data>
+  <data name="MainPage_AndSave" xml:space="preserve">
+    <value>dhe ruaj</value>
+  </data>
+  <data name="MainPage_Worker" xml:space="preserve">
+    <value>Punëtor</value>
+  </data>
+  <data name="MainPage_DueTasks" xml:space="preserve">
+    <value>Detyrat me afat</value>
+  </data>
+  <data name="MainPage_AddedToQuestion" xml:space="preserve">
+    <value>Do t'i shtohet pyetjes së mëposhtme:</value>
+  </data>
+  <data name="MainPage_DataTranslating" xml:space="preserve">
+    <value>Të dhënat po përkthehen</value>
+  </data>
+  <data name="MainPage_CurrentTicket" xml:space="preserve">
+    <value>Bileta aktuale</value>
+  </data>
+  <data name="MainPage_ToCurrentExecutions" xml:space="preserve">
+    <value>te ekzekutimet aktuale</value>
+  </data>
+  <data name="MainPage_Total" xml:space="preserve">
+    <value>Gjithsej</value>
+  </data>
+  <data name="MainPage_Counter" xml:space="preserve">
+    <value>Matësi</value>
+  </data>
+  <data name="MainPage_Menu_Upper" xml:space="preserve">
+    <value>MENYJA</value>
+  </data>
+  <data name="MainPage_ScanObject" xml:space="preserve">
+    <value>Skano objektin</value>
+  </data>
+  <data name="MainPage_SendToSupportFailed" xml:space="preserve">
+    <value>Dërgimi te mbështetja e iPM-Cloud dështoi!</value>
+  </data>
+  <data name="MainPage_ScanningAutomatic" xml:space="preserve">
+    <value>Skanimi ndodh automatikisht</value>
+  </data>
+  <data name="MainPage_TranslationColon" xml:space="preserve">
+    <value>PËRKTHIMI:</value>
+  </data>
+  <data name="MainPage_SearchObject" xml:space="preserve">
+    <value>Kërko objektin:</value>
+  </data>
+  <data name="MainPage_OriginalObjectNotScanned" xml:space="preserve">
+    <value>Objekti origjinal nuk u skanua për të përfunduar ekzekutimet e fundit!</value>
+  </data>
+  <data name="MainPage_Signature" xml:space="preserve">
+    <value>Nënshkrimi</value>
+  </data>
+  <data name="MainPage_OpenUploadsExist" xml:space="preserve">
+    <value>Ka ngarkime të papërfunduara!</value>
+  </data>
+  <data name="MainPage_StartManualSync" xml:space="preserve">
+    <value>Fillo sinkronizimin manual</value>
+  </data>
+  <data name="MainPage_NoneAvailable" xml:space="preserve">
+    <value>Asnjë në dispozicion!</value>
+  </data>
+  <data name="MainPage_MyPlanListNotLoaded" xml:space="preserve">
+    <value>Lista ime e planit: - Nuk u ngarkua!</value>
+  </data>
+  <data name="MainPage_RebookQuestion" xml:space="preserve">
+    <value>Të rirezervohet?</value>
+  </data>
+  <data name="MainPage_Document" xml:space="preserve">
+    <value>Dokumenti</value>
+  </data>
+  <data name="Common_Back_Upper" xml:space="preserve">
+    <value>PRAPA</value>
+  </data>
+  <data name="MainPage_GenericError_Title" xml:space="preserve">
+    <value>Gabim!</value>
+  </data>
+  <data name="MainPage_GenericError_Message" xml:space="preserve">
+    <value>Ndodhi një gabim! Ju lutemi na dërgoni regjistrin celular përmes cilësimeve që të mund të analizojmë problemin.</value>
+  </data>
+  <data name="MainPage_OpenWork_Title" xml:space="preserve">
+    <value>PUNËT E HAPURA</value>
+  </data>
+  <data name="MainPage_ChecklistCannotBeEdited_Message" xml:space="preserve">
+    <value>Lista kontrolluese nuk mund të modifikohet! Ka ende punë aktive të hapura. Ato duhet të përfundohen fillimisht.</value>
+  </data>
+  <data name="MainPage_Checklist_Title" xml:space="preserve">
+    <value>LISTA KONTROLLUESE</value>
+  </data>
+  <data name="MainPage_ChecklistInProgress_Message" xml:space="preserve">
+    <value>Kjo listë kontrolluese nuk mund të fillojë, pasi po punoni aktualisht me një listë tjetër kontrolluese dhe ajo duhet të përfundojë fillimisht.</value>
+  </data>
+  <data name="MainPage_NotOnline_Title" xml:space="preserve">
+    <value>Nuk jeni online!</value>
+  </data>
+  <data name="MainPage_NotOnline_ChecklistMessage" xml:space="preserve">
+    <value>Për të filluar një listë kontrolluese, duhet të jeni online për të shkarkuar të dhënat e listës kontrolluese!</value>
+  </data>
+  <data name="MainPage_ChecklistStartError_Title" xml:space="preserve">
+    <value>Gabim gjatë fillimit të listës kontrolluese!</value>
+  </data>
+  <data name="MainPage_ChecklistStartError_Message" xml:space="preserve">
+    <value>Shkarkimi i të dhënave të listës kontrolluese dështoi! Ju lutemi shkoni te cilësimet dhe na dërgoni regjistrin celular. Do të përpiqemi ta analizojmë problemin.</value>
+  </data>
+  <data name="MainPage_LimitReached_Title" xml:space="preserve">
+    <value>Kufiri u arrit</value>
+  </data>
+  <data name="MainPage_MaxThreePhotos_Message" xml:space="preserve">
+    <value>Lejohen maksimumi 3 foto</value>
+  </data>
+  <data name="MainPage_Error_Title" xml:space="preserve">
+    <value>Gabim</value>
+  </data>
+  <data name="MainPage_PhotoNotCaptured_Message" xml:space="preserve">
+    <value>Fotografimi dështoi.</value>
+  </data>
+  <data name="MainPage_CameraNotAvailable_Message" xml:space="preserve">
+    <value>Kamera nuk disponohet</value>
+  </data>
+  <data name="MainPage_BackgroundDataUsage_Title" xml:space="preserve">
+    <value>Përdorimi i të dhënave në sfond</value>
+  </data>
+  <data name="MainPage_BackgroundDataUsage_Message" xml:space="preserve">
+    <value>Përdorimi i të dhënave në sfond për iPM-Cloud është i çaktivizuar. Që sinkronizimi dhe njoftimet të funksionojnë në mënyrë të besueshme, aktivizoni "Lejo përdorimin e të dhënave në sfond" në cilësimet e aplikacionit.</value>
+  </data>
+  <data name="MainPage_OpenSettings" xml:space="preserve">
+    <value>Hap cilësimet</value>
+  </data>
+  <data name="MainPage_Later" xml:space="preserve">
+    <value>Më vonë</value>
+  </data>
+  <data name="MainPage_Hint_Title" xml:space="preserve">
+    <value>Këshillë</value>
+  </data>
+  <data name="MainPage_DontAskAgainQuestion_Message" xml:space="preserve">
+    <value>Nuk dëshironi të informoheni më për këtë cilësim gjatë nisjeve të ardhshme të aplikacionit?</value>
+  </data>
+  <data name="MainPage_DontAskAgain" xml:space="preserve">
+    <value>Mos pyet më</value>
+  </data>
+  <data name="MainPage_AskAgain" xml:space="preserve">
+    <value>Pyet sërish</value>
+  </data>
+  <data name="MainPage_CameraPermissionDenied_Title" xml:space="preserve">
+    <value>Qasja në kamerë u refuzua</value>
+  </data>
+  <data name="MainPage_CameraPermissionDenied_Message" xml:space="preserve">
+    <value>Ju lutemi lejoni qasjen në kamerë në cilësime.</value>
+  </data>
+  <data name="MainPage_ScanError_Title" xml:space="preserve">
+    <value>Gabim skanimi!</value>
+  </data>
+  <data name="MainPage_ScanError_Message" xml:space="preserve">
+    <value>Leximi i kodit QR dështoi.</value>
+  </data>
+  <data name="MainPage_SettingsNotLoaded_Message" xml:space="preserve">
+    <value>Ngarkimi i cilësimeve dështoi.</value>
+  </data>
+  <data name="MainPage_QrNotRecognized_Title" xml:space="preserve">
+    <value>Kodi QR nuk u njoh!</value>
+  </data>
+  <data name="MainPage_QrWrongCompany_Message" xml:space="preserve">
+    <value>Ky kod QR është vërtet kod iPM-Cloud, por nuk i përket kompanisë së regjistruar! Ju lutemi provoni përsëri ose kontaktoni zyrën tuaj qendrore.</value>
+  </data>
+  <data name="MainPage_QrNotUsable_Message" xml:space="preserve">
+    <value>Ky kod QR nuk mund të përdoret. Ju lutemi provoni përsëri.</value>
+  </data>
+  <data name="MainPage_UnexpectedError_Message" xml:space="preserve">
+    <value>Ndodhi një gabim i papritur.</value>
+  </data>
+  <data name="MainPage_TicketCloseError_Title" xml:space="preserve">
+    <value>Gabim gjatë mbylljes së biletës!</value>
+  </data>
+  <data name="MainPage_OpenWorkTicketStart_Message" xml:space="preserve">
+    <value>Aktualisht jeni duke punuar. Bileta nuk mund të fillojë. Ju lutemi përfundojini fillimisht punët tuaja në vazhdim!</value>
+  </data>
+  <data name="MainPage_TicketUpdateFailed_Title" xml:space="preserve">
+    <value>PËRDITËSIMI I BILETËS DËSHTOI!</value>
+  </data>
+  <data name="MainPage_TicketUpdateFailed_Message" xml:space="preserve">
+    <value>Përditësimi i biletës dështoi. Me siguri nuk keni sinjal/rrjet. Shkoni në një vend me sinjal dhe provoni përsëri ta përditësoni këtë biletë.</value>
+  </data>
+  <data name="MainPage_NoTicketSelected_Message" xml:space="preserve">
+    <value>Nuk është zgjedhur asnjë biletë</value>
+  </data>
+  <data name="MainPage_MessageNotSent_Message" xml:space="preserve">
+    <value>Dërgimi i mesazhit dështoi</value>
+  </data>
+  <data name="MainPage_PermissionRequired_Title" xml:space="preserve">
+    <value>Nevojitet leje</value>
+  </data>
+  <data name="MainPage_CameraPermissionDeniedSettings_Message" xml:space="preserve">
+    <value>Qasja në kamerë u refuzua. Ju lutemi aktivizoni lejen e kamerës në cilësimet e aplikacionit.</value>
+  </data>
+  <data name="MainPage_NotAvailable_Title" xml:space="preserve">
+    <value>Nuk disponohet</value>
+  </data>
+  <data name="MainPage_CameraNotAvailableOnDevice_Message" xml:space="preserve">
+    <value>Kamera nuk disponohet në këtë pajisje</value>
+  </data>
+  <data name="MainPage_NotSupported_Title" xml:space="preserve">
+    <value>Nuk mbështetet</value>
+  </data>
+  <data name="MainPage_CameraNotSupported_Message" xml:space="preserve">
+    <value>Kamera nuk mbështetet në këtë pajisje</value>
+  </data>
+  <data name="MainPage_CameraPermissionNeeded_Message" xml:space="preserve">
+    <value>Nevojitet leja e kamerës</value>
+  </data>
+  <data name="MainPage_PhotoCaptureFailed_Message" xml:space="preserve">
+    <value>Fotografimi dështoi: {0}</value>
+  </data>
+  <data name="MainPage_PhotoPermissionDeniedSettings_Message" xml:space="preserve">
+    <value>Qasja në foto u refuzua. Ju lutemi aktivizoni lejen e fotove në cilësimet e aplikacionit.</value>
+  </data>
+  <data name="MainPage_GalleryNotSupported_Message" xml:space="preserve">
+    <value>Galeria nuk mbështetet në këtë pajisje</value>
+  </data>
+  <data name="MainPage_PhotoPermissionNeeded_Message" xml:space="preserve">
+    <value>Nevojitet leja e fotove</value>
+  </data>
+  <data name="MainPage_PhotoPickFailed_Message" xml:space="preserve">
+    <value>Zgjedhja e fotos dështoi: {0}</value>
+  </data>
+  <data name="MainPage_ImageProcessingFailed_Message" xml:space="preserve">
+    <value>Përpunimi i imazhit dështoi: {0}</value>
+  </data>
+  <data name="MainPage_NotAllowed_Title" xml:space="preserve">
+    <value>Nuk lejohet</value>
+  </data>
+  <data name="MainPage_OwnMessagesOnly_Message" xml:space="preserve">
+    <value>Mund të fshini vetëm mesazhet tuaja</value>
+  </data>
+  <data name="MainPage_ConfirmDelete_Title" xml:space="preserve">
+    <value>Konfirmo fshirjen</value>
+  </data>
+  <data name="MainPage_ConfirmDeleteMessage_Message" xml:space="preserve">
+    <value>Jeni i sigurt se dëshironi ta fshini këtë mesazh?</value>
+  </data>
+  <data name="MainPage_Yes" xml:space="preserve">
+    <value>Po</value>
+  </data>
+  <data name="MainPage_No" xml:space="preserve">
+    <value>Jo</value>
+  </data>
+  <data name="MainPage_MessageDeleteFailedRetry_Message" xml:space="preserve">
+    <value>Fshirja e mesazhit dështoi. Ju lutemi provoni përsëri më vonë.</value>
+  </data>
+  <data name="MainPage_MessageDeleteFailed_Message" xml:space="preserve">
+    <value>Fshirja e mesazhit dështoi</value>
+  </data>
+  <data name="MainPage_ImagePreviewFailed_Message" xml:space="preserve">
+    <value>Shfaqja e parapamjes së imazhit dështoi</value>
+  </data>
+  <data name="MainPage_TranslationError_Message" xml:space="preserve">
+    <value>Gabim përkthimi: {0}</value>
+  </data>
+  <data name="MainPage_FetchNotPossible_Title" xml:space="preserve">
+    <value>Marrja nuk është e mundur!</value>
+  </data>
+  <data name="MainPage_SelectObjectFirst_Message" xml:space="preserve">
+    <value>Ju lutemi zgjidhni fillimisht një objekt para se të rirezervoni pozicionet.</value>
+  </data>
+  <data name="MainPage_ObjectHasNoOrders_Message" xml:space="preserve">
+    <value>Objekti i zgjedhur nuk ka porosi.</value>
+  </data>
+  <data name="MainPage_RebookOpenFailed_Message" xml:space="preserve">
+    <value>Gabim gjatë hapjes së rirezervimit: {0}</value>
+  </data>
+  <data name="MainPage_NoObjectData_Message" xml:space="preserve">
+    <value>Nuk ka të dhëna objekti. Ju lutemi zgjidhni një objekt.</value>
+  </data>
+  <data name="MainPage_NoOrdersAvailable_Message" xml:space="preserve">
+    <value>Nuk ka porosi në dispozicion.</value>
+  </data>
+  <data name="MainPage_RebookListLoadFailed_Message" xml:space="preserve">
+    <value>Gabim gjatë ngarkimit të listës së rirezervimit: {0}</value>
+  </data>
+  <data name="MainPage_NoOrderSelected_Message" xml:space="preserve">
+    <value>Nuk është zgjedhur asnjë porosi. Ju lutemi ringarkoni të dhënat.</value>
+  </data>
+  <data name="MainPage_CategoriesLoadFailed_Message" xml:space="preserve">
+    <value>Gabim gjatë ngarkimit të kategorive: {0}</value>
+  </data>
+  <data name="MainPage_InvalidCategorySelected_Message" xml:space="preserve">
+    <value>Kategoria e zgjedhur nuk është e vlefshme.</value>
+  </data>
+  <data name="MainPage_CategorySelectFailed_Message" xml:space="preserve">
+    <value>Gabim gjatë zgjedhjes së kategorisë: {0}</value>
+  </data>
+  <data name="MainPage_NoCategorySelected_Message" xml:space="preserve">
+    <value>Nuk është zgjedhur asnjë kategori.</value>
+  </data>
+  <data name="MainPage_PositionsLoadFailed_Message" xml:space="preserve">
+    <value>Gabim gjatë ngarkimit të pozicioneve: {0}</value>
+  </data>
+  <data name="MainPage_ObjectCheckNotPossible_Title" xml:space="preserve">
+    <value>Kontrolli i objektit nuk është i mundur!</value>
+  </data>
+  <data name="MainPage_MustGoOnlineError_Message" xml:space="preserve">
+    <value>GABIM: Duhet të jeni online, por nuk mundeni!</value>
+  </data>
+  <data name="MainPage_OnlineConnectionNotPossible_Message" xml:space="preserve">
+    <value>GABIM: Lidhja online nuk është e mundur!</value>
+  </data>
+  <data name="MainPage_TicketOrder_Title" xml:space="preserve">
+    <value>POROSIA E BILETËS!</value>
+  </data>
+  <data name="MainPage_TicketOrderLoadFailed_Message" xml:space="preserve">
+    <value>GABIM: Lidhja online nuk është e mundur!
+
+Provoni të lidheni me rrjetin përmes telefonit celular për të ngarkuar porosinë e kësaj bilete.
+
+Më pas shtypni përsëri 'Ringarko'.</value>
+  </data>
+  <data name="MainPage_Attention_Title" xml:space="preserve">
+    <value>KUJDES!</value>
+  </data>
+  <data name="MainPage_WorkStillActive_SelectObject_Message" xml:space="preserve">
+    <value>Ende ka punë aktive të papërfunduara. Ju lutemi përfundojini fillimisht para se të zgjidhni direkt një objekt tjetër.</value>
+  </data>
+  <data name="MainPage_WorkStillActive_SelectObjectOrChecklist_Message" xml:space="preserve">
+    <value>Ende ka punë aktive të papërfunduara. Ju lutemi përfundojini fillimisht para se të zgjidhni direkt një objekt tjetër ose të modifikoni listën kontrolluese.</value>
+  </data>
+  <data name="MainPage_TotalQuestions_Format" xml:space="preserve">
+    <value>Gjithsej {0} pyetje</value>
+  </data>
+  <data name="MainPage_OnlyOptionalPositionsActive_Message" xml:space="preserve">
+    <value>Aktive janë vetëm pozicionet dhe produktet opsionale!</value>
+  </data>
+  <data name="MainPage_OnlyPlannedPositionsActive_Message" xml:space="preserve">
+    <value>Aktive janë vetëm pozicionet dhe produktet e planifikuara!</value>
+  </data>
+  <data name="MainPage_OnlyProductsSelectedSoFar_Message" xml:space="preserve">
+    <value>Deri tani janë zgjedhur vetëm produkte!</value>
+  </data>
+  <data name="MainPage_MyPlan" xml:space="preserve">
+    <value>Plani im</value>
+  </data>
+  <data name="MainPage_OtherPlanListNotLoaded_Message" xml:space="preserve">
+    <value>Lista tjetër e planit: - Ngarkimi dështoi!</value>
+  </data>
+  <data name="MainPage_Reload" xml:space="preserve">
+    <value>Ringarko</value>
+  </data>
+  <data name="MainPage_Worker" xml:space="preserve">
+    <value>Punëtor</value>
+  </data>
+  <data name="MainPage_MyPlanListNotLoadedYet_Message" xml:space="preserve">
+    <value>Lista ime e planit: - Ende nuk u ringarkua!</value>
+  </data>
+  <data name="MainPage_MyPlanListFromCache_Format" xml:space="preserve">
+    <value>Lista ime e planit: ({0}) - marrë nga memoria!</value>
+  </data>
+  <data name="MainPage_MyPlanListNoData_Message" xml:space="preserve">
+    <value>Lista ime e planit: ASNJË E DHËNË!</value>
+  </data>
+  <data name="MainPage_PastOpen_Text" xml:space="preserve">
+    <value>Të kaluara
+Të hapura</value>
+  </data>
+  <data name="MainPage_TodayDone_Text" xml:space="preserve">
+    <value>Sot
+Përfunduar</value>
+  </data>
+  <data name="MainPage_Open_Text" xml:space="preserve">
+    <value>I hapur</value>
+  </data>
+  <data name="MainPage_TodayOpen_Text" xml:space="preserve">
+    <value>Sot
+Të hapura</value>
+  </data>
+  <data name="MainPage_OnDemand_Text" xml:space="preserve">
+    <value>Sipas kërkesës</value>
+  </data>
+  <data name="MainPage_TodayDone2_Text" xml:space="preserve">
+    <value>Përfunduar sot</value>
+  </data>
+  <data name="MainPage_Open2_Text" xml:space="preserve">
+    <value>Të hapura</value>
+  </data>
+  <data name="MainPage_InProgress_Text" xml:space="preserve">
+    <value>Në vazhdim</value>
+  </data>
+  <data name="MainPage_Paused_Text" xml:space="preserve">
+    <value>Pezulluar</value>
+  </data>
+  <data name="MainPage_ServiceCommentCombined_Format" xml:space="preserve">
+    <value>SHËRBIMI: {0} 
+SHËNIM: {1}</value>
+  </data>
+  <data name="MainPage_ShowAll_Text" xml:space="preserve">
+    <value>Shfaq të gjitha</value>
+  </data>
+  <data name="MainPage_ConfirmRebookSelection_Message" xml:space="preserve">
+    <value>Jeni i sigurt se dëshironi ta rirezervoni zgjedhjen tuaj te ekzekutimi aktual?</value>
+  </data>
+  <data name="MainPage_EndWork_Title" xml:space="preserve">
+    <value>Përfundo punën</value>
+  </data>
+  <data name="MainPage_ConfirmEndWork_Message" xml:space="preserve">
+    <value>Jeni i sigurt se dëshironi ta përfundoni punën aktuale?</value>
+  </data>
+  <data name="MainPage_EndNow_Upper" xml:space="preserve">
+    <value>PËRFUNDO TANI</value>
+  </data>
+  <data name="MainPage_PauseWork_Title" xml:space="preserve">
+    <value>Pezullo punën</value>
+  </data>
+  <data name="MainPage_ConfirmPauseWork_Message" xml:space="preserve">
+    <value>Jeni i sigurt se dëshironi ta pezulloni punën aktuale?</value>
+  </data>
+  <data name="MainPage_PauseNow_Upper" xml:space="preserve">
+    <value>PEZULLO TANI</value>
+  </data>
+  <data name="MainPage_SearchCraftsman_Label" xml:space="preserve">
+    <value>Kërko zejtarin:</value>
+  </data>
+  <data name="MainPage_SearchObject_Label" xml:space="preserve">
+    <value>Kërko objektin:</value>
+  </data>
+  <data name="MainPage_SyncProgress_Format" xml:space="preserve">
+    <value>SINKRONIZIMI ({0}%)</value>
+  </data>
+  <data name="MainPage_Comment_Title" xml:space="preserve">
+    <value>Shënimi</value>
+  </data>
+  <data name="MainPage_AddImages_Title" xml:space="preserve">
+    <value>Shto foto</value>
+  </data>
+  <data name="MainPage_ShowMine_Text" xml:space="preserve">
+    <value>Shfaq të miat</value>
+  </data>
+  <data name="MainPage_NoTickets_Text" xml:space="preserve">
+    <value>Asnjë biletë</value>
+  </data>
+  <data name="MainPage_ImportantInfo_Text" xml:space="preserve">
+    <value>Informacion i rëndësishëm</value>
+  </data>
+  <data name="MainPage_NoTitle_Text" xml:space="preserve">
+    <value>Pa titull</value>
+  </data>
+  <data name="MainPage_NoInformation_Text" xml:space="preserve">
+    <value>Asnjë e dhënë</value>
+  </data>
+  <data name="MainPage_Immediately_Text" xml:space="preserve">
+    <value>MENJËHERË</value>
+  </data>
+  <data name="MainPage_NoData_Text" xml:space="preserve">
+    <value>ASNJË E DHËNË</value>
+  </data>
+  <data name="MainPage_OrderNotFound_Format" xml:space="preserve">
+    <value>Porosia nr. {0} nuk u gjet. Ju lutemi sinkronizoni.</value>
+  </data>
+  <data name="MainPage_Order_Title" xml:space="preserve">
+    <value>POROSIA</value>
+  </data>
+  <data name="MainPage_NoWork_Text" xml:space="preserve">
+    <value>ASNJË PUNË</value>
+  </data>
+  <data name="MainPage_NoCategoriesForOrder_Message" xml:space="preserve">
+    <value>Nuk ka kategori/punë për këtë porosi.</value>
+  </data>
+  <data name="MainPage_Start_Label" xml:space="preserve">
+    <value>FILLIMI: </value>
+  </data>
+  <data name="MainPage_End_Label" xml:space="preserve">
+    <value>FUNDI: </value>
+  </data>
+  <data name="MainPage_CountdownDays_Format" xml:space="preserve">
+    <value>(pas {0} ditëve{1})</value>
+  </data>
+  <data name="MainPage_CountdownDaysPlural_Suffix" xml:space="preserve">
+    <value></value>
+  </data>
+  <data name="MainPage_CountdownHours_Format" xml:space="preserve">
+    <value>(pas {0} orëve)</value>
+  </data>
+  <data name="MainPage_CountdownMinutes_Format" xml:space="preserve">
+    <value>(pas {0} minutave)</value>
+  </data>
+  <data name="MainPage_MyPlanList_Format" xml:space="preserve">
+    <value>Lista ime e planit: {0}</value>
+  </data>
+  <data name="MainPage_OtherPlanList_Format" xml:space="preserve">
+    <value>Lista tjetër e planit: {0}</value>
+  </data>
+  <data name="BuildingWSO_Select_Button" xml:space="preserve">
+    <value>Zgjidh</value>
+  </data>
+  <data name="BuildingWSO_Objects_Label" xml:space="preserve">
+    <value>Objektet: </value>
+  </data>
+  <data name="BuildingWSO_AsOf_Label" xml:space="preserve">
+    <value> - Gjendja më: </value>
+  </data>
+  <data name="BuildingWSO_PermissionProblem_Title" xml:space="preserve">
+    <value>Problem lejeje!</value>
+  </data>
+  <data name="BuildingWSO_GPS_Title" xml:space="preserve">
+    <value>GPS</value>
+  </data>
+  <data name="BuildingWSO_CurrentPositionNotDetermined_Message" xml:space="preserve">
+    <value>Pozicioni aktual nuk mundi të përcaktohet.</value>
+  </data>
+  <data name="SignatureModalPage_Clear_Label" xml:space="preserve">
+    <value>Clear</value>
+  </data>
+  <data name="SignatureModalPage_Done_Upper" xml:space="preserve">
+    <value>DONE</value>
+  </data>
+  <data name="MainPage_Delete_Label" xml:space="preserve">
+    <value>Delete</value>
+  </data>
+  <data name="StartPage_ReadAndUnderstood_Upper" xml:space="preserve">
+    <value>READ AND UNDERSTOOD</value>
+  </data>
+  <data name="MainPage_Edit_Label" xml:space="preserve">
+    <value>Edit</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_NoImage_Message" xml:space="preserve">
+    <value>No image available!</value>
+  </data>
+  <data name="NoticeModalPage_BemerkungColon_Label" xml:space="preserve">
+    <value>Comment:</value>
+  </data>
+  <data name="DayOverPage_Title" xml:space="preserve">
+    <value>Break / end of shift</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_Title" xml:space="preserve">
+    <value>Photo of the meter</value>
+  </data>
+  <data name="MainPage_OK_Label" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="MainPage_SampleDate_Label" xml:space="preserve">
+    <value>Date: 04/28/2023</value>
+  </data>
+  <data name="DayOverPage_LastConfirmations_Message" xml:space="preserve">
+    <value>Your last 20 end-of-shift confirmations:</value>
+  </data>
+  <data name="MainPage_Accept_Label" xml:space="preserve">
+    <value>Accept</value>
+  </data>
+  <data name="DayOverPage_LastEntry_Prefix" xml:space="preserve">
+    <value>Last:</value>
+  </data>
+  <data name="ScanModalPage_Title" xml:space="preserve">
+    <value>Scan QR code</value>
+  </data>
+  <data name="SignatureModalPage_Clear_Upper" xml:space="preserve">
+    <value>CLEAR</value>
+  </data>
+  <data name="NoticeModalPage_Stoermeldung_Title" xml:space="preserve">
+    <value>Fault report</value>
+  </data>
+  <data name="MainPage_PriorityHigh_Label" xml:space="preserve">
+    <value>Priority: HIGH</value>
+  </data>
+  <data name="DayOverPage_FeierabendForToday_Label" xml:space="preserve">
+    <value>End shift for today</value>
+  </data>
+  <data name="NoticeModalPage_AddCommentForArea_Message" xml:space="preserve">
+    <value>Add comment for selected area</value>
+  </data>
+  <data name="MainPage_NewMessages_Title" xml:space="preserve">
+    <value>New messages</value>
+  </data>
+  <data name="MainPage_Instruction_Label" xml:space="preserve">
+    <value>Instruction</value>
+  </data>
+  <data name="NoticeModalPage_InternalComment_Label" xml:space="preserve">
+    <value>Internal comment</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_Cancel_Label" xml:space="preserve">
+    <value>Cancel</value>
+  </data>
+  <data name="NoticeModalPage_AddNow_Upper" xml:space="preserve">
+    <value>ADD NOW</value>
+  </data>
+  <data name="NoticeModalPage_MaxPhotosAllowed_Format" xml:space="preserve">
+    <value>Maximum {0} photos allowed</value>
+  </data>
+  <data name="MainPage_Reject_Label" xml:space="preserve">
+    <value>Reject</value>
+  </data>
+  <data name="SignatureModalPage_Title" xml:space="preserve">
+    <value>Signature</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_TakePhoto_Title" xml:space="preserve">
+    <value>Take photo of the meter</value>
+  </data>
+  <data name="MainPage_Reply_Label" xml:space="preserve">
+    <value>Reply</value>
+  </data>
+  <data name="MainPage_LoadCompletedServiceError_Message" xml:space="preserve">
+    <value>Error loading completed service:</value>
+  </data>
+  <data name="NoticeModalPage_Intro_Message" xml:space="preserve">
+    <value>Create a report for the object. Add photos from the gallery or your camera.</value>
+  </data>
+  <data name="DayOverPage_Back_Upper" xml:space="preserve">
+    <value>BACK</value>
+  </data>
+  <data name="ScanModalPage_CancelScan_Label" xml:space="preserve">
+    <value>Cancel scan</value>
+  </data>
+  <data name="NoticeModalPage_ForPosition_Message" xml:space="preserve">
+    <value>Comment will be added to the following position:</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_SendNow_Label" xml:space="preserve">
+    <value>Send now</value>
+  </data>
+  <data name="SignatureModalPage_Back_Upper" xml:space="preserve">
+    <value>BACK</value>
+  </data>
+  <data name="NoticeModalPage_MaxFiveImages_Message" xml:space="preserve">
+    <value>Maximum 5 images</value>
+  </data>
+  <data name="DayOverPage_ConfirmInfo_Message" xml:space="preserve">
+    <value>This confirms that you are stopping your working time now. This creates an end point on your timeline. If you start working again later today, a gap will appear on your timeline.</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_Comment_Label" xml:space="preserve">
+    <value>Comment on the meter:</value>
+  </data>
+  <data name="ScanModalPage_Info_Message" xml:space="preserve">
+    <value>Scan the company's QR code to add it to your app.</value>
+  </data>
+  <data name="TicketPage_Title" xml:space="preserve">
+    <value>Tickets</value>
+  </data>
+  <data name="SignatureModalPage_PleaseSign_Label" xml:space="preserve">
+    <value>Please sign</value>
+  </data>
+  <data name="ObjektDataWSO_Standort_Prefix" xml:space="preserve">
+    <value>Location: </value>
+  </data>
+  <data name="ObjektDataWSO_Eichjahr_Prefix" xml:space="preserve">
+    <value>Calibration year: </value>
+  </data>
+  <data name="ObjektDataWSO_Zuletzt_Prefix" xml:space="preserve">
+    <value>Last:  </value>
+  </data>
+  <data name="ObjektDataWSO_Jahresendablesung_Label" xml:space="preserve">
+    <value>Year-end reading</value>
+  </data>
+  <data name="ObjektDataWSO_Ablesung_Label" xml:space="preserve">
+    <value>Reading</value>
+  </data>
+  <data name="ObjektDataWSO_Erstablesung_Label" xml:space="preserve">
+    <value>Initial reading</value>
+  </data>
+  <data name="ObjektDataWSO_Zwischenstand_Label" xml:space="preserve">
+    <value>Intermediate reading</value>
+  </data>
+  <data name="ObjektDataWSO_Zaehlerwechsel_Label" xml:space="preserve">
+    <value>Meter change</value>
+  </data>
+  <data name="ObjektDataWSO_Auffuellung_Label" xml:space="preserve">
+    <value>Refill</value>
+  </data>
+  <data name="ObjektDataWSO_MieterNutzerwechsel_Label" xml:space="preserve">
+    <value>Tenant/user change</value>
+  </data>
+  <data name="ObjektDataWSO_Kontrolle_Label" xml:space="preserve">
+    <value>Check</value>
+  </data>
+  <data name="ObjektDataWSO_JetztUebernehmen_Upper" xml:space="preserve">
+    <value>APPLY NOW</value>
+  </data>
+  <data name="LeistungWSO_Direkterfassung_Prefix" xml:space="preserve">
+	<value>Direct recording: </value>
+  </data>
+  <data name="LeistungWSO_NotKnown_Text" xml:space="preserve">
+	<value>Not known!</value>
+  </data>
+  <data name="LeistungWSO_Zuletzt_Prefix" xml:space="preserve">
+	<value> --- Last: </value>
+  </data>
+  <data name="LeistungWSO_Remove_Text" xml:space="preserve">
+	<value>Remove</value>
+  </data>
+  <data name="LeistungWSO_Count_Prefix" xml:space="preserve">
+	<value>Count (</value>
+  </data>
+  <data name="LeistungWSO_Count_Suffix" xml:space="preserve">
+	<value>):</value>
+  </data>
+  <data name="LeistungWSO_CountInputHint_Text" xml:space="preserve">
+	<value>Enter the quantity when finishing!</value>
+  </data>
+  <data name="LeistungWSO_OnDemand_Text" xml:space="preserve">
+	<value>On demand!</value>
+  </data>
+  <data name="LeistungWSO_Change_Upper" xml:space="preserve">
+	<value>CHANGE</value>
+  </data>
+  <data name="LeistungWSO_NoPositionsInProgress_Text" xml:space="preserve">
+	<value>No positions in progress.</value>
+  </data>
+  <data name="LeistungWSO_NoOrder_Text" xml:space="preserve">
+	<value>Order: No order</value>
+  </data>
+  <data name="LeistungWSO_Order_Prefix" xml:space="preserve">
+	<value>Order: </value>
+  </data>
+  <data name="LeistungWSO_Category_Prefix" xml:space="preserve">
+	<value>Category: </value>
+  </data>
+  <data name="LeistungWSO_CountSimple_Prefix" xml:space="preserve">
+	<value>Count: </value>
+  </data>
+  <data name="LeistungWSO_CurrentlyInProgress_Text" xml:space="preserve">
+	<value>Currently in progress!</value>
+  </data>
+  <data name="LeistungWSO_Execution_Prefix" xml:space="preserve">
+	<value>Execution </value>
+  </data>
+  <data name="LeistungWSO_Optional_Suffix" xml:space="preserve">
+	<value> (Optional)</value>
+  </data>
+  <data name="LeistungWSO_NotExecutedYet_Text" xml:space="preserve">
+	<value>Has not been executed yet!</value>
+  </data>
+  <data name="LeistungWSO_Overdue_Prefix" xml:space="preserve">
+	<value>Overdue since (days): </value>
+  </data>
+  <data name="LeistungWSO_DueToday_Text" xml:space="preserve">
+	<value>Due today! </value>
+  </data>
+  <data name="LeistungWSO_DueInDays_Prefix" xml:space="preserve">
+	<value>Due in (days) </value>
+  </data>
+  <data name="KategorieWSO_NoCategorySync_Text" xml:space="preserve">
+	<value>No category - please synchronize manually!</value>
+  </data>
+  <data name="KategorieWSO_Direkterfassung_Text" xml:space="preserve">
+	<value>Direct recording</value>
+  </data>
+  <data name="KategorieWSO_Type_Prefix" xml:space="preserve">
+	<value>Type: </value>
+  </data>
+  <data name="KategorieWSO_Season_Summer_Text" xml:space="preserve">
+	<value>Season: Summer</value>
+  </data>
+  <data name="KategorieWSO_Season_Winter_Text" xml:space="preserve">
+	<value>Season: Winter</value>
+  </data>
+  <data name="KategorieWSO_Season_Custom_Text" xml:space="preserve">
+	<value>Season: Custom</value>
+  </data>
+  <data name="WSO_OrderNumber_Prefix" xml:space="preserve">
+	<value>No.: </value>
+  </data>
+  <data name="AuftragWSO_Type_Prefix" xml:space="preserve">
+	<value>Type: </value>
+  </data>
+  <data name="AuftragWSO_UpTo_Text" xml:space="preserve">
+	<value>to</value>
+  </data>
+  <data name="AuftragWSO_NoOrdersAvailable_Suffix" xml:space="preserve">
+	<value> :: No orders available. Please synchronize the data.</value>
+  </data>
+  <data name="AuftragWSO_NoOrdersNoBuilding_Text" xml:space="preserve">
+	<value>No object/orders available. Please synchronize the data.</value>
+  </data>
+  <data name="PersonWSO_Day_Label" xml:space="preserve">
+	<value>Day</value>
+  </data>
+  <data name="PersonWSO_Times_Label" xml:space="preserve">
+	<value>Times</value>
+  </data>
+  <data name="PersonWSO_Pause_Label" xml:space="preserve">
+	<value>Break</value>
+  </data>
+  <data name="Ticket_Priority_Low" xml:space="preserve">
+	<value>Low</value>
+  </data>
+  <data name="Ticket_Priority_Normal" xml:space="preserve">
+	<value>Normal</value>
+  </data>
+  <data name="Ticket_Priority_High" xml:space="preserve">
+	<value>High</value>
+  </data>
+  <data name="Ticket_Priority_Emergency" xml:space="preserve">
+	<value>EMERGENCY</value>
+  </data>
+  <data name="Ticket_Start_Prefix" xml:space="preserve">
+	<value>START: </value>
+  </data>
+  <data name="Ticket_End_Prefix" xml:space="preserve">
+	<value>END: </value>
+  </data>
+  <data name="PersonWSO_NoTimesRetrieved_Text" xml:space="preserve">
+	<value>No times could be retrieved!</value>
+  </data>
+  <data name="MainPage_Pause" xml:space="preserve">
+	<value>PAUZ?</value>
+  </data>
+  <data name="MainPage_FinishNow" xml:space="preserve">
+	<value>P?RFUNDO TANI</value>
+  </data>
+</root>

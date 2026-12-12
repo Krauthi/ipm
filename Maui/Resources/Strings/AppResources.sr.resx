@@ -1,0 +1,1466 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="OK" xml:space="preserve">
+    <value>U redu</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>OTKAÅ½I</value>
+  </data>
+  <data name="Login" xml:space="preserve">
+    <value>Prijava</value>
+  </data>
+  <data name="LoginButton" xml:space="preserve">
+    <value>PRIJAVA</value>
+  </data>
+  <data name="Username" xml:space="preserve">
+    <value>KorisniÄko ime:</value>
+  </data>
+  <data name="Password" xml:space="preserve">
+    <value>Lozinka:</value>
+  </data>
+  <data name="RememberLogin" xml:space="preserve">
+    <value>Zapamti prijavu</value>
+  </data>
+  <data name="StartPage_Title1" xml:space="preserve">
+    <value>ReÅ¡enje</value>
+  </data>
+  <data name="StartPage_Title2" xml:space="preserve">
+    <value>za vaÅ¡u firmu</value>
+  </data>
+  <data name="RegisteredAt" xml:space="preserve">
+    <value>Registrovano kod:</value>
+  </data>
+  <data name="AddCompany" xml:space="preserve">
+    <value>Dodaj firmu</value>
+  </data>
+  <data name="AddAnotherCompany" xml:space="preserve">
+    <value>Dodaj drugu firmu</value>
+  </data>
+  <data name="SwitchCompany" xml:space="preserve">
+    <value>Promeni firmu</value>
+  </data>
+  <data name="Settings_Language" xml:space="preserve">
+    <value>Jezik</value>
+  </data>
+  <data name="Settings_Back" xml:space="preserve">
+    <value>NAZAD</value>
+  </data>
+  <data name="Settings_Title" xml:space="preserve">
+    <value>PodeÅ¡avanja</value>
+  </data>
+  <data name="Settings_OpenUploads_Title" xml:space="preserve">
+    <value>JoÅ¡ neprebaÄeni podaci</value>
+  </data>
+  <data name="Settings_Positionen" xml:space="preserve">
+    <value>Stavke: </value>
+  </data>
+  <data name="Settings_OpenUploads_Description" xml:space="preserve">
+    <value>Podaci koji zbog nedovoljne mreÅ¾ne pokrivenosti joÅ¡ nisu preneti mogu se ovde ruÄno otpremiti.</value>
+  </data>
+  <data name="Settings_UploadNow" xml:space="preserve">
+    <value>OTPREMI SADA</value>
+  </data>
+  <data name="Settings_NoOpenUploads" xml:space="preserve">
+    <value>Nema dostupnih podataka</value>
+  </data>
+  <data name="Settings_SyncInterval_Title" xml:space="preserve">
+    <value>Vremenski interval sinhronizacije</value>
+  </data>
+  <data name="Settings_SyncInterval_Description" xml:space="preserve">
+    <value>Sami odredite vremenski interval za sinhronizaciju centralnih podataka.</value>
+  </data>
+  <data name="Settings_Hours" xml:space="preserve">
+    <value>Sati</value>
+  </data>
+  <data name="Settings_Translation_Title" xml:space="preserve">
+    <value>Prevod</value>
+  </data>
+  <data name="Settings_Translation_Description" xml:space="preserve">
+    <value>Prevedi naslove kategorija i tekstove usluga na sledeÄ‡i jezik:</value>
+  </data>
+  <data name="Settings_Translation_ControlledByBackend" xml:space="preserve">
+    <value>Izbor jezika je odredila vaÅ¡a centrala!</value>
+  </data>
+  <data name="Settings_SendLog_Title" xml:space="preserve">
+    <value>PoÅ¡alji log podatke podrÅ¡ci</value>
+  </data>
+  <data name="Settings_SendLog_Description" xml:space="preserve">
+    <value>U sluÄaju problema moÅ¾ete nam poslati log podatke aplikacije. Sa ovim podacima moÅ¾emo analizirati i oceniti probleme. TakoÄ‘e nam pomaÅ¾ete da razvijemo stabilniju mobilnu aplikaciju.</value>
+  </data>
+  <data name="Settings_SendLog_Now" xml:space="preserve">
+    <value>POÅ ALJI SADA</value>
+  </data>
+  <data name="Settings_SendLog_IncludeCache" xml:space="preserve">
+    <value>UkljuÄi podatke iz keÅ¡a prilikom slanja</value>
+  </data>
+  <data name="Settings_SendLog_ConfirmTitle" xml:space="preserve">
+    <value>Slanje log podataka podrÅ¡ci</value>
+  </data>
+  <data name="Settings_SendLog_ConfirmMessage" xml:space="preserve">
+    <value>Da li Å¾elite sada da poÅ¡aljete log podatke podrÅ¡ci?</value>
+  </data>
+  <data name="Settings_SendLog_ConfirmAccept" xml:space="preserve">
+    <value>PoÅ¡alji</value>
+  </data>
+  <data name="Settings_SendLog_ConfirmCancel" xml:space="preserve">
+    <value>OtkaÅ¾i</value>
+  </data>
+  <data name="Settings_SendLog_Error" xml:space="preserve">
+    <value>GreÅ¡ka</value>
+  </data>
+  <data name="Settings_SendLog_ErrorMessage" xml:space="preserve">
+    <value>Log podaci nisu mogli da budu poslati.</value>
+  </data>
+  <data name="StartPage_LeftBlock" xml:space="preserve">
+    <value>Sve oko objekta za 
+Usluge domara 
+Usluge odrÅ¾avanja nekretnina 
+ÄŒiÅ¡Ä‡enje zgrada 
+Poljoprivredu i hortikulturu 
+Upravljanje objektima 
+PruÅ¾aoce usluga 
+i mnogo viÅ¡e...</value>
+  </data>
+  <data name="StartPage_RightBlock" xml:space="preserve">
+    <value>ViÅ¡e KONTROLE 
+brzo DELOVANJE
+mali TRUD
+veliki UÄŒINAK
+bolje PRISUSTVO
+sve u JEDNOJ ruci
+i joÅ¡ MNOGO 
+moguÄ‡e...</value>
+  </data>
+  <data name="StartPage_ThankYouForInterest" xml:space="preserve">
+    <value>Hvala na interesovanju</value>
+  </data>
+  <data name="StartPage_AppUsageInfo" xml:space="preserve">
+    <value>Ova aplikacija se moÅ¾e koristiti samo u kombinaciji sa naÅ¡om glavnom aplikacijom. Za koriÅ¡Ä‡enje ove aplikacije potreban vam je QR kod firme od nas. Ovaj QR kod dobijate samo kao Älan iPM-Cloud.</value>
+  </data>
+  <data name="StartPage_LearnMore" xml:space="preserve">
+    <value>Saznajte viÅ¡e na www.iPM-Cloud.de</value>
+  </data>
+  <data name="StartPage_ScanQrCode" xml:space="preserve">
+    <value>Skenirajte svoj QR kod sada</value>
+  </data>
+  <data name="StartPage_MultipleCompanies" xml:space="preserve">
+    <value>Radite za viÅ¡e firmi</value>
+  </data>
+  <data name="StartPage_OpenUploadsWarning_Title" xml:space="preserve">
+    <value>Postoje nedovrÅ¡ena otpremanja!</value>
+  </data>
+  <data name="StartPage_OpenUploadsWarning_Description" xml:space="preserve">
+    <value>Otpremite pre promene!</value>
+  </data>
+  <data name="StartPage_SwitchCompany_Description1" xml:space="preserve">
+    <value>Izaberite registrovanu firmu za koju trenutno Å¾elite da radite ili dodajte drugu firmu.</value>
+  </data>
+  <data name="StartPage_SwitchCompany_Description2" xml:space="preserve">
+    <value>Pre promene svi poslovi moraju biti zavrÅ¡eni i otpremljeni!</value>
+  </data>
+  <data name="StartPage_RegisteredCompaniesInApp" xml:space="preserve">
+    <value>VeÄ‡ registrovane firme u vaÅ¡oj aplikaciji</value>
+  </data>
+  <data name="StartPage_DataImport_Title" xml:space="preserve">
+    <value>Uvoz podataka (jednokratno)</value>
+  </data>
+  <data name="StartPage_DataImport_Description1" xml:space="preserve">
+    <value>Podaci iz prethodne verzije biÄ‡e preneti u novu verziju 3.x.x.</value>
+  </data>
+  <data name="StartPage_DataImport_Description2" xml:space="preserve">
+    <value>SaÄekajte da se podaci migriraju.</value>
+  </data>
+  <data name="StartPage_PleaseWaitDoNotClose" xml:space="preserve">
+    <value>MOLIMO SAÄŒEKAJTE - NE ZATVARAJTE</value>
+  </data>
+  <data name="StartPage_MigrationWillUnlock" xml:space="preserve">
+    <value>OtkljuÄaÄ‡emo prozor Äim migracija bude gotova</value>
+  </data>
+  <data name="StartPage_GpsLocation_Title" xml:space="preserve">
+    <value>GPS lokacija</value>
+  </data>
+  <data name="StartPage_GpsLocation_Description" xml:space="preserve">
+    <value>Å½elimo da vas obavestimo da ova aplikacija prikuplja podatke o GPS lokaciji i pruÅ¾a ih vaÅ¡oj firmi.
+
+Podaci o GPS lokaciji se prikupljaju dok se aplikacija koristi, u pozadini kada je aplikacija zatvorena, ili kada se aplikacija ne koristi.
+
+VaÅ¡a firma treba ove podatke zbog vaÅ¡e dostupnosti u spontanim radnim oblastima u blizini.
+
+GPS podaci vam takoÄ‘e sluÅ¾e za navigaciju do mesta rada sa liste zadataka.
+
+Ovi podaci o lokaciji se NE koriste za reklame ili promociju podrÅ¡ke.</value>
+  </data>
+  <data name="StartPage_QrInvalid_Title" xml:space="preserve">
+    <value>QR kod nije validan!</value>
+  </data>
+  <data name="StartPage_QrInvalid_RegisterCompany" xml:space="preserve">
+    <value>Ovaj QR kod ne moÅ¾e se koristiti za registraciju firme sa aplikacijom iPM-Cloud.</value>
+  </data>
+  <data name="StartPage_QrInvalid_AddCompany" xml:space="preserve">
+    <value>Ovaj QR kod ne moÅ¾e se koristiti za registraciju druge firme sa aplikacijom iPM-Cloud.</value>
+  </data>
+  <data name="StartPage_QrNotRecognized_Title" xml:space="preserve">
+    <value>QR kod nije prepoznat!</value>
+  </data>
+  <data name="StartPage_QrNotRecognizedOrExists_Title" xml:space="preserve">
+    <value>QR kod nije prepoznat ili veÄ‡ postoji!</value>
+  </data>
+  <data name="Common_OK" xml:space="preserve">
+    <value>U redu</value>
+  </data>
+  <data name="Common_Cancel" xml:space="preserve">
+    <value>OTKAÅ½I</value>
+  </data>
+  <data name="StartPage_RemoveCompany_Title" xml:space="preserve">
+    <value>Ukloniti firmu?</value>
+  </data>
+  <data name="StartPage_RemoveCompany_Message" xml:space="preserve">
+    <value>
+
+Da li zaista Å¾elite da uklonite izabranu firmu iz vaÅ¡e aplikacije?</value>
+  </data>
+  <data name="StartPage_RemoveCompany_Accept" xml:space="preserve">
+    <value>UKLONI SADA</value>
+  </data>
+  <data name="StartPage_NoInternet_Title" xml:space="preserve">
+    <value>NEMA INTERNETA!</value>
+  </data>
+  <data name="StartPage_NoInternet_Message" xml:space="preserve">
+    <value>Za ovu radnju vam je potrebna internet veza!</value>
+  </data>
+  <data name="StartPage_LoginError_Title" xml:space="preserve">
+    <value>GREÅ KA!</value>
+  </data>
+  <data name="StartPage_LoginError_Message" xml:space="preserve">
+    <value>DoÅ¡lo je do greÅ¡ke prilikom prijave. PokuÅ¡ajte ponovo!</value>
+  </data>
+  <data name="StartPage_AddCompany_Title" xml:space="preserve">
+    <value>Dodati firmu?</value>
+  </data>
+  <data name="StartPage_AddCompany_Message" xml:space="preserve">
+    <value>Da li zaista Å¾elite da registrujete drugu firmu? 
+
+Sa viÅ¡e registrovanih firmi moÅ¾ete izabrati za koju trenutno radite. 
+
+Ipak morate paziti da poslovi/usluge u jednoj firmi budu zavrÅ¡eni pre rada u drugoj registrovanoj firmi.</value>
+  </data>
+  <data name="StartPage_DeleteRegistration_Title" xml:space="preserve">
+    <value>Obrisati registraciju?</value>
+  </data>
+  <data name="StartPage_DeleteRegistration_Message" xml:space="preserve">
+    <value>Da li ste sigurni da Å¾elite da obriÅ¡ete ovu registraciju?
+
+</value>
+  </data>
+  <data name="StartPage_DeleteRegistration_Accept" xml:space="preserve">
+    <value>OBRIÅ I SADA</value>
+  </data>
+  <data name="StartPage_LoginFailed_Title" xml:space="preserve">
+    <value>Prijava nije moguÄ‡a!</value>
+  </data>
+  <data name="StartPage_LoginFailed_MustGoOnline" xml:space="preserve">
+    <value>GREÅ KA: Morate biti na mreÅ¾i, ali ne moÅ¾ete!</value>
+  </data>
+  <data name="Common_Back" xml:space="preserve">
+    <value>Nazad</value>
+  </data>
+  <data name="MainPage_TextColon" xml:space="preserve">
+    <value>Tekst:</value>
+  </data>
+  <data name="MainPage_Orders" xml:space="preserve">
+    <value>PorudÅ¾bine</value>
+  </data>
+  <data name="MainPage_LogFileSendFailedDetail" xml:space="preserve">
+    <value>PokuÅ¡ano je da se poÅ¡alje log fajl podrÅ¡ci iPM-Cloud. NaÅ¾alost to nije moglo da bude izvrÅ¡eno. Proverite da li ste na mreÅ¾i ili moÅ¾ete da pristupite internetu.</value>
+  </data>
+  <data name="MainPage_MyTimes" xml:space="preserve">
+    <value>Moja vremena</value>
+  </data>
+  <data name="MainPage_Max3Images" xml:space="preserve">
+    <value>Maksimalno 3 slike</value>
+  </data>
+  <data name="MainPage_Todos" xml:space="preserve">
+    <value>Zadaci</value>
+  </data>
+  <data name="MainPage_FinishOpenExecutionsQuestion" xml:space="preserve">
+    <value>Da li Å¾elite sada da zavrÅ¡ite otvorena izvrÅ¡enja? </value>
+  </data>
+  <data name="MainPage_Checklists" xml:space="preserve">
+    <value>Kontrolne liste</value>
+  </data>
+  <data name="MainPage_Synchronize" xml:space="preserve">
+    <value>Sinhronizuj</value>
+  </data>
+  <data name="MainPage_ChoosePositions" xml:space="preserve">
+    <value>Izaberite stavke</value>
+  </data>
+  <data name="MainPage_Select" xml:space="preserve">
+    <value>Izaberi</value>
+  </data>
+  <data name="MainPage_ViewSelection" xml:space="preserve">
+    <value>PrikaÅ¾i izbor</value>
+  </data>
+  <data name="MainPage_StayInNetworkRange" xml:space="preserve">
+    <value>Molimo ostanite u dometu mreÅ¾e ili WLAN-a!</value>
+  </data>
+  <data name="MainPage_Since" xml:space="preserve">
+    <value>Od</value>
+  </data>
+  <data name="MainPage_SelectPersonForPlannedWorks" xml:space="preserve">
+    <value>Izaberi</value>
+  </data>
+  <data name="MainPage_PleaseMakeSelection" xml:space="preserve">
+    <value>Molimo napravite izbor!</value>
+  </data>
+  <data name="MainPage_EndOfWork" xml:space="preserve">
+    <value>Kraj radnog vremena</value>
+  </data>
+  <data name="MainPage_Ticket_Upper" xml:space="preserve">
+    <value>TIKET</value>
+  </data>
+  <data name="MainPage_All" xml:space="preserve">
+    <value>Sve</value>
+  </data>
+  <data name="MainPage_Paused" xml:space="preserve">
+    <value>Pauzirano</value>
+  </data>
+  <data name="MainPage_Apply_Upper" xml:space="preserve">
+    <value>PRIMENI</value>
+  </data>
+  <data name="MainPage_SettingsAndMore" xml:space="preserve">
+    <value>PodeÅ¡avanja i ostalo</value>
+  </data>
+  <data name="MainPage_BookNow_Upper" xml:space="preserve">
+    <value>REZERVIÅ I SADA</value>
+  </data>
+  <data name="MainPage_AboutIpmCloud" xml:space="preserve">
+    <value>O iPM-Cloud(c)</value>
+  </data>
+  <data name="MainPage_DecideWhatToDo" xml:space="preserve">
+    <value>Ovde odluÄite Å¡ta zaista Å¾elite da uradite.</value>
+  </data>
+  <data name="MainPage_Finish_Upper" xml:space="preserve">
+    <value>ZAVRÅ I</value>
+  </data>
+  <data name="MainPage_SubmitChecklist" xml:space="preserve">
+    <value>Predaj kontrolnu listu</value>
+  </data>
+  <data name="MainPage_Login" xml:space="preserve">
+    <value>Prijava</value>
+  </data>
+  <data name="MainPage_Rebook" xml:space="preserve">
+    <value>Ponovna rezervacija</value>
+  </data>
+  <data name="MainPage_Done" xml:space="preserve">
+    <value>Obavljeno</value>
+  </data>
+  <data name="MainPage_Complete" xml:space="preserve">
+    <value>ZavrÅ¡i</value>
+  </data>
+  <data name="MainPage_ChooseCategory" xml:space="preserve">
+    <value>Izaberi kategoriju</value>
+  </data>
+  <data name="MainPage_AllMandatoryQuestionsRequired" xml:space="preserve">
+    <value>Potrebno je odgovoriti na sva obavezna pitanja!</value>
+  </data>
+  <data name="MainPage_MyBookedTimes" xml:space="preserve">
+    <value>Moja rezervisana vremena</value>
+  </data>
+  <data name="MainPage_More" xml:space="preserve">
+    <value>ViÅ¡e</value>
+  </data>
+  <data name="MainPage_DeleteChecklistQuestion" xml:space="preserve">
+    <value>Obrisati kontrolnu listu?</value>
+  </data>
+  <data name="MainPage_AddPhotosFromGalleryOrCamera" xml:space="preserve">
+    <value>Ovde dodajte fotografije iz galerije ili direktno sa kamere.</value>
+  </data>
+  <data name="MainPage_FinishExecutionsQuestion" xml:space="preserve">
+    <value>Da li zaista Å¾elite sada da zavrÅ¡ite svoja izvrÅ¡enja?</value>
+  </data>
+  <data name="MainPage_Craftsman" xml:space="preserve">
+    <value>Zanatlija</value>
+  </data>
+  <data name="MainPage_SyncColon" xml:space="preserve">
+    <value>SINHRONIZACIJA:</value>
+  </data>
+  <data name="MainPage_MayTakeMinutesDoNotTurnOff" xml:space="preserve">
+    <value>Ovo moÅ¾e potrajati nekoliko minuta! Molimo ne iskljuÄujte!</value>
+  </data>
+  <data name="MainPage_Document_Upper" xml:space="preserve">
+    <value>DOKUMENTUJ</value>
+  </data>
+  <data name="MainPage_StartExecutionQuestion" xml:space="preserve">
+    <value>Da li zaista Å¾elite da zapoÄnete izvrÅ¡enje svog izbora?</value>
+  </data>
+  <data name="MainPage_FinishTicket_Upper" xml:space="preserve">
+    <value>ZAVRÅ I TIKET</value>
+  </data>
+  <data name="MainPage_Optional" xml:space="preserve">
+    <value>Opciono</value>
+  </data>
+  <data name="MainPage_CurrentlyWorkingOn" xml:space="preserve">
+    <value>Ovo trenutno radite</value>
+  </data>
+  <data name="MainPage_ScanQrCode" xml:space="preserve">
+    <value>Skeniraj QR kod</value>
+  </data>
+  <data name="MainPage_Last" xml:space="preserve">
+    <value>Poslednje</value>
+  </data>
+  <data name="MainPage_Settings" xml:space="preserve">
+    <value>PodeÅ¡avanja</value>
+  </data>
+  <data name="MainPage_Current" xml:space="preserve">
+    <value>Trenutno</value>
+  </data>
+  <data name="MainPage_PointCameraAtQrCode" xml:space="preserve">
+    <value>Usmerite kameru na QR kod.</value>
+  </data>
+  <data name="MainPage_OpenPlural" xml:space="preserve">
+    <value>Otvoreno</value>
+  </data>
+  <data name="MainPage_Monday" xml:space="preserve">
+    <value>Ponedeljak</value>
+  </data>
+  <data name="MainPage_DeleteNow_Upper" xml:space="preserve">
+    <value>OBRIÅ I SADA</value>
+  </data>
+  <data name="MainPage_OnDemand" xml:space="preserve">
+    <value>Po potrebi</value>
+  </data>
+  <data name="MainPage_Positions" xml:space="preserve">
+    <value>Stavke</value>
+  </data>
+  <data name="MainPage_InProgress" xml:space="preserve">
+    <value>U toku</value>
+  </data>
+  <data name="MainPage_BackToLogin" xml:space="preserve">
+    <value>Nazad na prijavu</value>
+  </data>
+  <data name="MainPage_OpenDue" xml:space="preserve">
+    <value>Otvoreno/Rok</value>
+  </data>
+  <data name="MainPage_Open" xml:space="preserve">
+    <value>Otvoreno</value>
+  </data>
+  <data name="MainPage_SelectPerson" xml:space="preserve">
+    <value>Izaberi osobu</value>
+  </data>
+  <data name="MainPage_WorksServices" xml:space="preserve">
+    <value>Poslovi/Usluge</value>
+  </data>
+  <data name="MainPage_OpenExecutionsWarning" xml:space="preserve">
+    <value>JoÅ¡ uvek imate izvrÅ¡enja koja nisu zavrÅ¡ena. VaÅ¾no je pre napuÅ¡tanja objekta da se otvorene stavke na odgovarajuÄ‡em objektu zavrÅ¡e!</value>
+  </data>
+  <data name="MainPage_MyTour" xml:space="preserve">
+    <value>Moja tura</value>
+  </data>
+  <data name="MainPage_EditChecklist" xml:space="preserve">
+    <value>Izmeni kontrolnu listu</value>
+  </data>
+  <data name="MainPage_LastObject" xml:space="preserve">
+    <value>Poslednji objekat:</value>
+  </data>
+  <data name="MainPage_LeaveObject_Upper" xml:space="preserve">
+    <value>NAPUSTI OBJEKAT</value>
+  </data>
+  <data name="MainPage_CounterReadings" xml:space="preserve">
+    <value>OÄitavanja brojila</value>
+  </data>
+  <data name="MainPage_ControlTasks" xml:space="preserve">
+    <value>Kontrolni zadaci</value>
+  </data>
+  <data name="MainPage_Products" xml:space="preserve">
+    <value>Proizvodi</value>
+  </data>
+  <data name="MainPage_SendLogDataQuestion" xml:space="preserve">
+    <value>Time Å¡aljete svoje log podatke za analizu problema podrÅ¡ci iPM-Cloud. Da li zaista Å¾elite sada da poÅ¡aljete ove log podatke?</value>
+  </data>
+  <data name="MainPage_Order_Upper" xml:space="preserve">
+    <value>PORUDÅ½BINA</value>
+  </data>
+  <data name="MainPage_FinishNowQuestion" xml:space="preserve">
+    <value>ZavrÅ¡iti sada?</value>
+  </data>
+  <data name="MainPage_OneMomentPlease" xml:space="preserve">
+    <value>Trenutak, molim</value>
+  </data>
+  <data name="MainPage_AllAnswersLost" xml:space="preserve">
+    <value>Sva dosad odgovorena pitanja biÄ‡e izgubljena!</value>
+  </data>
+  <data name="MainPage_ReadToday" xml:space="preserve">
+    <value>OÄitano danas</value>
+  </data>
+  <data name="MainPage_FinishTicketQuestion" xml:space="preserve">
+    <value>Da li zaista Å¾elite sada da zavrÅ¡ite ovaj tiket?</value>
+  </data>
+  <data name="MainPage_PlannedTasks" xml:space="preserve">
+    <value>Planirani zadaci</value>
+  </data>
+  <data name="MainPage_Status0Of0" xml:space="preserve">
+    <value>STATUS: 0 od 0</value>
+  </data>
+  <data name="MainPage_PutOut_Upper" xml:space="preserve">
+    <value>IZNESI</value>
+  </data>
+  <data name="MainPage_TicketsTrailingSpace" xml:space="preserve">
+    <value>Tiketi </value>
+  </data>
+  <data name="MainPage_ChecklistTimeTrackedInfo" xml:space="preserve">
+    <value>Ako ste pokrenuli kontrolnu listu, meri se i radno vreme. Zato treba da bude obavljena u jednom radnom prolazu.</value>
+  </data>
+  <data name="MainPage_SendToSupport" xml:space="preserve">
+    <value>PoÅ¡alji podrÅ¡ci (iPM-Cloud)</value>
+  </data>
+  <data name="MainPage_Categories" xml:space="preserve">
+    <value>Kategorije</value>
+  </data>
+  <data name="MainPage_Close_Upper" xml:space="preserve">
+    <value>ZATVORI</value>
+  </data>
+  <data name="MainPage_ChangeWastePosition_Upper" xml:space="preserve">
+    <value>PROMENI POZICIJU OTPADA</value>
+  </data>
+  <data name="MainPage_DueWithin7Days" xml:space="preserve">
+    <value>Rok u roku od 7 dana</value>
+  </data>
+  <data name="MainPage_PutIn_Upper" xml:space="preserve">
+    <value>STAVI UNUTRA</value>
+  </data>
+  <data name="MainPage_EgWinterService" xml:space="preserve">
+    <value>npr. zimska sluÅ¾ba</value>
+  </data>
+  <data name="MainPage_ChecklistColon" xml:space="preserve">
+    <value>Kontrolna lista:</value>
+  </data>
+  <data name="MainPage_PastOpen" xml:space="preserve">
+    <value>ProÅ¡la otvorena</value>
+  </data>
+  <data name="MainPage_ObjectSelection" xml:space="preserve">
+    <value>Izbor objekta</value>
+  </data>
+  <data name="MainPage_Reload" xml:space="preserve">
+    <value>Ponovo uÄitaj</value>
+  </data>
+  <data name="MainPage_StartNow_Upper" xml:space="preserve">
+    <value>ZAPOÄŒNI SADA</value>
+  </data>
+  <data name="MainPage_CraftsmanListForObjects" xml:space="preserve">
+    <value>Spisak zanatlija za objekte</value>
+  </data>
+  <data name="MainPage_Object" xml:space="preserve">
+    <value>Objekat</value>
+  </data>
+  <data name="MainPage_ToSelectedObject" xml:space="preserve">
+    <value>na izabrani objekat</value>
+  </data>
+  <data name="MainPage_SelectDay" xml:space="preserve">
+    <value>Izaberi dan</value>
+  </data>
+  <data name="MainPage_SelectWorks" xml:space="preserve">
+    <value>Izaberi poslove</value>
+  </data>
+  <data name="MainPage_FinishNow_Upper" xml:space="preserve">
+    <value>ZAVRÅ I SADA</value>
+  </data>
+  <data name="MainPage_CorrectWastePosition" xml:space="preserve">
+    <value>Ako je pozicija otpada drugaÄija od oÄekivane, ovde moÅ¾ete ispraviti poziciju.</value>
+  </data>
+  <data name="MainPage_EditChecklistNowQuestion" xml:space="preserve">
+    <value>Da li Å¾elite sada da izmenite kontrolnu listu?</value>
+  </data>
+  <data name="MainPage_PrivacyImprint" xml:space="preserve">
+    <value>GDPR izjava o privatnosti</value>
+  </data>
+  <data name="MainPage_AdditionalInformation" xml:space="preserve">
+    <value>Dodatne informacije</value>
+  </data>
+  <data name="MainPage_Description" xml:space="preserve">
+    <value>Opis</value>
+  </data>
+  <data name="MainPage_UploadBeforeCompanySwitch" xml:space="preserve">
+    <value>Otpremite pre promene firme!</value>
+  </data>
+  <data name="MainPage_DataSyncing" xml:space="preserve">
+    <value>Podaci se sinhronizuju</value>
+  </data>
+  <data name="MainPage_Done_Upper" xml:space="preserve">
+    <value>GOTOVO</value>
+  </data>
+  <data name="MainPage_DoNotCloseWaitForSync" xml:space="preserve">
+    <value>Ne zatvarajte, saÄekajte da se proces sinhronizacije zavrÅ¡i.</value>
+  </data>
+  <data name="MainPage_CounterColon" xml:space="preserve">
+    <value>Brojilo:</value>
+  </data>
+  <data name="MainPage_RebookNow_Upper" xml:space="preserve">
+    <value>PONOVO REZERVIÅ I SADA</value>
+  </data>
+  <data name="MainPage_CompletedToday" xml:space="preserve">
+    <value>ZavrÅ¡eno danas</value>
+  </data>
+  <data name="MainPage_InfoNote" xml:space="preserve">
+    <value>Za informaciju!</value>
+  </data>
+  <data name="MainPage_SyncFailed" xml:space="preserve">
+    <value>SINHRONIZACIJA NEUSPEÅ NA!</value>
+  </data>
+  <data name="MainPage_ShowAll" xml:space="preserve">
+    <value>PrikaÅ¾i sve</value>
+  </data>
+  <data name="MainPage_DirectBookWithoutScan_Upper" xml:space="preserve">
+    <value>DIREKTNA REZERVACIJA BEZ SKENIRANJA</value>
+  </data>
+  <data name="MainPage_CancelDeleteChecklistQuestion" xml:space="preserve">
+    <value>Da li zaista Å¾elite da otkaÅ¾ete i obriÅ¡ete otvorenu kontrolnu listu?</value>
+  </data>
+  <data name="MainPage_BookDirectServiceInfo" xml:space="preserve">
+    <value>Ovde rezerviÅ¡ete uslugu za koju je moguÄ‡a direktna rezervacija, bez skeniranja ulaska i izlaska na objektu.</value>
+  </data>
+  <data name="MainPage_YourSelection_Upper" xml:space="preserve">
+    <value>VAÅ  IZBOR</value>
+  </data>
+  <data name="MainPage_PhotoNote" xml:space="preserve">
+    <value>Fotografija/Napomena</value>
+  </data>
+  <data name="MainPage_CurrentWorks" xml:space="preserve">
+    <value>Trenutni poslovi</value>
+  </data>
+  <data name="MainPage_DoNotCloseAppDuringDownload" xml:space="preserve">
+    <value>Ne zatvarajte aplikaciju niti je stavljajte u pozadinu! Ovo preuzimanje mora proÄ‡i neometano!</value>
+  </data>
+  <data name="MainPage_SendNow_Upper" xml:space="preserve">
+    <value>POÅ ALJI SADA</value>
+  </data>
+  <data name="MainPage_CancelScan" xml:space="preserve">
+    <value>OtkaÅ¾i skeniranje</value>
+  </data>
+  <data name="MainPage_StartChecklistNowQuestion" xml:space="preserve">
+    <value>Pokrenuti kontrolnu listu sada?</value>
+  </data>
+  <data name="MainPage_RestartNow_Upper" xml:space="preserve">
+    <value>PONOVO POKRENI SADA</value>
+  </data>
+  <data name="MainPage_SearchResultLimited30" xml:space="preserve">
+    <value>Rezultat pretrage objekata ograniÄen je na maksimalno 30 objekata</value>
+  </data>
+  <data name="MainPage_Cancel_Upper" xml:space="preserve">
+    <value>OTKAÅ½I</value>
+  </data>
+  <data name="MainPage_Next_Upper" xml:space="preserve">
+    <value>DALJE</value>
+  </data>
+  <data name="MainPage_AndSave" xml:space="preserve">
+    <value>i saÄuvaj</value>
+  </data>
+  <data name="MainPage_Worker" xml:space="preserve">
+    <value>Radnik</value>
+  </data>
+  <data name="MainPage_DueTasks" xml:space="preserve">
+    <value>Zadaci sa rokom</value>
+  </data>
+  <data name="MainPage_AddedToQuestion" xml:space="preserve">
+    <value>BiÄ‡e dodato sledeÄ‡em pitanju:</value>
+  </data>
+  <data name="MainPage_DataTranslating" xml:space="preserve">
+    <value>Podaci se prevode</value>
+  </data>
+  <data name="MainPage_CurrentTicket" xml:space="preserve">
+    <value>Trenutni tiket</value>
+  </data>
+  <data name="MainPage_ToCurrentExecutions" xml:space="preserve">
+    <value>na trenutna izvrÅ¡enja</value>
+  </data>
+  <data name="MainPage_Total" xml:space="preserve">
+    <value>Ukupno</value>
+  </data>
+  <data name="MainPage_Counter" xml:space="preserve">
+    <value>Brojilo</value>
+  </data>
+  <data name="MainPage_Menu_Upper" xml:space="preserve">
+    <value>MENI</value>
+  </data>
+  <data name="MainPage_ScanObject" xml:space="preserve">
+    <value>Skeniraj objekat</value>
+  </data>
+  <data name="MainPage_SendToSupportFailed" xml:space="preserve">
+    <value>Slanje podrÅ¡ci iPM-Cloud nije uspelo!</value>
+  </data>
+  <data name="MainPage_ScanningAutomatic" xml:space="preserve">
+    <value>Skeniranje se odvija automatski</value>
+  </data>
+  <data name="MainPage_TranslationColon" xml:space="preserve">
+    <value>PREVOD:</value>
+  </data>
+  <data name="MainPage_SearchObject" xml:space="preserve">
+    <value>PretraÅ¾i objekat:</value>
+  </data>
+  <data name="MainPage_OriginalObjectNotScanned" xml:space="preserve">
+    <value>Originalni objekat nije skeniran za zavrÅ¡etak poslednjih izvrÅ¡enja!</value>
+  </data>
+  <data name="MainPage_Signature" xml:space="preserve">
+    <value>Potpis</value>
+  </data>
+  <data name="MainPage_OpenUploadsExist" xml:space="preserve">
+    <value>Postoje nedovrÅ¡ena otpremanja!</value>
+  </data>
+  <data name="MainPage_StartManualSync" xml:space="preserve">
+    <value>Pokreni ruÄnu sinhronizaciju</value>
+  </data>
+  <data name="MainPage_NoneAvailable" xml:space="preserve">
+    <value>Nema dostupnih!</value>
+  </data>
+  <data name="MainPage_MyPlanListNotLoaded" xml:space="preserve">
+    <value>Moj plan: - Nije uÄitan!</value>
+  </data>
+  <data name="MainPage_RebookQuestion" xml:space="preserve">
+    <value>Ponovo rezervisati?</value>
+  </data>
+  <data name="MainPage_Document" xml:space="preserve">
+    <value>Dokument</value>
+  </data>
+  <data name="Common_Back_Upper" xml:space="preserve">
+    <value>NAZAD</value>
+  </data>
+  <data name="MainPage_GenericError_Title" xml:space="preserve">
+    <value>GreÅ¡ka!</value>
+  </data>
+  <data name="MainPage_GenericError_Message" xml:space="preserve">
+    <value>DoÅ¡lo je do greÅ¡ke! Molimo poÅ¡aljite nam mobilni log putem podeÅ¡avanja kako bismo mogli da analiziramo problem.</value>
+  </data>
+  <data name="MainPage_OpenWork_Title" xml:space="preserve">
+    <value>OTVORENI POSLOVI</value>
+  </data>
+  <data name="MainPage_ChecklistCannotBeEdited_Message" xml:space="preserve">
+    <value>Kontrolna lista ne moÅ¾e da se izmeni! JoÅ¡ uvek su aktivni otvoreni poslovi. Morate prvo da ih zavrÅ¡ite.</value>
+  </data>
+  <data name="MainPage_Checklist_Title" xml:space="preserve">
+    <value>KONTROLNA LISTA</value>
+  </data>
+  <data name="MainPage_ChecklistInProgress_Message" xml:space="preserve">
+    <value>Ova kontrolna lista ne moÅ¾e da se pokrene jer trenutno radite na drugoj kontrolnoj listi i morate prvo da je zavrÅ¡ite.</value>
+  </data>
+  <data name="MainPage_NotOnline_Title" xml:space="preserve">
+    <value>Niste na mreÅ¾i!</value>
+  </data>
+  <data name="MainPage_NotOnline_ChecklistMessage" xml:space="preserve">
+    <value>Za pokretanje kontrolne liste morate biti na mreÅ¾i kako biste preuzeli podatke kontrolne liste!</value>
+  </data>
+  <data name="MainPage_ChecklistStartError_Title" xml:space="preserve">
+    <value>GreÅ¡ka pri pokretanju kontrolne liste!</value>
+  </data>
+  <data name="MainPage_ChecklistStartError_Message" xml:space="preserve">
+    <value>Podaci kontrolne liste nisu mogli da budu preuzeti! Molimo idite u podeÅ¡avanja i poÅ¡aljite nam mobilni log. PokuÅ¡aÄ‡emo da analiziramo problem.</value>
+  </data>
+  <data name="MainPage_LimitReached_Title" xml:space="preserve">
+    <value>Dostignuto ograniÄenje</value>
+  </data>
+  <data name="MainPage_MaxThreePhotos_Message" xml:space="preserve">
+    <value>Dozvoljene su maksimalno 3 fotografije</value>
+  </data>
+  <data name="MainPage_Error_Title" xml:space="preserve">
+    <value>GreÅ¡ka</value>
+  </data>
+  <data name="MainPage_PhotoNotCaptured_Message" xml:space="preserve">
+    <value>Fotografija nije mogla da bude snimljena.</value>
+  </data>
+  <data name="MainPage_CameraNotAvailable_Message" xml:space="preserve">
+    <value>Kamera nije dostupna</value>
+  </data>
+  <data name="MainPage_BackgroundDataUsage_Title" xml:space="preserve">
+    <value>KoriÅ¡Ä‡enje podataka u pozadini</value>
+  </data>
+  <data name="MainPage_BackgroundDataUsage_Message" xml:space="preserve">
+    <value>KoriÅ¡Ä‡enje podataka u pozadini je onemoguÄ‡eno za iPM-Cloud. Kako bi sinhronizacija i obaveÅ¡tenja pouzdano funkcionisali, omoguÄ‡ite â€žDozvoli koriÅ¡Ä‡enje podataka u pozadiniâ€œ u podeÅ¡avanjima aplikacije.</value>
+  </data>
+  <data name="MainPage_OpenSettings" xml:space="preserve">
+    <value>Otvori podeÅ¡avanja</value>
+  </data>
+  <data name="MainPage_Later" xml:space="preserve">
+    <value>Kasnije</value>
+  </data>
+  <data name="MainPage_Hint_Title" xml:space="preserve">
+    <value>Napomena</value>
+  </data>
+  <data name="MainPage_DontAskAgainQuestion_Message" xml:space="preserve">
+    <value>Da li ne Å¾elite viÅ¡e da budete obaveÅ¡tavani o ovom podeÅ¡avanju pri buduÄ‡im pokretanjima aplikacije?</value>
+  </data>
+  <data name="MainPage_DontAskAgain" xml:space="preserve">
+    <value>Ne pitaj ponovo</value>
+  </data>
+  <data name="MainPage_AskAgain" xml:space="preserve">
+    <value>I dalje pitaj</value>
+  </data>
+  <data name="MainPage_CameraPermissionDenied_Title" xml:space="preserve">
+    <value>Pristup kameri odbijen</value>
+  </data>
+  <data name="MainPage_CameraPermissionDenied_Message" xml:space="preserve">
+    <value>OmoguÄ‡ite pristup kameri u podeÅ¡avanjima.</value>
+  </data>
+  <data name="MainPage_ScanError_Title" xml:space="preserve">
+    <value>GreÅ¡ka pri skeniranju!</value>
+  </data>
+  <data name="MainPage_ScanError_Message" xml:space="preserve">
+    <value>QR kod nije mogao da bude proÄitan.</value>
+  </data>
+  <data name="MainPage_SettingsNotLoaded_Message" xml:space="preserve">
+    <value>PodeÅ¡avanja nisu mogla da budu uÄitana.</value>
+  </data>
+  <data name="MainPage_QrNotRecognized_Title" xml:space="preserve">
+    <value>QR kod nije prepoznat!</value>
+  </data>
+  <data name="MainPage_QrWrongCompany_Message" xml:space="preserve">
+    <value>Ovaj QR kod je zaista iPM-Cloud kod, ali ne pripada registrovanoj firmi! Molimo pokuÅ¡ajte ponovo ili se obratite svojoj centrali.</value>
+  </data>
+  <data name="MainPage_QrNotUsable_Message" xml:space="preserve">
+    <value>Ovaj QR kod ne moÅ¾e da se koristi. Molimo pokuÅ¡ajte ponovo.</value>
+  </data>
+  <data name="MainPage_UnexpectedError_Message" xml:space="preserve">
+    <value>DoÅ¡lo je do neoÄekivane greÅ¡ke.</value>
+  </data>
+  <data name="MainPage_TicketCloseError_Title" xml:space="preserve">
+    <value>GreÅ¡ka pri zatvaranju tiketa!</value>
+  </data>
+  <data name="MainPage_OpenWorkTicketStart_Message" xml:space="preserve">
+    <value>Trenutno su u toku poslovi. Tiket ne moÅ¾e da se pokrene. Molimo prvo zavrÅ¡ite svoje tekuÄ‡e poslove!</value>
+  </data>
+  <data name="MainPage_TicketUpdateFailed_Title" xml:space="preserve">
+    <value>AÅ½URIRANJE TIKETA NIJE USPELO!</value>
+  </data>
+  <data name="MainPage_TicketUpdateFailed_Message" xml:space="preserve">
+    <value>Tiket nije mogao da bude aÅ¾uriran. Verovatno nemate signal/mreÅ¾u. Idite u oblast sa signalom i pokuÅ¡ajte ponovo da aÅ¾urirate ovaj tiket.</value>
+  </data>
+  <data name="MainPage_NoTicketSelected_Message" xml:space="preserve">
+    <value>Nije izabran tiket</value>
+  </data>
+  <data name="MainPage_MessageNotSent_Message" xml:space="preserve">
+    <value>Poruka nije mogla da bude poslata</value>
+  </data>
+  <data name="MainPage_PermissionRequired_Title" xml:space="preserve">
+    <value>Potrebna je dozvola</value>
+  </data>
+  <data name="MainPage_CameraPermissionDeniedSettings_Message" xml:space="preserve">
+    <value>Pristup kameri je odbijen. OmoguÄ‡ite dozvolu za kameru u podeÅ¡avanjima aplikacije.</value>
+  </data>
+  <data name="MainPage_NotAvailable_Title" xml:space="preserve">
+    <value>Nije dostupno</value>
+  </data>
+  <data name="MainPage_CameraNotAvailableOnDevice_Message" xml:space="preserve">
+    <value>Kamera nije dostupna na ovom ureÄ‘aju</value>
+  </data>
+  <data name="MainPage_NotSupported_Title" xml:space="preserve">
+    <value>Nije podrÅ¾ano</value>
+  </data>
+  <data name="MainPage_CameraNotSupported_Message" xml:space="preserve">
+    <value>Kamera nije podrÅ¾ana na ovom ureÄ‘aju</value>
+  </data>
+  <data name="MainPage_CameraPermissionNeeded_Message" xml:space="preserve">
+    <value>Potrebna je dozvola za kameru</value>
+  </data>
+  <data name="MainPage_PhotoCaptureFailed_Message" xml:space="preserve">
+    <value>Fotografija nije mogla da bude snimljena: {0}</value>
+  </data>
+  <data name="MainPage_PhotoPermissionDeniedSettings_Message" xml:space="preserve">
+    <value>Pristup fotografijama je odbijen. OmoguÄ‡ite dozvolu za fotografije u podeÅ¡avanjima aplikacije.</value>
+  </data>
+  <data name="MainPage_GalleryNotSupported_Message" xml:space="preserve">
+    <value>Galerija nije podrÅ¾ana na ovom ureÄ‘aju</value>
+  </data>
+  <data name="MainPage_PhotoPermissionNeeded_Message" xml:space="preserve">
+    <value>Potrebna je dozvola za fotografije</value>
+  </data>
+  <data name="MainPage_PhotoPickFailed_Message" xml:space="preserve">
+    <value>Fotografija nije mogla da bude izabrana: {0}</value>
+  </data>
+  <data name="MainPage_ImageProcessingFailed_Message" xml:space="preserve">
+    <value>Slika nije mogla da bude obraÄ‘ena: {0}</value>
+  </data>
+  <data name="MainPage_NotAllowed_Title" xml:space="preserve">
+    <value>Nije dozvoljeno</value>
+  </data>
+  <data name="MainPage_OwnMessagesOnly_Message" xml:space="preserve">
+    <value>MoÅ¾ete da briÅ¡ete samo svoje poruke</value>
+  </data>
+  <data name="MainPage_ConfirmDelete_Title" xml:space="preserve">
+    <value>Potvrda brisanja</value>
+  </data>
+  <data name="MainPage_ConfirmDeleteMessage_Message" xml:space="preserve">
+    <value>Da li zaista Å¾elite da obriÅ¡ete ovu poruku?</value>
+  </data>
+  <data name="MainPage_Yes" xml:space="preserve">
+    <value>Da</value>
+  </data>
+  <data name="MainPage_No" xml:space="preserve">
+    <value>Ne</value>
+  </data>
+  <data name="MainPage_MessageDeleteFailedRetry_Message" xml:space="preserve">
+    <value>Poruka nije mogla da bude obrisana. PokuÅ¡ajte ponovo kasnije.</value>
+  </data>
+  <data name="MainPage_MessageDeleteFailed_Message" xml:space="preserve">
+    <value>Poruka nije mogla da bude obrisana</value>
+  </data>
+  <data name="MainPage_ImagePreviewFailed_Message" xml:space="preserve">
+    <value>Pregled slike nije mogao da bude prikazan</value>
+  </data>
+  <data name="MainPage_TranslationError_Message" xml:space="preserve">
+    <value>GreÅ¡ka pri prevoÄ‘enju: {0}</value>
+  </data>
+  <data name="MainPage_FetchNotPossible_Title" xml:space="preserve">
+    <value>Preuzimanje nije moguÄ‡e!</value>
+  </data>
+  <data name="MainPage_SelectObjectFirst_Message" xml:space="preserve">
+    <value>Prvo izaberite objekat pre nego Å¡to moÅ¾ete ponovo da rezerviÅ¡ete stavke.</value>
+  </data>
+  <data name="MainPage_ObjectHasNoOrders_Message" xml:space="preserve">
+    <value>Izabrani objekat nema porudÅ¾bina.</value>
+  </data>
+  <data name="MainPage_RebookOpenFailed_Message" xml:space="preserve">
+    <value>GreÅ¡ka pri otvaranju ponovne rezervacije: {0}</value>
+  </data>
+  <data name="MainPage_NoObjectData_Message" xml:space="preserve">
+    <value>Nema dostupnih podataka o objektu. Izaberite objekat.</value>
+  </data>
+  <data name="MainPage_NoOrdersAvailable_Message" xml:space="preserve">
+    <value>Nema dostupnih porudÅ¾bina.</value>
+  </data>
+  <data name="MainPage_RebookListLoadFailed_Message" xml:space="preserve">
+    <value>GreÅ¡ka pri uÄitavanju liste ponovnih rezervacija: {0}</value>
+  </data>
+  <data name="MainPage_NoOrderSelected_Message" xml:space="preserve">
+    <value>Nije izabrana porudÅ¾bina. Ponovo uÄitajte podatke.</value>
+  </data>
+  <data name="MainPage_CategoriesLoadFailed_Message" xml:space="preserve">
+    <value>GreÅ¡ka pri uÄitavanju kategorija: {0}</value>
+  </data>
+  <data name="MainPage_InvalidCategorySelected_Message" xml:space="preserve">
+    <value>Izabrana kategorija nije validna.</value>
+  </data>
+  <data name="MainPage_CategorySelectFailed_Message" xml:space="preserve">
+    <value>GreÅ¡ka pri izboru kategorije: {0}</value>
+  </data>
+  <data name="MainPage_NoCategorySelected_Message" xml:space="preserve">
+    <value>Nije izabrana kategorija.</value>
+  </data>
+  <data name="MainPage_PositionsLoadFailed_Message" xml:space="preserve">
+    <value>GreÅ¡ka pri uÄitavanju stavki: {0}</value>
+  </data>
+  <data name="MainPage_ObjectCheckNotPossible_Title" xml:space="preserve">
+    <value>Provera objekta nije moguÄ‡a!</value>
+  </data>
+  <data name="MainPage_MustGoOnlineError_Message" xml:space="preserve">
+    <value>GREÅ KA: Morate biti na mreÅ¾i, ali ne moÅ¾ete!</value>
+  </data>
+  <data name="MainPage_OnlineConnectionNotPossible_Message" xml:space="preserve">
+    <value>GREÅ KA: Internet veza nije moguÄ‡a!</value>
+  </data>
+  <data name="MainPage_TicketOrder_Title" xml:space="preserve">
+    <value>PORUDÅ½BINA TIKETA!</value>
+  </data>
+  <data name="MainPage_TicketOrderLoadFailed_Message" xml:space="preserve">
+    <value>GREÅ KA: Internet veza nije moguÄ‡a!
+
+PokuÅ¡ajte da se poveÅ¾ete mobilnim telefonom na mreÅ¾u kako biste uÄitali porudÅ¾binu za ovaj tiket.
+
+Zatim ponovo pritisnite 'Ponovo uÄitaj'.</value>
+  </data>
+  <data name="MainPage_Attention_Title" xml:space="preserve">
+    <value>PAÅ½NJA!</value>
+  </data>
+  <data name="MainPage_WorkStillActive_SelectObject_Message" xml:space="preserve">
+    <value>JoÅ¡ uvek su aktivni nezavrÅ¡eni poslovi. Molimo prvo ih zavrÅ¡ite pre direktnog izbora drugog objekta.</value>
+  </data>
+  <data name="MainPage_WorkStillActive_SelectObjectOrChecklist_Message" xml:space="preserve">
+    <value>JoÅ¡ uvek su aktivni nezavrÅ¡eni poslovi. Molimo prvo ih zavrÅ¡ite pre direktnog izbora drugog objekta ili izmene kontrolne liste.</value>
+  </data>
+  <data name="MainPage_TotalQuestions_Format" xml:space="preserve">
+    <value>Ukupno {0} pitanja</value>
+  </data>
+  <data name="MainPage_OnlyOptionalPositionsActive_Message" xml:space="preserve">
+    <value>Aktivne su samo opcione stavke i proizvodi!</value>
+  </data>
+  <data name="MainPage_OnlyPlannedPositionsActive_Message" xml:space="preserve">
+    <value>Aktivne su samo planirane stavke i proizvodi!</value>
+  </data>
+  <data name="MainPage_OnlyProductsSelectedSoFar_Message" xml:space="preserve">
+    <value>Dosad su izabrani samo proizvodi!</value>
+  </data>
+  <data name="MainPage_MyPlan" xml:space="preserve">
+    <value>Moj plan</value>
+  </data>
+  <data name="MainPage_OtherPlanListNotLoaded_Message" xml:space="preserve">
+    <value>Drugi plan: - Nije mogao da bude uÄitan!</value>
+  </data>
+  <data name="MainPage_Reload" xml:space="preserve">
+    <value>Ponovo uÄitaj</value>
+  </data>
+  <data name="MainPage_Worker" xml:space="preserve">
+    <value>Radnik</value>
+  </data>
+  <data name="MainPage_MyPlanListNotLoadedYet_Message" xml:space="preserve">
+    <value>Moj plan: - JoÅ¡ nije mogao da bude ponovo uÄitan!</value>
+  </data>
+  <data name="MainPage_MyPlanListFromCache_Format" xml:space="preserve">
+    <value>Moj plan: ({0}) - preuzeto iz keÅ¡a!</value>
+  </data>
+  <data name="MainPage_MyPlanListNoData_Message" xml:space="preserve">
+    <value>Moj plan: NEMA PODATAKA!</value>
+  </data>
+  <data name="MainPage_PastOpen_Text" xml:space="preserve">
+    <value>ProÅ¡la
+Otvorena</value>
+  </data>
+  <data name="MainPage_TodayDone_Text" xml:space="preserve">
+    <value>Danas
+ZavrÅ¡eno</value>
+  </data>
+  <data name="MainPage_Open_Text" xml:space="preserve">
+    <value>Otvoreno</value>
+  </data>
+  <data name="MainPage_TodayOpen_Text" xml:space="preserve">
+    <value>Danas
+Otvoreno</value>
+  </data>
+  <data name="MainPage_OnDemand_Text" xml:space="preserve">
+    <value>Po potrebi</value>
+  </data>
+  <data name="MainPage_TodayDone2_Text" xml:space="preserve">
+    <value>ZavrÅ¡eno danas</value>
+  </data>
+  <data name="MainPage_Open2_Text" xml:space="preserve">
+    <value>Otvoreno</value>
+  </data>
+  <data name="MainPage_InProgress_Text" xml:space="preserve">
+    <value>U toku</value>
+  </data>
+  <data name="MainPage_Paused_Text" xml:space="preserve">
+    <value>Pauzirano</value>
+  </data>
+  <data name="MainPage_ServiceCommentCombined_Format" xml:space="preserve">
+    <value>USLUGA: {0} 
+NAPOMENA: {1}</value>
+  </data>
+  <data name="MainPage_ShowAll_Text" xml:space="preserve">
+    <value>PrikaÅ¾i sve</value>
+  </data>
+  <data name="MainPage_ConfirmRebookSelection_Message" xml:space="preserve">
+    <value>Da li zaista Å¾elite da ponovo rezerviÅ¡ete svoj izbor u trenutno izvrÅ¡enje?</value>
+  </data>
+  <data name="MainPage_EndWork_Title" xml:space="preserve">
+    <value>ZavrÅ¡i posao</value>
+  </data>
+  <data name="MainPage_ConfirmEndWork_Message" xml:space="preserve">
+    <value>Da li zaista Å¾elite da zavrÅ¡ite trenutni posao?</value>
+  </data>
+  <data name="MainPage_EndNow_Upper" xml:space="preserve">
+    <value>ZAVRÅ I SADA</value>
+  </data>
+  <data name="MainPage_PauseWork_Title" xml:space="preserve">
+    <value>Pauziraj posao</value>
+  </data>
+  <data name="MainPage_ConfirmPauseWork_Message" xml:space="preserve">
+    <value>Da li zaista Å¾elite da pauzirate trenutni posao?</value>
+  </data>
+  <data name="MainPage_PauseNow_Upper" xml:space="preserve">
+    <value>PAUZIRAJ SADA</value>
+  </data>
+  <data name="MainPage_SearchCraftsman_Label" xml:space="preserve">
+    <value>PretraÅ¾i zanatliju:</value>
+  </data>
+  <data name="MainPage_SearchObject_Label" xml:space="preserve">
+    <value>PretraÅ¾i objekat:</value>
+  </data>
+  <data name="MainPage_SyncProgress_Format" xml:space="preserve">
+    <value>SINHRONIZACIJA ({0}%)</value>
+  </data>
+  <data name="MainPage_Comment_Title" xml:space="preserve">
+    <value>Napomena</value>
+  </data>
+  <data name="MainPage_AddImages_Title" xml:space="preserve">
+    <value>Dodaj slike</value>
+  </data>
+  <data name="MainPage_ShowMine_Text" xml:space="preserve">
+    <value>PrikaÅ¾i moje</value>
+  </data>
+  <data name="MainPage_NoTickets_Text" xml:space="preserve">
+    <value>Nema tiketa</value>
+  </data>
+  <data name="MainPage_ImportantInfo_Text" xml:space="preserve">
+    <value>VaÅ¾na informacija</value>
+  </data>
+  <data name="MainPage_NoTitle_Text" xml:space="preserve">
+    <value>Bez naslova</value>
+  </data>
+  <data name="MainPage_NoInformation_Text" xml:space="preserve">
+    <value>Bez podataka</value>
+  </data>
+  <data name="MainPage_Immediately_Text" xml:space="preserve">
+    <value>ODMAH</value>
+  </data>
+  <data name="MainPage_NoData_Text" xml:space="preserve">
+    <value>NEMA PODATAKA</value>
+  </data>
+  <data name="MainPage_OrderNotFound_Format" xml:space="preserve">
+    <value>PorudÅ¾bina #{0} nije pronaÄ‘ena. Sinhronizujte.</value>
+  </data>
+  <data name="MainPage_Order_Title" xml:space="preserve">
+    <value>PORUDÅ½BINA</value>
+  </data>
+  <data name="MainPage_NoWork_Text" xml:space="preserve">
+    <value>NEMA POSLOVA</value>
+  </data>
+  <data name="MainPage_NoCategoriesForOrder_Message" xml:space="preserve">
+    <value>Nema kategorija/poslova za ovu porudÅ¾binu.</value>
+  </data>
+  <data name="MainPage_Start_Label" xml:space="preserve">
+    <value>POÄŒETAK: </value>
+  </data>
+  <data name="MainPage_End_Label" xml:space="preserve">
+    <value>KRAJ: </value>
+  </data>
+  <data name="MainPage_CountdownDays_Format" xml:space="preserve">
+    <value>(za {0} dana{1})</value>
+  </data>
+  <data name="MainPage_CountdownDaysPlural_Suffix" xml:space="preserve">
+    <value></value>
+  </data>
+  <data name="MainPage_CountdownHours_Format" xml:space="preserve">
+    <value>(za {0} sati)</value>
+  </data>
+  <data name="MainPage_CountdownMinutes_Format" xml:space="preserve">
+    <value>(za {0} min)</value>
+  </data>
+  <data name="MainPage_MyPlanList_Format" xml:space="preserve">
+    <value>Moj plan: {0}</value>
+  </data>
+  <data name="MainPage_OtherPlanList_Format" xml:space="preserve">
+    <value>Drugi plan: {0}</value>
+  </data>
+  <data name="BuildingWSO_Select_Button" xml:space="preserve">
+    <value>Izaberi</value>
+  </data>
+  <data name="BuildingWSO_Objects_Label" xml:space="preserve">
+    <value>Objekti: </value>
+  </data>
+  <data name="BuildingWSO_AsOf_Label" xml:space="preserve">
+    <value> - Stanje od: </value>
+  </data>
+  <data name="BuildingWSO_PermissionProblem_Title" xml:space="preserve">
+    <value>Problem sa dozvolom!</value>
+  </data>
+  <data name="BuildingWSO_GPS_Title" xml:space="preserve">
+    <value>GPS</value>
+  </data>
+  <data name="BuildingWSO_CurrentPositionNotDetermined_Message" xml:space="preserve">
+    <value>Trenutna pozicija nije mogla da bude utvrÄ‘ena.</value>
+  </data>
+  <data name="SignatureModalPage_Clear_Label" xml:space="preserve">
+    <value>Obriši</value>
+  </data>
+  <data name="SignatureModalPage_Done_Upper" xml:space="preserve">
+    <value>ГОТОВО</value>
+  </data>
+  <data name="MainPage_Delete_Label" xml:space="preserve">
+    <value>Избриши</value>
+  </data>
+  <data name="StartPage_ReadAndUnderstood_Upper" xml:space="preserve">
+    <value>ПРОЧИТАНО И РАЗУМЉЕНО</value>
+  </data>
+  <data name="MainPage_Edit_Label" xml:space="preserve">
+    <value>Измени</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_NoImage_Message" xml:space="preserve">
+    <value>Нема доступне слике!</value>
+  </data>
+  <data name="NoticeModalPage_BemerkungColon_Label" xml:space="preserve">
+    <value>Напомена:</value>
+  </data>
+  <data name="DayOverPage_Title" xml:space="preserve">
+    <value>Пауза / крај смене</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_Title" xml:space="preserve">
+    <value>Фотографија бројила</value>
+  </data>
+  <data name="MainPage_OK_Label" xml:space="preserve">
+    <value>ОК</value>
+  </data>
+  <data name="MainPage_SampleDate_Label" xml:space="preserve">
+    <value>Датум: 28.04.2023</value>
+  </data>
+  <data name="DayOverPage_LastConfirmations_Message" xml:space="preserve">
+    <value>Ваших последњих 20 потврда краја смене:</value>
+  </data>
+  <data name="MainPage_Accept_Label" xml:space="preserve">
+    <value>Прихвати</value>
+  </data>
+  <data name="DayOverPage_LastEntry_Prefix" xml:space="preserve">
+    <value>Последње:</value>
+  </data>
+  <data name="ScanModalPage_Title" xml:space="preserve">
+    <value>Скенирај QR код</value>
+  </data>
+  <data name="SignatureModalPage_Clear_Upper" xml:space="preserve">
+    <value>ОБРИШИ</value>
+  </data>
+  <data name="NoticeModalPage_Stoermeldung_Title" xml:space="preserve">
+    <value>Пријава квара</value>
+  </data>
+  <data name="MainPage_PriorityHigh_Label" xml:space="preserve">
+    <value>Приоритет: ВИСОК</value>
+  </data>
+  <data name="DayOverPage_FeierabendForToday_Label" xml:space="preserve">
+    <value>Заврши смену за данас</value>
+  </data>
+  <data name="NoticeModalPage_AddCommentForArea_Message" xml:space="preserve">
+    <value>Додај напомену за изабрану област</value>
+  </data>
+  <data name="MainPage_NewMessages_Title" xml:space="preserve">
+    <value>Нове поруке</value>
+  </data>
+  <data name="MainPage_Instruction_Label" xml:space="preserve">
+    <value>Упутство</value>
+  </data>
+  <data name="NoticeModalPage_InternalComment_Label" xml:space="preserve">
+    <value>Интерна напомена</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_Cancel_Label" xml:space="preserve">
+    <value>Откажи</value>
+  </data>
+  <data name="NoticeModalPage_AddNow_Upper" xml:space="preserve">
+    <value>ДОДАЈ САДА</value>
+  </data>
+  <data name="NoticeModalPage_MaxPhotosAllowed_Format" xml:space="preserve">
+    <value>Дозвољено је највише {0} фотографија</value>
+  </data>
+  <data name="MainPage_Reject_Label" xml:space="preserve">
+    <value>Одбиј</value>
+  </data>
+  <data name="SignatureModalPage_Title" xml:space="preserve">
+    <value>Потпис</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_TakePhoto_Title" xml:space="preserve">
+    <value>Фотографиши бројило</value>
+  </data>
+  <data name="MainPage_Reply_Label" xml:space="preserve">
+    <value>Одговори</value>
+  </data>
+  <data name="MainPage_LoadCompletedServiceError_Message" xml:space="preserve">
+    <value>Грешка при учитавању завршене услуге:</value>
+  </data>
+  <data name="NoticeModalPage_Intro_Message" xml:space="preserve">
+    <value>Направите пријаву за објекат. Додајте фотографије из галерије или камере.</value>
+  </data>
+  <data name="DayOverPage_Back_Upper" xml:space="preserve">
+    <value>НАЗАД</value>
+  </data>
+  <data name="ScanModalPage_CancelScan_Label" xml:space="preserve">
+    <value>Откажи скенирање</value>
+  </data>
+  <data name="NoticeModalPage_ForPosition_Message" xml:space="preserve">
+    <value>Напомена ће бити додата следећој позицији:</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_SendNow_Label" xml:space="preserve">
+    <value>Пошаљи сада</value>
+  </data>
+  <data name="SignatureModalPage_Back_Upper" xml:space="preserve">
+    <value>НАЗАД</value>
+  </data>
+  <data name="NoticeModalPage_MaxFiveImages_Message" xml:space="preserve">
+    <value>Највише 5 слика</value>
+  </data>
+  <data name="DayOverPage_ConfirmInfo_Message" xml:space="preserve">
+    <value>Тиме потврђујете да сада заустављате своје радно време. Ово ствара крај на вашој временској линији. Ако касније данас поново почнете да радите, на временској линији ће настати празнина.</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_Comment_Label" xml:space="preserve">
+    <value>Напомена о бројилу:</value>
+  </data>
+  <data name="ScanModalPage_Info_Message" xml:space="preserve">
+    <value>Скенирајте QR код компаније да бисте је додали у апликацију.</value>
+  </data>
+  <data name="TicketPage_Title" xml:space="preserve">
+    <value>Пријаве</value>
+  </data>
+  <data name="SignatureModalPage_PleaseSign_Label" xml:space="preserve">
+    <value>Молимо потпишите</value>
+  </data>
+  <data name="ObjektDataWSO_Standort_Prefix" xml:space="preserve">
+    <value>????????: </value>
+  </data>
+  <data name="ObjektDataWSO_Eichjahr_Prefix" xml:space="preserve">
+    <value>?????? ?????????: </value>
+  </data>
+  <data name="ObjektDataWSO_Zuletzt_Prefix" xml:space="preserve">
+    <value>????????:  </value>
+  </data>
+  <data name="ObjektDataWSO_Jahresendablesung_Label" xml:space="preserve">
+    <value>????????? ?? ????? ??????</value>
+  </data>
+  <data name="ObjektDataWSO_Ablesung_Label" xml:space="preserve">
+    <value>?????????</value>
+  </data>
+  <data name="ObjektDataWSO_Erstablesung_Label" xml:space="preserve">
+    <value>??????? ?????????</value>
+  </data>
+  <data name="ObjektDataWSO_Zwischenstand_Label" xml:space="preserve">
+    <value>?????????????</value>
+  </data>
+  <data name="ObjektDataWSO_Zaehlerwechsel_Label" xml:space="preserve">
+    <value>?????? ???????</value>
+  </data>
+  <data name="ObjektDataWSO_Auffuellung_Label" xml:space="preserve">
+    <value>??????</value>
+  </data>
+  <data name="ObjektDataWSO_MieterNutzerwechsel_Label" xml:space="preserve">
+    <value>??????? ???????/?????????</value>
+  </data>
+  <data name="ObjektDataWSO_Kontrolle_Label" xml:space="preserve">
+    <value>????????</value>
+  </data>
+  <data name="ObjektDataWSO_JetztUebernehmen_Upper" xml:space="preserve">
+    <value>??????? ????</value>
+  </data>
+  <data name="LeistungWSO_Direkterfassung_Prefix" xml:space="preserve">
+	<value>Direct recording: </value>
+  </data>
+  <data name="LeistungWSO_NotKnown_Text" xml:space="preserve">
+	<value>Not known!</value>
+  </data>
+  <data name="LeistungWSO_Zuletzt_Prefix" xml:space="preserve">
+	<value> --- Last: </value>
+  </data>
+  <data name="LeistungWSO_Remove_Text" xml:space="preserve">
+	<value>Remove</value>
+  </data>
+  <data name="LeistungWSO_Count_Prefix" xml:space="preserve">
+	<value>Count (</value>
+  </data>
+  <data name="LeistungWSO_Count_Suffix" xml:space="preserve">
+	<value>):</value>
+  </data>
+  <data name="LeistungWSO_CountInputHint_Text" xml:space="preserve">
+	<value>Enter the quantity when finishing!</value>
+  </data>
+  <data name="LeistungWSO_OnDemand_Text" xml:space="preserve">
+	<value>On demand!</value>
+  </data>
+  <data name="LeistungWSO_Change_Upper" xml:space="preserve">
+	<value>CHANGE</value>
+  </data>
+  <data name="LeistungWSO_NoPositionsInProgress_Text" xml:space="preserve">
+	<value>No positions in progress.</value>
+  </data>
+  <data name="LeistungWSO_NoOrder_Text" xml:space="preserve">
+	<value>Order: No order</value>
+  </data>
+  <data name="LeistungWSO_Order_Prefix" xml:space="preserve">
+	<value>Order: </value>
+  </data>
+  <data name="LeistungWSO_Category_Prefix" xml:space="preserve">
+	<value>Category: </value>
+  </data>
+  <data name="LeistungWSO_CountSimple_Prefix" xml:space="preserve">
+	<value>Count: </value>
+  </data>
+  <data name="LeistungWSO_CurrentlyInProgress_Text" xml:space="preserve">
+	<value>Currently in progress!</value>
+  </data>
+  <data name="LeistungWSO_Execution_Prefix" xml:space="preserve">
+	<value>Execution </value>
+  </data>
+  <data name="LeistungWSO_Optional_Suffix" xml:space="preserve">
+	<value> (Optional)</value>
+  </data>
+  <data name="LeistungWSO_NotExecutedYet_Text" xml:space="preserve">
+	<value>Has not been executed yet!</value>
+  </data>
+  <data name="LeistungWSO_Overdue_Prefix" xml:space="preserve">
+	<value>Overdue since (days): </value>
+  </data>
+  <data name="LeistungWSO_DueToday_Text" xml:space="preserve">
+	<value>Due today! </value>
+  </data>
+  <data name="LeistungWSO_DueInDays_Prefix" xml:space="preserve">
+	<value>Due in (days) </value>
+  </data>
+  <data name="KategorieWSO_NoCategorySync_Text" xml:space="preserve">
+	<value>No category - please synchronize manually!</value>
+  </data>
+  <data name="KategorieWSO_Direkterfassung_Text" xml:space="preserve">
+	<value>Direct recording</value>
+  </data>
+  <data name="KategorieWSO_Type_Prefix" xml:space="preserve">
+	<value>Type: </value>
+  </data>
+  <data name="KategorieWSO_Season_Summer_Text" xml:space="preserve">
+	<value>Season: Summer</value>
+  </data>
+  <data name="KategorieWSO_Season_Winter_Text" xml:space="preserve">
+	<value>Season: Winter</value>
+  </data>
+  <data name="KategorieWSO_Season_Custom_Text" xml:space="preserve">
+	<value>Season: Custom</value>
+  </data>
+  <data name="WSO_OrderNumber_Prefix" xml:space="preserve">
+	<value>No.: </value>
+  </data>
+  <data name="AuftragWSO_Type_Prefix" xml:space="preserve">
+	<value>Type: </value>
+  </data>
+  <data name="AuftragWSO_UpTo_Text" xml:space="preserve">
+	<value>to</value>
+  </data>
+  <data name="AuftragWSO_NoOrdersAvailable_Suffix" xml:space="preserve">
+	<value> :: No orders available. Please synchronize the data.</value>
+  </data>
+  <data name="AuftragWSO_NoOrdersNoBuilding_Text" xml:space="preserve">
+	<value>No object/orders available. Please synchronize the data.</value>
+  </data>
+  <data name="PersonWSO_Day_Label" xml:space="preserve">
+	<value>Day</value>
+  </data>
+  <data name="PersonWSO_Times_Label" xml:space="preserve">
+	<value>Times</value>
+  </data>
+  <data name="PersonWSO_Pause_Label" xml:space="preserve">
+	<value>Break</value>
+  </data>
+  <data name="Ticket_Priority_Low" xml:space="preserve">
+	<value>Low</value>
+  </data>
+  <data name="Ticket_Priority_Normal" xml:space="preserve">
+	<value>Normal</value>
+  </data>
+  <data name="Ticket_Priority_High" xml:space="preserve">
+	<value>High</value>
+  </data>
+  <data name="Ticket_Priority_Emergency" xml:space="preserve">
+	<value>EMERGENCY</value>
+  </data>
+  <data name="Ticket_Start_Prefix" xml:space="preserve">
+	<value>START: </value>
+  </data>
+  <data name="Ticket_End_Prefix" xml:space="preserve">
+	<value>END: </value>
+  </data>
+  <data name="PersonWSO_NoTimesRetrieved_Text" xml:space="preserve">
+	<value>No times could be retrieved!</value>
+  </data>
+  <data name="MainPage_Pause" xml:space="preserve">
+	<value>?????</value>
+  </data>
+  <data name="MainPage_FinishNow" xml:space="preserve">
+	<value>?????? ????</value>
+  </data>
+</root>

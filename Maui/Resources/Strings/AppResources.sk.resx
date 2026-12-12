@@ -1,0 +1,1466 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>ZRUŠIŤ</value>
+  </data>
+  <data name="Login" xml:space="preserve">
+    <value>Prihlásenie</value>
+  </data>
+  <data name="LoginButton" xml:space="preserve">
+    <value>PRIHLÁSIŤ</value>
+  </data>
+  <data name="Username" xml:space="preserve">
+    <value>Používateľské meno:</value>
+  </data>
+  <data name="Password" xml:space="preserve">
+    <value>Heslo:</value>
+  </data>
+  <data name="RememberLogin" xml:space="preserve">
+    <value>Zapamätať prihlásenie</value>
+  </data>
+  <data name="StartPage_Title1" xml:space="preserve">
+    <value>Riešenie</value>
+  </data>
+  <data name="StartPage_Title2" xml:space="preserve">
+    <value>pre vašu firmu</value>
+  </data>
+  <data name="RegisteredAt" xml:space="preserve">
+    <value>Registrované u:</value>
+  </data>
+  <data name="AddCompany" xml:space="preserve">
+    <value>Pridať firmu</value>
+  </data>
+  <data name="AddAnotherCompany" xml:space="preserve">
+    <value>Pridať ďalšiu firmu</value>
+  </data>
+  <data name="SwitchCompany" xml:space="preserve">
+    <value>Zmeniť firmu</value>
+  </data>
+  <data name="Settings_Language" xml:space="preserve">
+    <value>Jazyk</value>
+  </data>
+  <data name="Settings_Back" xml:space="preserve">
+    <value>SPÄŤ</value>
+  </data>
+  <data name="Settings_Title" xml:space="preserve">
+    <value>Nastavenia</value>
+  </data>
+  <data name="Settings_OpenUploads_Title" xml:space="preserve">
+    <value>Doposiaľ neprenesené údaje</value>
+  </data>
+  <data name="Settings_Positionen" xml:space="preserve">
+    <value>Položky: </value>
+  </data>
+  <data name="Settings_OpenUploads_Description" xml:space="preserve">
+    <value>Údaje, ktoré neboli prenesené z dôvodu nedostatočného pokrytia siete, je možné tu nahrať manuálne.</value>
+  </data>
+  <data name="Settings_UploadNow" xml:space="preserve">
+    <value>NAHRAŤ TERAZ</value>
+  </data>
+  <data name="Settings_NoOpenUploads" xml:space="preserve">
+    <value>Žiadne údaje nie sú k dispozícii</value>
+  </data>
+  <data name="Settings_SyncInterval_Title" xml:space="preserve">
+    <value>Časový interval synchronizácie</value>
+  </data>
+  <data name="Settings_SyncInterval_Description" xml:space="preserve">
+    <value>Sami si nastavte časový interval na synchronizáciu centrálnych údajov.</value>
+  </data>
+  <data name="Settings_Hours" xml:space="preserve">
+    <value>Hodiny</value>
+  </data>
+  <data name="Settings_Translation_Title" xml:space="preserve">
+    <value>Preklad</value>
+  </data>
+  <data name="Settings_Translation_Description" xml:space="preserve">
+    <value>Preložiť názvy kategórií a texty služieb do nasledujúceho jazyka:</value>
+  </data>
+  <data name="Settings_Translation_ControlledByBackend" xml:space="preserve">
+    <value>Výber jazyka bol stanovený vašou centrálou!</value>
+  </data>
+  <data name="Settings_SendLog_Title" xml:space="preserve">
+    <value>Odoslať log údaje podpore</value>
+  </data>
+  <data name="Settings_SendLog_Description" xml:space="preserve">
+    <value>V prípade problému nám môžete poslať log údaje aplikácie. S týmito údajmi môžeme analyzovať a vyhodnotiť problémy. Pomôžete nám tak aj vyvinúť stabilnejšiu mobilnú aplikáciu.</value>
+  </data>
+  <data name="Settings_SendLog_Now" xml:space="preserve">
+    <value>ODOSLAŤ TERAZ</value>
+  </data>
+  <data name="Settings_SendLog_IncludeCache" xml:space="preserve">
+    <value>Zahrnúť údaje vyrovnávacej pamäte pri odoslaní</value>
+  </data>
+  <data name="Settings_SendLog_ConfirmTitle" xml:space="preserve">
+    <value>Odoslanie log údajov podpore</value>
+  </data>
+  <data name="Settings_SendLog_ConfirmMessage" xml:space="preserve">
+    <value>Chcete teraz odoslať log údaje podpore?</value>
+  </data>
+  <data name="Settings_SendLog_ConfirmAccept" xml:space="preserve">
+    <value>Odoslať</value>
+  </data>
+  <data name="Settings_SendLog_ConfirmCancel" xml:space="preserve">
+    <value>Zrušiť</value>
+  </data>
+  <data name="Settings_SendLog_Error" xml:space="preserve">
+    <value>Chyba</value>
+  </data>
+  <data name="Settings_SendLog_ErrorMessage" xml:space="preserve">
+    <value>Log údaje sa nepodarilo odoslať.</value>
+  </data>
+  <data name="StartPage_LeftBlock" xml:space="preserve">
+    <value>Všetko okolo objektu pre 
+Služby domovníka 
+Služby starostlivosti o nehnuteľnosti 
+Upratovanie budov 
+Poľnohospodárstvo a záhradníctvo 
+Facility management 
+Poskytovateľov služieb 
+a ešte oveľa viac...</value>
+  </data>
+  <data name="StartPage_RightBlock" xml:space="preserve">
+    <value>Viac KONTROLY 
+rýchle KONANIE
+malá NÁMAHA
+veľký EFEKT
+lepšia PRÍTOMNOSŤ
+všetko z JEDNEJ ruky
+a ešte VEĽA 
+je možné...</value>
+  </data>
+  <data name="StartPage_ThankYouForInterest" xml:space="preserve">
+    <value>Ďakujeme za váš záujem</value>
+  </data>
+  <data name="StartPage_AppUsageInfo" xml:space="preserve">
+    <value>Táto aplikácia sa môže používať iba v kombinácii s našou hlavnou aplikáciou. Na použitie tejto aplikácie potrebujete od nás firemný QR kód. Tento QR kód dostanete iba ako člen iPM-Cloud.</value>
+  </data>
+  <data name="StartPage_LearnMore" xml:space="preserve">
+    <value>Viac informácií na www.iPM-Cloud.de</value>
+  </data>
+  <data name="StartPage_ScanQrCode" xml:space="preserve">
+    <value>Naskenujte teraz svoj QR kód</value>
+  </data>
+  <data name="StartPage_MultipleCompanies" xml:space="preserve">
+    <value>Pracujete pre viacero firiem</value>
+  </data>
+  <data name="StartPage_OpenUploadsWarning_Title" xml:space="preserve">
+    <value>Existujú neukončené nahrávania!</value>
+  </data>
+  <data name="StartPage_OpenUploadsWarning_Description" xml:space="preserve">
+    <value>Pred zmenou nahrajte!</value>
+  </data>
+  <data name="StartPage_SwitchCompany_Description1" xml:space="preserve">
+    <value>Vyberte registrovanú firmu, pre ktorú chcete teraz aktuálne pracovať, alebo pridajte ďalšiu firmu.</value>
+  </data>
+  <data name="StartPage_SwitchCompany_Description2" xml:space="preserve">
+    <value>Pred zmenou musia byť všetky práce dokončené a nahraté!</value>
+  </data>
+  <data name="StartPage_RegisteredCompaniesInApp" xml:space="preserve">
+    <value>Už registrované firmy vo vašej aplikácii</value>
+  </data>
+  <data name="StartPage_DataImport_Title" xml:space="preserve">
+    <value>Import údajov (jednorazovo)</value>
+  </data>
+  <data name="StartPage_DataImport_Description1" xml:space="preserve">
+    <value>Údaje z predchádzajúcej verzie budú prenesené do novej verzie 3.x.x.</value>
+  </data>
+  <data name="StartPage_DataImport_Description2" xml:space="preserve">
+    <value>Počkajte, kým sa údaje migrujú.</value>
+  </data>
+  <data name="StartPage_PleaseWaitDoNotClose" xml:space="preserve">
+    <value>POČKAJTE, PROSÍM - NEZATVÁRAJTE</value>
+  </data>
+  <data name="StartPage_MigrationWillUnlock" xml:space="preserve">
+    <value>Okno odomkneme hneď, ako bude migrácia hotová</value>
+  </data>
+  <data name="StartPage_GpsLocation_Title" xml:space="preserve">
+    <value>GPS poloha</value>
+  </data>
+  <data name="StartPage_GpsLocation_Description" xml:space="preserve">
+    <value>Chceme vás upozorniť, že táto aplikácia získava údaje o GPS polohe a poskytuje ich vašej firme.
+
+Údaje o GPS polohe sa získavajú, keď sa aplikácia používa, na pozadí, keď je aplikácia zatvorená, alebo keď sa aplikácia nepoužíva.
+
+Vaša firma potrebuje tieto údaje kvôli vašej dostupnosti v spontánnych pracovných oblastiach v blízkosti.
+
+GPS údaje vám slúžia aj na navigáciu k miestu práce zo zoznamu úloh.
+
+Tieto údaje o polohe sa NEPOUŽÍVAJÚ na reklamy alebo propagáciu podpory.</value>
+  </data>
+  <data name="StartPage_QrInvalid_Title" xml:space="preserve">
+    <value>QR kód nie je platný!</value>
+  </data>
+  <data name="StartPage_QrInvalid_RegisterCompany" xml:space="preserve">
+    <value>Tento QR kód nie je možné použiť na registráciu firmy s aplikáciou iPM-Cloud.</value>
+  </data>
+  <data name="StartPage_QrInvalid_AddCompany" xml:space="preserve">
+    <value>Tento QR kód nie je možné použiť na registráciu ďalšej firmy s aplikáciou iPM-Cloud.</value>
+  </data>
+  <data name="StartPage_QrNotRecognized_Title" xml:space="preserve">
+    <value>QR kód nebol rozpoznaný!</value>
+  </data>
+  <data name="StartPage_QrNotRecognizedOrExists_Title" xml:space="preserve">
+    <value>QR kód nebol rozpoznaný alebo už existuje!</value>
+  </data>
+  <data name="Common_OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="Common_Cancel" xml:space="preserve">
+    <value>ZRUŠIŤ</value>
+  </data>
+  <data name="StartPage_RemoveCompany_Title" xml:space="preserve">
+    <value>Odstrániť firmu?</value>
+  </data>
+  <data name="StartPage_RemoveCompany_Message" xml:space="preserve">
+    <value>
+
+Naozaj chcete odstrániť vybranú firmu z vašej aplikácie?</value>
+  </data>
+  <data name="StartPage_RemoveCompany_Accept" xml:space="preserve">
+    <value>ODSTRÁNIŤ TERAZ</value>
+  </data>
+  <data name="StartPage_NoInternet_Title" xml:space="preserve">
+    <value>ŽIADNY INTERNET!</value>
+  </data>
+  <data name="StartPage_NoInternet_Message" xml:space="preserve">
+    <value>Na túto akciu potrebujete internetové pripojenie!</value>
+  </data>
+  <data name="StartPage_LoginError_Title" xml:space="preserve">
+    <value>CHYBA!</value>
+  </data>
+  <data name="StartPage_LoginError_Message" xml:space="preserve">
+    <value>Pri prihlasovaní došlo k chybe. Skúste to znova!</value>
+  </data>
+  <data name="StartPage_AddCompany_Title" xml:space="preserve">
+    <value>Pridať firmu?</value>
+  </data>
+  <data name="StartPage_AddCompany_Message" xml:space="preserve">
+    <value>Naozaj chcete zaregistrovať ďalšiu firmu? 
+
+Pri viacerých registrovaných firmách si môžete vybrať, pre ktorú práve pracujete. 
+
+Musíte však dbať na to, aby boli práce/služby v jednej firme dokončené, aby ste mohli pracovať v inej registrovanej firme.</value>
+  </data>
+  <data name="StartPage_DeleteRegistration_Title" xml:space="preserve">
+    <value>Vymazať registráciu?</value>
+  </data>
+  <data name="StartPage_DeleteRegistration_Message" xml:space="preserve">
+    <value>Ste si istí, že chcete vymazať túto registráciu?
+
+</value>
+  </data>
+  <data name="StartPage_DeleteRegistration_Accept" xml:space="preserve">
+    <value>VYMAZAŤ TERAZ</value>
+  </data>
+  <data name="StartPage_LoginFailed_Title" xml:space="preserve">
+    <value>Prihlásenie nie je možné!</value>
+  </data>
+  <data name="StartPage_LoginFailed_MustGoOnline" xml:space="preserve">
+    <value>CHYBA: Musíte byť online, ale nemôžete!</value>
+  </data>
+  <data name="Common_Back" xml:space="preserve">
+    <value>Späť</value>
+  </data>
+  <data name="MainPage_TextColon" xml:space="preserve">
+    <value>Text:</value>
+  </data>
+  <data name="MainPage_Orders" xml:space="preserve">
+    <value>Objednávky</value>
+  </data>
+  <data name="MainPage_LogFileSendFailedDetail" xml:space="preserve">
+    <value>Bol vykonaný pokus o odoslanie log súboru podpore iPM-Cloud. Žiaľ, nepodarilo sa to vykonať. Skontrolujte, či ste online, alebo či máte prístup na internet.</value>
+  </data>
+  <data name="MainPage_MyTimes" xml:space="preserve">
+    <value>Moje časy</value>
+  </data>
+  <data name="MainPage_Max3Images" xml:space="preserve">
+    <value>Maximálne 3 obrázky</value>
+  </data>
+  <data name="MainPage_Todos" xml:space="preserve">
+    <value>Úlohy</value>
+  </data>
+  <data name="MainPage_FinishOpenExecutionsQuestion" xml:space="preserve">
+    <value>Chcete teraz ukončiť otvorené vykonávania? </value>
+  </data>
+  <data name="MainPage_Checklists" xml:space="preserve">
+    <value>Kontrolné zoznamy</value>
+  </data>
+  <data name="MainPage_Synchronize" xml:space="preserve">
+    <value>Synchronizovať</value>
+  </data>
+  <data name="MainPage_ChoosePositions" xml:space="preserve">
+    <value>Vybrať položky</value>
+  </data>
+  <data name="MainPage_Select" xml:space="preserve">
+    <value>Vybrať</value>
+  </data>
+  <data name="MainPage_ViewSelection" xml:space="preserve">
+    <value>Zobraziť výber</value>
+  </data>
+  <data name="MainPage_StayInNetworkRange" xml:space="preserve">
+    <value>Zostaňte v dosahu siete alebo WLAN!</value>
+  </data>
+  <data name="MainPage_Since" xml:space="preserve">
+    <value>Od</value>
+  </data>
+  <data name="MainPage_SelectPersonForPlannedWorks" xml:space="preserve">
+    <value>Vybrať</value>
+  </data>
+  <data name="MainPage_PleaseMakeSelection" xml:space="preserve">
+    <value>Vykonajte, prosím, výber!</value>
+  </data>
+  <data name="MainPage_EndOfWork" xml:space="preserve">
+    <value>Koniec pracovnej doby</value>
+  </data>
+  <data name="MainPage_Ticket_Upper" xml:space="preserve">
+    <value>TIKET</value>
+  </data>
+  <data name="MainPage_All" xml:space="preserve">
+    <value>Všetko</value>
+  </data>
+  <data name="MainPage_Paused" xml:space="preserve">
+    <value>Pozastavené</value>
+  </data>
+  <data name="MainPage_Apply_Upper" xml:space="preserve">
+    <value>POUŽIŤ</value>
+  </data>
+  <data name="MainPage_SettingsAndMore" xml:space="preserve">
+    <value>Nastavenia a ďalšie</value>
+  </data>
+  <data name="MainPage_BookNow_Upper" xml:space="preserve">
+    <value>REZERVOVAŤ TERAZ</value>
+  </data>
+  <data name="MainPage_AboutIpmCloud" xml:space="preserve">
+    <value>O iPM-Cloud(c)</value>
+  </data>
+  <data name="MainPage_DecideWhatToDo" xml:space="preserve">
+    <value>Rozhodnite sa tu, čo naozaj chcete urobiť.</value>
+  </data>
+  <data name="MainPage_Finish_Upper" xml:space="preserve">
+    <value>UKONČIŤ</value>
+  </data>
+  <data name="MainPage_SubmitChecklist" xml:space="preserve">
+    <value>Odovzdať kontrolný zoznam</value>
+  </data>
+  <data name="MainPage_Login" xml:space="preserve">
+    <value>Prihlásenie</value>
+  </data>
+  <data name="MainPage_Rebook" xml:space="preserve">
+    <value>Znovu zarezervovať</value>
+  </data>
+  <data name="MainPage_Done" xml:space="preserve">
+    <value>Hotovo</value>
+  </data>
+  <data name="MainPage_Complete" xml:space="preserve">
+    <value>Dokončiť</value>
+  </data>
+  <data name="MainPage_ChooseCategory" xml:space="preserve">
+    <value>Vybrať kategóriu</value>
+  </data>
+  <data name="MainPage_AllMandatoryQuestionsRequired" xml:space="preserve">
+    <value>Musia byť zodpovedané všetky povinné otázky!</value>
+  </data>
+  <data name="MainPage_MyBookedTimes" xml:space="preserve">
+    <value>Moje zarezervované časy</value>
+  </data>
+  <data name="MainPage_More" xml:space="preserve">
+    <value>Viac</value>
+  </data>
+  <data name="MainPage_DeleteChecklistQuestion" xml:space="preserve">
+    <value>Vymazať kontrolný zoznam?</value>
+  </data>
+  <data name="MainPage_AddPhotosFromGalleryOrCamera" xml:space="preserve">
+    <value>Tu pridajte fotografie z galérie alebo priamo z fotoaparátu.</value>
+  </data>
+  <data name="MainPage_FinishExecutionsQuestion" xml:space="preserve">
+    <value>Naozaj chcete teraz ukončiť svoje vykonávania?</value>
+  </data>
+  <data name="MainPage_Craftsman" xml:space="preserve">
+    <value>Remeselník</value>
+  </data>
+  <data name="MainPage_SyncColon" xml:space="preserve">
+    <value>SYNCHRONIZÁCIA:</value>
+  </data>
+  <data name="MainPage_MayTakeMinutesDoNotTurnOff" xml:space="preserve">
+    <value>Toto môže trvať niekoľko minút! Prosím, nevypínajte!</value>
+  </data>
+  <data name="MainPage_Document_Upper" xml:space="preserve">
+    <value>DOKUMENTOVAŤ</value>
+  </data>
+  <data name="MainPage_StartExecutionQuestion" xml:space="preserve">
+    <value>Naozaj chcete začať vykonávanie svojho výberu?</value>
+  </data>
+  <data name="MainPage_FinishTicket_Upper" xml:space="preserve">
+    <value>UKONČIŤ TIKET</value>
+  </data>
+  <data name="MainPage_Optional" xml:space="preserve">
+    <value>Voliteľné</value>
+  </data>
+  <data name="MainPage_CurrentlyWorkingOn" xml:space="preserve">
+    <value>Toto práve robíte</value>
+  </data>
+  <data name="MainPage_ScanQrCode" xml:space="preserve">
+    <value>Naskenovať QR kód</value>
+  </data>
+  <data name="MainPage_Last" xml:space="preserve">
+    <value>Posledné</value>
+  </data>
+  <data name="MainPage_Settings" xml:space="preserve">
+    <value>Nastavenia</value>
+  </data>
+  <data name="MainPage_Current" xml:space="preserve">
+    <value>Aktuálne</value>
+  </data>
+  <data name="MainPage_PointCameraAtQrCode" xml:space="preserve">
+    <value>Namierte fotoaparát na QR kód.</value>
+  </data>
+  <data name="MainPage_OpenPlural" xml:space="preserve">
+    <value>Otvorené</value>
+  </data>
+  <data name="MainPage_Monday" xml:space="preserve">
+    <value>Pondelok</value>
+  </data>
+  <data name="MainPage_DeleteNow_Upper" xml:space="preserve">
+    <value>VYMAZAŤ TERAZ</value>
+  </data>
+  <data name="MainPage_OnDemand" xml:space="preserve">
+    <value>Podľa potreby</value>
+  </data>
+  <data name="MainPage_Positions" xml:space="preserve">
+    <value>Položky</value>
+  </data>
+  <data name="MainPage_InProgress" xml:space="preserve">
+    <value>Prebieha</value>
+  </data>
+  <data name="MainPage_BackToLogin" xml:space="preserve">
+    <value>Späť na prihlásenie</value>
+  </data>
+  <data name="MainPage_OpenDue" xml:space="preserve">
+    <value>Otvorené/Splatné</value>
+  </data>
+  <data name="MainPage_Open" xml:space="preserve">
+    <value>Otvorené</value>
+  </data>
+  <data name="MainPage_SelectPerson" xml:space="preserve">
+    <value>Vybrať osobu</value>
+  </data>
+  <data name="MainPage_WorksServices" xml:space="preserve">
+    <value>Práce/Služby</value>
+  </data>
+  <data name="MainPage_OpenExecutionsWarning" xml:space="preserve">
+    <value>Stále máte vykonávania, ktoré neboli dokončené. Je dôležité pred opustením objektu dokončiť otvorené položky na príslušnom objekte!</value>
+  </data>
+  <data name="MainPage_MyTour" xml:space="preserve">
+    <value>Moja trasa</value>
+  </data>
+  <data name="MainPage_EditChecklist" xml:space="preserve">
+    <value>Upraviť kontrolný zoznam</value>
+  </data>
+  <data name="MainPage_LastObject" xml:space="preserve">
+    <value>Posledný objekt:</value>
+  </data>
+  <data name="MainPage_LeaveObject_Upper" xml:space="preserve">
+    <value>OPUSTIŤ OBJEKT</value>
+  </data>
+  <data name="MainPage_CounterReadings" xml:space="preserve">
+    <value>Odpočty počítadiel</value>
+  </data>
+  <data name="MainPage_ControlTasks" xml:space="preserve">
+    <value>Kontrolné úlohy</value>
+  </data>
+  <data name="MainPage_Products" xml:space="preserve">
+    <value>Produkty</value>
+  </data>
+  <data name="MainPage_SendLogDataQuestion" xml:space="preserve">
+    <value>Tým odosielate svoje log údaje na analýzu problémov podpore iPM-Cloud. Naozaj chcete teraz odoslať tieto log údaje?</value>
+  </data>
+  <data name="MainPage_Order_Upper" xml:space="preserve">
+    <value>OBJEDNÁVKA</value>
+  </data>
+  <data name="MainPage_FinishNowQuestion" xml:space="preserve">
+    <value>Ukončiť teraz?</value>
+  </data>
+  <data name="MainPage_OneMomentPlease" xml:space="preserve">
+    <value>Chvíľu strpenia</value>
+  </data>
+  <data name="MainPage_AllAnswersLost" xml:space="preserve">
+    <value>Všetky doposiaľ zodpovedané otázky sa stratia!</value>
+  </data>
+  <data name="MainPage_ReadToday" xml:space="preserve">
+    <value>Dnes odčítané</value>
+  </data>
+  <data name="MainPage_FinishTicketQuestion" xml:space="preserve">
+    <value>Naozaj chcete teraz ukončiť tento tiket?</value>
+  </data>
+  <data name="MainPage_PlannedTasks" xml:space="preserve">
+    <value>Plánované úlohy</value>
+  </data>
+  <data name="MainPage_Status0Of0" xml:space="preserve">
+    <value>STAV: 0 z 0</value>
+  </data>
+  <data name="MainPage_PutOut_Upper" xml:space="preserve">
+    <value>VYLOŽIŤ</value>
+  </data>
+  <data name="MainPage_TicketsTrailingSpace" xml:space="preserve">
+    <value>Tikety </value>
+  </data>
+  <data name="MainPage_ChecklistTimeTrackedInfo" xml:space="preserve">
+    <value>Ak ste spustili kontrolný zoznam, meria sa aj pracovný čas. Preto by mal byť vykonaný v jednom pracovnom priebehu.</value>
+  </data>
+  <data name="MainPage_SendToSupport" xml:space="preserve">
+    <value>Odoslať podpore (iPM-Cloud)</value>
+  </data>
+  <data name="MainPage_Categories" xml:space="preserve">
+    <value>Kategórie</value>
+  </data>
+  <data name="MainPage_Close_Upper" xml:space="preserve">
+    <value>ZATVORIŤ</value>
+  </data>
+  <data name="MainPage_ChangeWastePosition_Upper" xml:space="preserve">
+    <value>ZMENIŤ POZÍCIU ODPADU</value>
+  </data>
+  <data name="MainPage_DueWithin7Days" xml:space="preserve">
+    <value>Splatné do 7 dní</value>
+  </data>
+  <data name="MainPage_PutIn_Upper" xml:space="preserve">
+    <value>VLOŽIŤ DOVNÚTRA</value>
+  </data>
+  <data name="MainPage_EgWinterService" xml:space="preserve">
+    <value>napr. zimná služba</value>
+  </data>
+  <data name="MainPage_ChecklistColon" xml:space="preserve">
+    <value>Kontrolný zoznam:</value>
+  </data>
+  <data name="MainPage_PastOpen" xml:space="preserve">
+    <value>Minulé otvorené</value>
+  </data>
+  <data name="MainPage_ObjectSelection" xml:space="preserve">
+    <value>Výber objektu</value>
+  </data>
+  <data name="MainPage_Reload" xml:space="preserve">
+    <value>Znovu načítať</value>
+  </data>
+  <data name="MainPage_StartNow_Upper" xml:space="preserve">
+    <value>ZAČAŤ TERAZ</value>
+  </data>
+  <data name="MainPage_CraftsmanListForObjects" xml:space="preserve">
+    <value>Zoznam remeselníkov pre objekty</value>
+  </data>
+  <data name="MainPage_Object" xml:space="preserve">
+    <value>Objekt</value>
+  </data>
+  <data name="MainPage_ToSelectedObject" xml:space="preserve">
+    <value>k vybranému objektu</value>
+  </data>
+  <data name="MainPage_SelectDay" xml:space="preserve">
+    <value>Vybrať deň</value>
+  </data>
+  <data name="MainPage_SelectWorks" xml:space="preserve">
+    <value>Vybrať práce</value>
+  </data>
+  <data name="MainPage_FinishNow_Upper" xml:space="preserve">
+    <value>UKONČIŤ TERAZ</value>
+  </data>
+  <data name="MainPage_CorrectWastePosition" xml:space="preserve">
+    <value>Ak je pozícia odpadu iná ako sa očakávalo, môžete tu pozíciu opraviť.</value>
+  </data>
+  <data name="MainPage_EditChecklistNowQuestion" xml:space="preserve">
+    <value>Chcete teraz upraviť kontrolný zoznam?</value>
+  </data>
+  <data name="MainPage_PrivacyImprint" xml:space="preserve">
+    <value>GDPR vyhlásenie o ochrane osobných údajov</value>
+  </data>
+  <data name="MainPage_AdditionalInformation" xml:space="preserve">
+    <value>Doplňujúce informácie</value>
+  </data>
+  <data name="MainPage_Description" xml:space="preserve">
+    <value>Popis</value>
+  </data>
+  <data name="MainPage_UploadBeforeCompanySwitch" xml:space="preserve">
+    <value>Pred zmenou firmy nahrajte!</value>
+  </data>
+  <data name="MainPage_DataSyncing" xml:space="preserve">
+    <value>Údaje sa synchronizujú</value>
+  </data>
+  <data name="MainPage_Done_Upper" xml:space="preserve">
+    <value>HOTOVO</value>
+  </data>
+  <data name="MainPage_DoNotCloseWaitForSync" xml:space="preserve">
+    <value>Nezatvárajte, počkajte, kým sa proces synchronizácie dokončí.</value>
+  </data>
+  <data name="MainPage_CounterColon" xml:space="preserve">
+    <value>Počítadlo:</value>
+  </data>
+  <data name="MainPage_RebookNow_Upper" xml:space="preserve">
+    <value>ZNOVU ZAREZERVOVAŤ TERAZ</value>
+  </data>
+  <data name="MainPage_CompletedToday" xml:space="preserve">
+    <value>Dnes dokončené</value>
+  </data>
+  <data name="MainPage_InfoNote" xml:space="preserve">
+    <value>Pre informáciu!</value>
+  </data>
+  <data name="MainPage_SyncFailed" xml:space="preserve">
+    <value>SYNCHRONIZÁCIA ZLYHALA!</value>
+  </data>
+  <data name="MainPage_ShowAll" xml:space="preserve">
+    <value>Zobraziť všetko</value>
+  </data>
+  <data name="MainPage_DirectBookWithoutScan_Upper" xml:space="preserve">
+    <value>PRIAMA REZERVÁCIA BEZ SKENOVANIA</value>
+  </data>
+  <data name="MainPage_CancelDeleteChecklistQuestion" xml:space="preserve">
+    <value>Naozaj chcete zrušiť a vymazať otvorený kontrolný zoznam?</value>
+  </data>
+  <data name="MainPage_BookDirectServiceInfo" xml:space="preserve">
+    <value>Tu si rezervujete službu, pre ktorú je možná priama rezervácia bez skenovania vstupu a výstupu z objektu.</value>
+  </data>
+  <data name="MainPage_YourSelection_Upper" xml:space="preserve">
+    <value>VÁŠ VÝBER</value>
+  </data>
+  <data name="MainPage_PhotoNote" xml:space="preserve">
+    <value>Fotografia/Poznámka</value>
+  </data>
+  <data name="MainPage_CurrentWorks" xml:space="preserve">
+    <value>Aktuálne práce</value>
+  </data>
+  <data name="MainPage_DoNotCloseAppDuringDownload" xml:space="preserve">
+    <value>Nezatvárajte aplikáciu ani ju neprepínajte na pozadie! Toto sťahovanie musí prebehnúť bez prerušenia!</value>
+  </data>
+  <data name="MainPage_SendNow_Upper" xml:space="preserve">
+    <value>ODOSLAŤ TERAZ</value>
+  </data>
+  <data name="MainPage_CancelScan" xml:space="preserve">
+    <value>Zrušiť skenovanie</value>
+  </data>
+  <data name="MainPage_StartChecklistNowQuestion" xml:space="preserve">
+    <value>Spustiť kontrolný zoznam teraz?</value>
+  </data>
+  <data name="MainPage_RestartNow_Upper" xml:space="preserve">
+    <value>ZNOVU SPUSTIŤ TERAZ</value>
+  </data>
+  <data name="MainPage_SearchResultLimited30" xml:space="preserve">
+    <value>Výsledok vyhľadávania objektov je obmedzený na maximálne 30 objektov</value>
+  </data>
+  <data name="MainPage_Cancel_Upper" xml:space="preserve">
+    <value>ZRUŠIŤ</value>
+  </data>
+  <data name="MainPage_Next_Upper" xml:space="preserve">
+    <value>ĎALEJ</value>
+  </data>
+  <data name="MainPage_AndSave" xml:space="preserve">
+    <value>a uložiť</value>
+  </data>
+  <data name="MainPage_Worker" xml:space="preserve">
+    <value>Pracovník</value>
+  </data>
+  <data name="MainPage_DueTasks" xml:space="preserve">
+    <value>Splatné úlohy</value>
+  </data>
+  <data name="MainPage_AddedToQuestion" xml:space="preserve">
+    <value>Bude pridané k nasledujúcej otázke:</value>
+  </data>
+  <data name="MainPage_DataTranslating" xml:space="preserve">
+    <value>Údaje sa prekladajú</value>
+  </data>
+  <data name="MainPage_CurrentTicket" xml:space="preserve">
+    <value>Aktuálny tiket</value>
+  </data>
+  <data name="MainPage_ToCurrentExecutions" xml:space="preserve">
+    <value>k aktuálnym vykonávaniam</value>
+  </data>
+  <data name="MainPage_Total" xml:space="preserve">
+    <value>Spolu</value>
+  </data>
+  <data name="MainPage_Counter" xml:space="preserve">
+    <value>Počítadlo</value>
+  </data>
+  <data name="MainPage_Menu_Upper" xml:space="preserve">
+    <value>MENU</value>
+  </data>
+  <data name="MainPage_ScanObject" xml:space="preserve">
+    <value>Naskenovať objekt</value>
+  </data>
+  <data name="MainPage_SendToSupportFailed" xml:space="preserve">
+    <value>Odoslanie podpore iPM-Cloud nebolo úspešné!</value>
+  </data>
+  <data name="MainPage_ScanningAutomatic" xml:space="preserve">
+    <value>Skenovanie prebieha automaticky</value>
+  </data>
+  <data name="MainPage_TranslationColon" xml:space="preserve">
+    <value>PREKLAD:</value>
+  </data>
+  <data name="MainPage_SearchObject" xml:space="preserve">
+    <value>Hľadať objekt:</value>
+  </data>
+  <data name="MainPage_OriginalObjectNotScanned" xml:space="preserve">
+    <value>Pôvodný objekt nebol naskenovaný na ukončenie posledných vykonávaní!</value>
+  </data>
+  <data name="MainPage_Signature" xml:space="preserve">
+    <value>Podpis</value>
+  </data>
+  <data name="MainPage_OpenUploadsExist" xml:space="preserve">
+    <value>Existujú neukončené nahrávania!</value>
+  </data>
+  <data name="MainPage_StartManualSync" xml:space="preserve">
+    <value>Spustiť manuálnu synchronizáciu</value>
+  </data>
+  <data name="MainPage_NoneAvailable" xml:space="preserve">
+    <value>Žiadne k dispozícii!</value>
+  </data>
+  <data name="MainPage_MyPlanListNotLoaded" xml:space="preserve">
+    <value>Môj plánovací zoznam: - Nenačítaný!</value>
+  </data>
+  <data name="MainPage_RebookQuestion" xml:space="preserve">
+    <value>Znovu zarezervovať?</value>
+  </data>
+  <data name="MainPage_Document" xml:space="preserve">
+    <value>Dokument</value>
+  </data>
+  <data name="Common_Back_Upper" xml:space="preserve">
+    <value>SPÄŤ</value>
+  </data>
+  <data name="MainPage_GenericError_Title" xml:space="preserve">
+    <value>Chyba!</value>
+  </data>
+  <data name="MainPage_GenericError_Message" xml:space="preserve">
+    <value>Vyskytla sa chyba! Pošlite nám, prosím, mobilný log cez nastavenia, aby sme mohli analyzovať problém.</value>
+  </data>
+  <data name="MainPage_OpenWork_Title" xml:space="preserve">
+    <value>OTVORENÉ PRÁCE</value>
+  </data>
+  <data name="MainPage_ChecklistCannotBeEdited_Message" xml:space="preserve">
+    <value>Kontrolný zoznam sa nedá upraviť! Stále sú aktívne otvorené práce. Musíte ich najprv ukončiť.</value>
+  </data>
+  <data name="MainPage_Checklist_Title" xml:space="preserve">
+    <value>KONTROLNÝ ZOZNAM</value>
+  </data>
+  <data name="MainPage_ChecklistInProgress_Message" xml:space="preserve">
+    <value>Tento kontrolný zoznam sa nedá spustiť, pretože momentálne pracujete na inom kontrolnom zozname a musíte ho najprv dokončiť.</value>
+  </data>
+  <data name="MainPage_NotOnline_Title" xml:space="preserve">
+    <value>Nie ste online!</value>
+  </data>
+  <data name="MainPage_NotOnline_ChecklistMessage" xml:space="preserve">
+    <value>Na spustenie kontrolného zoznamu musíte byť online, aby ste stiahli údaje kontrolného zoznamu!</value>
+  </data>
+  <data name="MainPage_ChecklistStartError_Title" xml:space="preserve">
+    <value>Chyba pri spúšťaní kontrolného zoznamu!</value>
+  </data>
+  <data name="MainPage_ChecklistStartError_Message" xml:space="preserve">
+    <value>Údaje kontrolného zoznamu sa nepodarilo stiahnuť! Choďte, prosím, do nastavení a pošlite nám mobilný log. Pokúsime sa analyzovať problém.</value>
+  </data>
+  <data name="MainPage_LimitReached_Title" xml:space="preserve">
+    <value>Dosiahnutý limit</value>
+  </data>
+  <data name="MainPage_MaxThreePhotos_Message" xml:space="preserve">
+    <value>Povolené sú maximálne 3 fotografie</value>
+  </data>
+  <data name="MainPage_Error_Title" xml:space="preserve">
+    <value>Chyba</value>
+  </data>
+  <data name="MainPage_PhotoNotCaptured_Message" xml:space="preserve">
+    <value>Fotografiu sa nepodarilo zachytiť.</value>
+  </data>
+  <data name="MainPage_CameraNotAvailable_Message" xml:space="preserve">
+    <value>Fotoaparát nie je k dispozícii</value>
+  </data>
+  <data name="MainPage_BackgroundDataUsage_Title" xml:space="preserve">
+    <value>Používanie dát na pozadí</value>
+  </data>
+  <data name="MainPage_BackgroundDataUsage_Message" xml:space="preserve">
+    <value>Používanie dát na pozadí je pre iPM-Cloud zakázané. Aby synchronizácia a upozornenia spoľahlivo fungovali, povoľte, prosím, „Povoliť používanie dát na pozadí“ v nastaveniach aplikácie.</value>
+  </data>
+  <data name="MainPage_OpenSettings" xml:space="preserve">
+    <value>Otvoriť nastavenia</value>
+  </data>
+  <data name="MainPage_Later" xml:space="preserve">
+    <value>Neskôr</value>
+  </data>
+  <data name="MainPage_Hint_Title" xml:space="preserve">
+    <value>Poznámka</value>
+  </data>
+  <data name="MainPage_DontAskAgainQuestion_Message" xml:space="preserve">
+    <value>Nechcete byť pri budúcich spusteniach aplikácie už upozorňovaní na toto nastavenie?</value>
+  </data>
+  <data name="MainPage_DontAskAgain" xml:space="preserve">
+    <value>Už sa nepýtať</value>
+  </data>
+  <data name="MainPage_AskAgain" xml:space="preserve">
+    <value>Naďalej sa pýtať</value>
+  </data>
+  <data name="MainPage_CameraPermissionDenied_Title" xml:space="preserve">
+    <value>Prístup k fotoaparátu zamietnutý</value>
+  </data>
+  <data name="MainPage_CameraPermissionDenied_Message" xml:space="preserve">
+    <value>Povoľte, prosím, prístup k fotoaparátu v nastaveniach.</value>
+  </data>
+  <data name="MainPage_ScanError_Title" xml:space="preserve">
+    <value>Chyba pri skenovaní!</value>
+  </data>
+  <data name="MainPage_ScanError_Message" xml:space="preserve">
+    <value>QR kód sa nepodarilo načítať.</value>
+  </data>
+  <data name="MainPage_SettingsNotLoaded_Message" xml:space="preserve">
+    <value>Nastavenia sa nepodarilo načítať.</value>
+  </data>
+  <data name="MainPage_QrNotRecognized_Title" xml:space="preserve">
+    <value>QR kód nebol rozpoznaný!</value>
+  </data>
+  <data name="MainPage_QrWrongCompany_Message" xml:space="preserve">
+    <value>Tento QR kód je síce kód iPM-Cloud, ale nepatrí k registrovanej firme! Skúste to, prosím, znova alebo sa obráťte na svoju centrálu.</value>
+  </data>
+  <data name="MainPage_QrNotUsable_Message" xml:space="preserve">
+    <value>Tento QR kód sa nedá použiť. Skúste to, prosím, znova.</value>
+  </data>
+  <data name="MainPage_UnexpectedError_Message" xml:space="preserve">
+    <value>Vyskytla sa neočakávaná chyba.</value>
+  </data>
+  <data name="MainPage_TicketCloseError_Title" xml:space="preserve">
+    <value>Chyba pri uzatváraní tiketu!</value>
+  </data>
+  <data name="MainPage_OpenWorkTicketStart_Message" xml:space="preserve">
+    <value>Momentálne prebiehajú práce. Tiket sa nedá spustiť. Najprv ukončite svoje prebiehajúce práce!</value>
+  </data>
+  <data name="MainPage_TicketUpdateFailed_Title" xml:space="preserve">
+    <value>AKTUALIZÁCIA TIKETU ZLYHALA!</value>
+  </data>
+  <data name="MainPage_TicketUpdateFailed_Message" xml:space="preserve">
+    <value>Tiket sa nepodarilo aktualizovať. Pravdepodobne nemáte signál/sieť. Choďte do oblasti so signálom a skúste tento tiket znova aktualizovať.</value>
+  </data>
+  <data name="MainPage_NoTicketSelected_Message" xml:space="preserve">
+    <value>Nie je vybraný žiadny tiket</value>
+  </data>
+  <data name="MainPage_MessageNotSent_Message" xml:space="preserve">
+    <value>Správu sa nepodarilo odoslať</value>
+  </data>
+  <data name="MainPage_PermissionRequired_Title" xml:space="preserve">
+    <value>Vyžaduje sa oprávnenie</value>
+  </data>
+  <data name="MainPage_CameraPermissionDeniedSettings_Message" xml:space="preserve">
+    <value>Prístup k fotoaparátu bol zamietnutý. Povoľte, prosím, oprávnenie fotoaparátu v nastaveniach aplikácie.</value>
+  </data>
+  <data name="MainPage_NotAvailable_Title" xml:space="preserve">
+    <value>Nie je k dispozícii</value>
+  </data>
+  <data name="MainPage_CameraNotAvailableOnDevice_Message" xml:space="preserve">
+    <value>Fotoaparát nie je na tomto zariadení k dispozícii</value>
+  </data>
+  <data name="MainPage_NotSupported_Title" xml:space="preserve">
+    <value>Nie je podporované</value>
+  </data>
+  <data name="MainPage_CameraNotSupported_Message" xml:space="preserve">
+    <value>Fotoaparát nie je na tomto zariadení podporovaný</value>
+  </data>
+  <data name="MainPage_CameraPermissionNeeded_Message" xml:space="preserve">
+    <value>Je potrebné povolenie fotoaparátu</value>
+  </data>
+  <data name="MainPage_PhotoCaptureFailed_Message" xml:space="preserve">
+    <value>Fotografiu sa nepodarilo zachytiť: {0}</value>
+  </data>
+  <data name="MainPage_PhotoPermissionDeniedSettings_Message" xml:space="preserve">
+    <value>Prístup k fotografiám bol zamietnutý. Povoľte prístup k fotografiám v nastaveniach aplikácie.</value>
+  </data>
+  <data name="MainPage_GalleryNotSupported_Message" xml:space="preserve">
+    <value>Galéria nie je na tomto zariadení podporovaná</value>
+  </data>
+  <data name="MainPage_PhotoPermissionNeeded_Message" xml:space="preserve">
+    <value>Je potrebné povolenie na fotografie</value>
+  </data>
+  <data name="MainPage_PhotoPickFailed_Message" xml:space="preserve">
+    <value>Fotografiu sa nepodarilo vybrať: {0}</value>
+  </data>
+  <data name="MainPage_ImageProcessingFailed_Message" xml:space="preserve">
+    <value>Obrázok sa nepodarilo spracovať: {0}</value>
+  </data>
+  <data name="MainPage_NotAllowed_Title" xml:space="preserve">
+    <value>Nie je povolené</value>
+  </data>
+  <data name="MainPage_OwnMessagesOnly_Message" xml:space="preserve">
+    <value>Môžete vymazať iba vlastné správy</value>
+  </data>
+  <data name="MainPage_ConfirmDelete_Title" xml:space="preserve">
+    <value>Potvrdiť vymazanie</value>
+  </data>
+  <data name="MainPage_ConfirmDeleteMessage_Message" xml:space="preserve">
+    <value>Naozaj chcete vymazať túto správu?</value>
+  </data>
+  <data name="MainPage_Yes" xml:space="preserve">
+    <value>Áno</value>
+  </data>
+  <data name="MainPage_No" xml:space="preserve">
+    <value>Nie</value>
+  </data>
+  <data name="MainPage_MessageDeleteFailedRetry_Message" xml:space="preserve">
+    <value>Správu sa nepodarilo vymazať. Skúste to znova neskôr.</value>
+  </data>
+  <data name="MainPage_MessageDeleteFailed_Message" xml:space="preserve">
+    <value>Správu sa nepodarilo vymazať</value>
+  </data>
+  <data name="MainPage_ImagePreviewFailed_Message" xml:space="preserve">
+    <value>Náhľad obrázka sa nepodarilo zobraziť</value>
+  </data>
+  <data name="MainPage_TranslationError_Message" xml:space="preserve">
+    <value>Chyba pri preklade: {0}</value>
+  </data>
+  <data name="MainPage_FetchNotPossible_Title" xml:space="preserve">
+    <value>Získanie nie je možné!</value>
+  </data>
+  <data name="MainPage_SelectObjectFirst_Message" xml:space="preserve">
+    <value>Najprv vyberte objekt, aby ste mohli znovu zarezervovať položky.</value>
+  </data>
+  <data name="MainPage_ObjectHasNoOrders_Message" xml:space="preserve">
+    <value>Vybraný objekt nemá žiadne objednávky.</value>
+  </data>
+  <data name="MainPage_RebookOpenFailed_Message" xml:space="preserve">
+    <value>Chyba pri otváraní znovu zarezervovania: {0}</value>
+  </data>
+  <data name="MainPage_NoObjectData_Message" xml:space="preserve">
+    <value>Nie sú k dispozícii žiadne údaje o objekte. Vyberte objekt.</value>
+  </data>
+  <data name="MainPage_NoOrdersAvailable_Message" xml:space="preserve">
+    <value>Nie sú k dispozícii žiadne objednávky.</value>
+  </data>
+  <data name="MainPage_RebookListLoadFailed_Message" xml:space="preserve">
+    <value>Chyba pri načítaní zoznamu znovu zarezervovania: {0}</value>
+  </data>
+  <data name="MainPage_NoOrderSelected_Message" xml:space="preserve">
+    <value>Nie je vybraná žiadna objednávka. Znovu načítajte údaje.</value>
+  </data>
+  <data name="MainPage_CategoriesLoadFailed_Message" xml:space="preserve">
+    <value>Chyba pri načítaní kategórií: {0}</value>
+  </data>
+  <data name="MainPage_InvalidCategorySelected_Message" xml:space="preserve">
+    <value>Vybraná kategória je neplatná.</value>
+  </data>
+  <data name="MainPage_CategorySelectFailed_Message" xml:space="preserve">
+    <value>Chyba pri výbere kategórie: {0}</value>
+  </data>
+  <data name="MainPage_NoCategorySelected_Message" xml:space="preserve">
+    <value>Nie je vybraná žiadna kategória.</value>
+  </data>
+  <data name="MainPage_PositionsLoadFailed_Message" xml:space="preserve">
+    <value>Chyba pri načítaní položiek: {0}</value>
+  </data>
+  <data name="MainPage_ObjectCheckNotPossible_Title" xml:space="preserve">
+    <value>Kontrola objektu nie je možná!</value>
+  </data>
+  <data name="MainPage_MustGoOnlineError_Message" xml:space="preserve">
+    <value>CHYBA: Musíte byť online, ale nemôžete!</value>
+  </data>
+  <data name="MainPage_OnlineConnectionNotPossible_Message" xml:space="preserve">
+    <value>CHYBA: Online pripojenie nie je možné!</value>
+  </data>
+  <data name="MainPage_TicketOrder_Title" xml:space="preserve">
+    <value>OBJEDNÁVKA TIKETU!</value>
+  </data>
+  <data name="MainPage_TicketOrderLoadFailed_Message" xml:space="preserve">
+    <value>CHYBA: Online pripojenie nie je možné!
+
+Skúste sa pripojiť k sieti s vaším mobilom, aby ste načítali objednávku pre tento tiket.
+
+Potom znova stlačte 'Znovu načítať'.</value>
+  </data>
+  <data name="MainPage_Attention_Title" xml:space="preserve">
+    <value>POZOR!</value>
+  </data>
+  <data name="MainPage_WorkStillActive_SelectObject_Message" xml:space="preserve">
+    <value>Stále sú aktívne nedokončené práce. Najprv ich ukončite, než priamo vyberiete iný objekt.</value>
+  </data>
+  <data name="MainPage_WorkStillActive_SelectObjectOrChecklist_Message" xml:space="preserve">
+    <value>Stále sú aktívne nedokončené práce. Najprv ich ukončite, než priamo vyberiete iný objekt alebo upravíte kontrolný zoznam.</value>
+  </data>
+  <data name="MainPage_TotalQuestions_Format" xml:space="preserve">
+    <value>Spolu {0} otázok</value>
+  </data>
+  <data name="MainPage_OnlyOptionalPositionsActive_Message" xml:space="preserve">
+    <value>Aktívne sú iba voliteľné položky a produkty!</value>
+  </data>
+  <data name="MainPage_OnlyPlannedPositionsActive_Message" xml:space="preserve">
+    <value>Aktívne sú iba plánované položky a produkty!</value>
+  </data>
+  <data name="MainPage_OnlyProductsSelectedSoFar_Message" xml:space="preserve">
+    <value>Doposiaľ sú vybrané iba produkty!</value>
+  </data>
+  <data name="MainPage_MyPlan" xml:space="preserve">
+    <value>Môj plán</value>
+  </data>
+  <data name="MainPage_OtherPlanListNotLoaded_Message" xml:space="preserve">
+    <value>Iný plánovací zoznam: - Nepodarilo sa načítať!</value>
+  </data>
+  <data name="MainPage_Reload" xml:space="preserve">
+    <value>Znovu načítať</value>
+  </data>
+  <data name="MainPage_Worker" xml:space="preserve">
+    <value>Pracovník</value>
+  </data>
+  <data name="MainPage_MyPlanListNotLoadedYet_Message" xml:space="preserve">
+    <value>Môj plánovací zoznam: - Zatiaľ sa nepodarilo znovu načítať!</value>
+  </data>
+  <data name="MainPage_MyPlanListFromCache_Format" xml:space="preserve">
+    <value>Môj plánovací zoznam: ({0}) - získané z vyrovnávacej pamäte!</value>
+  </data>
+  <data name="MainPage_MyPlanListNoData_Message" xml:space="preserve">
+    <value>Môj plánovací zoznam: ŽIADNE ÚDAJE!</value>
+  </data>
+  <data name="MainPage_PastOpen_Text" xml:space="preserve">
+    <value>Minulé
+Otvorené</value>
+  </data>
+  <data name="MainPage_TodayDone_Text" xml:space="preserve">
+    <value>Dnes
+Dokončené</value>
+  </data>
+  <data name="MainPage_Open_Text" xml:space="preserve">
+    <value>Otvorené</value>
+  </data>
+  <data name="MainPage_TodayOpen_Text" xml:space="preserve">
+    <value>Dnes
+Otvorené</value>
+  </data>
+  <data name="MainPage_OnDemand_Text" xml:space="preserve">
+    <value>Podľa potreby</value>
+  </data>
+  <data name="MainPage_TodayDone2_Text" xml:space="preserve">
+    <value>Dnes dokončené</value>
+  </data>
+  <data name="MainPage_Open2_Text" xml:space="preserve">
+    <value>Otvorené</value>
+  </data>
+  <data name="MainPage_InProgress_Text" xml:space="preserve">
+    <value>Prebieha</value>
+  </data>
+  <data name="MainPage_Paused_Text" xml:space="preserve">
+    <value>Pozastavené</value>
+  </data>
+  <data name="MainPage_ServiceCommentCombined_Format" xml:space="preserve">
+    <value>SLUŽBA: {0} 
+POZNÁMKA: {1}</value>
+  </data>
+  <data name="MainPage_ShowAll_Text" xml:space="preserve">
+    <value>Zobraziť všetko</value>
+  </data>
+  <data name="MainPage_ConfirmRebookSelection_Message" xml:space="preserve">
+    <value>Naozaj chcete znovu zarezervovať svoj výber k aktuálnemu vykonávaniu?</value>
+  </data>
+  <data name="MainPage_EndWork_Title" xml:space="preserve">
+    <value>Ukončiť prácu</value>
+  </data>
+  <data name="MainPage_ConfirmEndWork_Message" xml:space="preserve">
+    <value>Naozaj chcete ukončiť aktuálnu prácu?</value>
+  </data>
+  <data name="MainPage_EndNow_Upper" xml:space="preserve">
+    <value>UKONČIŤ TERAZ</value>
+  </data>
+  <data name="MainPage_PauseWork_Title" xml:space="preserve">
+    <value>Pozastaviť prácu</value>
+  </data>
+  <data name="MainPage_ConfirmPauseWork_Message" xml:space="preserve">
+    <value>Naozaj chcete pozastaviť aktuálnu prácu?</value>
+  </data>
+  <data name="MainPage_PauseNow_Upper" xml:space="preserve">
+    <value>POZASTAVIŤ TERAZ</value>
+  </data>
+  <data name="MainPage_SearchCraftsman_Label" xml:space="preserve">
+    <value>Hľadať remeselníka:</value>
+  </data>
+  <data name="MainPage_SearchObject_Label" xml:space="preserve">
+    <value>Hľadať objekt:</value>
+  </data>
+  <data name="MainPage_SyncProgress_Format" xml:space="preserve">
+    <value>SYNCHRONIZÁCIA ({0}%)</value>
+  </data>
+  <data name="MainPage_Comment_Title" xml:space="preserve">
+    <value>Poznámka</value>
+  </data>
+  <data name="MainPage_AddImages_Title" xml:space="preserve">
+    <value>Pridať obrázky</value>
+  </data>
+  <data name="MainPage_ShowMine_Text" xml:space="preserve">
+    <value>Zobraziť moje</value>
+  </data>
+  <data name="MainPage_NoTickets_Text" xml:space="preserve">
+    <value>Žiadne tikety</value>
+  </data>
+  <data name="MainPage_ImportantInfo_Text" xml:space="preserve">
+    <value>Dôležitá informácia</value>
+  </data>
+  <data name="MainPage_NoTitle_Text" xml:space="preserve">
+    <value>Bez názvu</value>
+  </data>
+  <data name="MainPage_NoInformation_Text" xml:space="preserve">
+    <value>Bez údajov</value>
+  </data>
+  <data name="MainPage_Immediately_Text" xml:space="preserve">
+    <value>OKAMŽITE</value>
+  </data>
+  <data name="MainPage_NoData_Text" xml:space="preserve">
+    <value>ŽIADNE ÚDAJE</value>
+  </data>
+  <data name="MainPage_OrderNotFound_Format" xml:space="preserve">
+    <value>Objednávka #{0} sa nenašla. Synchronizujte.</value>
+  </data>
+  <data name="MainPage_Order_Title" xml:space="preserve">
+    <value>OBJEDNÁVKA</value>
+  </data>
+  <data name="MainPage_NoWork_Text" xml:space="preserve">
+    <value>ŽIADNE PRÁCE</value>
+  </data>
+  <data name="MainPage_NoCategoriesForOrder_Message" xml:space="preserve">
+    <value>Pre túto objednávku nie sú žiadne kategórie/práce.</value>
+  </data>
+  <data name="MainPage_Start_Label" xml:space="preserve">
+    <value>ZAČIATOK: </value>
+  </data>
+  <data name="MainPage_End_Label" xml:space="preserve">
+    <value>KONIEC: </value>
+  </data>
+  <data name="MainPage_CountdownDays_Format" xml:space="preserve">
+    <value>(o {0} dní{1})</value>
+  </data>
+  <data name="MainPage_CountdownDaysPlural_Suffix" xml:space="preserve">
+    <value></value>
+  </data>
+  <data name="MainPage_CountdownHours_Format" xml:space="preserve">
+    <value>(o {0} hod.)</value>
+  </data>
+  <data name="MainPage_CountdownMinutes_Format" xml:space="preserve">
+    <value>(o {0} min)</value>
+  </data>
+  <data name="MainPage_MyPlanList_Format" xml:space="preserve">
+    <value>Môj plánovací zoznam: {0}</value>
+  </data>
+  <data name="MainPage_OtherPlanList_Format" xml:space="preserve">
+    <value>Iný plánovací zoznam: {0}</value>
+  </data>
+  <data name="BuildingWSO_Select_Button" xml:space="preserve">
+    <value>Vybrať</value>
+  </data>
+  <data name="BuildingWSO_Objects_Label" xml:space="preserve">
+    <value>Objekty: </value>
+  </data>
+  <data name="BuildingWSO_AsOf_Label" xml:space="preserve">
+    <value> - Stav k: </value>
+  </data>
+  <data name="BuildingWSO_PermissionProblem_Title" xml:space="preserve">
+    <value>Problém s oprávnením!</value>
+  </data>
+  <data name="BuildingWSO_GPS_Title" xml:space="preserve">
+    <value>GPS</value>
+  </data>
+  <data name="BuildingWSO_CurrentPositionNotDetermined_Message" xml:space="preserve">
+    <value>Aktuálnu polohu sa nepodarilo určiť.</value>
+  </data>
+  <data name="SignatureModalPage_Clear_Label" xml:space="preserve">
+    <value>Vymazat</value>
+  </data>
+  <data name="SignatureModalPage_Done_Upper" xml:space="preserve">
+    <value>HOTOVO</value>
+  </data>
+  <data name="MainPage_Delete_Label" xml:space="preserve">
+    <value>OdstrÁnit</value>
+  </data>
+  <data name="StartPage_ReadAndUnderstood_Upper" xml:space="preserve">
+    <value>PREČTANÉ A POCHOPENÉ</value>
+  </data>
+  <data name="MainPage_Edit_Label" xml:space="preserve">
+    <value>Upravit</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_NoImage_Message" xml:space="preserve">
+    <value>žiadny obrÁzok nie je k dispozÍcii!</value>
+  </data>
+  <data name="NoticeModalPage_BemerkungColon_Label" xml:space="preserve">
+    <value>PoznÁmka:</value>
+  </data>
+  <data name="DayOverPage_Title" xml:space="preserve">
+    <value>PrestÁvka / koniec zmeny</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_Title" xml:space="preserve">
+    <value>Fotografia meradla</value>
+  </data>
+  <data name="MainPage_OK_Label" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="MainPage_SampleDate_Label" xml:space="preserve">
+    <value>DÁtum: 28.04.2023</value>
+  </data>
+  <data name="DayOverPage_LastConfirmations_Message" xml:space="preserve">
+    <value>Važich posledných 20 potvrdenÍ konca zmeny:</value>
+  </data>
+  <data name="MainPage_Accept_Label" xml:space="preserve">
+    <value>Prijat</value>
+  </data>
+  <data name="DayOverPage_LastEntry_Prefix" xml:space="preserve">
+    <value>Naposledy:</value>
+  </data>
+  <data name="ScanModalPage_Title" xml:space="preserve">
+    <value>Naskenovat QR kód</value>
+  </data>
+  <data name="SignatureModalPage_Clear_Upper" xml:space="preserve">
+    <value>VYMAZAT</value>
+  </data>
+  <data name="NoticeModalPage_Stoermeldung_Title" xml:space="preserve">
+    <value>HlÁsenie poruchy</value>
+  </data>
+  <data name="MainPage_PriorityHigh_Label" xml:space="preserve">
+    <value>Priorita: VYSOKÁ</value>
+  </data>
+  <data name="DayOverPage_FeierabendForToday_Label" xml:space="preserve">
+    <value>Ukoncit zmenu na dnes</value>
+  </data>
+  <data name="NoticeModalPage_AddCommentForArea_Message" xml:space="preserve">
+    <value>Pridat poznÁmku k vybranej oblasti</value>
+  </data>
+  <data name="MainPage_NewMessages_Title" xml:space="preserve">
+    <value>NovÉ sprÁvy</value>
+  </data>
+  <data name="MainPage_Instruction_Label" xml:space="preserve">
+    <value>Pokyn</value>
+  </data>
+  <data name="NoticeModalPage_InternalComment_Label" xml:space="preserve">
+    <value>InternÁ poznÁmka</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_Cancel_Label" xml:space="preserve">
+    <value>Zrušit</value>
+  </data>
+  <data name="NoticeModalPage_AddNow_Upper" xml:space="preserve">
+    <value>PRIDAT TERAZ</value>
+  </data>
+  <data name="NoticeModalPage_MaxPhotosAllowed_Format" xml:space="preserve">
+    <value>Povolených je maximÁlne {0} fotografiÍ</value>
+  </data>
+  <data name="MainPage_Reject_Label" xml:space="preserve">
+    <value>Odmietnut</value>
+  </data>
+  <data name="SignatureModalPage_Title" xml:space="preserve">
+    <value>Podpis</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_TakePhoto_Title" xml:space="preserve">
+    <value>Odfotit meradlo</value>
+  </data>
+  <data name="MainPage_Reply_Label" xml:space="preserve">
+    <value>Odpovedat</value>
+  </data>
+  <data name="MainPage_LoadCompletedServiceError_Message" xml:space="preserve">
+    <value>Chyba pri nacÍtanÍ dokoncenej služby:</value>
+  </data>
+  <data name="NoticeModalPage_Intro_Message" xml:space="preserve">
+    <value>Vytvorte hlÁsenie k objektu. Pridajte fotografie z galÉrie alebo fotoaparÁtu.</value>
+  </data>
+  <data name="DayOverPage_Back_Upper" xml:space="preserve">
+    <value>SPÁT</value>
+  </data>
+  <data name="ScanModalPage_CancelScan_Label" xml:space="preserve">
+    <value>Zrušit skenovanie</value>
+  </data>
+  <data name="NoticeModalPage_ForPosition_Message" xml:space="preserve">
+    <value>PoznÁmka bude pridanÁ k nasledujúcej pozÍcii:</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_SendNow_Label" xml:space="preserve">
+    <value>Odoslat teraz</value>
+  </data>
+  <data name="SignatureModalPage_Back_Upper" xml:space="preserve">
+    <value>SPÁT</value>
+  </data>
+  <data name="NoticeModalPage_MaxFiveImages_Message" xml:space="preserve">
+    <value>MaximÁlne 5 obrÁzkov</value>
+  </data>
+  <data name="DayOverPage_ConfirmInfo_Message" xml:space="preserve">
+    <value>Týmto potvrdzujete, že teraz zastavujete svoj pracovný cas. Na vašej casovej osi tak vznikne koniec. Ak dnes neskôr znova zacnete pracovat, na casovej osi vznikne medzera.</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_Comment_Label" xml:space="preserve">
+    <value>PoznÁmka k meradlu:</value>
+  </data>
+  <data name="ScanModalPage_Info_Message" xml:space="preserve">
+    <value>Naskenujte QR kód spolocnosti a pridajte ju do aplikÁcie.</value>
+  </data>
+  <data name="TicketPage_Title" xml:space="preserve">
+    <value>Tikety</value>
+  </data>
+  <data name="SignatureModalPage_PleaseSign_Label" xml:space="preserve">
+    <value>ProsÍm, podpÍte sa</value>
+  </data>
+  <data name="ObjektDataWSO_Standort_Prefix" xml:space="preserve">
+    <value>Umiestnenie: </value>
+  </data>
+  <data name="ObjektDataWSO_Eichjahr_Prefix" xml:space="preserve">
+    <value>Rok kalibr?cie: </value>
+  </data>
+  <data name="ObjektDataWSO_Zuletzt_Prefix" xml:space="preserve">
+    <value>Naposledy:  </value>
+  </data>
+  <data name="ObjektDataWSO_Jahresendablesung_Label" xml:space="preserve">
+    <value>Konecn? rocn? odpocet</value>
+  </data>
+  <data name="ObjektDataWSO_Ablesung_Label" xml:space="preserve">
+    <value>Odpocet</value>
+  </data>
+  <data name="ObjektDataWSO_Erstablesung_Label" xml:space="preserve">
+    <value>Pociatocn? odpocet</value>
+  </data>
+  <data name="ObjektDataWSO_Zwischenstand_Label" xml:space="preserve">
+    <value>Priebe?n? odpocet</value>
+  </data>
+  <data name="ObjektDataWSO_Zaehlerwechsel_Label" xml:space="preserve">
+    <value>V?mena meradla</value>
+  </data>
+  <data name="ObjektDataWSO_Auffuellung_Label" xml:space="preserve">
+    <value>Doplnenie</value>
+  </data>
+  <data name="ObjektDataWSO_MieterNutzerwechsel_Label" xml:space="preserve">
+    <value>V?mena n?jomcu/pou??vatela</value>
+  </data>
+  <data name="ObjektDataWSO_Kontrolle_Label" xml:space="preserve">
+    <value>Kontrola</value>
+  </data>
+  <data name="ObjektDataWSO_JetztUebernehmen_Upper" xml:space="preserve">
+    <value>POU?IT TERAZ</value>
+  </data>
+  <data name="LeistungWSO_Direkterfassung_Prefix" xml:space="preserve">
+	<value>Direct recording: </value>
+  </data>
+  <data name="LeistungWSO_NotKnown_Text" xml:space="preserve">
+	<value>Not known!</value>
+  </data>
+  <data name="LeistungWSO_Zuletzt_Prefix" xml:space="preserve">
+	<value> --- Last: </value>
+  </data>
+  <data name="LeistungWSO_Remove_Text" xml:space="preserve">
+	<value>Remove</value>
+  </data>
+  <data name="LeistungWSO_Count_Prefix" xml:space="preserve">
+	<value>Count (</value>
+  </data>
+  <data name="LeistungWSO_Count_Suffix" xml:space="preserve">
+	<value>):</value>
+  </data>
+  <data name="LeistungWSO_CountInputHint_Text" xml:space="preserve">
+	<value>Enter the quantity when finishing!</value>
+  </data>
+  <data name="LeistungWSO_OnDemand_Text" xml:space="preserve">
+	<value>On demand!</value>
+  </data>
+  <data name="LeistungWSO_Change_Upper" xml:space="preserve">
+	<value>CHANGE</value>
+  </data>
+  <data name="LeistungWSO_NoPositionsInProgress_Text" xml:space="preserve">
+	<value>No positions in progress.</value>
+  </data>
+  <data name="LeistungWSO_NoOrder_Text" xml:space="preserve">
+	<value>Order: No order</value>
+  </data>
+  <data name="LeistungWSO_Order_Prefix" xml:space="preserve">
+	<value>Order: </value>
+  </data>
+  <data name="LeistungWSO_Category_Prefix" xml:space="preserve">
+	<value>Category: </value>
+  </data>
+  <data name="LeistungWSO_CountSimple_Prefix" xml:space="preserve">
+	<value>Count: </value>
+  </data>
+  <data name="LeistungWSO_CurrentlyInProgress_Text" xml:space="preserve">
+	<value>Currently in progress!</value>
+  </data>
+  <data name="LeistungWSO_Execution_Prefix" xml:space="preserve">
+	<value>Execution </value>
+  </data>
+  <data name="LeistungWSO_Optional_Suffix" xml:space="preserve">
+	<value> (Optional)</value>
+  </data>
+  <data name="LeistungWSO_NotExecutedYet_Text" xml:space="preserve">
+	<value>Has not been executed yet!</value>
+  </data>
+  <data name="LeistungWSO_Overdue_Prefix" xml:space="preserve">
+	<value>Overdue since (days): </value>
+  </data>
+  <data name="LeistungWSO_DueToday_Text" xml:space="preserve">
+	<value>Due today! </value>
+  </data>
+  <data name="LeistungWSO_DueInDays_Prefix" xml:space="preserve">
+	<value>Due in (days) </value>
+  </data>
+  <data name="KategorieWSO_NoCategorySync_Text" xml:space="preserve">
+	<value>No category - please synchronize manually!</value>
+  </data>
+  <data name="KategorieWSO_Direkterfassung_Text" xml:space="preserve">
+	<value>Direct recording</value>
+  </data>
+  <data name="KategorieWSO_Type_Prefix" xml:space="preserve">
+	<value>Type: </value>
+  </data>
+  <data name="KategorieWSO_Season_Summer_Text" xml:space="preserve">
+	<value>Season: Summer</value>
+  </data>
+  <data name="KategorieWSO_Season_Winter_Text" xml:space="preserve">
+	<value>Season: Winter</value>
+  </data>
+  <data name="KategorieWSO_Season_Custom_Text" xml:space="preserve">
+	<value>Season: Custom</value>
+  </data>
+  <data name="WSO_OrderNumber_Prefix" xml:space="preserve">
+	<value>No.: </value>
+  </data>
+  <data name="AuftragWSO_Type_Prefix" xml:space="preserve">
+	<value>Type: </value>
+  </data>
+  <data name="AuftragWSO_UpTo_Text" xml:space="preserve">
+	<value>to</value>
+  </data>
+  <data name="AuftragWSO_NoOrdersAvailable_Suffix" xml:space="preserve">
+	<value> :: No orders available. Please synchronize the data.</value>
+  </data>
+  <data name="AuftragWSO_NoOrdersNoBuilding_Text" xml:space="preserve">
+	<value>No object/orders available. Please synchronize the data.</value>
+  </data>
+  <data name="PersonWSO_Day_Label" xml:space="preserve">
+	<value>Day</value>
+  </data>
+  <data name="PersonWSO_Times_Label" xml:space="preserve">
+	<value>Times</value>
+  </data>
+  <data name="PersonWSO_Pause_Label" xml:space="preserve">
+	<value>Break</value>
+  </data>
+  <data name="Ticket_Priority_Low" xml:space="preserve">
+	<value>Low</value>
+  </data>
+  <data name="Ticket_Priority_Normal" xml:space="preserve">
+	<value>Normal</value>
+  </data>
+  <data name="Ticket_Priority_High" xml:space="preserve">
+	<value>High</value>
+  </data>
+  <data name="Ticket_Priority_Emergency" xml:space="preserve">
+	<value>EMERGENCY</value>
+  </data>
+  <data name="Ticket_Start_Prefix" xml:space="preserve">
+	<value>START: </value>
+  </data>
+  <data name="Ticket_End_Prefix" xml:space="preserve">
+	<value>END: </value>
+  </data>
+  <data name="PersonWSO_NoTimesRetrieved_Text" xml:space="preserve">
+	<value>No times could be retrieved!</value>
+  </data>
+  <data name="MainPage_Pause" xml:space="preserve">
+	<value>PAUZA</value>
+  </data>
+  <data name="MainPage_FinishNow" xml:space="preserve">
+	<value>DOKONCIT TERAZ</value>
+  </data>
+</root>

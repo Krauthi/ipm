@@ -95,7 +95,10 @@ namespace iPMCloud.Mobile
 
                 if (!MediaPicker.IsCaptureSupported)
                 {
-                    await DisplayAlertAsync("Fehler", "Kamera nicht verfügbar", "OK");
+                    await DisplayAlertAsync(
+                        Services.LocalizationResourceManager.Instance["MainPage_Error_Title"],
+                        Services.LocalizationResourceManager.Instance["MainPage_CameraNotAvailable_Message"],
+                        "OK");
                     return;
                 }
 
@@ -139,12 +142,18 @@ namespace iPMCloud.Mobile
             }
             catch (FeatureNotSupportedException)
             {
-                await DisplayAlertAsync("Fehler", "Kamera wird nicht unterstützt", "OK");
+                await DisplayAlertAsync(
+                    Services.LocalizationResourceManager.Instance["MainPage_Error_Title"],
+                    Services.LocalizationResourceManager.Instance["MainPage_CameraNotSupported_Message"],
+                    "OK");
             }
             catch (PermissionException exp)
             {
                 AppModel.Logger.Error("Keine Kamera-Berechtigung (6): " + exp.Message + " :: " + exp.StackTrace);
-                await DisplayAlertAsync("Fehler", "Keine Kamera-Berechtigung", "OK");
+                await DisplayAlertAsync(
+                    Services.LocalizationResourceManager.Instance["MainPage_Error_Title"],
+                    Services.LocalizationResourceManager.Instance["MainPage_CameraPermissionNeeded_Message"],
+                    "OK");
             }
             catch (OperationCanceledException)
             {

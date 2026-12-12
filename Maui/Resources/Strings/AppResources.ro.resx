@@ -1,0 +1,1466 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>ANULEAZĂ</value>
+  </data>
+  <data name="Login" xml:space="preserve">
+    <value>Autentificare</value>
+  </data>
+  <data name="LoginButton" xml:space="preserve">
+    <value>AUTENTIFICARE</value>
+  </data>
+  <data name="Username" xml:space="preserve">
+    <value>Nume utilizator:</value>
+  </data>
+  <data name="Password" xml:space="preserve">
+    <value>Parolă:</value>
+  </data>
+  <data name="RememberLogin" xml:space="preserve">
+    <value>Reține autentificarea</value>
+  </data>
+  <data name="StartPage_Title1" xml:space="preserve">
+    <value>O soluție</value>
+  </data>
+  <data name="StartPage_Title2" xml:space="preserve">
+    <value>pentru afacerea dumneavoastră</value>
+  </data>
+  <data name="RegisteredAt" xml:space="preserve">
+    <value>Înregistrat la:</value>
+  </data>
+  <data name="AddCompany" xml:space="preserve">
+    <value>Adăugare companie</value>
+  </data>
+  <data name="AddAnotherCompany" xml:space="preserve">
+    <value>Adăugare altă companie</value>
+  </data>
+  <data name="SwitchCompany" xml:space="preserve">
+    <value>Schimbare companie</value>
+  </data>
+  <data name="Settings_Language" xml:space="preserve">
+    <value>Limbă</value>
+  </data>
+  <data name="Settings_Back" xml:space="preserve">
+    <value>ÎNAPOI</value>
+  </data>
+  <data name="Settings_Title" xml:space="preserve">
+    <value>Setări</value>
+  </data>
+  <data name="Settings_OpenUploads_Title" xml:space="preserve">
+    <value>Date netransmise încă</value>
+  </data>
+  <data name="Settings_Positionen" xml:space="preserve">
+    <value>Poziții: </value>
+  </data>
+  <data name="Settings_OpenUploads_Description" xml:space="preserve">
+    <value>Datele care nu au fost încă transmise din cauza acoperirii insuficiente a rețelei pot fi încărcate manual aici.</value>
+  </data>
+  <data name="Settings_UploadNow" xml:space="preserve">
+    <value>ÎNCARCĂ ACUM</value>
+  </data>
+  <data name="Settings_NoOpenUploads" xml:space="preserve">
+    <value>Nu există date disponibile</value>
+  </data>
+  <data name="Settings_SyncInterval_Title" xml:space="preserve">
+    <value>Interval de timp pentru sincronizare</value>
+  </data>
+  <data name="Settings_SyncInterval_Description" xml:space="preserve">
+    <value>Stabiliți singur intervalul de timp pentru sincronizarea datelor centrale.</value>
+  </data>
+  <data name="Settings_Hours" xml:space="preserve">
+    <value>Ore</value>
+  </data>
+  <data name="Settings_Translation_Title" xml:space="preserve">
+    <value>Traducere</value>
+  </data>
+  <data name="Settings_Translation_Description" xml:space="preserve">
+    <value>Traducere titluri de categorii și texte de servicii în următoarea limbă:</value>
+  </data>
+  <data name="Settings_Translation_ControlledByBackend" xml:space="preserve">
+    <value>Selecția limbii a fost stabilită de sediul central!</value>
+  </data>
+  <data name="Settings_SendLog_Title" xml:space="preserve">
+    <value>Trimitere date jurnal către suport</value>
+  </data>
+  <data name="Settings_SendLog_Description" xml:space="preserve">
+    <value>În caz de problemă, puteți să ne trimiteți datele jurnal ale aplicației. Cu aceste date putem analiza și evalua problemele. De asemenea, acest lucru ne ajută să dezvoltăm o aplicație mobilă mai stabilă pentru dumneavoastră.</value>
+  </data>
+  <data name="Settings_SendLog_Now" xml:space="preserve">
+    <value>TRIMITE ACUM</value>
+  </data>
+  <data name="Settings_SendLog_IncludeCache" xml:space="preserve">
+    <value>Trimite inclusiv datele de cache</value>
+  </data>
+  <data name="Settings_SendLog_ConfirmTitle" xml:space="preserve">
+    <value>Trimitere jurnal suport</value>
+  </data>
+  <data name="Settings_SendLog_ConfirmMessage" xml:space="preserve">
+    <value>Doriți să trimiteți acum datele jurnal către suport?</value>
+  </data>
+  <data name="Settings_SendLog_ConfirmAccept" xml:space="preserve">
+    <value>Trimite</value>
+  </data>
+  <data name="Settings_SendLog_ConfirmCancel" xml:space="preserve">
+    <value>Anulează</value>
+  </data>
+  <data name="Settings_SendLog_Error" xml:space="preserve">
+    <value>Eroare</value>
+  </data>
+  <data name="Settings_SendLog_ErrorMessage" xml:space="preserve">
+    <value>Datele jurnal nu au putut fi trimise.</value>
+  </data>
+  <data name="StartPage_LeftBlock" xml:space="preserve">
+    <value>Pentru clădire, pentru
+Servicii de administrare
+Servicii de întreținere imobiliară
+Curățenie clădiri
+Amenajare peisagistică și grădinărit
+Managementul facilităților
+Furnizori de servicii
+și multe altele...</value>
+  </data>
+  <data name="StartPage_RightBlock" xml:space="preserve">
+    <value>Mai mult CONTROL
+acțiune RAPIDĂ
+efort REDUS
+impact MARE
+prezență MAI BUNĂ
+totul dintr-o SINGURĂ mână
+și încă multe
+ALTELE...</value>
+  </data>
+  <data name="StartPage_ThankYouForInterest" xml:space="preserve">
+    <value>Vă mulțumim pentru interes</value>
+  </data>
+  <data name="StartPage_AppUsageInfo" xml:space="preserve">
+    <value>Această aplicație poate fi utilizată numai în combinație cu aplicația noastră principală. Pentru a utiliza această aplicație aveți nevoie de un cod QR al companiei de la noi. Acest cod QR este oferit doar membrilor iPM-Cloud.</value>
+  </data>
+  <data name="StartPage_LearnMore" xml:space="preserve">
+    <value>Aflați mai multe la www.iPM-Cloud.de</value>
+  </data>
+  <data name="StartPage_ScanQrCode" xml:space="preserve">
+    <value>Scanați acum codul dvs. QR</value>
+  </data>
+  <data name="StartPage_MultipleCompanies" xml:space="preserve">
+    <value>Lucrați pentru mai multe companii</value>
+  </data>
+  <data name="StartPage_OpenUploadsWarning_Title" xml:space="preserve">
+    <value>Există încărcări nefinalizate!</value>
+  </data>
+  <data name="StartPage_OpenUploadsWarning_Description" xml:space="preserve">
+    <value>Încărcați înainte de a schimba!</value>
+  </data>
+  <data name="StartPage_SwitchCompany_Description1" xml:space="preserve">
+    <value>Selectați o companie înregistrată pentru care doriți să lucrați acum sau adăugați o altă companie.</value>
+  </data>
+  <data name="StartPage_SwitchCompany_Description2" xml:space="preserve">
+    <value>Înainte de a schimba, toate lucrările trebuie finalizate și încărcate!</value>
+  </data>
+  <data name="StartPage_RegisteredCompaniesInApp" xml:space="preserve">
+    <value>Companii deja înregistrate în aplicația dvs.</value>
+  </data>
+  <data name="StartPage_DataImport_Title" xml:space="preserve">
+    <value>Import date (o singură dată)</value>
+  </data>
+  <data name="StartPage_DataImport_Description1" xml:space="preserve">
+    <value>Datele din versiunea anterioară vor fi transferate în noua versiune 3.x.x.</value>
+  </data>
+  <data name="StartPage_DataImport_Description2" xml:space="preserve">
+    <value>Vă rugăm să așteptați până la migrarea datelor.</value>
+  </data>
+  <data name="StartPage_PleaseWaitDoNotClose" xml:space="preserve">
+    <value>VĂ RUGĂM SĂ AȘTEPTAȚI - NU ÎNCHIDEȚI</value>
+  </data>
+  <data name="StartPage_MigrationWillUnlock" xml:space="preserve">
+    <value>Vom debloca ecranul imediat ce migrarea este finalizată</value>
+  </data>
+  <data name="StartPage_GpsLocation_Title" xml:space="preserve">
+    <value>Locație GPS</value>
+  </data>
+  <data name="StartPage_GpsLocation_Description" xml:space="preserve">
+    <value>Dorim să vă informăm că această aplicație colectează date de locație GPS și le pune la dispoziția companiei dumneavoastră.
+
+Datele de locație GPS sunt colectate atunci când aplicația este utilizată, rulează în fundal după închiderea aplicației sau chiar și atunci când aplicația nu este utilizată.
+
+Compania dvs. are nevoie de aceste date pentru capacitatea de a vă atribui zone de intervenție spontane din apropiere.
+
+Datele GPS sunt folosite și pentru navigare către locul de muncă din lista de sarcini.
+
+Aceste date de locație NU sunt niciodată utilizate pentru publicitate sau promovare/publicitate de suport.</value>
+  </data>
+  <data name="StartPage_QrInvalid_Title" xml:space="preserve">
+    <value>Codul QR nu este valid!</value>
+  </data>
+  <data name="StartPage_QrInvalid_RegisterCompany" xml:space="preserve">
+    <value>Acest cod QR nu poate fi utilizat pentru înregistrarea companiei cu aplicația iPM-Cloud.</value>
+  </data>
+  <data name="StartPage_QrInvalid_AddCompany" xml:space="preserve">
+    <value>Acest cod QR nu poate fi utilizat pentru înregistrarea unei alte companii cu aplicația iPM-Cloud.</value>
+  </data>
+  <data name="StartPage_QrNotRecognized_Title" xml:space="preserve">
+    <value>Codul QR nu a fost recunoscut!</value>
+  </data>
+  <data name="StartPage_QrNotRecognizedOrExists_Title" xml:space="preserve">
+    <value>Codul QR nu a fost recunoscut sau există deja!</value>
+  </data>
+  <data name="Common_OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="Common_Cancel" xml:space="preserve">
+    <value>ANULEAZĂ</value>
+  </data>
+  <data name="StartPage_RemoveCompany_Title" xml:space="preserve">
+    <value>Ștergeți compania?</value>
+  </data>
+  <data name="StartPage_RemoveCompany_Message" xml:space="preserve">
+    <value>
+
+Doriți cu adevărat să ștergeți compania selectată din aplicația dvs.?</value>
+  </data>
+  <data name="StartPage_RemoveCompany_Accept" xml:space="preserve">
+    <value>ȘTERGE ACUM</value>
+  </data>
+  <data name="StartPage_NoInternet_Title" xml:space="preserve">
+    <value>NU EXISTĂ INTERNET!</value>
+  </data>
+  <data name="StartPage_NoInternet_Message" xml:space="preserve">
+    <value>Această acțiune necesită o conexiune la internet!</value>
+  </data>
+  <data name="StartPage_LoginError_Title" xml:space="preserve">
+    <value>EROARE!</value>
+  </data>
+  <data name="StartPage_LoginError_Message" xml:space="preserve">
+    <value>A apărut o eroare la autentificare. Vă rugăm să încercați din nou!</value>
+  </data>
+  <data name="StartPage_AddCompany_Title" xml:space="preserve">
+    <value>Adăugați o companie?</value>
+  </data>
+  <data name="StartPage_AddCompany_Message" xml:space="preserve">
+    <value>Doriți cu adevărat să înregistrați o altă companie?
+
+Cu mai multe companii înregistrate, puteți alege pentru care lucrați în prezent.
+
+Cu toate acestea, trebuie să vă asigurați că lucrările/serviciile la o companie sunt finalizate, înainte de a lucra la o altă companie înregistrată.</value>
+  </data>
+  <data name="StartPage_DeleteRegistration_Title" xml:space="preserve">
+    <value>Ștergeți înregistrarea?</value>
+  </data>
+  <data name="StartPage_DeleteRegistration_Message" xml:space="preserve">
+    <value>Sigur doriți să ștergeți această înregistrare?
+
+</value>
+  </data>
+  <data name="StartPage_DeleteRegistration_Accept" xml:space="preserve">
+    <value>ȘTERGE ACUM</value>
+  </data>
+  <data name="StartPage_LoginFailed_Title" xml:space="preserve">
+    <value>Autentificarea nu este posibilă!</value>
+  </data>
+  <data name="StartPage_LoginFailed_MustGoOnline" xml:space="preserve">
+    <value>EROARE: Trebuie să fiți online, dar nu este posibil!</value>
+  </data>
+  <data name="Common_Back" xml:space="preserve">
+    <value>Înapoi</value>
+  </data>
+  <data name="MainPage_TextColon" xml:space="preserve">
+    <value>Text:</value>
+  </data>
+  <data name="MainPage_Orders" xml:space="preserve">
+    <value>Comenzi</value>
+  </data>
+  <data name="MainPage_LogFileSendFailedDetail" xml:space="preserve">
+    <value>S-a încercat trimiterea unui fișier jurnal către suportul iPM-Cloud. Din păcate, acest lucru nu a putut fi efectuat. Vă rugăm să verificați dacă sunteți online sau dacă puteți accesa internetul.</value>
+  </data>
+  <data name="MainPage_MyTimes" xml:space="preserve">
+    <value>Orele mele</value>
+  </data>
+  <data name="MainPage_Max3Images" xml:space="preserve">
+    <value>Maximum 3 imagini</value>
+  </data>
+  <data name="MainPage_Todos" xml:space="preserve">
+    <value>Sarcini de făcut</value>
+  </data>
+  <data name="MainPage_FinishOpenExecutionsQuestion" xml:space="preserve">
+    <value>Doriți să finalizați acum lucrările deschise?</value>
+  </data>
+  <data name="MainPage_Checklists" xml:space="preserve">
+    <value>Liste de verificare</value>
+  </data>
+  <data name="MainPage_Synchronize" xml:space="preserve">
+    <value>Sincronizare</value>
+  </data>
+  <data name="MainPage_ChoosePositions" xml:space="preserve">
+    <value>Alegeți poziții</value>
+  </data>
+  <data name="MainPage_Select" xml:space="preserve">
+    <value>Selectare</value>
+  </data>
+  <data name="MainPage_ViewSelection" xml:space="preserve">
+    <value>Vizualizare selecție</value>
+  </data>
+  <data name="MainPage_StayInNetworkRange" xml:space="preserve">
+    <value>Vă rugăm să rămâneți în raza de acoperire a rețelei sau WLAN!</value>
+  </data>
+  <data name="MainPage_Since" xml:space="preserve">
+    <value>Din</value>
+  </data>
+  <data name="MainPage_SelectPersonForPlannedWorks" xml:space="preserve">
+    <value>Selectați persoana ale cărei lucrări planificate doriți să le vedeți:</value>
+  </data>
+  <data name="MainPage_PleaseMakeSelection" xml:space="preserve">
+    <value>Vă rugăm să faceți o selecție!</value>
+  </data>
+  <data name="MainPage_EndOfWork" xml:space="preserve">
+    <value>Sfârșitul programului</value>
+  </data>
+  <data name="MainPage_Ticket_Upper" xml:space="preserve">
+    <value>TICHET</value>
+  </data>
+  <data name="MainPage_All" xml:space="preserve">
+    <value>Toate</value>
+  </data>
+  <data name="MainPage_Paused" xml:space="preserve">
+    <value>În pauză</value>
+  </data>
+  <data name="MainPage_Apply_Upper" xml:space="preserve">
+    <value>APLICĂ</value>
+  </data>
+  <data name="MainPage_SettingsAndMore" xml:space="preserve">
+    <value>Setări și altele</value>
+  </data>
+  <data name="MainPage_BookNow_Upper" xml:space="preserve">
+    <value>REZERVĂ ACUM</value>
+  </data>
+  <data name="MainPage_AboutIpmCloud" xml:space="preserve">
+    <value>Despre iPM-Cloud(c)</value>
+  </data>
+  <data name="MainPage_DecideWhatToDo" xml:space="preserve">
+    <value>Decideți aici ce veți face cu adevărat.</value>
+  </data>
+  <data name="MainPage_Finish_Upper" xml:space="preserve">
+    <value>FINALIZEAZĂ</value>
+  </data>
+  <data name="MainPage_SubmitChecklist" xml:space="preserve">
+    <value>Trimite lista de verificare</value>
+  </data>
+  <data name="MainPage_Login" xml:space="preserve">
+    <value>Autentificare</value>
+  </data>
+  <data name="MainPage_Rebook" xml:space="preserve">
+    <value>Rezervare suplimentară</value>
+  </data>
+  <data name="MainPage_Done" xml:space="preserve">
+    <value>Finalizat</value>
+  </data>
+  <data name="MainPage_Complete" xml:space="preserve">
+    <value>Finalizează</value>
+  </data>
+  <data name="MainPage_ChooseCategory" xml:space="preserve">
+    <value>Alegeți categoria</value>
+  </data>
+  <data name="MainPage_AllMandatoryQuestionsRequired" xml:space="preserve">
+    <value>Trebuie să se răspundă la toate întrebările obligatorii!</value>
+  </data>
+  <data name="MainPage_MyBookedTimes" xml:space="preserve">
+    <value>Orele mele rezervate</value>
+  </data>
+  <data name="MainPage_More" xml:space="preserve">
+    <value>Mai mult</value>
+  </data>
+  <data name="MainPage_DeleteChecklistQuestion" xml:space="preserve">
+    <value>Ștergeți lista de verificare?</value>
+  </data>
+  <data name="MainPage_AddPhotosFromGalleryOrCamera" xml:space="preserve">
+    <value>Adăugați aici fotografii din galerie sau direct prin cameră.</value>
+  </data>
+  <data name="MainPage_FinishExecutionsQuestion" xml:space="preserve">
+    <value>Doriți cu adevărat să finalizați acum lucrările dvs.?</value>
+  </data>
+  <data name="MainPage_Craftsman" xml:space="preserve">
+    <value>Meseriaș</value>
+  </data>
+  <data name="MainPage_SyncColon" xml:space="preserve">
+    <value>SINCRONIZARE:</value>
+  </data>
+  <data name="MainPage_MayTakeMinutesDoNotTurnOff" xml:space="preserve">
+    <value>Acest lucru poate dura câteva minute! Vă rugăm să nu opriți!</value>
+  </data>
+  <data name="MainPage_Document_Upper" xml:space="preserve">
+    <value>DOCUMENTEAZĂ</value>
+  </data>
+  <data name="MainPage_StartExecutionQuestion" xml:space="preserve">
+    <value>Doriți cu adevărat să începeți execuția selecției dvs.?</value>
+  </data>
+  <data name="MainPage_FinishTicket_Upper" xml:space="preserve">
+    <value>FINALIZEAZĂ TICHETUL</value>
+  </data>
+  <data name="MainPage_Optional" xml:space="preserve">
+    <value>Opțional</value>
+  </data>
+  <data name="MainPage_CurrentlyWorkingOn" xml:space="preserve">
+    <value>Aici lucrați în prezent</value>
+  </data>
+  <data name="MainPage_ScanQrCode" xml:space="preserve">
+    <value>Scanare cod QR</value>
+  </data>
+  <data name="MainPage_Last" xml:space="preserve">
+    <value>Ultimul</value>
+  </data>
+  <data name="MainPage_Settings" xml:space="preserve">
+    <value>Setări</value>
+  </data>
+  <data name="MainPage_Current" xml:space="preserve">
+    <value>Curent</value>
+  </data>
+  <data name="MainPage_PointCameraAtQrCode" xml:space="preserve">
+    <value>Îndreptați camera spre codul QR.</value>
+  </data>
+  <data name="MainPage_OpenPlural" xml:space="preserve">
+    <value>Deschise</value>
+  </data>
+  <data name="MainPage_Monday" xml:space="preserve">
+    <value>Luni</value>
+  </data>
+  <data name="MainPage_DeleteNow_Upper" xml:space="preserve">
+    <value>ȘTERGE ACUM</value>
+  </data>
+  <data name="MainPage_OnDemand" xml:space="preserve">
+    <value>La cerere</value>
+  </data>
+  <data name="MainPage_Positions" xml:space="preserve">
+    <value>Poziții</value>
+  </data>
+  <data name="MainPage_InProgress" xml:space="preserve">
+    <value>În desfășurare</value>
+  </data>
+  <data name="MainPage_BackToLogin" xml:space="preserve">
+    <value>Înapoi la autentificare</value>
+  </data>
+  <data name="MainPage_OpenDue" xml:space="preserve">
+    <value>Deschise/Scadente</value>
+  </data>
+  <data name="MainPage_Open" xml:space="preserve">
+    <value>Deschis</value>
+  </data>
+  <data name="MainPage_SelectPerson" xml:space="preserve">
+    <value>Selectare persoană</value>
+  </data>
+  <data name="MainPage_WorksServices" xml:space="preserve">
+    <value>Lucrări/Servicii</value>
+  </data>
+  <data name="MainPage_OpenExecutionsWarning" xml:space="preserve">
+    <value>Mai aveți lucrări care nu au fost finalizate. Înainte de a părăsi clădirea, este important să finalizați pozițiile deschise la clădirea respectivă!</value>
+  </data>
+  <data name="MainPage_MyTour" xml:space="preserve">
+    <value>Traseul meu</value>
+  </data>
+  <data name="MainPage_EditChecklist" xml:space="preserve">
+    <value>Editare listă de verificare</value>
+  </data>
+  <data name="MainPage_LastObject" xml:space="preserve">
+    <value>Ultima clădire:</value>
+  </data>
+  <data name="MainPage_LeaveObject_Upper" xml:space="preserve">
+    <value>PĂRĂSEȘTE CLĂDIREA</value>
+  </data>
+  <data name="MainPage_CounterReadings" xml:space="preserve">
+    <value>Citiri contor</value>
+  </data>
+  <data name="MainPage_ControlTasks" xml:space="preserve">
+    <value>Sarcini de control</value>
+  </data>
+  <data name="MainPage_Products" xml:space="preserve">
+    <value>Produse</value>
+  </data>
+  <data name="MainPage_SendLogDataQuestion" xml:space="preserve">
+    <value>Prin aceasta trimiteți datele LOG pentru analiza problemelor către suportul iPM-Cloud. Doriți cu adevărat să trimiteți acum aceste date LOG?</value>
+  </data>
+  <data name="MainPage_Order_Upper" xml:space="preserve">
+    <value>COMANDĂ</value>
+  </data>
+  <data name="MainPage_FinishNowQuestion" xml:space="preserve">
+    <value>Finalizați acum?</value>
+  </data>
+  <data name="MainPage_OneMomentPlease" xml:space="preserve">
+    <value>O clipă, vă rog</value>
+  </data>
+  <data name="MainPage_AllAnswersLost" xml:space="preserve">
+    <value>Toate întrebările procesate până acum se vor pierde!</value>
+  </data>
+  <data name="MainPage_ReadToday" xml:space="preserve">
+    <value>Citit astăzi</value>
+  </data>
+  <data name="MainPage_FinishTicketQuestion" xml:space="preserve">
+    <value>Doriți cu adevărat să finalizați acum acest tichet?</value>
+  </data>
+  <data name="MainPage_PlannedTasks" xml:space="preserve">
+    <value>Sarcini planificate</value>
+  </data>
+  <data name="MainPage_Status0Of0" xml:space="preserve">
+    <value>STATUS: 0 din 0</value>
+  </data>
+  <data name="MainPage_PutOut_Upper" xml:space="preserve">
+    <value>SCOATE AFARĂ</value>
+  </data>
+  <data name="MainPage_TicketsTrailingSpace" xml:space="preserve">
+    <value>Tichete </value>
+  </data>
+  <data name="MainPage_ChecklistTimeTrackedInfo" xml:space="preserve">
+    <value>Odată ce ați pornit lista de verificare, se măsoară și timpul de lucru pentru aceasta. De aceea, aceasta ar trebui realizată într-o singură sesiune de lucru.</value>
+  </data>
+  <data name="MainPage_SendToSupport" xml:space="preserve">
+    <value>Trimite către suport (iPM-Cloud)</value>
+  </data>
+  <data name="MainPage_Categories" xml:space="preserve">
+    <value>Categorii</value>
+  </data>
+  <data name="MainPage_Close_Upper" xml:space="preserve">
+    <value>ÎNCHIDE</value>
+  </data>
+  <data name="MainPage_ChangeWastePosition_Upper" xml:space="preserve">
+    <value>SCHIMBĂ POZIȚIA DEȘEURILOR</value>
+  </data>
+  <data name="MainPage_DueWithin7Days" xml:space="preserve">
+    <value>Scadent în 7 zile</value>
+  </data>
+  <data name="MainPage_PutIn_Upper" xml:space="preserve">
+    <value>INTRODU</value>
+  </data>
+  <data name="MainPage_EgWinterService" xml:space="preserve">
+    <value>de ex. Serviciu de iarnă</value>
+  </data>
+  <data name="MainPage_ChecklistColon" xml:space="preserve">
+    <value>Listă de verificare:</value>
+  </data>
+  <data name="MainPage_PastOpen" xml:space="preserve">
+    <value>Deschise anterior</value>
+  </data>
+  <data name="MainPage_ObjectSelection" xml:space="preserve">
+    <value>Selectare clădire</value>
+  </data>
+  <data name="MainPage_Reload" xml:space="preserve">
+    <value>Reîncarcă</value>
+  </data>
+  <data name="MainPage_StartNow_Upper" xml:space="preserve">
+    <value>ÎNCEPE ACUM</value>
+  </data>
+  <data name="MainPage_CraftsmanListForObjects" xml:space="preserve">
+    <value>Lista de meseriași pentru clădiri</value>
+  </data>
+  <data name="MainPage_Object" xml:space="preserve">
+    <value>Clădire</value>
+  </data>
+  <data name="MainPage_ToSelectedObject" xml:space="preserve">
+    <value>la clădirea selectată</value>
+  </data>
+  <data name="MainPage_SelectDay" xml:space="preserve">
+    <value>Selectare zi</value>
+  </data>
+  <data name="MainPage_SelectWorks" xml:space="preserve">
+    <value>Selectare lucrări</value>
+  </data>
+  <data name="MainPage_FinishNow_Upper" xml:space="preserve">
+    <value>FINALIZEAZĂ ACUM</value>
+  </data>
+  <data name="MainPage_CorrectWastePosition" xml:space="preserve">
+    <value>Dacă poziția deșeurilor este diferită de cea așteptată, o puteți corecta aici.</value>
+  </data>
+  <data name="MainPage_EditChecklistNowQuestion" xml:space="preserve">
+    <value>Doriți să editați acum lista de verificare?</value>
+  </data>
+  <data name="MainPage_PrivacyImprint" xml:space="preserve">
+    <value>Informații legale GDPR</value>
+  </data>
+  <data name="MainPage_AdditionalInformation" xml:space="preserve">
+    <value>Informații suplimentare</value>
+  </data>
+  <data name="MainPage_Description" xml:space="preserve">
+    <value>Descriere</value>
+  </data>
+  <data name="MainPage_UploadBeforeCompanySwitch" xml:space="preserve">
+    <value>Încărcați înainte de schimbarea companiei!</value>
+  </data>
+  <data name="MainPage_DataSyncing" xml:space="preserve">
+    <value>Datele se sincronizează</value>
+  </data>
+  <data name="MainPage_Done_Upper" xml:space="preserve">
+    <value>FINALIZAT</value>
+  </data>
+  <data name="MainPage_DoNotCloseWaitForSync" xml:space="preserve">
+    <value>Nu închideți, așteptați finalizarea procesului de sincronizare.</value>
+  </data>
+  <data name="MainPage_CounterColon" xml:space="preserve">
+    <value>Contor:</value>
+  </data>
+  <data name="MainPage_RebookNow_Upper" xml:space="preserve">
+    <value>REZERVARE SUPLIMENTARĂ ACUM</value>
+  </data>
+  <data name="MainPage_CompletedToday" xml:space="preserve">
+    <value>Finalizate astăzi</value>
+  </data>
+  <data name="MainPage_InfoNote" xml:space="preserve">
+    <value>Pentru informare!</value>
+  </data>
+  <data name="MainPage_SyncFailed" xml:space="preserve">
+    <value>SINCRONIZAREA A EȘUAT!</value>
+  </data>
+  <data name="MainPage_ShowAll" xml:space="preserve">
+    <value>Afișează toate</value>
+  </data>
+  <data name="MainPage_DirectBookWithoutScan_Upper" xml:space="preserve">
+    <value>REZERVARE DIRECTĂ FĂRĂ SCANARE</value>
+  </data>
+  <data name="MainPage_CancelDeleteChecklistQuestion" xml:space="preserve">
+    <value>Doriți cu adevărat să anulați și să ștergeți lista de verificare deschisă?</value>
+  </data>
+  <data name="MainPage_BookDirectServiceInfo" xml:space="preserve">
+    <value>Aici rezervați un serviciu pentru care este posibilă rezervarea directă, fără a scana intrarea și ieșirea la clădire.</value>
+  </data>
+  <data name="MainPage_YourSelection_Upper" xml:space="preserve">
+    <value>SELECȚIA DVS.</value>
+  </data>
+  <data name="MainPage_PhotoNote" xml:space="preserve">
+    <value>Fotografie/Notă</value>
+  </data>
+  <data name="MainPage_CurrentWorks" xml:space="preserve">
+    <value>Lucrări curente</value>
+  </data>
+  <data name="MainPage_DoNotCloseAppDuringDownload" xml:space="preserve">
+    <value>Nu închideți aplicația și nu o puneți în fundal! Această descărcare trebuie să ruleze fără probleme!</value>
+  </data>
+  <data name="MainPage_SendNow_Upper" xml:space="preserve">
+    <value>TRIMITE ACUM</value>
+  </data>
+  <data name="MainPage_CancelScan" xml:space="preserve">
+    <value>Anulare scanare</value>
+  </data>
+  <data name="MainPage_StartChecklistNowQuestion" xml:space="preserve">
+    <value>Porniți acum lista de verificare?</value>
+  </data>
+  <data name="MainPage_RestartNow_Upper" xml:space="preserve">
+    <value>REPORNEȘTE ACUM</value>
+  </data>
+  <data name="MainPage_SearchResultLimited30" xml:space="preserve">
+    <value>Rezultatele căutării clădirilor sunt limitate la maximum 30 de clădiri</value>
+  </data>
+  <data name="MainPage_Cancel_Upper" xml:space="preserve">
+    <value>ANULEAZĂ</value>
+  </data>
+  <data name="MainPage_Next_Upper" xml:space="preserve">
+    <value>URMĂTORUL</value>
+  </data>
+  <data name="MainPage_AndSave" xml:space="preserve">
+    <value>și Salvare</value>
+  </data>
+  <data name="MainPage_Worker" xml:space="preserve">
+    <value>Lucrător</value>
+  </data>
+  <data name="MainPage_DueTasks" xml:space="preserve">
+    <value>Sarcini scadente</value>
+  </data>
+  <data name="MainPage_AddedToQuestion" xml:space="preserve">
+    <value>Va fi adăugat la următoarea întrebare:</value>
+  </data>
+  <data name="MainPage_DataTranslating" xml:space="preserve">
+    <value>Datele se traduc</value>
+  </data>
+  <data name="MainPage_CurrentTicket" xml:space="preserve">
+    <value>Tichetul curent</value>
+  </data>
+  <data name="MainPage_ToCurrentExecutions" xml:space="preserve">
+    <value>la lucrările curente</value>
+  </data>
+  <data name="MainPage_Total" xml:space="preserve">
+    <value>Total</value>
+  </data>
+  <data name="MainPage_Counter" xml:space="preserve">
+    <value>Contor</value>
+  </data>
+  <data name="MainPage_Menu_Upper" xml:space="preserve">
+    <value>MENIU</value>
+  </data>
+  <data name="MainPage_ScanObject" xml:space="preserve">
+    <value>Scanare clădire</value>
+  </data>
+  <data name="MainPage_SendToSupportFailed" xml:space="preserve">
+    <value>Trimiterea către suportul iPM-Cloud nu a avut succes!</value>
+  </data>
+  <data name="MainPage_ScanningAutomatic" xml:space="preserve">
+    <value>Scanarea se realizează automat</value>
+  </data>
+  <data name="MainPage_TranslationColon" xml:space="preserve">
+    <value>TRADUCERE:</value>
+  </data>
+  <data name="MainPage_SearchObject" xml:space="preserve">
+    <value>Căutare clădire:</value>
+  </data>
+  <data name="MainPage_OriginalObjectNotScanned" xml:space="preserve">
+    <value>Pentru finalizarea ultimelor lucrări, clădirea originală nu a fost scanată!</value>
+  </data>
+  <data name="MainPage_Signature" xml:space="preserve">
+    <value>Semnătură</value>
+  </data>
+  <data name="MainPage_OpenUploadsExist" xml:space="preserve">
+    <value>Există încărcări nefinalizate!</value>
+  </data>
+  <data name="MainPage_StartManualSync" xml:space="preserve">
+    <value>Pornire sincronizare manuală</value>
+  </data>
+  <data name="MainPage_NoneAvailable" xml:space="preserve">
+    <value>Nu există disponibil!</value>
+  </data>
+  <data name="MainPage_MyPlanListNotLoaded" xml:space="preserve">
+    <value>Lista mea de planificare: - Nu a fost încărcată!</value>
+  </data>
+  <data name="MainPage_RebookQuestion" xml:space="preserve">
+    <value>Rezervare suplimentară?</value>
+  </data>
+  <data name="MainPage_Document" xml:space="preserve">
+    <value>Documentează</value>
+  </data>
+  <data name="Common_Back_Upper" xml:space="preserve">
+    <value>ÎNAPOI</value>
+  </data>
+  <data name="MainPage_GenericError_Title" xml:space="preserve">
+    <value>Eroare!</value>
+  </data>
+  <data name="MainPage_GenericError_Message" xml:space="preserve">
+    <value>A apărut o eroare! Vă rugăm să ne trimiteți jurnalul mobil prin setări, astfel încât să putem analiza problema.</value>
+  </data>
+  <data name="MainPage_OpenWork_Title" xml:space="preserve">
+    <value>LUCRĂRI DESCHISE</value>
+  </data>
+  <data name="MainPage_ChecklistCannotBeEdited_Message" xml:space="preserve">
+    <value>Lista de verificare nu poate fi editată! Mai există încă lucrări deschise active. Trebuie să le finalizați mai întâi.</value>
+  </data>
+  <data name="MainPage_Checklist_Title" xml:space="preserve">
+    <value>LISTĂ DE VERIFICARE</value>
+  </data>
+  <data name="MainPage_ChecklistInProgress_Message" xml:space="preserve">
+    <value>Această listă de verificare nu poate fi pornită deoarece aveți în prezent în lucru o altă listă de verificare, pe care trebuie să o finalizați mai întâi.</value>
+  </data>
+  <data name="MainPage_NotOnline_Title" xml:space="preserve">
+    <value>Nu sunteți online!</value>
+  </data>
+  <data name="MainPage_NotOnline_ChecklistMessage" xml:space="preserve">
+    <value>Pentru a porni o listă de verificare, trebuie să fiți online pentru a descărca datele listei de verificare!</value>
+  </data>
+  <data name="MainPage_ChecklistStartError_Title" xml:space="preserve">
+    <value>Eroare la pornirea listei de verificare!</value>
+  </data>
+  <data name="MainPage_ChecklistStartError_Message" xml:space="preserve">
+    <value>Datele listei de verificare nu au putut fi descărcate! Vă rugăm să mergeți la setări și să ne trimiteți jurnalul mobil. Vom încerca să analizăm problema.</value>
+  </data>
+  <data name="MainPage_LimitReached_Title" xml:space="preserve">
+    <value>Limita a fost atinsă</value>
+  </data>
+  <data name="MainPage_MaxThreePhotos_Message" xml:space="preserve">
+    <value>Sunt permise maximum 3 fotografii</value>
+  </data>
+  <data name="MainPage_Error_Title" xml:space="preserve">
+    <value>Eroare</value>
+  </data>
+  <data name="MainPage_PhotoNotCaptured_Message" xml:space="preserve">
+    <value>Fotografia nu a putut fi realizată.</value>
+  </data>
+  <data name="MainPage_CameraNotAvailable_Message" xml:space="preserve">
+    <value>Camera nu este disponibilă</value>
+  </data>
+  <data name="MainPage_BackgroundDataUsage_Title" xml:space="preserve">
+    <value>Utilizarea datelor în fundal</value>
+  </data>
+  <data name="MainPage_BackgroundDataUsage_Message" xml:space="preserve">
+    <value>Utilizarea datelor în fundal pentru iPM-Cloud este dezactivată. Pentru ca sincronizarea și notificările să funcționeze fiabil, vă rugăm să activați "Permite utilizarea datelor în fundal" în setările aplicației.</value>
+  </data>
+  <data name="MainPage_OpenSettings" xml:space="preserve">
+    <value>Deschide setările</value>
+  </data>
+  <data name="MainPage_Later" xml:space="preserve">
+    <value>Mai târziu</value>
+  </data>
+  <data name="MainPage_Hint_Title" xml:space="preserve">
+    <value>Indicație</value>
+  </data>
+  <data name="MainPage_DontAskAgainQuestion_Message" xml:space="preserve">
+    <value>Doriți să nu mai fiți informat despre această setare la pornirile viitoare ale aplicației?</value>
+  </data>
+  <data name="MainPage_DontAskAgain" xml:space="preserve">
+    <value>Nu mai întreba</value>
+  </data>
+  <data name="MainPage_AskAgain" xml:space="preserve">
+    <value>Continuă să întrebi</value>
+  </data>
+  <data name="MainPage_CameraPermissionDenied_Title" xml:space="preserve">
+    <value>Accesul la cameră a fost refuzat</value>
+  </data>
+  <data name="MainPage_CameraPermissionDenied_Message" xml:space="preserve">
+    <value>Vă rugăm să permiteți accesul la cameră în setări.</value>
+  </data>
+  <data name="MainPage_ScanError_Title" xml:space="preserve">
+    <value>Eroare la scanare!</value>
+  </data>
+  <data name="MainPage_ScanError_Message" xml:space="preserve">
+    <value>Codul QR nu a putut fi citit.</value>
+  </data>
+  <data name="MainPage_SettingsNotLoaded_Message" xml:space="preserve">
+    <value>Setările nu au putut fi încărcate.</value>
+  </data>
+  <data name="MainPage_QrNotRecognized_Title" xml:space="preserve">
+    <value>Codul QR nu a fost recunoscut!</value>
+  </data>
+  <data name="MainPage_QrWrongCompany_Message" xml:space="preserve">
+    <value>Acest cod QR este un cod iPM-Cloud, dar nu aparține companiei înregistrate! Vă rugăm să încercați din nou sau să contactați sediul central.</value>
+  </data>
+  <data name="MainPage_QrNotUsable_Message" xml:space="preserve">
+    <value>Acest cod QR nu poate fi utilizat. Vă rugăm să încercați din nou.</value>
+  </data>
+  <data name="MainPage_UnexpectedError_Message" xml:space="preserve">
+    <value>A apărut o eroare neașteptată.</value>
+  </data>
+  <data name="MainPage_TicketCloseError_Title" xml:space="preserve">
+    <value>Eroare la închiderea tichetului!</value>
+  </data>
+  <data name="MainPage_OpenWorkTicketStart_Message" xml:space="preserve">
+    <value>În prezent există încă lucrări în curs nefinalizate. Din acest motiv, tichetul nu poate fi pornit. Vă rugăm să finalizați mai întâi lucrările în curs!</value>
+  </data>
+  <data name="MainPage_TicketUpdateFailed_Title" xml:space="preserve">
+    <value>ACTUALIZAREA TICHETULUI A EȘUAT!</value>
+  </data>
+  <data name="MainPage_TicketUpdateFailed_Message" xml:space="preserve">
+    <value>Tichetul nu a putut fi actualizat. Probabil nu aveți semnal/rețea. Mergeți într-o zonă cu semnal și încercați din nou să actualizați acest tichet.</value>
+  </data>
+  <data name="MainPage_NoTicketSelected_Message" xml:space="preserve">
+    <value>Niciun tichet selectat</value>
+  </data>
+  <data name="MainPage_MessageNotSent_Message" xml:space="preserve">
+    <value>Mesajul nu a putut fi trimis</value>
+  </data>
+  <data name="MainPage_PermissionRequired_Title" xml:space="preserve">
+    <value>Este necesară o permisiune</value>
+  </data>
+  <data name="MainPage_CameraPermissionDeniedSettings_Message" xml:space="preserve">
+    <value>Accesul la cameră a fost refuzat. Vă rugăm să activați permisiunea pentru cameră în setările aplicației.</value>
+  </data>
+  <data name="MainPage_NotAvailable_Title" xml:space="preserve">
+    <value>Indisponibil</value>
+  </data>
+  <data name="MainPage_CameraNotAvailableOnDevice_Message" xml:space="preserve">
+    <value>Nu există cameră disponibilă pe acest dispozitiv</value>
+  </data>
+  <data name="MainPage_NotSupported_Title" xml:space="preserve">
+    <value>Nu este suportat</value>
+  </data>
+  <data name="MainPage_CameraNotSupported_Message" xml:space="preserve">
+    <value>Camera nu este suportată pe acest dispozitiv</value>
+  </data>
+  <data name="MainPage_CameraPermissionNeeded_Message" xml:space="preserve">
+    <value>Este necesară permisiunea pentru cameră</value>
+  </data>
+  <data name="MainPage_PhotoCaptureFailed_Message" xml:space="preserve">
+    <value>Fotografia nu a putut fi realizată: {0}</value>
+  </data>
+  <data name="MainPage_PhotoPermissionDeniedSettings_Message" xml:space="preserve">
+    <value>Accesul la fotografii a fost refuzat. Vă rugăm să activați permisiunea pentru fotografii în setările aplicației.</value>
+  </data>
+  <data name="MainPage_GalleryNotSupported_Message" xml:space="preserve">
+    <value>Galeria nu este suportată pe acest dispozitiv</value>
+  </data>
+  <data name="MainPage_PhotoPermissionNeeded_Message" xml:space="preserve">
+    <value>Este necesară permisiunea pentru fotografii</value>
+  </data>
+  <data name="MainPage_PhotoPickFailed_Message" xml:space="preserve">
+    <value>Fotografia nu a putut fi selectată: {0}</value>
+  </data>
+  <data name="MainPage_ImageProcessingFailed_Message" xml:space="preserve">
+    <value>Imaginea nu a putut fi procesată: {0}</value>
+  </data>
+  <data name="MainPage_NotAllowed_Title" xml:space="preserve">
+    <value>Nu este permis</value>
+  </data>
+  <data name="MainPage_OwnMessagesOnly_Message" xml:space="preserve">
+    <value>Puteți șterge doar propriile mesaje</value>
+  </data>
+  <data name="MainPage_ConfirmDelete_Title" xml:space="preserve">
+    <value>Confirmare ștergere</value>
+  </data>
+  <data name="MainPage_ConfirmDeleteMessage_Message" xml:space="preserve">
+    <value>Doriți cu adevărat să ștergeți acest mesaj?</value>
+  </data>
+  <data name="MainPage_Yes" xml:space="preserve">
+    <value>Da</value>
+  </data>
+  <data name="MainPage_No" xml:space="preserve">
+    <value>Nu</value>
+  </data>
+  <data name="MainPage_MessageDeleteFailedRetry_Message" xml:space="preserve">
+    <value>Mesajul nu a putut fi șters. Vă rugăm să încercați din nou mai târziu.</value>
+  </data>
+  <data name="MainPage_MessageDeleteFailed_Message" xml:space="preserve">
+    <value>Mesajul nu a putut fi șters</value>
+  </data>
+  <data name="MainPage_ImagePreviewFailed_Message" xml:space="preserve">
+    <value>Previzualizarea imaginii nu a putut fi afișată</value>
+  </data>
+  <data name="MainPage_TranslationError_Message" xml:space="preserve">
+    <value>Eroare la traducere: {0}</value>
+  </data>
+  <data name="MainPage_FetchNotPossible_Title" xml:space="preserve">
+    <value>Preluarea nu este posibilă!</value>
+  </data>
+  <data name="MainPage_SelectObjectFirst_Message" xml:space="preserve">
+    <value>Vă rugăm să selectați mai întâi o clădire înainte de a rezerva suplimentar poziții.</value>
+  </data>
+  <data name="MainPage_ObjectHasNoOrders_Message" xml:space="preserve">
+    <value>Clădirea selectată nu are comenzi.</value>
+  </data>
+  <data name="MainPage_RebookOpenFailed_Message" xml:space="preserve">
+    <value>Eroare la deschiderea rezervării suplimentare: {0}</value>
+  </data>
+  <data name="MainPage_NoObjectData_Message" xml:space="preserve">
+    <value>Nu există date despre clădire disponibile. Vă rugăm să selectați o clădire.</value>
+  </data>
+  <data name="MainPage_NoOrdersAvailable_Message" xml:space="preserve">
+    <value>Nu există comenzi disponibile.</value>
+  </data>
+  <data name="MainPage_RebookListLoadFailed_Message" xml:space="preserve">
+    <value>Eroare la încărcarea listei de rezervări suplimentare: {0}</value>
+  </data>
+  <data name="MainPage_NoOrderSelected_Message" xml:space="preserve">
+    <value>Nicio comandă selectată. Vă rugăm să reîncărcați datele.</value>
+  </data>
+  <data name="MainPage_CategoriesLoadFailed_Message" xml:space="preserve">
+    <value>Eroare la încărcarea categoriilor: {0}</value>
+  </data>
+  <data name="MainPage_InvalidCategorySelected_Message" xml:space="preserve">
+    <value>A fost selectată o categorie invalidă.</value>
+  </data>
+  <data name="MainPage_CategorySelectFailed_Message" xml:space="preserve">
+    <value>Eroare la selectarea categoriei: {0}</value>
+  </data>
+  <data name="MainPage_NoCategorySelected_Message" xml:space="preserve">
+    <value>Nicio categorie selectată.</value>
+  </data>
+  <data name="MainPage_PositionsLoadFailed_Message" xml:space="preserve">
+    <value>Eroare la încărcarea pozițiilor: {0}</value>
+  </data>
+  <data name="MainPage_ObjectCheckNotPossible_Title" xml:space="preserve">
+    <value>Verificarea clădirii nu este posibilă!</value>
+  </data>
+  <data name="MainPage_MustGoOnlineError_Message" xml:space="preserve">
+    <value>EROARE: Trebuie să fiți online, dar nu este posibil!</value>
+  </data>
+  <data name="MainPage_OnlineConnectionNotPossible_Message" xml:space="preserve">
+    <value>EROARE: Conexiunea online nu este posibilă!</value>
+  </data>
+  <data name="MainPage_TicketOrder_Title" xml:space="preserve">
+    <value>COMANDĂ TICHET!</value>
+  </data>
+  <data name="MainPage_TicketOrderLoadFailed_Message" xml:space="preserve">
+    <value>EROARE: Conexiunea online nu este posibilă!
+
+Încercați să conectați dispozitivul mobil la rețea pentru a încărca comanda pentru acest tichet.
+
+Apoi apăsați din nou 'Reîncarcă'.</value>
+  </data>
+  <data name="MainPage_Attention_Title" xml:space="preserve">
+    <value>ATENȚIE!</value>
+  </data>
+  <data name="MainPage_WorkStillActive_SelectObject_Message" xml:space="preserve">
+    <value>Mai există lucrări nefinalizate în curs. Vă rugăm să finalizați mai întâi înainte de a selecta direct o altă clădire.</value>
+  </data>
+  <data name="MainPage_WorkStillActive_SelectObjectOrChecklist_Message" xml:space="preserve">
+    <value>Mai există lucrări nefinalizate în curs. Vă rugăm să finalizați mai întâi înainte de a selecta direct o altă clădire sau de a edita o listă de verificare.</value>
+  </data>
+  <data name="MainPage_TotalQuestions_Format" xml:space="preserve">
+    <value>Total {0} întrebări</value>
+  </data>
+  <data name="MainPage_OnlyOptionalPositionsActive_Message" xml:space="preserve">
+    <value>Sunt active doar pozițiile și produsele opționale!</value>
+  </data>
+  <data name="MainPage_OnlyPlannedPositionsActive_Message" xml:space="preserve">
+    <value>Sunt active doar pozițiile și produsele planificate!</value>
+  </data>
+  <data name="MainPage_OnlyProductsSelectedSoFar_Message" xml:space="preserve">
+    <value>Până acum au fost selectate doar produse!</value>
+  </data>
+  <data name="MainPage_MyPlan" xml:space="preserve">
+    <value>Planul meu</value>
+  </data>
+  <data name="MainPage_OtherPlanListNotLoaded_Message" xml:space="preserve">
+    <value>Altă listă de planificare: - Nu a putut fi încărcată!</value>
+  </data>
+  <data name="MainPage_Reload" xml:space="preserve">
+    <value>Reîncarcă</value>
+  </data>
+  <data name="MainPage_Worker" xml:space="preserve">
+    <value>Lucrător</value>
+  </data>
+  <data name="MainPage_MyPlanListNotLoadedYet_Message" xml:space="preserve">
+    <value>Lista mea de planificare: - Nu a putut fi încă reîncărcată!</value>
+  </data>
+  <data name="MainPage_MyPlanListFromCache_Format" xml:space="preserve">
+    <value>Lista mea de planificare: ({0}) - preluată din cache!</value>
+  </data>
+  <data name="MainPage_MyPlanListNoData_Message" xml:space="preserve">
+    <value>Lista mea de planificare: NICIUN DATE!</value>
+  </data>
+  <data name="MainPage_PastOpen_Text" xml:space="preserve">
+    <value>Deschise
+anterior</value>
+  </data>
+  <data name="MainPage_TodayDone_Text" xml:space="preserve">
+    <value>Finalizate
+astăzi</value>
+  </data>
+  <data name="MainPage_Open_Text" xml:space="preserve">
+    <value>Deschis</value>
+  </data>
+  <data name="MainPage_TodayOpen_Text" xml:space="preserve">
+    <value>Deschise
+astăzi</value>
+  </data>
+  <data name="MainPage_OnDemand_Text" xml:space="preserve">
+    <value>La cerere</value>
+  </data>
+  <data name="MainPage_TodayDone2_Text" xml:space="preserve">
+    <value>Finalizate astăzi</value>
+  </data>
+  <data name="MainPage_Open2_Text" xml:space="preserve">
+    <value>Deschise</value>
+  </data>
+  <data name="MainPage_InProgress_Text" xml:space="preserve">
+    <value>În desfășurare</value>
+  </data>
+  <data name="MainPage_Paused_Text" xml:space="preserve">
+    <value>În pauză</value>
+  </data>
+  <data name="MainPage_ServiceCommentCombined_Format" xml:space="preserve">
+    <value>SERVICIU: {0} 
+NOTĂ: {1}</value>
+  </data>
+  <data name="MainPage_ShowAll_Text" xml:space="preserve">
+    <value>Afișează toate</value>
+  </data>
+  <data name="MainPage_ConfirmRebookSelection_Message" xml:space="preserve">
+    <value>Doriți cu adevărat să rezervați suplimentar selecția dvs. la lucrarea curentă?</value>
+  </data>
+  <data name="MainPage_EndWork_Title" xml:space="preserve">
+    <value>Finalizare lucrare</value>
+  </data>
+  <data name="MainPage_ConfirmEndWork_Message" xml:space="preserve">
+    <value>Doriți cu adevărat să finalizați lucrarea curentă?</value>
+  </data>
+  <data name="MainPage_EndNow_Upper" xml:space="preserve">
+    <value>FINALIZEAZĂ ACUM</value>
+  </data>
+  <data name="MainPage_PauseWork_Title" xml:space="preserve">
+    <value>Pauzare lucrare</value>
+  </data>
+  <data name="MainPage_ConfirmPauseWork_Message" xml:space="preserve">
+    <value>Doriți cu adevărat să puneți în pauză lucrarea curentă?</value>
+  </data>
+  <data name="MainPage_PauseNow_Upper" xml:space="preserve">
+    <value>PAUZEAZĂ ACUM</value>
+  </data>
+  <data name="MainPage_SearchCraftsman_Label" xml:space="preserve">
+    <value>Căutare meseriaș:</value>
+  </data>
+  <data name="MainPage_SearchObject_Label" xml:space="preserve">
+    <value>Căutare clădire:</value>
+  </data>
+  <data name="MainPage_SyncProgress_Format" xml:space="preserve">
+    <value>SINCRONIZARE ({0}%)</value>
+  </data>
+  <data name="MainPage_Comment_Title" xml:space="preserve">
+    <value>Notă</value>
+  </data>
+  <data name="MainPage_AddImages_Title" xml:space="preserve">
+    <value>Adăugare imagini</value>
+  </data>
+  <data name="MainPage_ShowMine_Text" xml:space="preserve">
+    <value>Afișează ale mele</value>
+  </data>
+  <data name="MainPage_NoTickets_Text" xml:space="preserve">
+    <value>Niciun tichet</value>
+  </data>
+  <data name="MainPage_ImportantInfo_Text" xml:space="preserve">
+    <value>Informație importantă</value>
+  </data>
+  <data name="MainPage_NoTitle_Text" xml:space="preserve">
+    <value>Fără titlu</value>
+  </data>
+  <data name="MainPage_NoInformation_Text" xml:space="preserve">
+    <value>Fără informații</value>
+  </data>
+  <data name="MainPage_Immediately_Text" xml:space="preserve">
+    <value>IMEDIAT</value>
+  </data>
+  <data name="MainPage_NoData_Text" xml:space="preserve">
+    <value>NICIUN DATE</value>
+  </data>
+  <data name="MainPage_OrderNotFound_Format" xml:space="preserve">
+    <value>Comanda #{0} nu a putut fi găsită. Vă rugăm să sincronizați.</value>
+  </data>
+  <data name="MainPage_Order_Title" xml:space="preserve">
+    <value>COMANDĂ</value>
+  </data>
+  <data name="MainPage_NoWork_Text" xml:space="preserve">
+    <value>NICIO LUCRARE</value>
+  </data>
+  <data name="MainPage_NoCategoriesForOrder_Message" xml:space="preserve">
+    <value>Nu există categorii/lucrări pentru această comandă.</value>
+  </data>
+  <data name="MainPage_Start_Label" xml:space="preserve">
+    <value>ÎNCEPUT: </value>
+  </data>
+  <data name="MainPage_End_Label" xml:space="preserve">
+    <value>SFÂRȘIT: </value>
+  </data>
+  <data name="MainPage_CountdownDays_Format" xml:space="preserve">
+    <value>(în {0} zi{1})</value>
+  </data>
+  <data name="MainPage_CountdownDaysPlural_Suffix" xml:space="preserve">
+    <value>le</value>
+  </data>
+  <data name="MainPage_CountdownHours_Format" xml:space="preserve">
+    <value>(în {0} ore)</value>
+  </data>
+  <data name="MainPage_CountdownMinutes_Format" xml:space="preserve">
+    <value>(în {0} minute)</value>
+  </data>
+  <data name="MainPage_MyPlanList_Format" xml:space="preserve">
+    <value>Lista mea de planificare: {0}</value>
+  </data>
+  <data name="MainPage_OtherPlanList_Format" xml:space="preserve">
+    <value>Altă listă de planificare: {0}</value>
+  </data>
+  <data name="BuildingWSO_Select_Button" xml:space="preserve">
+    <value>Selectare</value>
+  </data>
+  <data name="BuildingWSO_Objects_Label" xml:space="preserve">
+    <value>Clădiri: </value>
+  </data>
+  <data name="BuildingWSO_AsOf_Label" xml:space="preserve">
+    <value> - Stare din: </value>
+  </data>
+  <data name="BuildingWSO_PermissionProblem_Title" xml:space="preserve">
+    <value>Problemă de permisiune!</value>
+  </data>
+  <data name="BuildingWSO_GPS_Title" xml:space="preserve">
+    <value>GPS</value>
+  </data>
+  <data name="BuildingWSO_CurrentPositionNotDetermined_Message" xml:space="preserve">
+    <value>Poziția curentă nu a putut fi determinată.</value>
+  </data>
+  <data name="SignatureModalPage_Clear_Label" xml:space="preserve">
+    <value>?terge</value>
+  </data>
+  <data name="SignatureModalPage_Done_Upper" xml:space="preserve">
+    <value>GATA</value>
+  </data>
+  <data name="MainPage_Delete_Label" xml:space="preserve">
+    <value>?terge</value>
+  </data>
+  <data name="StartPage_ReadAndUnderstood_Upper" xml:space="preserve">
+    <value>CITIT ŞI ÎNȚELES</value>
+  </data>
+  <data name="MainPage_Edit_Label" xml:space="preserve">
+    <value>Editare</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_NoImage_Message" xml:space="preserve">
+    <value>Nicio imagine disponibila!</value>
+  </data>
+  <data name="NoticeModalPage_BemerkungColon_Label" xml:space="preserve">
+    <value>Observa?ie:</value>
+  </data>
+  <data name="DayOverPage_Title" xml:space="preserve">
+    <value>Pauza / sfârşit de tura</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_Title" xml:space="preserve">
+    <value>Fotografia contorului</value>
+  </data>
+  <data name="MainPage_OK_Label" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="MainPage_SampleDate_Label" xml:space="preserve">
+    <value>Data: 28.04.2023</value>
+  </data>
+  <data name="DayOverPage_LastConfirmations_Message" xml:space="preserve">
+    <value>Ultimele 20 de confirmari de sfârşit de tura:</value>
+  </data>
+  <data name="MainPage_Accept_Label" xml:space="preserve">
+    <value>Accepta</value>
+  </data>
+  <data name="DayOverPage_LastEntry_Prefix" xml:space="preserve">
+    <value>Ultima:</value>
+  </data>
+  <data name="ScanModalPage_Title" xml:space="preserve">
+    <value>Scaneaza codul QR</value>
+  </data>
+  <data name="SignatureModalPage_Clear_Upper" xml:space="preserve">
+    <value>?TERGE</value>
+  </data>
+  <data name="NoticeModalPage_Stoermeldung_Title" xml:space="preserve">
+    <value>Raport de defec?iune</value>
+  </data>
+  <data name="MainPage_PriorityHigh_Label" xml:space="preserve">
+    <value>Prioritate: RIDICATA</value>
+  </data>
+  <data name="DayOverPage_FeierabendForToday_Label" xml:space="preserve">
+    <value>Încheie tura pentru azi</value>
+  </data>
+  <data name="NoticeModalPage_AddCommentForArea_Message" xml:space="preserve">
+    <value>Adauga observa?ie pentru zona selectata</value>
+  </data>
+  <data name="MainPage_NewMessages_Title" xml:space="preserve">
+    <value>Mesaje noi</value>
+  </data>
+  <data name="MainPage_Instruction_Label" xml:space="preserve">
+    <value>Instruc?iune</value>
+  </data>
+  <data name="NoticeModalPage_InternalComment_Label" xml:space="preserve">
+    <value>Observa?ie interna</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_Cancel_Label" xml:space="preserve">
+    <value>Anuleaza</value>
+  </data>
+  <data name="NoticeModalPage_AddNow_Upper" xml:space="preserve">
+    <value>ADAUGA ACUM</value>
+  </data>
+  <data name="NoticeModalPage_MaxPhotosAllowed_Format" xml:space="preserve">
+    <value>Maximum {0} fotografii permise</value>
+  </data>
+  <data name="MainPage_Reject_Label" xml:space="preserve">
+    <value>Respinge</value>
+  </data>
+  <data name="SignatureModalPage_Title" xml:space="preserve">
+    <value>Semnatura</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_TakePhoto_Title" xml:space="preserve">
+    <value>Fotografiaza contorul</value>
+  </data>
+  <data name="MainPage_Reply_Label" xml:space="preserve">
+    <value>Raspunde</value>
+  </data>
+  <data name="MainPage_LoadCompletedServiceError_Message" xml:space="preserve">
+    <value>Eroare la încarcarea serviciului finalizat:</value>
+  </data>
+  <data name="NoticeModalPage_Intro_Message" xml:space="preserve">
+    <value>Crea?i un raport pentru obiect. Adauga?i fotografii din galerie sau cu camera.</value>
+  </data>
+  <data name="DayOverPage_Back_Upper" xml:space="preserve">
+    <value>ÎNAPOI</value>
+  </data>
+  <data name="ScanModalPage_CancelScan_Label" xml:space="preserve">
+    <value>Anuleaza scanarea</value>
+  </data>
+  <data name="NoticeModalPage_ForPosition_Message" xml:space="preserve">
+    <value>Observa?ia va fi adaugata la urmatoarea pozi?ie:</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_SendNow_Label" xml:space="preserve">
+    <value>Trimite acum</value>
+  </data>
+  <data name="SignatureModalPage_Back_Upper" xml:space="preserve">
+    <value>ÎNAPOI</value>
+  </data>
+  <data name="NoticeModalPage_MaxFiveImages_Message" xml:space="preserve">
+    <value>Maximum 5 imagini</value>
+  </data>
+  <data name="DayOverPage_ConfirmInfo_Message" xml:space="preserve">
+    <value>Astfel confirma?i ca opri?i acum timpul de lucru. Acest lucru creeaza un punct final pe linia dvs. de timp. Daca reîncepeţi lucrul mai târziu azi, va aparea un gol pe linia de timp.</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_Comment_Label" xml:space="preserve">
+    <value>Observa?ie despre contor:</value>
+  </data>
+  <data name="ScanModalPage_Info_Message" xml:space="preserve">
+    <value>Scana?i codul QR al companiei pentru a o adauga în aplicaţie.</value>
+  </data>
+  <data name="TicketPage_Title" xml:space="preserve">
+    <value>Tichete</value>
+  </data>
+  <data name="SignatureModalPage_PleaseSign_Label" xml:space="preserve">
+    <value>Va rugam sa semna?i</value>
+  </data>
+  <data name="ObjektDataWSO_Standort_Prefix" xml:space="preserve">
+    <value>Loca?ie: </value>
+  </data>
+  <data name="ObjektDataWSO_Eichjahr_Prefix" xml:space="preserve">
+    <value>An de etalonare: </value>
+  </data>
+  <data name="ObjektDataWSO_Zuletzt_Prefix" xml:space="preserve">
+    <value>Ultima:  </value>
+  </data>
+  <data name="ObjektDataWSO_Jahresendablesung_Label" xml:space="preserve">
+    <value>Citire de sf?r?it de an</value>
+  </data>
+  <data name="ObjektDataWSO_Ablesung_Label" xml:space="preserve">
+    <value>Citire</value>
+  </data>
+  <data name="ObjektDataWSO_Erstablesung_Label" xml:space="preserve">
+    <value>Citire ini?iala</value>
+  </data>
+  <data name="ObjektDataWSO_Zwischenstand_Label" xml:space="preserve">
+    <value>Citire intermediara</value>
+  </data>
+  <data name="ObjektDataWSO_Zaehlerwechsel_Label" xml:space="preserve">
+    <value>Schimbare contor</value>
+  </data>
+  <data name="ObjektDataWSO_Auffuellung_Label" xml:space="preserve">
+    <value>Realimentare</value>
+  </data>
+  <data name="ObjektDataWSO_MieterNutzerwechsel_Label" xml:space="preserve">
+    <value>Schimbare chiria?/utilizator</value>
+  </data>
+  <data name="ObjektDataWSO_Kontrolle_Label" xml:space="preserve">
+    <value>Control</value>
+  </data>
+  <data name="ObjektDataWSO_JetztUebernehmen_Upper" xml:space="preserve">
+    <value>APLICA ACUM</value>
+  </data>
+  <data name="LeistungWSO_Direkterfassung_Prefix" xml:space="preserve">
+	<value>Direct recording: </value>
+  </data>
+  <data name="LeistungWSO_NotKnown_Text" xml:space="preserve">
+	<value>Not known!</value>
+  </data>
+  <data name="LeistungWSO_Zuletzt_Prefix" xml:space="preserve">
+	<value> --- Last: </value>
+  </data>
+  <data name="LeistungWSO_Remove_Text" xml:space="preserve">
+	<value>Remove</value>
+  </data>
+  <data name="LeistungWSO_Count_Prefix" xml:space="preserve">
+	<value>Count (</value>
+  </data>
+  <data name="LeistungWSO_Count_Suffix" xml:space="preserve">
+	<value>):</value>
+  </data>
+  <data name="LeistungWSO_CountInputHint_Text" xml:space="preserve">
+	<value>Enter the quantity when finishing!</value>
+  </data>
+  <data name="LeistungWSO_OnDemand_Text" xml:space="preserve">
+	<value>On demand!</value>
+  </data>
+  <data name="LeistungWSO_Change_Upper" xml:space="preserve">
+	<value>CHANGE</value>
+  </data>
+  <data name="LeistungWSO_NoPositionsInProgress_Text" xml:space="preserve">
+	<value>No positions in progress.</value>
+  </data>
+  <data name="LeistungWSO_NoOrder_Text" xml:space="preserve">
+	<value>Order: No order</value>
+  </data>
+  <data name="LeistungWSO_Order_Prefix" xml:space="preserve">
+	<value>Order: </value>
+  </data>
+  <data name="LeistungWSO_Category_Prefix" xml:space="preserve">
+	<value>Category: </value>
+  </data>
+  <data name="LeistungWSO_CountSimple_Prefix" xml:space="preserve">
+	<value>Count: </value>
+  </data>
+  <data name="LeistungWSO_CurrentlyInProgress_Text" xml:space="preserve">
+	<value>Currently in progress!</value>
+  </data>
+  <data name="LeistungWSO_Execution_Prefix" xml:space="preserve">
+	<value>Execution </value>
+  </data>
+  <data name="LeistungWSO_Optional_Suffix" xml:space="preserve">
+	<value> (Optional)</value>
+  </data>
+  <data name="LeistungWSO_NotExecutedYet_Text" xml:space="preserve">
+	<value>Has not been executed yet!</value>
+  </data>
+  <data name="LeistungWSO_Overdue_Prefix" xml:space="preserve">
+	<value>Overdue since (days): </value>
+  </data>
+  <data name="LeistungWSO_DueToday_Text" xml:space="preserve">
+	<value>Due today! </value>
+  </data>
+  <data name="LeistungWSO_DueInDays_Prefix" xml:space="preserve">
+	<value>Due in (days) </value>
+  </data>
+  <data name="KategorieWSO_NoCategorySync_Text" xml:space="preserve">
+	<value>No category - please synchronize manually!</value>
+  </data>
+  <data name="KategorieWSO_Direkterfassung_Text" xml:space="preserve">
+	<value>Direct recording</value>
+  </data>
+  <data name="KategorieWSO_Type_Prefix" xml:space="preserve">
+	<value>Type: </value>
+  </data>
+  <data name="KategorieWSO_Season_Summer_Text" xml:space="preserve">
+	<value>Season: Summer</value>
+  </data>
+  <data name="KategorieWSO_Season_Winter_Text" xml:space="preserve">
+	<value>Season: Winter</value>
+  </data>
+  <data name="KategorieWSO_Season_Custom_Text" xml:space="preserve">
+	<value>Season: Custom</value>
+  </data>
+  <data name="WSO_OrderNumber_Prefix" xml:space="preserve">
+	<value>No.: </value>
+  </data>
+  <data name="AuftragWSO_Type_Prefix" xml:space="preserve">
+	<value>Type: </value>
+  </data>
+  <data name="AuftragWSO_UpTo_Text" xml:space="preserve">
+	<value>to</value>
+  </data>
+  <data name="AuftragWSO_NoOrdersAvailable_Suffix" xml:space="preserve">
+	<value> :: No orders available. Please synchronize the data.</value>
+  </data>
+  <data name="AuftragWSO_NoOrdersNoBuilding_Text" xml:space="preserve">
+	<value>No object/orders available. Please synchronize the data.</value>
+  </data>
+  <data name="PersonWSO_Day_Label" xml:space="preserve">
+	<value>Day</value>
+  </data>
+  <data name="PersonWSO_Times_Label" xml:space="preserve">
+	<value>Times</value>
+  </data>
+  <data name="PersonWSO_Pause_Label" xml:space="preserve">
+	<value>Break</value>
+  </data>
+  <data name="Ticket_Priority_Low" xml:space="preserve">
+	<value>Low</value>
+  </data>
+  <data name="Ticket_Priority_Normal" xml:space="preserve">
+	<value>Normal</value>
+  </data>
+  <data name="Ticket_Priority_High" xml:space="preserve">
+	<value>High</value>
+  </data>
+  <data name="Ticket_Priority_Emergency" xml:space="preserve">
+	<value>EMERGENCY</value>
+  </data>
+  <data name="Ticket_Start_Prefix" xml:space="preserve">
+	<value>START: </value>
+  </data>
+  <data name="Ticket_End_Prefix" xml:space="preserve">
+	<value>END: </value>
+  </data>
+  <data name="PersonWSO_NoTimesRetrieved_Text" xml:space="preserve">
+	<value>No times could be retrieved!</value>
+  </data>
+  <data name="MainPage_Pause" xml:space="preserve">
+	<value>PAUZA</value>
+  </data>
+  <data name="MainPage_FinishNow" xml:space="preserve">
+	<value>FINALIZEAZA ACUM</value>
+  </data>
+</root>

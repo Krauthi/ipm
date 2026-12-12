@@ -152,7 +152,7 @@ namespace iPMCloud.Mobile
                     Children = {
                         new Label()
                         {
-                            Text = "Keine Kategorie - Bitte manuell Synchronisieren!",
+                            Text = Services.LocalizationResourceManager.Instance["KategorieWSO_NoCategorySync_Text"],
                             TextColor = Color.FromArgb("#ffcc00"),
                             Margin = new Thickness(3, 0, 5, 1),
                             FontSize = 18,
@@ -222,7 +222,7 @@ namespace iPMCloud.Mobile
             };
             var direct = new Label
             {
-                Text = "Direkterfassung",
+                Text = Services.LocalizationResourceManager.Instance["KategorieWSO_Direkterfassung_Text"],
                 TextColor = Color.FromArgb("#ffcc00"),
                 Margin = new Thickness(7, 0, 0, 0),
                 FontSize = 12,
@@ -231,7 +231,7 @@ namespace iPMCloud.Mobile
                 IsVisible = cat.type == "1",
             };
 
-            string typLb = (cat.saison == "0" ? "" : (cat.saison == "1" ? "Saison: Sommer" : (cat.saison == "2" ? "Saison: Winter" : (cat.saison == "3" ? "Saison: Benutzedefiniert" : ""))));
+            string typLb = (cat.saison == "0" ? "" : (cat.saison == "1" ? Services.LocalizationResourceManager.Instance["KategorieWSO_Season_Summer_Text"] : (cat.saison == "2" ? Services.LocalizationResourceManager.Instance["KategorieWSO_Season_Winter_Text"] : (cat.saison == "3" ? Services.LocalizationResourceManager.Instance["KategorieWSO_Season_Custom_Text"] : ""))));
             var typ = new Label
             {
                 Text = typLb,
@@ -705,7 +705,7 @@ namespace iPMCloud.Mobile
             };
             var id = new Label
             {
-                Text = "Nr.: " + cat.id,
+                Text = Services.LocalizationResourceManager.Instance["WSO_OrderNumber_Prefix"] + cat.id,
                 TextColor = Color.FromArgb("#999999"),
                 Margin = new Thickness(5, 0, 0, 0),
                 FontSize = 12,
@@ -715,7 +715,7 @@ namespace iPMCloud.Mobile
             };
             var direct = new Label
             {
-                Text = "Direkterfassung",
+                Text = Services.LocalizationResourceManager.Instance["KategorieWSO_Direkterfassung_Text"],
                 TextColor = Color.FromArgb("#ffcc00"),
                 Margin = new Thickness(5, 0, 0, 0),
                 FontSize = 12,
@@ -725,7 +725,7 @@ namespace iPMCloud.Mobile
             };
             var typ = new Label
             {
-                Text = "Art: " + cat.art + "   " + (cat.saison == "0" ? "" : (cat.saison == "1" ? "Saison: Sommer" : (cat.saison == "2" ? "Saison: Winter" : (cat.saison == "3" ? "Saison: Benutzedefiniert" : "")))),
+                Text = Services.LocalizationResourceManager.Instance["KategorieWSO_Type_Prefix"] + cat.art + "   " + (cat.saison == "0" ? "" : (cat.saison == "1" ? Services.LocalizationResourceManager.Instance["KategorieWSO_Season_Summer_Text"] : (cat.saison == "2" ? Services.LocalizationResourceManager.Instance["KategorieWSO_Season_Winter_Text"] : (cat.saison == "3" ? Services.LocalizationResourceManager.Instance["KategorieWSO_Season_Custom_Text"] : "")))),
                 TextColor = Color.FromArgb("#999999"),
                 Margin = new Thickness(5, 0, 0, 0),
                 FontSize = 12,

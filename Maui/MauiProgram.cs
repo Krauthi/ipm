@@ -72,6 +72,10 @@ namespace iPMCloud.Mobile
             builder.Services.AddSingleton<IBackgroundSyncService, iPMCloud.Mobile.Platforms.iOS.BackgroundSyncService>();
 #endif
 
+            // Lokalisierung: Singleton-Instanz registrieren, damit sie auch per DI injiziert werden kann.
+            // Die Initialisierung (inkl. Laden der gespeicherten/Systemsprache) erfolgt beim ersten Zugriff.
+            builder.Services.AddSingleton(_ => iPMCloud.Mobile.Services.LocalizationResourceManager.Instance);
+
             // Example: builder.Services.AddSingleton<IImageResizer, ImageResizer>();
             // TODO: Register all services that were previously using DependencyService
 

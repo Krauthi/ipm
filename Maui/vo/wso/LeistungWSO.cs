@@ -219,7 +219,7 @@ namespace iPMCloud.Mobile
             };
             var direkt = new Label
             {
-                Text = "Direkterfassung: " + pos.dstd.ToString("00") + ":" + pos.dmin.ToString("00"),
+                Text = Services.LocalizationResourceManager.Instance["LeistungWSO_Direkterfassung_Prefix"] + pos.dstd.ToString("00") + ":" + pos.dmin.ToString("00"),
                 TextColor = Color.FromArgb("#ffcc00"),
                 Margin = new Thickness(5, 0, 0, 0),
                 FontSize = 12,
@@ -237,12 +237,12 @@ namespace iPMCloud.Mobile
                 }
                 else
                 {
-                    last = "Nicht bekannt!";
+                    last = Services.LocalizationResourceManager.Instance["LeistungWSO_NotKnown_Text"];
                 }
             }
             else
             {
-                last = (pos.prio != null && pos.prio.lastWorkDate != null ? pos.prio.lastWorkDate.Value.ToString("dd.MM.yyyy") : "Nicht bekannt!");
+                last = (pos.prio != null && pos.prio.lastWorkDate != null ? pos.prio.lastWorkDate.Value.ToString("dd.MM.yyyy") : Services.LocalizationResourceManager.Instance["LeistungWSO_NotKnown_Text"]);
             }
             hInfo.Children.Add(imgInfo);
 
@@ -307,7 +307,7 @@ namespace iPMCloud.Mobile
             }
             var typ = new Label
             {
-                Text = pos.timeval + " --- Zuletzt: " + last,
+                Text = pos.timeval + Services.LocalizationResourceManager.Instance["LeistungWSO_Zuletzt_Prefix"] + last,
                 TextColor = Color.FromArgb("#ffcc00"),
                 Margin = new Thickness(5, 0, 0, 0),
                 FontSize = 12,
@@ -404,7 +404,7 @@ namespace iPMCloud.Mobile
             };
             var direkt = new Label
             {
-                Text = "Direkterfassung: " + pos.dstd.ToString("00") + ":" + pos.dmin.ToString("00"),
+                Text = Services.LocalizationResourceManager.Instance["LeistungWSO_Direkterfassung_Prefix"] + pos.dstd.ToString("00") + ":" + pos.dmin.ToString("00"),
                 TextColor = Color.FromArgb("#999999"),
                 Margin = new Thickness(5, 0, 0, 0),
                 FontSize = 12,
@@ -414,7 +414,7 @@ namespace iPMCloud.Mobile
             };
             var typ = new Label
             {
-                Text = pos.timeval + " --- Zuletzt: " + (pos.prio != null && pos.prio.lastWorkDate != null ? pos.prio.lastWorkDate.Value.ToString("dd.MM.yyyy") : "Nicht bekannt!"),
+                Text = pos.timeval + "" + Services.LocalizationResourceManager.Instance["LeistungWSO_Zuletzt_Prefix"] + (pos.prio != null && pos.prio.lastWorkDate != null ? pos.prio.lastWorkDate.Value.ToString("dd.MM.yyyy") : Services.LocalizationResourceManager.Instance["LeistungWSO_NotKnown_Text"]),
                 TextColor = Color.FromArgb("#999999"),
                 Margin = new Thickness(5, 0, 0, 0),
                 FontSize = 12,
@@ -568,7 +568,7 @@ namespace iPMCloud.Mobile
             };
             var status = new Label
             {
-                Text = "Direkterfassung: " + pos.dstd.ToString("00") + ":" + pos.dmin.ToString("00"),
+                Text = Services.LocalizationResourceManager.Instance["LeistungWSO_Direkterfassung_Prefix"] + pos.dstd.ToString("00") + ":" + pos.dmin.ToString("00"),
                 TextColor = Color.FromArgb("#999999"),
                 Margin = new Thickness(5, 0, 0, 0),
                 FontSize = 12,
@@ -578,7 +578,7 @@ namespace iPMCloud.Mobile
             };
             var typ = new Label
             {
-                Text = pos.timeval + " --- Zuletzt: " + (pos.prio != null && pos.prio.lastWorkDate != null ? pos.prio.lastWorkDate.Value.ToString("dd.MM.yyyy") : "Nicht bekannt!"),
+                Text = pos.timeval + "" + Services.LocalizationResourceManager.Instance["LeistungWSO_Zuletzt_Prefix"] + (pos.prio != null && pos.prio.lastWorkDate != null ? pos.prio.lastWorkDate.Value.ToString("dd.MM.yyyy") : Services.LocalizationResourceManager.Instance["LeistungWSO_NotKnown_Text"]),
                 TextColor = Color.FromArgb("#999999"),
                 Margin = new Thickness(5, 0, 0, 0),
                 FontSize = 12,
@@ -725,7 +725,7 @@ namespace iPMCloud.Mobile
             };
             var status = new Label
             {
-                Text = "Direkterfassung: " + pos.dstd.ToString("00") + ":" + pos.dmin.ToString("00"),
+                Text = Services.LocalizationResourceManager.Instance["LeistungWSO_Direkterfassung_Prefix"] + pos.dstd.ToString("00") + ":" + pos.dmin.ToString("00"),
                 TextColor = Color.FromArgb("#999999"),
                 Margin = new Thickness(5, 0, 0, 0),
                 FontSize = 12,
@@ -735,7 +735,7 @@ namespace iPMCloud.Mobile
             };
             var typ = new Label
             {
-                Text = pos.timeval + " --- Zuletzt: " + (pos.prio != null && pos.prio.lastWorkDate != null ? pos.prio.lastWorkDate.Value.ToString("dd.MM.yyyy") : "Nicht bekannt!"),
+                Text = pos.timeval + "" + Services.LocalizationResourceManager.Instance["LeistungWSO_Zuletzt_Prefix"] + (pos.prio != null && pos.prio.lastWorkDate != null ? pos.prio.lastWorkDate.Value.ToString("dd.MM.yyyy") : Services.LocalizationResourceManager.Instance["LeistungWSO_NotKnown_Text"]),
                 TextColor = Color.FromArgb("#999999"),
                 Margin = new Thickness(5, 0, 0, 0),
                 FontSize = 12,
@@ -1030,7 +1030,7 @@ namespace iPMCloud.Mobile
 
             var item = new SwipeItem
             {
-                Text = "Entfernen",
+                Text = Services.LocalizationResourceManager.Instance["LeistungWSO_Remove_Text"],
                 IconImageSource = "trash.png",
                 BackgroundColor = Colors.DarkRed,
                 Command = func,
@@ -1089,7 +1089,7 @@ namespace iPMCloud.Mobile
             };
             var status = new Label
             {
-                Text = "Direkterfassung: " + leistung.dstd.ToString("00") + ":" + leistung.dmin.ToString("00"),
+                Text = Services.LocalizationResourceManager.Instance["LeistungWSO_Direkterfassung_Prefix"] + leistung.dstd.ToString("00") + ":" + leistung.dmin.ToString("00"),
                 TextColor = Color.FromArgb("#999999"),
                 Margin = new Thickness(5, 0, 0, 0),
                 FontSize = 12,
@@ -1133,7 +1133,7 @@ namespace iPMCloud.Mobile
                 };
                 var lbanzahl = new Label()
                 {
-                    Text = "Anzahl (" + Utils.getEinheitStr(leistung.einheit) + "):",
+                    Text = Services.LocalizationResourceManager.Instance["LeistungWSO_Count_Prefix"] + Utils.getEinheitStr(leistung.einheit) + Services.LocalizationResourceManager.Instance["LeistungWSO_Count_Suffix"],
                     TextColor = Color.FromArgb("#aaaaaa"),
                     Margin = new Thickness(0, 0, 0, 0),
                     Padding = new Thickness(5, 0, 0, 0),
@@ -1143,7 +1143,7 @@ namespace iPMCloud.Mobile
                 };
                 var lbanzahl2 = new Label()
                 {
-                    Text = "Die Anzahl geben Sie beim Beenden an!",
+                    Text = Services.LocalizationResourceManager.Instance["LeistungWSO_CountInputHint_Text"],
                     TextColor = Color.FromArgb("#ffcc00"),
                     Margin = new Thickness(0, 0, 0, 0),
                     Padding = new Thickness(5, 0, 0, 0),
@@ -1277,7 +1277,7 @@ namespace iPMCloud.Mobile
                 };
                 var lbMuell = new Label()
                 {
-                    Text = "Nach Bedarf!",
+                    Text = Services.LocalizationResourceManager.Instance["LeistungWSO_OnDemand_Text"],
                     TextColor = Color.FromArgb("#dd9900"),
                     Margin = new Thickness(0, 0, 0, 0),
                     Padding = new Thickness(5, 0, 0, 0),
@@ -1316,7 +1316,7 @@ namespace iPMCloud.Mobile
         {
             var item = new SwipeItem
             {
-                Text = "Entfernen",
+                Text = Services.LocalizationResourceManager.Instance["LeistungWSO_Remove_Text"],
                 IconImageSource = "trash.png",
                 BackgroundColor = Colors.DarkRed,
                 Command = func,
@@ -1375,7 +1375,7 @@ namespace iPMCloud.Mobile
             };
             var status = new Label
             {
-                Text = "Direkterfassung: " + leistung.dstd.ToString("00") + ":" + leistung.dmin.ToString("00"),
+                Text = Services.LocalizationResourceManager.Instance["LeistungWSO_Direkterfassung_Prefix"] + leistung.dstd.ToString("00") + ":" + leistung.dmin.ToString("00"),
                 TextColor = Color.FromArgb("#999999"),
                 Margin = new Thickness(5, 0, 0, 0),
                 FontSize = 12,
@@ -1418,7 +1418,7 @@ namespace iPMCloud.Mobile
                 };
                 var lbanzahl = new Label()
                 {
-                    Text = "Anzahl (" + Utils.getEinheitStr(leistung.einheit) + "):",
+                    Text = Services.LocalizationResourceManager.Instance["LeistungWSO_Count_Prefix"] + Utils.getEinheitStr(leistung.einheit) + Services.LocalizationResourceManager.Instance["LeistungWSO_Count_Suffix"],
                     TextColor = Color.FromArgb("#aaaaaa"),
                     Margin = new Thickness(0, 0, 0, 0),
                     Padding = new Thickness(5, 0, 0, 0),
@@ -1587,7 +1587,7 @@ namespace iPMCloud.Mobile
                 }, 0, 0);
                 hmuellquest.Add(new Label()
                 {
-                    Text = "ÄNDERN",// + ( leistung.inout != null && leistung.inout.inout == 1 ? "RAUSSTELLEN":"REINSTELLEN"),
+                    Text = Services.LocalizationResourceManager.Instance["LeistungWSO_Change_Upper"],// + ( leistung.inout != null && leistung.inout.inout == 1 ? "RAUSSTELLEN":"REINSTELLEN"),
                     TextColor = Color.FromArgb("#ffffff"),
                     Margin = new Thickness(0),
                     Padding = new Thickness(0),
@@ -1830,7 +1830,7 @@ namespace iPMCloud.Mobile
         {
             var item = new SwipeItem
             {
-                Text = "Entfernen",
+                Text = Services.LocalizationResourceManager.Instance["LeistungWSO_Remove_Text"],
                 IconImageSource = "trash.png",
                 BackgroundColor = Colors.DarkRed,
                 Command = func,
@@ -1889,7 +1889,7 @@ namespace iPMCloud.Mobile
             };
             var status = new Label
             {
-                Text = "Direkterfassung: " + leistung.dstd.ToString("00") + ":" + leistung.dmin.ToString("00"),
+                Text = Services.LocalizationResourceManager.Instance["LeistungWSO_Direkterfassung_Prefix"] + leistung.dstd.ToString("00") + ":" + leistung.dmin.ToString("00"),
                 TextColor = Color.FromArgb("#999999"),
                 Margin = new Thickness(5, 0, 0, 0),
                 FontSize = 12,
@@ -1932,7 +1932,7 @@ namespace iPMCloud.Mobile
                 };
                 var lbanzahl = new Label()
                 {
-                    Text = "Anzahl (" + Utils.getEinheitStr(leistung.einheit) + "):",
+                    Text = Services.LocalizationResourceManager.Instance["LeistungWSO_Count_Prefix"] + Utils.getEinheitStr(leistung.einheit) + Services.LocalizationResourceManager.Instance["LeistungWSO_Count_Suffix"],
                     TextColor = Color.FromArgb("#aaaaaa"),
                     Margin = new Thickness(0, 0, 0, 0),
                     Padding = new Thickness(5, 0, 0, 0),
@@ -2101,7 +2101,7 @@ namespace iPMCloud.Mobile
                 }, 0, 0);
                 hmuellquest.Add(new Label()
                 {
-                    Text = "ÄNDERN",// + ( leistung.inout != null && leistung.inout.inout == 1 ? "RAUSSTELLEN":"REINSTELLEN"),
+                    Text = Services.LocalizationResourceManager.Instance["LeistungWSO_Change_Upper"],// + ( leistung.inout != null && leistung.inout.inout == 1 ? "RAUSSTELLEN":"REINSTELLEN"),
                     TextColor = Color.FromArgb("#ffffff"),
                     Margin = new Thickness(0),
                     Padding = new Thickness(0),
@@ -2321,7 +2321,7 @@ namespace iPMCloud.Mobile
                     AppModel.Logger?.Warn("WARN: GetInWorkPositionListView called without allPositionInWork.leistungen.");
                     stack.Children.Add(new Label
                     {
-                        Text = "GetInWorkPositionListView:(NULL) Keine Positionen in Arbeit.",
+                        Text = Services.LocalizationResourceManager.Instance["LeistungWSO_NoPositionsInProgress_Text"],
                         TextColor = Color.FromArgb("#cccccc"),
                         Margin = new Thickness(5, 5, 5, 5),
                         FontSize = 14,
@@ -2404,7 +2404,7 @@ namespace iPMCloud.Mobile
             };
             var order = new Label
             {
-                Text = "Auftrag: Kein Auftrag" ,
+                Text = Services.LocalizationResourceManager.Instance["LeistungWSO_NoOrder_Text"] ,
                 TextColor = Color.FromArgb("#cccccc"),
                 Margin = new Thickness(5, 0, 0, 0),
                 FontSize = 12,
@@ -2650,7 +2650,7 @@ namespace iPMCloud.Mobile
             };
             var order = new Label
             {
-                Text = "Auftrag: " + o.GetMobileText(),
+                Text = Services.LocalizationResourceManager.Instance["LeistungWSO_Order_Prefix"] + o.GetMobileText(),
                 TextColor = Color.FromArgb("#ffffff"),
                 Margin = new Thickness(5, 0, 0, 0),
                 FontSize = 12, 
@@ -2660,7 +2660,7 @@ namespace iPMCloud.Mobile
             };
             var category = new Label
             {
-                Text = "Kategorie: " + c.GetMobileText(),
+                Text = Services.LocalizationResourceManager.Instance["LeistungWSO_Category_Prefix"] + c.GetMobileText(),
                 TextColor = Color.FromArgb("#ffffff"),
                 Margin = new Thickness(5, 0, 0, 0),
                 FontSize = 12,
@@ -2870,7 +2870,7 @@ namespace iPMCloud.Mobile
                 };
                 var lbanzahl = new Label()
                 {
-                    Text = "Anzahl (" + Utils.getEinheitStr(leistung.einheit) + "):",
+                    Text = Services.LocalizationResourceManager.Instance["LeistungWSO_Count_Prefix"] + Utils.getEinheitStr(leistung.einheit) + Services.LocalizationResourceManager.Instance["LeistungWSO_Count_Suffix"],
                     TextColor = Color.FromArgb("#aaaaaa"),
                     Margin = new Thickness(0, 0, 0, 0),
                     Padding = new Thickness(5, 0, 0, 0),
@@ -3059,7 +3059,7 @@ namespace iPMCloud.Mobile
                 //}, 0, 0);
                 //hmuellquest.Add(new Label()
                 //{
-                //    Text = "ÄNDERN",// + ( leistung.inout != null && leistung.inout.inout == 1 ? "RAUSSTELLEN":"REINSTELLEN"),
+                //    Text = Services.LocalizationResourceManager.Instance["LeistungWSO_Change_Upper"],// + ( leistung.inout != null && leistung.inout.inout == 1 ? "RAUSSTELLEN":"REINSTELLEN"),
                 //    TextColor = Color.FromArgb("#ffffff"),
                 //    Margin = new Thickness(0),
                 //    Padding = new Thickness(0),
@@ -3293,7 +3293,7 @@ namespace iPMCloud.Mobile
             };
             var anzahl = new Label
             {
-                Text = "Anzahl: " + lei.anzahl,
+                Text = Services.LocalizationResourceManager.Instance["LeistungWSO_CountSimple_Prefix"] + lei.anzahl,
                 TextColor = Color.FromArgb("#ffcc00"),
                 Margin = new Thickness(5, 0, 0, 0),
                 FontSize = 12,
@@ -3303,7 +3303,7 @@ namespace iPMCloud.Mobile
             };
             var order = new Label
             {
-                Text = "Auftrag: " + o.GetMobileText(),
+                Text = Services.LocalizationResourceManager.Instance["LeistungWSO_Order_Prefix"] + o.GetMobileText(),
                 TextColor = Color.FromArgb("#ffffff"),
                 Margin = new Thickness(5, 0, 0, 0),
                 FontSize = 12,
@@ -3312,7 +3312,7 @@ namespace iPMCloud.Mobile
             };
             var category = new Label
             {
-                Text = "Kategorie: " + c.GetMobileText(),
+                Text = Services.LocalizationResourceManager.Instance["LeistungWSO_Category_Prefix"] + c.GetMobileText(),
                 TextColor = Color.FromArgb("#ffffff"),
                 Margin = new Thickness(5, 0, 0, 0),
                 FontSize = 12,
@@ -3389,7 +3389,7 @@ namespace iPMCloud.Mobile
             {
                 anzahl = new Label
                 {
-                    Text = "Anzahl: " + lei.anzahl,
+                    Text = Services.LocalizationResourceManager.Instance["LeistungWSO_CountSimple_Prefix"] + lei.anzahl,
                     TextColor = Color.FromArgb("#ffcc00"),
                     Margin = new Thickness(5, 0, 0, 0),
                     FontSize = 12,
@@ -3403,7 +3403,7 @@ namespace iPMCloud.Mobile
             {
                 order = new Label
                 {
-                    Text = "Auftrag: " + o.GetMobileText(),
+                    Text = Services.LocalizationResourceManager.Instance["LeistungWSO_Order_Prefix"] + o.GetMobileText(),
                     TextColor = Color.FromArgb("#ffffff"),
                     Margin = new Thickness(5, 0, 0, 0),
                     FontSize = 12,
@@ -3417,7 +3417,7 @@ namespace iPMCloud.Mobile
             {
                 category = new Label
                 {
-                    Text = "Kategorie: " + c.GetMobileText(),
+                    Text = Services.LocalizationResourceManager.Instance["LeistungWSO_Category_Prefix"] + c.GetMobileText(),
                     TextColor = Color.FromArgb("#ffffff"),
                     Margin = new Thickness(5, 0, 0, 0),
                     FontSize = 12,
@@ -3501,7 +3501,7 @@ namespace iPMCloud.Mobile
             };
             var order = new Label
             {
-                Text = "Auftrag: Kein Auftrag",
+                Text = Services.LocalizationResourceManager.Instance["LeistungWSO_NoOrder_Text"],
                 TextColor = Color.FromArgb("#cccccc"),
                 Margin = new Thickness(5, 0, 0, 0),
                 FontSize = 12,
@@ -3565,7 +3565,7 @@ namespace iPMCloud.Mobile
             };
             var lb = new Label()
             {
-                Text = "Aktuell in der Ausführung!",
+                Text = Services.LocalizationResourceManager.Instance["LeistungWSO_CurrentlyInProgress_Text"],
                 TextColor = Color.FromArgb("#ff0000"),
                 Margin = new Thickness(5, 0, 5, 0),
                 FontSize = 14,
@@ -3716,7 +3716,7 @@ namespace iPMCloud.Mobile
             };
             var direkt = new Label
             {
-                Text = "Direkterfassung: " + pos.dstd.ToString("00") + ":" + pos.dmin.ToString("00"),
+                Text = Services.LocalizationResourceManager.Instance["LeistungWSO_Direkterfassung_Prefix"] + pos.dstd.ToString("00") + ":" + pos.dmin.ToString("00"),
                 TextColor = Color.FromArgb("#ffcc00"),
                 Margin = new Thickness(5, 0, 0, 0),
                 FontSize = 12,
@@ -3726,7 +3726,7 @@ namespace iPMCloud.Mobile
             };
             var typ = new Label
             {
-                Text = pos.timeval + " --- Zuletzt: " + (pos.prio != null && pos.prio.lastWorkDate != null ? pos.prio.lastWorkDate.Value.ToString("dd.MM.yyyy") : "Nicht bekannt!"),
+                Text = pos.timeval + "" + Services.LocalizationResourceManager.Instance["LeistungWSO_Zuletzt_Prefix"] + (pos.prio != null && pos.prio.lastWorkDate != null ? pos.prio.lastWorkDate.Value.ToString("dd.MM.yyyy") : Services.LocalizationResourceManager.Instance["LeistungWSO_NotKnown_Text"]),
                 TextColor = Color.FromArgb("#ffcc00"),
                 Margin = new Thickness(5, 0, 0, 0),
                 FontSize = 12,
@@ -3809,7 +3809,7 @@ namespace iPMCloud.Mobile
 
             var direkt = new Label
             {
-                Text = "Direkterfassung: " + pos.dstd.ToString("00") + ":" + pos.dmin.ToString("00"),
+                Text = Services.LocalizationResourceManager.Instance["LeistungWSO_Direkterfassung_Prefix"] + pos.dstd.ToString("00") + ":" + pos.dmin.ToString("00"),
                 TextColor = Color.FromArgb("#ffcc00"),
                 Margin = new Thickness(5, 0, 0, 0),
                 FontSize = 12,
@@ -3820,7 +3820,7 @@ namespace iPMCloud.Mobile
 
             var typ = new Label
             {
-                Text = pos.timeval + " --- Zuletzt: " + (pos.prio != null && pos.prio.lastWorkDate != null ? pos.prio.lastWorkDate.Value.ToString("dd.MM.yyyy") : "Nicht bekannt!"),
+                Text = pos.timeval + "" + Services.LocalizationResourceManager.Instance["LeistungWSO_Zuletzt_Prefix"] + (pos.prio != null && pos.prio.lastWorkDate != null ? pos.prio.lastWorkDate.Value.ToString("dd.MM.yyyy") : Services.LocalizationResourceManager.Instance["LeistungWSO_NotKnown_Text"]),
                 TextColor = Color.FromArgb("#ffcc00"),
                 Margin = new Thickness(5, 0, 0, 0),
                 FontSize = 12,
@@ -3983,7 +3983,7 @@ namespace iPMCloud.Mobile
 
             var direkt = new Label
             {
-                Text = "Direkterfassung: " + pos.dstd.ToString("00") + ":" + pos.dmin.ToString("00"),
+                Text = Services.LocalizationResourceManager.Instance["LeistungWSO_Direkterfassung_Prefix"] + pos.dstd.ToString("00") + ":" + pos.dmin.ToString("00"),
                 TextColor = Color.FromArgb("#ffcc00"),
                 Margin = new Thickness(5, 0, 0, 0),
                 FontSize = 12,
@@ -4097,7 +4097,7 @@ namespace iPMCloud.Mobile
             };
             var direkt = new Label
             {
-                Text = "Direkterfassung: " + pos.dstd.ToString("00") + ":" + pos.dmin.ToString("00"),
+                Text = Services.LocalizationResourceManager.Instance["LeistungWSO_Direkterfassung_Prefix"] + pos.dstd.ToString("00") + ":" + pos.dmin.ToString("00"),
                 TextColor = Color.FromArgb("#ffcc00"),
                 Margin = new Thickness(5, 0, 0, 0),
                 FontSize = 12,
@@ -4107,7 +4107,7 @@ namespace iPMCloud.Mobile
             };
             var typ = new Label
             {
-                Text = pos.timeval + " --- Zuletzt: " + (pos.prio != null && pos.prio.lastWorkDate != null ? pos.prio.lastWorkDate.Value.ToString("dd.MM.yyyy") : "Nicht bekannt!"),
+                Text = pos.timeval + "" + Services.LocalizationResourceManager.Instance["LeistungWSO_Zuletzt_Prefix"] + (pos.prio != null && pos.prio.lastWorkDate != null ? pos.prio.lastWorkDate.Value.ToString("dd.MM.yyyy") : Services.LocalizationResourceManager.Instance["LeistungWSO_NotKnown_Text"]),
                 TextColor = Color.FromArgb("#ffcc00"),
                 Margin = new Thickness(5, 0, 0, 0),
                 FontSize = 12,
@@ -4257,7 +4257,7 @@ namespace iPMCloud.Mobile
                 prio.badgeColor = "#009900";
                 prio.barColor = l.nichtpauschal == 1 ? "#70044320" : "#70ff8000";
                 prio.showBadge = false;
-                prio.warnText = "Ausführung " + (l.nichtpauschal == 1 ? (l.timeval + " (Optional)") : l.timeval);
+                prio.warnText = Services.LocalizationResourceManager.Instance["LeistungWSO_Execution_Prefix"] + (l.nichtpauschal == 1 ? (l.timeval + Services.LocalizationResourceManager.Instance["LeistungWSO_Optional_Suffix"]) : l.timeval);
                 prio.image = l.nichtpauschal == 1 ? "quest.png" : "time.png";
             }
             else if (double.Parse(l.lastwork) == 0 && l.timevaldays > 0)
@@ -4269,7 +4269,7 @@ namespace iPMCloud.Mobile
                 prio.badgeColor = "#009900";
                 prio.barColor = "#70cccccc";
                 prio.showBadge = false;
-                prio.warnText = "Wurde bisher noch nicht ausgeführt!";
+                prio.warnText = Services.LocalizationResourceManager.Instance["LeistungWSO_NotExecutedYet_Text"];
                 //prio.image = model.imagesBase.InfoCircle;
                 prio.image = "ic_info_b.png";//AppModel._Instance.imagesBase.InfoCircle,
             }

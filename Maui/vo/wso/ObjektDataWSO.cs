@@ -151,8 +151,9 @@ namespace iPMCloud.Mobile
 
             var typ2 = new Label
             {
-                Text = "Standort: " + od.mieter + "\nStandort: " + od.mieterb
-                + "\nEichjahr: " + od.eich,
+                Text = Services.LocalizationResourceManager.Instance["ObjektDataWSO_Standort_Prefix"] + od.mieter
+                + "\n" + Services.LocalizationResourceManager.Instance["ObjektDataWSO_Standort_Prefix"] + od.mieterb
+                + "\n" + Services.LocalizationResourceManager.Instance["ObjektDataWSO_Eichjahr_Prefix"] + od.eich,
                 TextColor = Color.FromArgb("#ffcc00"),
                 Margin = new Thickness(5, 0, 0, 0),
                 FontSize = 16,
@@ -257,7 +258,7 @@ namespace iPMCloud.Mobile
 
             var last = new Label
             {
-                Text = "Zuletzt:  " + JavaScriptDateConverter.Convert(long.Parse(od.standdatum)).ToString("dd.MM.yyyy (HH:mm)"),
+                Text = Services.LocalizationResourceManager.Instance["ObjektDataWSO_Zuletzt_Prefix"] + JavaScriptDateConverter.Convert(long.Parse(od.standdatum)).ToString("dd.MM.yyyy (HH:mm)"),
                 TextColor = Color.FromArgb("#00cc00"),
                 VerticalTextAlignment = TextAlignment.End,
                 Margin = new Thickness(5, 0, 0, 0),
@@ -431,8 +432,9 @@ namespace iPMCloud.Mobile
 
             var typ2 = new Label
             {
-                Text = "Standort: " + od.mieter + "\nStandort: " + od.mieterb
-                + "\nEichjahr: " + od.eich,
+                Text = Services.LocalizationResourceManager.Instance["ObjektDataWSO_Standort_Prefix"] + od.mieter
+                + "\n" + Services.LocalizationResourceManager.Instance["ObjektDataWSO_Standort_Prefix"] + od.mieterb
+                + "\n" + Services.LocalizationResourceManager.Instance["ObjektDataWSO_Eichjahr_Prefix"] + od.eich,
                 TextColor = Color.FromArgb("#ffcc00"),
                 Margin = new Thickness(5, 0, 0, 0),
                 FontSize = 16,
@@ -590,7 +592,7 @@ namespace iPMCloud.Mobile
                 })
             });
 
-            var l1 = new Label { Text = "Jahresendablesung", TextColor = Color.FromArgb("#cccccc"), WidthRequest = 125, MinimumWidthRequest = 125, VerticalOptions = LayoutOptions.Center };
+            var l1 = new Label { Text = Services.LocalizationResourceManager.Instance["ObjektDataWSO_Jahresendablesung_Label"], TextColor = Color.FromArgb("#cccccc"), WidthRequest = 125, MinimumWidthRequest = 125, VerticalOptions = LayoutOptions.Center };
             var r1 = new Switch { IsToggled = true, InputTransparent = true };
             model.allAblesegrundStack.Add(1, r1);
             var h1 = new StackLayout()
@@ -609,7 +611,7 @@ namespace iPMCloud.Mobile
                     radioChange2(model, od, l1, 1);
                 })
             });
-            var l2 = new Label { Text = "Ablesung", TextColor = Color.FromArgb("#cccccc"), WidthRequest = 95, MinimumWidthRequest = 95, VerticalOptions = LayoutOptions.Center };
+            var l2 = new Label { Text = Services.LocalizationResourceManager.Instance["ObjektDataWSO_Ablesung_Label"], TextColor = Color.FromArgb("#cccccc"), WidthRequest = 95, MinimumWidthRequest = 95, VerticalOptions = LayoutOptions.Center };
             var r2 = new Switch { IsToggled = false, InputTransparent = true };
             model.allAblesegrundStack.Add(2, r2);
             var h2 = new StackLayout()
@@ -628,7 +630,7 @@ namespace iPMCloud.Mobile
                     radioChange2(model, od, l2, 2);
                 })
             });
-            var l3 = new Label { Text = "Erstablesung", TextColor = Color.FromArgb("#cccccc"), WidthRequest = 125, MinimumWidthRequest = 125, VerticalOptions = LayoutOptions.Center };
+            var l3 = new Label { Text = Services.LocalizationResourceManager.Instance["ObjektDataWSO_Erstablesung_Label"], TextColor = Color.FromArgb("#cccccc"), WidthRequest = 125, MinimumWidthRequest = 125, VerticalOptions = LayoutOptions.Center };
             var r3 = new Switch { IsToggled = false, InputTransparent = true };
             model.allAblesegrundStack.Add(3, r3);
             var h3 = new StackLayout()
@@ -647,7 +649,7 @@ namespace iPMCloud.Mobile
                     radioChange2(model, od, l3, 3);
                 })
             });
-            var l4 = new Label { Text = "Zwischenstand", TextColor = Color.FromArgb("#cccccc"), WidthRequest = 95, MinimumWidthRequest = 95, VerticalOptions = LayoutOptions.Center };
+            var l4 = new Label { Text = Services.LocalizationResourceManager.Instance["ObjektDataWSO_Zwischenstand_Label"], TextColor = Color.FromArgb("#cccccc"), WidthRequest = 95, MinimumWidthRequest = 95, VerticalOptions = LayoutOptions.Center };
             var r4 = new Switch { IsToggled = false, InputTransparent = true };
             model.allAblesegrundStack.Add(4, r4);
             var h4 = new StackLayout()
@@ -667,7 +669,7 @@ namespace iPMCloud.Mobile
                 })
             });
 
-            var l5 = new Label { Text = "Zählerwechsel", TextColor = Color.FromArgb("#cccccc"), WidthRequest = 125, MinimumWidthRequest = 125, VerticalOptions = LayoutOptions.Center };
+            var l5 = new Label { Text = Services.LocalizationResourceManager.Instance["ObjektDataWSO_Zaehlerwechsel_Label"], TextColor = Color.FromArgb("#cccccc"), WidthRequest = 125, MinimumWidthRequest = 125, VerticalOptions = LayoutOptions.Center };
             var r5 = new Switch { IsToggled = false, InputTransparent = true };
             model.allAblesegrundStack.Add(5, r5);
             var h5 = new StackLayout()
@@ -686,7 +688,7 @@ namespace iPMCloud.Mobile
                     radioChange2(model, od, l5, 5);
                 })
             });
-            var l6 = new Label { Text = "Auffüllung", TextColor = Color.FromArgb("#cccccc"), WidthRequest = 95, MinimumWidthRequest = 95, VerticalOptions = LayoutOptions.Center };
+            var l6 = new Label { Text = Services.LocalizationResourceManager.Instance["ObjektDataWSO_Auffuellung_Label"], TextColor = Color.FromArgb("#cccccc"), WidthRequest = 95, MinimumWidthRequest = 95, VerticalOptions = LayoutOptions.Center };
             var r6 = new Switch { IsToggled = false, InputTransparent = true };
             model.allAblesegrundStack.Add(6, r6);
             var h6 = new StackLayout()
@@ -706,7 +708,7 @@ namespace iPMCloud.Mobile
                 })
             });
 
-            var l7 = new Label { Text = "Mieter-/Nutzerwechsel", TextColor = Color.FromArgb("#cccccc"), WidthRequest = 125, MinimumWidthRequest = 125, VerticalOptions = LayoutOptions.Center };
+            var l7 = new Label { Text = Services.LocalizationResourceManager.Instance["ObjektDataWSO_MieterNutzerwechsel_Label"], TextColor = Color.FromArgb("#cccccc"), WidthRequest = 125, MinimumWidthRequest = 125, VerticalOptions = LayoutOptions.Center };
             var r7 = new Switch { IsToggled = false, InputTransparent = true };
             model.allAblesegrundStack.Add(7, r7);
             var h7 = new HorizontalStackLayout()
@@ -725,7 +727,7 @@ namespace iPMCloud.Mobile
                 })
             });
 
-            var l8 = new Label { Text = "Kontrolle", TextColor = Color.FromArgb("#cccccc"), WidthRequest = 95, MinimumWidthRequest = 95, VerticalOptions = LayoutOptions.Center };
+            var l8 = new Label { Text = Services.LocalizationResourceManager.Instance["ObjektDataWSO_Kontrolle_Label"], TextColor = Color.FromArgb("#cccccc"), WidthRequest = 95, MinimumWidthRequest = 95, VerticalOptions = LayoutOptions.Center };
             var r8 = new Switch { IsToggled = false, InputTransparent = true };
             model.allAblesegrundStack.Add(8, r8);
             var h8 = new HorizontalStackLayout()
@@ -829,7 +831,7 @@ namespace iPMCloud.Mobile
                         },
                         new Label
                         {
-                            Text = "JETZT ÜBERNEHMEN", FontSize = 16, TextColor = Colors.White,
+                            Text = Services.LocalizationResourceManager.Instance["ObjektDataWSO_JetztUebernehmen_Upper"], FontSize = 16, TextColor = Colors.White,
                             Padding = new Thickness(0),
                             Margin = new Thickness(0,2,0,0),
                             VerticalOptions = LayoutOptions.Center,

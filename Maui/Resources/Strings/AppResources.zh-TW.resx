@@ -1,0 +1,1466 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>å–æ¶ˆ</value>
+  </data>
+  <data name="Login" xml:space="preserve">
+    <value>ç™»å…¥</value>
+  </data>
+  <data name="LoginButton" xml:space="preserve">
+    <value>ç™»å…¥</value>
+  </data>
+  <data name="Username" xml:space="preserve">
+    <value>ä½¿ç”¨è€…åç¨±:</value>
+  </data>
+  <data name="Password" xml:space="preserve">
+    <value>å¯†ç¢¼:</value>
+  </data>
+  <data name="RememberLogin" xml:space="preserve">
+    <value>è¨˜ä½ç™»å…¥</value>
+  </data>
+  <data name="StartPage_Title1" xml:space="preserve">
+    <value>ä¸€å€‹è§£æ±ºæ–¹æ¡ˆ</value>
+  </data>
+  <data name="StartPage_Title2" xml:space="preserve">
+    <value>ç‚ºæ‚¨çš„ä¼æ¥­</value>
+  </data>
+  <data name="RegisteredAt" xml:space="preserve">
+    <value>å·²è¨»å†Šæ–¼:</value>
+  </data>
+  <data name="AddCompany" xml:space="preserve">
+    <value>æ–°å¢žä¼æ¥­</value>
+  </data>
+  <data name="AddAnotherCompany" xml:space="preserve">
+    <value>æ–°å¢žå¦ä¸€å®¶ä¼æ¥­</value>
+  </data>
+  <data name="SwitchCompany" xml:space="preserve">
+    <value>åˆ‡æ›ä¼æ¥­</value>
+  </data>
+  <data name="Settings_Language" xml:space="preserve">
+    <value>èªžè¨€</value>
+  </data>
+  <data name="Settings_Back" xml:space="preserve">
+    <value>è¿”å›ž</value>
+  </data>
+  <data name="Settings_Title" xml:space="preserve">
+    <value>è¨­å®š</value>
+  </data>
+  <data name="Settings_OpenUploads_Title" xml:space="preserve">
+    <value>å°šæœªä¸Šå‚³çš„è³‡æ–™</value>
+  </data>
+  <data name="Settings_Positionen" xml:space="preserve">
+    <value>é …ç›®: </value>
+  </data>
+  <data name="Settings_OpenUploads_Description" xml:space="preserve">
+    <value>ç”±æ–¼ç¶²è·¯è¦†è“‹ä¸è¶³è€Œå°šæœªä¸Šå‚³çš„è³‡æ–™ï¼Œå¯åœ¨æ­¤æ‰‹å‹•ä¸Šå‚³ã€‚</value>
+  </data>
+  <data name="Settings_UploadNow" xml:space="preserve">
+    <value>ç«‹å³ä¸Šå‚³</value>
+  </data>
+  <data name="Settings_NoOpenUploads" xml:space="preserve">
+    <value>æ²’æœ‰å¾…ä¸Šå‚³çš„è³‡æ–™</value>
+  </data>
+  <data name="Settings_SyncInterval_Title" xml:space="preserve">
+    <value>åŒæ­¥æ™‚é–“é–“éš”</value>
+  </data>
+  <data name="Settings_SyncInterval_Description" xml:space="preserve">
+    <value>è«‹è‡ªè¡Œè¨­å®šä¸­å¤®è³‡æ–™åŒæ­¥çš„æ™‚é–“é–“éš”ã€‚</value>
+  </data>
+  <data name="Settings_Hours" xml:space="preserve">
+    <value>å°æ™‚</value>
+  </data>
+  <data name="Settings_Translation_Title" xml:space="preserve">
+    <value>ç¿»è­¯</value>
+  </data>
+  <data name="Settings_Translation_Description" xml:space="preserve">
+    <value>å°‡åˆ†é¡žæ¨™é¡Œå’Œæœå‹™æ–‡å­—ç¿»è­¯æˆä»¥ä¸‹èªžè¨€:</value>
+  </data>
+  <data name="Settings_Translation_ControlledByBackend" xml:space="preserve">
+    <value>èªžè¨€é¸æ“‡å·²ç”±æ‚¨çš„ç¸½éƒ¨è¨­å®šï¼</value>
+  </data>
+  <data name="Settings_SendLog_Title" xml:space="preserve">
+    <value>å‚³é€æ—¥èªŒè³‡æ–™çµ¦æ”¯æ´åœ˜éšŠ</value>
+  </data>
+  <data name="Settings_SendLog_Description" xml:space="preserve">
+    <value>å¦‚é‡åˆ°å•é¡Œï¼Œæ‚¨å¯ä»¥è—‰æ­¤å°‡æ‡‰ç”¨ç¨‹å¼çš„æ—¥èªŒè³‡æ–™å‚³é€çµ¦æˆ‘å€‘ã€‚é€éŽé€™äº›è³‡æ–™ï¼Œæˆ‘å€‘å¯ä»¥åˆ†æžä¸¦è©•ä¼°å•é¡Œã€‚é€™ä¹Ÿæœ‰åŠ©æ–¼æˆ‘å€‘ç‚ºæ‚¨é–‹ç™¼æ›´ç©©å®šçš„è¡Œå‹•æ‡‰ç”¨ç¨‹å¼ã€‚</value>
+  </data>
+  <data name="Settings_SendLog_Now" xml:space="preserve">
+    <value>ç«‹å³å‚³é€</value>
+  </data>
+  <data name="Settings_SendLog_IncludeCache" xml:space="preserve">
+    <value>åŒ…å«å¿«å–è³‡æ–™ä¸€ä½µå‚³é€</value>
+  </data>
+  <data name="Settings_SendLog_ConfirmTitle" xml:space="preserve">
+    <value>å‚³é€æ”¯æ´æ—¥èªŒ</value>
+  </data>
+  <data name="Settings_SendLog_ConfirmMessage" xml:space="preserve">
+    <value>æ‚¨ç¾åœ¨è¦å°‡æ—¥èªŒè³‡æ–™å‚³é€çµ¦æ”¯æ´åœ˜éšŠå—Žï¼Ÿ</value>
+  </data>
+  <data name="Settings_SendLog_ConfirmAccept" xml:space="preserve">
+    <value>å‚³é€</value>
+  </data>
+  <data name="Settings_SendLog_ConfirmCancel" xml:space="preserve">
+    <value>å–æ¶ˆ</value>
+  </data>
+  <data name="Settings_SendLog_Error" xml:space="preserve">
+    <value>éŒ¯èª¤</value>
+  </data>
+  <data name="Settings_SendLog_ErrorMessage" xml:space="preserve">
+    <value>ç„¡æ³•å‚³é€æ—¥èªŒè³‡æ–™ã€‚</value>
+  </data>
+  <data name="StartPage_LeftBlock" xml:space="preserve">
+    <value>åœç¹žå»ºç¯‰ç‰©ï¼Œé©ç”¨æ–¼
+çœ‹é–€äººæœå‹™
+æˆ¿åœ°ç”¢ç¶­è­·æœå‹™
+å»ºç¯‰æ¸…æ½”äººå“¡
+åœ’è—èˆ‡æ™¯è§€å·¥ç¨‹
+è¨­æ–½ç®¡ç†
+æœå‹™ä¾›æ‡‰å•†
+é‚„æœ‰æ›´å¤š...</value>
+  </data>
+  <data name="StartPage_RightBlock" xml:space="preserve">
+    <value>æ›´å¤šæŽŒæŽ§
+å¿«é€Ÿè¡Œå‹•
+æ›´å°‘æŠ•å…¥
+æ›´å¤§æ•ˆç›Š
+æ›´ä½³å‘ˆç¾
+ä¸€ç«™å¼æœå‹™
+é‚„èƒ½åšåˆ°
+æ›´å¤š...</value>
+  </data>
+  <data name="StartPage_ThankYouForInterest" xml:space="preserve">
+    <value>æ„Ÿè¬æ‚¨çš„é—œæ³¨</value>
+  </data>
+  <data name="StartPage_AppUsageInfo" xml:space="preserve">
+    <value>æ­¤æ‡‰ç”¨ç¨‹å¼åƒ…å¯èˆ‡æˆ‘å€‘çš„ä¸»æ‡‰ç”¨ç¨‹å¼ä¸€èµ·ä½¿ç”¨ã€‚è‹¥è¦ä½¿ç”¨æ­¤æ‡‰ç”¨ç¨‹å¼ï¼Œæ‚¨éœ€è¦æˆ‘å€‘æä¾›çš„ä¼æ¥­ QR ç¢¼ã€‚åªæœ‰ iPM-Cloud æœƒå“¡æ‰èƒ½å–å¾—æ­¤ QR ç¢¼ã€‚</value>
+  </data>
+  <data name="StartPage_LearnMore" xml:space="preserve">
+    <value>äº†è§£æ›´å¤šè«‹é€ è¨ª www.iPM-Cloud.de</value>
+  </data>
+  <data name="StartPage_ScanQrCode" xml:space="preserve">
+    <value>ç«‹å³æŽƒææ‚¨çš„ QR ç¢¼</value>
+  </data>
+  <data name="StartPage_MultipleCompanies" xml:space="preserve">
+    <value>æ‚¨ç‚ºå¤šå®¶ä¼æ¥­å·¥ä½œ</value>
+  </data>
+  <data name="StartPage_OpenUploadsWarning_Title" xml:space="preserve">
+    <value>æœ‰å°šæœªå®Œæˆçš„ä¸Šå‚³ï¼</value>
+  </data>
+  <data name="StartPage_OpenUploadsWarning_Description" xml:space="preserve">
+    <value>åˆ‡æ›å‰è«‹å…ˆä¸Šå‚³ï¼</value>
+  </data>
+  <data name="StartPage_SwitchCompany_Description1" xml:space="preserve">
+    <value>è«‹é¸æ“‡æ‚¨ç›®å‰è¦å·¥ä½œçš„å·²è¨»å†Šä¼æ¥­ï¼Œæˆ–æ–°å¢žå¦ä¸€å®¶ä¼æ¥­ã€‚</value>
+  </data>
+  <data name="StartPage_SwitchCompany_Description2" xml:space="preserve">
+    <value>åˆ‡æ›å‰ï¼Œå¿…é ˆå®Œæˆæ‰€æœ‰å·¥ä½œä¸¦ä¸Šå‚³ï¼</value>
+  </data>
+  <data name="StartPage_RegisteredCompaniesInApp" xml:space="preserve">
+    <value>æ‚¨æ‡‰ç”¨ç¨‹å¼ä¸­å·²è¨»å†Šçš„ä¼æ¥­</value>
+  </data>
+  <data name="StartPage_DataImport_Title" xml:space="preserve">
+    <value>è³‡æ–™åŒ¯å…¥ï¼ˆåƒ…ä¸€æ¬¡ï¼‰</value>
+  </data>
+  <data name="StartPage_DataImport_Description1" xml:space="preserve">
+    <value>èˆŠç‰ˆæœ¬çš„è³‡æ–™å°‡è¢«åŒ¯å…¥åˆ°æ–°ç‰ˆæœ¬ 3.x.x ä¸­ã€‚</value>
+  </data>
+  <data name="StartPage_DataImport_Description2" xml:space="preserve">
+    <value>è«‹ç­‰å¾…è³‡æ–™é·ç§»å®Œæˆã€‚</value>
+  </data>
+  <data name="StartPage_PleaseWaitDoNotClose" xml:space="preserve">
+    <value>è«‹ç¨å€™ - è«‹å‹¿é—œé–‰</value>
+  </data>
+  <data name="StartPage_MigrationWillUnlock" xml:space="preserve">
+    <value>é·ç§»å®Œæˆå¾Œï¼Œæˆ‘å€‘å°‡è§£éŽ–æ­¤ç•«é¢</value>
+  </data>
+  <data name="StartPage_GpsLocation_Title" xml:space="preserve">
+    <value>GPS ä½ç½®</value>
+  </data>
+  <data name="StartPage_GpsLocation_Description" xml:space="preserve">
+    <value>æˆ‘å€‘æƒ³æé†’æ‚¨ï¼Œæ­¤æ‡‰ç”¨ç¨‹å¼æœƒæ“·å– GPS ä½ç½®è³‡æ–™ä¸¦æä¾›çµ¦æ‚¨çš„ä¼æ¥­ã€‚
+
+GPS ä½ç½®è³‡æ–™æœƒåœ¨æ­¤æ‡‰ç”¨ç¨‹å¼ä½¿ç”¨ä¸­ã€èƒŒæ™¯åŸ·è¡Œæˆ–æœªä½¿ç”¨æ™‚è¢«æ“·å–ã€‚
+
+æ‚¨çš„ä¼æ¥­éœ€è¦é€™äº›è³‡æ–™ï¼Œä»¥ä¾¿åœ¨é™„è¿‘è‡¨æ™‚ä»»å‹™å€åŸŸå®‰æŽ’æ‚¨çš„å·¥ä½œèƒ½åŠ›ã€‚
+
+GPS è³‡æ–™ä¹Ÿå¯å”åŠ©æ‚¨å¾žå¾…è¾¦äº‹é …æ¸…å–®å°Žèˆªè‡³å·¥ä½œåœ°é»žã€‚
+
+æ­¤ä½ç½®è³‡æ–™çµ•ä¸æœƒç”¨æ–¼å»£å‘Šæˆ–æ”¯æ´å»£å‘Š/æ”¯æ´æŽ¨å»£ç”¨é€”ã€‚</value>
+  </data>
+  <data name="StartPage_QrInvalid_Title" xml:space="preserve">
+    <value>QR ç¢¼ç„¡æ•ˆï¼</value>
+  </data>
+  <data name="StartPage_QrInvalid_RegisterCompany" xml:space="preserve">
+    <value>æ­¤ QR ç¢¼ç„¡æ³•ç”¨æ–¼é€éŽ iPM-Cloud æ‡‰ç”¨ç¨‹å¼è¨»å†Šä¼æ¥­ã€‚</value>
+  </data>
+  <data name="StartPage_QrInvalid_AddCompany" xml:space="preserve">
+    <value>æ­¤ QR ç¢¼ç„¡æ³•ç”¨æ–¼é€éŽ iPM-Cloud æ‡‰ç”¨ç¨‹å¼è¨»å†Šå…¶ä»–ä¼æ¥­ã€‚</value>
+  </data>
+  <data name="StartPage_QrNotRecognized_Title" xml:space="preserve">
+    <value>ç„¡æ³•è­˜åˆ¥ QR ç¢¼ï¼</value>
+  </data>
+  <data name="StartPage_QrNotRecognizedOrExists_Title" xml:space="preserve">
+    <value>ç„¡æ³•è­˜åˆ¥ QR ç¢¼æˆ–ä¼æ¥­å·²å­˜åœ¨ï¼</value>
+  </data>
+  <data name="Common_OK" xml:space="preserve">
+    <value>ç¢ºå®š</value>
+  </data>
+  <data name="Common_Cancel" xml:space="preserve">
+    <value>å–æ¶ˆ</value>
+  </data>
+  <data name="StartPage_RemoveCompany_Title" xml:space="preserve">
+    <value>ç§»é™¤ä¼æ¥­ï¼Ÿ</value>
+  </data>
+  <data name="StartPage_RemoveCompany_Message" xml:space="preserve">
+    <value>
+
+æ‚¨ç¢ºå®šè¦å¾žæ‡‰ç”¨ç¨‹å¼ä¸­ç§»é™¤æ‰€é¸çš„ä¼æ¥­å—Žï¼Ÿ</value>
+  </data>
+  <data name="StartPage_RemoveCompany_Accept" xml:space="preserve">
+    <value>ç«‹å³ç§»é™¤</value>
+  </data>
+  <data name="StartPage_NoInternet_Title" xml:space="preserve">
+    <value>æ²’æœ‰ç¶²è·¯é€£ç·šï¼</value>
+  </data>
+  <data name="StartPage_NoInternet_Message" xml:space="preserve">
+    <value>æ­¤æ“ä½œéœ€è¦ç¶²è·¯é€£ç·šï¼</value>
+  </data>
+  <data name="StartPage_LoginError_Title" xml:space="preserve">
+    <value>éŒ¯èª¤ï¼</value>
+  </data>
+  <data name="StartPage_LoginError_Message" xml:space="preserve">
+    <value>ç™»å…¥æ™‚ç™¼ç”ŸéŒ¯èª¤ã€‚è«‹å†è©¦ä¸€æ¬¡ï¼</value>
+  </data>
+  <data name="StartPage_AddCompany_Title" xml:space="preserve">
+    <value>æ–°å¢žä¼æ¥­ï¼Ÿ</value>
+  </data>
+  <data name="StartPage_AddCompany_Message" xml:space="preserve">
+    <value>æ‚¨ç¢ºå®šè¦è¨»å†Šå¦ä¸€å®¶ä¼æ¥­å—Žï¼Ÿ
+
+å¦‚æžœè¨»å†Šäº†å¤šå®¶ä¼æ¥­ï¼Œæ‚¨å¯ä»¥é¸æ“‡ç›®å‰ç‚ºå“ªä¸€å®¶å·¥ä½œã€‚
+
+ä½†è«‹æ³¨æ„ï¼Œå¿…é ˆå…ˆå®Œæˆä¸€å®¶ä¼æ¥­çš„å·¥ä½œ/æœå‹™ï¼Œæ‰èƒ½åœ¨å¦ä¸€å®¶å·²è¨»å†Šçš„ä¼æ¥­ä¸­å·¥ä½œã€‚</value>
+  </data>
+  <data name="StartPage_DeleteRegistration_Title" xml:space="preserve">
+    <value>åˆªé™¤è¨»å†Šï¼Ÿ</value>
+  </data>
+  <data name="StartPage_DeleteRegistration_Message" xml:space="preserve">
+    <value>æ‚¨ç¢ºå®šè¦åˆªé™¤æ­¤è¨»å†Šå—Žï¼Ÿ
+
+</value>
+  </data>
+  <data name="StartPage_DeleteRegistration_Accept" xml:space="preserve">
+    <value>ç«‹å³åˆªé™¤</value>
+  </data>
+  <data name="StartPage_LoginFailed_Title" xml:space="preserve">
+    <value>ç„¡æ³•ç™»å…¥ï¼</value>
+  </data>
+  <data name="StartPage_LoginFailed_MustGoOnline" xml:space="preserve">
+    <value>éŒ¯èª¤ï¼šå¿…é ˆé€£ç·šï¼Œä½†ç›®å‰ç„¡æ³•é€£ç·šï¼</value>
+  </data>
+  <data name="Common_Back" xml:space="preserve">
+    <value>è¿”å›ž</value>
+  </data>
+  <data name="MainPage_TextColon" xml:space="preserve">
+    <value>æ–‡å­—:</value>
+  </data>
+  <data name="MainPage_Orders" xml:space="preserve">
+    <value>è¨‚å–®</value>
+  </data>
+  <data name="MainPage_LogFileSendFailedDetail" xml:space="preserve">
+    <value>å·²å˜—è©¦å°‡æ—¥èªŒæª”å‚³é€çµ¦ iPM-Cloud æ”¯æ´åœ˜éšŠï¼Œä½†æœªèƒ½æˆåŠŸåŸ·è¡Œã€‚è«‹æª¢æŸ¥æ‚¨æ˜¯å¦è™•æ–¼é€£ç·šç‹€æ…‹æˆ–èƒ½é€£ä¸Šç¶²éš›ç¶²è·¯ã€‚</value>
+  </data>
+  <data name="MainPage_MyTimes" xml:space="preserve">
+    <value>æˆ‘çš„æ™‚é–“</value>
+  </data>
+  <data name="MainPage_Max3Images" xml:space="preserve">
+    <value>æœ€å¤š 3 å¼µåœ–ç‰‡</value>
+  </data>
+  <data name="MainPage_Todos" xml:space="preserve">
+    <value>å¾…è¾¦äº‹é …</value>
+  </data>
+  <data name="MainPage_FinishOpenExecutionsQuestion" xml:space="preserve">
+    <value>æ‚¨è¦ç¾åœ¨çµæŸæœªå®Œæˆçš„åŸ·è¡Œé …ç›®å—Žï¼Ÿ</value>
+  </data>
+  <data name="MainPage_Checklists" xml:space="preserve">
+    <value>æ¸…å–®</value>
+  </data>
+  <data name="MainPage_Synchronize" xml:space="preserve">
+    <value>åŒæ­¥</value>
+  </data>
+  <data name="MainPage_ChoosePositions" xml:space="preserve">
+    <value>é¸æ“‡é …ç›®</value>
+  </data>
+  <data name="MainPage_Select" xml:space="preserve">
+    <value>é¸æ“‡</value>
+  </data>
+  <data name="MainPage_ViewSelection" xml:space="preserve">
+    <value>æª¢è¦–é¸æ“‡</value>
+  </data>
+  <data name="MainPage_StayInNetworkRange" xml:space="preserve">
+    <value>è«‹ç•™åœ¨æœ‰è¨Šè™Ÿçš„ç¶²è·¯ç¯„åœå…§æˆ– WLAN ç¯„åœå…§ï¼</value>
+  </data>
+  <data name="MainPage_Since" xml:space="preserve">
+    <value>è‡ª</value>
+  </data>
+  <data name="MainPage_SelectPersonForPlannedWorks" xml:space="preserve">
+    <value>é¸æ“‡æ‚¨æƒ³æª¢è¦–å…¶è¨ˆç•«å·¥ä½œçš„äººå“¡:</value>
+  </data>
+  <data name="MainPage_PleaseMakeSelection" xml:space="preserve">
+    <value>è«‹é€²è¡Œé¸æ“‡ï¼</value>
+  </data>
+  <data name="MainPage_EndOfWork" xml:space="preserve">
+    <value>ä¸‹ç­</value>
+  </data>
+  <data name="MainPage_Ticket_Upper" xml:space="preserve">
+    <value>ç¥¨å–®</value>
+  </data>
+  <data name="MainPage_All" xml:space="preserve">
+    <value>å…¨éƒ¨</value>
+  </data>
+  <data name="MainPage_Paused" xml:space="preserve">
+    <value>å·²æš«åœ</value>
+  </data>
+  <data name="MainPage_Apply_Upper" xml:space="preserve">
+    <value>å¥—ç”¨</value>
+  </data>
+  <data name="MainPage_SettingsAndMore" xml:space="preserve">
+    <value>è¨­å®šåŠå…¶ä»–</value>
+  </data>
+  <data name="MainPage_BookNow_Upper" xml:space="preserve">
+    <value>ç«‹å³é ç´„</value>
+  </data>
+  <data name="MainPage_AboutIpmCloud" xml:space="preserve">
+    <value>é—œæ–¼ iPM-Cloud(c)</value>
+  </data>
+  <data name="MainPage_DecideWhatToDo" xml:space="preserve">
+    <value>è«‹åœ¨æ­¤æ±ºå®šæ‚¨å¯¦éš›è¦åŸ·è¡Œçš„æ“ä½œã€‚</value>
+  </data>
+  <data name="MainPage_Finish_Upper" xml:space="preserve">
+    <value>å®Œæˆ</value>
+  </data>
+  <data name="MainPage_SubmitChecklist" xml:space="preserve">
+    <value>æäº¤æ¸…å–®</value>
+  </data>
+  <data name="MainPage_Login" xml:space="preserve">
+    <value>ç™»å…¥</value>
+  </data>
+  <data name="MainPage_Rebook" xml:space="preserve">
+    <value>è£œç™»</value>
+  </data>
+  <data name="MainPage_Done" xml:space="preserve">
+    <value>å·²å®Œæˆ</value>
+  </data>
+  <data name="MainPage_Complete" xml:space="preserve">
+    <value>å®Œæˆ</value>
+  </data>
+  <data name="MainPage_ChooseCategory" xml:space="preserve">
+    <value>é¸æ“‡åˆ†é¡ž</value>
+  </data>
+  <data name="MainPage_AllMandatoryQuestionsRequired" xml:space="preserve">
+    <value>å¿…é ˆå›žç­”æ‰€æœ‰å¿…å¡«å•é¡Œï¼</value>
+  </data>
+  <data name="MainPage_MyBookedTimes" xml:space="preserve">
+    <value>æˆ‘é è¨‚çš„æ™‚é–“</value>
+  </data>
+  <data name="MainPage_More" xml:space="preserve">
+    <value>æ›´å¤š</value>
+  </data>
+  <data name="MainPage_DeleteChecklistQuestion" xml:space="preserve">
+    <value>åˆªé™¤æ¸…å–®ï¼Ÿ</value>
+  </data>
+  <data name="MainPage_AddPhotosFromGalleryOrCamera" xml:space="preserve">
+    <value>åœ¨æ­¤å¾žç›¸ç°¿æˆ–ç›´æŽ¥é€éŽç›¸æ©Ÿæ–°å¢žç…§ç‰‡ã€‚</value>
+  </data>
+  <data name="MainPage_FinishExecutionsQuestion" xml:space="preserve">
+    <value>æ‚¨ç¢ºå®šè¦ç¾åœ¨çµæŸæ‚¨çš„åŸ·è¡Œé …ç›®å—Žï¼Ÿ</value>
+  </data>
+  <data name="MainPage_Craftsman" xml:space="preserve">
+    <value>æŠ€å¸«</value>
+  </data>
+  <data name="MainPage_SyncColon" xml:space="preserve">
+    <value>åŒæ­¥:</value>
+  </data>
+  <data name="MainPage_MayTakeMinutesDoNotTurnOff" xml:space="preserve">
+    <value>é€™å¯èƒ½éœ€è¦å¹¾åˆ†é˜ï¼è«‹å‹¿é—œé–‰ï¼</value>
+  </data>
+  <data name="MainPage_Document_Upper" xml:space="preserve">
+    <value>è¨˜éŒ„</value>
+  </data>
+  <data name="MainPage_StartExecutionQuestion" xml:space="preserve">
+    <value>æ‚¨ç¢ºå®šè¦é–‹å§‹åŸ·è¡Œæ‚¨çš„é¸æ“‡å—Žï¼Ÿ</value>
+  </data>
+  <data name="MainPage_FinishTicket_Upper" xml:space="preserve">
+    <value>çµæŸç¥¨å–®</value>
+  </data>
+  <data name="MainPage_Optional" xml:space="preserve">
+    <value>é¸æ“‡æ€§</value>
+  </data>
+  <data name="MainPage_CurrentlyWorkingOn" xml:space="preserve">
+    <value>æ‚¨ç›®å‰æ­£åœ¨è™•ç†çš„é …ç›®</value>
+  </data>
+  <data name="MainPage_ScanQrCode" xml:space="preserve">
+    <value>æŽƒæ QR ç¢¼</value>
+  </data>
+  <data name="MainPage_Last" xml:space="preserve">
+    <value>æœ€è¿‘</value>
+  </data>
+  <data name="MainPage_Settings" xml:space="preserve">
+    <value>è¨­å®š</value>
+  </data>
+  <data name="MainPage_Current" xml:space="preserve">
+    <value>ç›®å‰</value>
+  </data>
+  <data name="MainPage_PointCameraAtQrCode" xml:space="preserve">
+    <value>è«‹å°‡ç›¸æ©Ÿå°æº– QR ç¢¼ã€‚</value>
+  </data>
+  <data name="MainPage_OpenPlural" xml:space="preserve">
+    <value>æœªè™•ç†</value>
+  </data>
+  <data name="MainPage_Monday" xml:space="preserve">
+    <value>æ˜ŸæœŸä¸€</value>
+  </data>
+  <data name="MainPage_DeleteNow_Upper" xml:space="preserve">
+    <value>ç«‹å³åˆªé™¤</value>
+  </data>
+  <data name="MainPage_OnDemand" xml:space="preserve">
+    <value>æŒ‰éœ€æ±‚</value>
+  </data>
+  <data name="MainPage_Positions" xml:space="preserve">
+    <value>é …ç›®</value>
+  </data>
+  <data name="MainPage_InProgress" xml:space="preserve">
+    <value>é€²è¡Œä¸­</value>
+  </data>
+  <data name="MainPage_BackToLogin" xml:space="preserve">
+    <value>è¿”å›žç™»å…¥</value>
+  </data>
+  <data name="MainPage_OpenDue" xml:space="preserve">
+    <value>æœªå®Œæˆ/åˆ°æœŸ</value>
+  </data>
+  <data name="MainPage_Open" xml:space="preserve">
+    <value>æœªå®Œæˆ</value>
+  </data>
+  <data name="MainPage_SelectPerson" xml:space="preserve">
+    <value>é¸æ“‡äººå“¡</value>
+  </data>
+  <data name="MainPage_WorksServices" xml:space="preserve">
+    <value>å·¥ä½œ/æœå‹™</value>
+  </data>
+  <data name="MainPage_OpenExecutionsWarning" xml:space="preserve">
+    <value>æ‚¨é‚„æœ‰å°šæœªçµæŸçš„åŸ·è¡Œé …ç›®ã€‚åœ¨é›¢é–‹ç‰©ä»¶å‰ï¼Œå‹™å¿…çµæŸè©²ç‰©ä»¶ä¸Šæ‰€æœ‰æœªå®Œæˆçš„é …ç›®ï¼</value>
+  </data>
+  <data name="MainPage_MyTour" xml:space="preserve">
+    <value>æˆ‘çš„è·¯ç·š</value>
+  </data>
+  <data name="MainPage_EditChecklist" xml:space="preserve">
+    <value>ç·¨è¼¯æ¸…å–®</value>
+  </data>
+  <data name="MainPage_LastObject" xml:space="preserve">
+    <value>æœ€å¾Œç‰©ä»¶:</value>
+  </data>
+  <data name="MainPage_LeaveObject_Upper" xml:space="preserve">
+    <value>é›¢é–‹ç‰©ä»¶</value>
+  </data>
+  <data name="MainPage_CounterReadings" xml:space="preserve">
+    <value>è¨ˆé‡è¡¨è®€æ•¸</value>
+  </data>
+  <data name="MainPage_ControlTasks" xml:space="preserve">
+    <value>ç®¡æŽ§ä»»å‹™</value>
+  </data>
+  <data name="MainPage_Products" xml:space="preserve">
+    <value>ç”¢å“</value>
+  </data>
+  <data name="MainPage_SendLogDataQuestion" xml:space="preserve">
+    <value>æ‚¨å°‡é€éŽæ­¤æ–¹å¼æŠŠæ—¥èªŒè³‡æ–™å‚³é€çµ¦ iPM-Cloud æ”¯æ´åœ˜éšŠé€²è¡Œå•é¡Œåˆ†æžã€‚æ‚¨ç¢ºå®šè¦ç¾åœ¨å‚³é€æ­¤æ—¥èªŒè³‡æ–™å—Žï¼Ÿ</value>
+  </data>
+  <data name="MainPage_Order_Upper" xml:space="preserve">
+    <value>è¨‚å–®</value>
+  </data>
+  <data name="MainPage_FinishNowQuestion" xml:space="preserve">
+    <value>ç«‹å³çµæŸï¼Ÿ</value>
+  </data>
+  <data name="MainPage_OneMomentPlease" xml:space="preserve">
+    <value>è«‹ç¨å€™</value>
+  </data>
+  <data name="MainPage_AllAnswersLost" xml:space="preserve">
+    <value>ç›®å‰ç‚ºæ­¢è™•ç†çš„æ‰€æœ‰å•é¡Œéƒ½å°‡å› æ­¤éºå¤±ï¼</value>
+  </data>
+  <data name="MainPage_ReadToday" xml:space="preserve">
+    <value>ä»Šæ—¥å·²è®€å–</value>
+  </data>
+  <data name="MainPage_FinishTicketQuestion" xml:space="preserve">
+    <value>æ‚¨ç¢ºå®šè¦ç¾åœ¨çµæŸæ­¤ç¥¨å–®å—Žï¼Ÿ</value>
+  </data>
+  <data name="MainPage_PlannedTasks" xml:space="preserve">
+    <value>è¨ˆç•«ä»»å‹™</value>
+  </data>
+  <data name="MainPage_Status0Of0" xml:space="preserve">
+    <value>ç‹€æ…‹: 0 / 0</value>
+  </data>
+  <data name="MainPage_PutOut_Upper" xml:space="preserve">
+    <value>å–å‡º</value>
+  </data>
+  <data name="MainPage_TicketsTrailingSpace" xml:space="preserve">
+    <value>ç¥¨å–® </value>
+  </data>
+  <data name="MainPage_ChecklistTimeTrackedInfo" xml:space="preserve">
+    <value>ä¸€æ—¦æ‚¨å•Ÿå‹•æ¸…å–®ï¼Œä¹Ÿæœƒè¨˜éŒ„å…¶å·¥ä½œæ™‚é–“ã€‚å› æ­¤æ‡‰åœ¨ä¸€æ¬¡ä½œæ¥­ä¸­å®Œæˆæ­¤æ¸…å–®ã€‚</value>
+  </data>
+  <data name="MainPage_SendToSupport" xml:space="preserve">
+    <value>å‚³é€çµ¦æ”¯æ´åœ˜éšŠ (iPM-Cloud)</value>
+  </data>
+  <data name="MainPage_Categories" xml:space="preserve">
+    <value>åˆ†é¡ž</value>
+  </data>
+  <data name="MainPage_Close_Upper" xml:space="preserve">
+    <value>é—œé–‰</value>
+  </data>
+  <data name="MainPage_ChangeWastePosition_Upper" xml:space="preserve">
+    <value>è®Šæ›´å»¢æ£„ç‰©é …ç›®</value>
+  </data>
+  <data name="MainPage_DueWithin7Days" xml:space="preserve">
+    <value>7 å¤©å…§åˆ°æœŸ</value>
+  </data>
+  <data name="MainPage_PutIn_Upper" xml:space="preserve">
+    <value>æ”¾å…¥</value>
+  </data>
+  <data name="MainPage_EgWinterService" xml:space="preserve">
+    <value>ä¾‹å¦‚:å†¬å­£æœå‹™</value>
+  </data>
+  <data name="MainPage_ChecklistColon" xml:space="preserve">
+    <value>æ¸…å–®:</value>
+  </data>
+  <data name="MainPage_PastOpen" xml:space="preserve">
+    <value>éŽåŽ»æœªå®Œæˆ</value>
+  </data>
+  <data name="MainPage_ObjectSelection" xml:space="preserve">
+    <value>ç‰©ä»¶é¸æ“‡</value>
+  </data>
+  <data name="MainPage_Reload" xml:space="preserve">
+    <value>é‡æ–°è¼‰å…¥</value>
+  </data>
+  <data name="MainPage_StartNow_Upper" xml:space="preserve">
+    <value>ç«‹å³é–‹å§‹</value>
+  </data>
+  <data name="MainPage_CraftsmanListForObjects" xml:space="preserve">
+    <value>ç‰©ä»¶å°æ‡‰çš„æŠ€å¸«æ¸…å–®</value>
+  </data>
+  <data name="MainPage_Object" xml:space="preserve">
+    <value>ç‰©ä»¶</value>
+  </data>
+  <data name="MainPage_ToSelectedObject" xml:space="preserve">
+    <value>å‰å¾€æ‰€é¸ç‰©ä»¶</value>
+  </data>
+  <data name="MainPage_SelectDay" xml:space="preserve">
+    <value>é¸æ“‡æ—¥æœŸ</value>
+  </data>
+  <data name="MainPage_SelectWorks" xml:space="preserve">
+    <value>é¸æ“‡å·¥ä½œ</value>
+  </data>
+  <data name="MainPage_FinishNow_Upper" xml:space="preserve">
+    <value>ç«‹å³çµæŸ</value>
+  </data>
+  <data name="MainPage_CorrectWastePosition" xml:space="preserve">
+    <value>å¦‚æžœå»¢æ£„ç‰©é …ç›®èˆ‡é æœŸä¸åŒï¼Œæ‚¨å¯ä»¥åœ¨æ­¤æ›´æ­£è©²é …ç›®ã€‚</value>
+  </data>
+  <data name="MainPage_EditChecklistNowQuestion" xml:space="preserve">
+    <value>æ‚¨è¦ç¾åœ¨ç·¨è¼¯æ¸…å–®å—Žï¼Ÿ</value>
+  </data>
+  <data name="MainPage_PrivacyImprint" xml:space="preserve">
+    <value>GDPR ç‰ˆæ¬Šè²æ˜Ž</value>
+  </data>
+  <data name="MainPage_AdditionalInformation" xml:space="preserve">
+    <value>é¡å¤–è³‡è¨Š</value>
+  </data>
+  <data name="MainPage_Description" xml:space="preserve">
+    <value>æè¿°</value>
+  </data>
+  <data name="MainPage_UploadBeforeCompanySwitch" xml:space="preserve">
+    <value>åˆ‡æ›ä¼æ¥­å‰è«‹å…ˆä¸Šå‚³ï¼</value>
+  </data>
+  <data name="MainPage_DataSyncing" xml:space="preserve">
+    <value>è³‡æ–™åŒæ­¥ä¸­</value>
+  </data>
+  <data name="MainPage_Done_Upper" xml:space="preserve">
+    <value>å®Œæˆ</value>
+  </data>
+  <data name="MainPage_DoNotCloseWaitForSync" xml:space="preserve">
+    <value>è«‹å‹¿é—œé–‰ï¼Œè«‹ç­‰å¾…åŒæ­¥ç¨‹åºå®Œæˆã€‚</value>
+  </data>
+  <data name="MainPage_CounterColon" xml:space="preserve">
+    <value>è¨ˆé‡è¡¨:</value>
+  </data>
+  <data name="MainPage_RebookNow_Upper" xml:space="preserve">
+    <value>ç«‹å³è£œç™»</value>
+  </data>
+  <data name="MainPage_CompletedToday" xml:space="preserve">
+    <value>ä»Šæ—¥å·²å®Œæˆ</value>
+  </data>
+  <data name="MainPage_InfoNote" xml:space="preserve">
+    <value>ä¾›åƒè€ƒï¼</value>
+  </data>
+  <data name="MainPage_SyncFailed" xml:space="preserve">
+    <value>åŒæ­¥å¤±æ•—ï¼</value>
+  </data>
+  <data name="MainPage_ShowAll" xml:space="preserve">
+    <value>é¡¯ç¤ºå…¨éƒ¨</value>
+  </data>
+  <data name="MainPage_DirectBookWithoutScan_Upper" xml:space="preserve">
+    <value>ç„¡éœ€æŽƒæç›´æŽ¥é ç´„</value>
+  </data>
+  <data name="MainPage_CancelDeleteChecklistQuestion" xml:space="preserve">
+    <value>æ‚¨ç¢ºå®šè¦å–æ¶ˆä¸¦åˆªé™¤æ­¤æœªå®Œæˆçš„æ¸…å–®å—Žï¼Ÿ</value>
+  </data>
+  <data name="MainPage_BookDirectServiceInfo" xml:space="preserve">
+    <value>åœ¨æ­¤é ç´„å¯ç›´æŽ¥é ç´„çš„æœå‹™ï¼Œç„¡éœ€åœ¨ç‰©ä»¶ä¸Šé€²è¡ŒæŽƒå…¥èˆ‡æŽƒå‡ºã€‚</value>
+  </data>
+  <data name="MainPage_YourSelection_Upper" xml:space="preserve">
+    <value>æ‚¨çš„é¸æ“‡</value>
+  </data>
+  <data name="MainPage_PhotoNote" xml:space="preserve">
+    <value>ç…§ç‰‡/å‚™è¨»</value>
+  </data>
+  <data name="MainPage_CurrentWorks" xml:space="preserve">
+    <value>ç›®å‰å·¥ä½œ</value>
+  </data>
+  <data name="MainPage_DoNotCloseAppDuringDownload" xml:space="preserve">
+    <value>è«‹å‹¿çµæŸæ‡‰ç”¨ç¨‹å¼æˆ–å°‡å…¶åˆ‡æ›åˆ°èƒŒæ™¯ï¼æ­¤ä¸‹è¼‰ç¨‹åºå¿…é ˆé †åˆ©å®Œæˆï¼</value>
+  </data>
+  <data name="MainPage_SendNow_Upper" xml:space="preserve">
+    <value>ç«‹å³å‚³é€</value>
+  </data>
+  <data name="MainPage_CancelScan" xml:space="preserve">
+    <value>å–æ¶ˆæŽƒæ</value>
+  </data>
+  <data name="MainPage_StartChecklistNowQuestion" xml:space="preserve">
+    <value>ç¾åœ¨é–‹å§‹æ¸…å–®ï¼Ÿ</value>
+  </data>
+  <data name="MainPage_RestartNow_Upper" xml:space="preserve">
+    <value>ç«‹å³é‡æ–°é–‹å§‹</value>
+  </data>
+  <data name="MainPage_SearchResultLimited30" xml:space="preserve">
+    <value>ç‰©ä»¶æœå°‹çµæžœæœ€å¤šé™åˆ¶ç‚º 30 å€‹ç‰©ä»¶</value>
+  </data>
+  <data name="MainPage_Cancel_Upper" xml:space="preserve">
+    <value>å–æ¶ˆ</value>
+  </data>
+  <data name="MainPage_Next_Upper" xml:space="preserve">
+    <value>ä¸‹ä¸€æ­¥</value>
+  </data>
+  <data name="MainPage_AndSave" xml:space="preserve">
+    <value>ä¸¦å„²å­˜</value>
+  </data>
+  <data name="MainPage_Worker" xml:space="preserve">
+    <value>å“¡å·¥</value>
+  </data>
+  <data name="MainPage_DueTasks" xml:space="preserve">
+    <value>åˆ°æœŸä»»å‹™</value>
+  </data>
+  <data name="MainPage_AddedToQuestion" xml:space="preserve">
+    <value>å°‡æ–°å¢žè‡³ä»¥ä¸‹å•é¡Œ:</value>
+  </data>
+  <data name="MainPage_DataTranslating" xml:space="preserve">
+    <value>è³‡æ–™ç¿»è­¯ä¸­</value>
+  </data>
+  <data name="MainPage_CurrentTicket" xml:space="preserve">
+    <value>ç›®å‰ç¥¨å–®</value>
+  </data>
+  <data name="MainPage_ToCurrentExecutions" xml:space="preserve">
+    <value>å‰å¾€ç›®å‰åŸ·è¡Œé …ç›®</value>
+  </data>
+  <data name="MainPage_Total" xml:space="preserve">
+    <value>ç¸½è¨ˆ</value>
+  </data>
+  <data name="MainPage_Counter" xml:space="preserve">
+    <value>è¨ˆé‡è¡¨</value>
+  </data>
+  <data name="MainPage_Menu_Upper" xml:space="preserve">
+    <value>é¸å–®</value>
+  </data>
+  <data name="MainPage_ScanObject" xml:space="preserve">
+    <value>æŽƒæç‰©ä»¶</value>
+  </data>
+  <data name="MainPage_SendToSupportFailed" xml:space="preserve">
+    <value>å‚³é€çµ¦ iPM-Cloud æ”¯æ´åœ˜éšŠæœªæˆåŠŸï¼</value>
+  </data>
+  <data name="MainPage_ScanningAutomatic" xml:space="preserve">
+    <value>æŽƒæå°‡è‡ªå‹•é€²è¡Œ</value>
+  </data>
+  <data name="MainPage_TranslationColon" xml:space="preserve">
+    <value>ç¿»è­¯:</value>
+  </data>
+  <data name="MainPage_SearchObject" xml:space="preserve">
+    <value>æœå°‹ç‰©ä»¶:</value>
+  </data>
+  <data name="MainPage_OriginalObjectNotScanned" xml:space="preserve">
+    <value>çµæŸä¸Šæ¬¡åŸ·è¡Œé …ç›®æ™‚ï¼ŒæœªæŽƒæåŽŸå§‹ç‰©ä»¶ï¼</value>
+  </data>
+  <data name="MainPage_Signature" xml:space="preserve">
+    <value>ç°½å</value>
+  </data>
+  <data name="MainPage_OpenUploadsExist" xml:space="preserve">
+    <value>æœ‰å°šæœªå®Œæˆçš„ä¸Šå‚³ï¼</value>
+  </data>
+  <data name="MainPage_StartManualSync" xml:space="preserve">
+    <value>é–‹å§‹æ‰‹å‹•åŒæ­¥</value>
+  </data>
+  <data name="MainPage_NoneAvailable" xml:space="preserve">
+    <value>ç„¡å¯ç”¨é …ç›®ï¼</value>
+  </data>
+  <data name="MainPage_MyPlanListNotLoaded" xml:space="preserve">
+    <value>æˆ‘çš„è¨ˆç•«æ¸…å–®: - å°šæœªè¼‰å…¥ï¼</value>
+  </data>
+  <data name="MainPage_RebookQuestion" xml:space="preserve">
+    <value>è£œç™»ï¼Ÿ</value>
+  </data>
+  <data name="MainPage_Document" xml:space="preserve">
+    <value>è¨˜éŒ„</value>
+  </data>
+  <data name="Common_Back_Upper" xml:space="preserve">
+    <value>è¿”å›ž</value>
+  </data>
+  <data name="MainPage_GenericError_Title" xml:space="preserve">
+    <value>éŒ¯èª¤ï¼</value>
+  </data>
+  <data name="MainPage_GenericError_Message" xml:space="preserve">
+    <value>ç™¼ç”ŸéŒ¯èª¤ï¼è«‹é€éŽè¨­å®šå°‡è¡Œå‹•è£ç½®æ—¥èªŒå‚³é€çµ¦æˆ‘å€‘ï¼Œä»¥ä¾¿æˆ‘å€‘åˆ†æžå•é¡Œã€‚</value>
+  </data>
+  <data name="MainPage_OpenWork_Title" xml:space="preserve">
+    <value>æœªå®Œæˆçš„å·¥ä½œ</value>
+  </data>
+  <data name="MainPage_ChecklistCannotBeEdited_Message" xml:space="preserve">
+    <value>æ­¤æ¸…å–®ç„¡æ³•ç·¨è¼¯ï¼ä»æœ‰æœªå®Œæˆçš„å·¥ä½œæ­£åœ¨é€²è¡Œä¸­ã€‚è«‹å…ˆçµæŸé€™äº›å·¥ä½œã€‚</value>
+  </data>
+  <data name="MainPage_Checklist_Title" xml:space="preserve">
+    <value>æ¸…å–®</value>
+  </data>
+  <data name="MainPage_ChecklistInProgress_Message" xml:space="preserve">
+    <value>æ­¤æ¸…å–®ç›®å‰ç„¡æ³•å•Ÿå‹•ï¼Œå› ç‚ºæ‚¨ç›®å‰ä»æœ‰å¦ä¸€ä»½æ¸…å–®æ­£åœ¨è™•ç†ä¸­ï¼Œå¿…é ˆå…ˆå®Œæˆå®ƒã€‚</value>
+  </data>
+  <data name="MainPage_NotOnline_Title" xml:space="preserve">
+    <value>æ‚¨ç›®å‰æœªé€£ç·šï¼</value>
+  </data>
+  <data name="MainPage_NotOnline_ChecklistMessage" xml:space="preserve">
+    <value>å•Ÿå‹•æ¸…å–®éœ€è¦é€£ç·šä»¥ä¸‹è¼‰æ¸…å–®è³‡æ–™ï¼</value>
+  </data>
+  <data name="MainPage_ChecklistStartError_Title" xml:space="preserve">
+    <value>æ¸…å–®å•Ÿå‹•æ™‚ç™¼ç”ŸéŒ¯èª¤ï¼</value>
+  </data>
+  <data name="MainPage_ChecklistStartError_Message" xml:space="preserve">
+    <value>ç„¡æ³•ä¸‹è¼‰æ¸…å–®è³‡æ–™ï¼è«‹å‰å¾€è¨­å®šä¸¦å‚³é€è¡Œå‹•è£ç½®æ—¥èªŒçµ¦æˆ‘å€‘ã€‚æˆ‘å€‘å°‡å˜—è©¦åˆ†æžæ­¤å•é¡Œã€‚</value>
+  </data>
+  <data name="MainPage_LimitReached_Title" xml:space="preserve">
+    <value>å·²é”ä¸Šé™</value>
+  </data>
+  <data name="MainPage_MaxThreePhotos_Message" xml:space="preserve">
+    <value>æœ€å¤šå…è¨± 3 å¼µç…§ç‰‡</value>
+  </data>
+  <data name="MainPage_Error_Title" xml:space="preserve">
+    <value>éŒ¯èª¤</value>
+  </data>
+  <data name="MainPage_PhotoNotCaptured_Message" xml:space="preserve">
+    <value>ç„¡æ³•æ‹æ”ç…§ç‰‡ã€‚</value>
+  </data>
+  <data name="MainPage_CameraNotAvailable_Message" xml:space="preserve">
+    <value>ç›¸æ©Ÿä¸å¯ç”¨</value>
+  </data>
+  <data name="MainPage_BackgroundDataUsage_Title" xml:space="preserve">
+    <value>èƒŒæ™¯è³‡æ–™ä½¿ç”¨</value>
+  </data>
+  <data name="MainPage_BackgroundDataUsage_Message" xml:space="preserve">
+    <value>iPM-Cloud çš„èƒŒæ™¯è³‡æ–™ä½¿ç”¨å·²è¢«åœç”¨ã€‚ç‚ºç¢ºä¿åŒæ­¥èˆ‡é€šçŸ¥æ­£å¸¸é‹ä½œï¼Œè«‹åœ¨æ‡‰ç”¨ç¨‹å¼è¨­å®šä¸­å•Ÿç”¨ã€Œå…è¨±èƒŒæ™¯è³‡æ–™ä½¿ç”¨ã€ã€‚</value>
+  </data>
+  <data name="MainPage_OpenSettings" xml:space="preserve">
+    <value>é–‹å•Ÿè¨­å®š</value>
+  </data>
+  <data name="MainPage_Later" xml:space="preserve">
+    <value>ç¨å¾Œ</value>
+  </data>
+  <data name="MainPage_Hint_Title" xml:space="preserve">
+    <value>æç¤º</value>
+  </data>
+  <data name="MainPage_DontAskAgainQuestion_Message" xml:space="preserve">
+    <value>æ‚¨æ˜¯å¦å¸Œæœ›æ—¥å¾Œå•Ÿå‹•æ‡‰ç”¨ç¨‹å¼æ™‚ä¸å†é¡¯ç¤ºæ­¤æç¤ºï¼Ÿ</value>
+  </data>
+  <data name="MainPage_DontAskAgain" xml:space="preserve">
+    <value>ä¸å†è©¢å•</value>
+  </data>
+  <data name="MainPage_AskAgain" xml:space="preserve">
+    <value>æŒçºŒè©¢å•</value>
+  </data>
+  <data name="MainPage_CameraPermissionDenied_Title" xml:space="preserve">
+    <value>ç›¸æ©Ÿå­˜å–è¢«æ‹’</value>
+  </data>
+  <data name="MainPage_CameraPermissionDenied_Message" xml:space="preserve">
+    <value>è«‹åœ¨è¨­å®šä¸­å…è¨±ç›¸æ©Ÿå­˜å–ã€‚</value>
+  </data>
+  <data name="MainPage_ScanError_Title" xml:space="preserve">
+    <value>æŽƒææ™‚ç™¼ç”ŸéŒ¯èª¤ï¼</value>
+  </data>
+  <data name="MainPage_ScanError_Message" xml:space="preserve">
+    <value>ç„¡æ³•è®€å– QR ç¢¼ã€‚</value>
+  </data>
+  <data name="MainPage_SettingsNotLoaded_Message" xml:space="preserve">
+    <value>ç„¡æ³•è¼‰å…¥è¨­å®šã€‚</value>
+  </data>
+  <data name="MainPage_QrNotRecognized_Title" xml:space="preserve">
+    <value>ç„¡æ³•è­˜åˆ¥ QR ç¢¼ï¼</value>
+  </data>
+  <data name="MainPage_QrWrongCompany_Message" xml:space="preserve">
+    <value>æ­¤ QR ç¢¼é›–ç„¶æ˜¯ iPM-Cloud ä»£ç¢¼ï¼Œä½†ä¸å±¬æ–¼å·²è¨»å†Šçš„ä¼æ¥­ï¼è«‹å†è©¦ä¸€æ¬¡ï¼Œæˆ–è¯çµ¡æ‚¨çš„ç¸½éƒ¨ã€‚</value>
+  </data>
+  <data name="MainPage_QrNotUsable_Message" xml:space="preserve">
+    <value>æ­¤ QR ç¢¼ç„¡æ³•ä½¿ç”¨ã€‚è«‹å†è©¦ä¸€æ¬¡ã€‚</value>
+  </data>
+  <data name="MainPage_UnexpectedError_Message" xml:space="preserve">
+    <value>ç™¼ç”Ÿæœªé æœŸçš„éŒ¯èª¤ã€‚</value>
+  </data>
+  <data name="MainPage_TicketCloseError_Title" xml:space="preserve">
+    <value>çµæŸç¥¨å–®æ™‚ç™¼ç”ŸéŒ¯èª¤ï¼</value>
+  </data>
+  <data name="MainPage_OpenWorkTicketStart_Message" xml:space="preserve">
+    <value>ç›®å‰ä»æœ‰é€²è¡Œä¸­çš„å·¥ä½œã€‚å› æ­¤ç„¡æ³•å•Ÿå‹•ç¥¨å–®ã€‚è«‹å…ˆçµæŸæ‚¨æ­£åœ¨é€²è¡Œçš„å·¥ä½œï¼</value>
+  </data>
+  <data name="MainPage_TicketUpdateFailed_Title" xml:space="preserve">
+    <value>ç¥¨å–®æ›´æ–°å¤±æ•—ï¼</value>
+  </data>
+  <data name="MainPage_TicketUpdateFailed_Message" xml:space="preserve">
+    <value>ç„¡æ³•æ›´æ–°ç¥¨å–®ã€‚å¯èƒ½æ˜¯å› ç‚ºæ²’æœ‰è¨Šè™Ÿ/ç¶²è·¯ã€‚è«‹å‰å¾€æœ‰è¨Šè™Ÿçš„å€åŸŸï¼Œå†å˜—è©¦æ›´æ–°æ­¤ç¥¨å–®ã€‚</value>
+  </data>
+  <data name="MainPage_NoTicketSelected_Message" xml:space="preserve">
+    <value>æœªé¸æ“‡ç¥¨å–®</value>
+  </data>
+  <data name="MainPage_MessageNotSent_Message" xml:space="preserve">
+    <value>è¨Šæ¯å‚³é€å¤±æ•—</value>
+  </data>
+  <data name="MainPage_PermissionRequired_Title" xml:space="preserve">
+    <value>éœ€è¦æ¬Šé™</value>
+  </data>
+  <data name="MainPage_CameraPermissionDeniedSettings_Message" xml:space="preserve">
+    <value>ç›¸æ©Ÿå­˜å–å·²è¢«æ‹’çµ•ã€‚è«‹åœ¨æ‡‰ç”¨ç¨‹å¼è¨­å®šä¸­å•Ÿç”¨ç›¸æ©Ÿæ¬Šé™ã€‚</value>
+  </data>
+  <data name="MainPage_NotAvailable_Title" xml:space="preserve">
+    <value>ä¸å¯ç”¨</value>
+  </data>
+  <data name="MainPage_CameraNotAvailableOnDevice_Message" xml:space="preserve">
+    <value>æ­¤è£ç½®ä¸Šç„¡å¯ç”¨ç›¸æ©Ÿ</value>
+  </data>
+  <data name="MainPage_NotSupported_Title" xml:space="preserve">
+    <value>ä¸æ”¯æ´</value>
+  </data>
+  <data name="MainPage_CameraNotSupported_Message" xml:space="preserve">
+    <value>æ­¤è£ç½®ä¸æ”¯æ´ç›¸æ©Ÿ</value>
+  </data>
+  <data name="MainPage_CameraPermissionNeeded_Message" xml:space="preserve">
+    <value>éœ€è¦ç›¸æ©Ÿæ¬Šé™</value>
+  </data>
+  <data name="MainPage_PhotoCaptureFailed_Message" xml:space="preserve">
+    <value>ç„¡æ³•æ‹æ”ç…§ç‰‡: {0}</value>
+  </data>
+  <data name="MainPage_PhotoPermissionDeniedSettings_Message" xml:space="preserve">
+    <value>ç…§ç‰‡å­˜å–å·²è¢«æ‹’çµ•ã€‚è«‹åœ¨æ‡‰ç”¨ç¨‹å¼è¨­å®šä¸­å•Ÿç”¨ç…§ç‰‡æ¬Šé™ã€‚</value>
+  </data>
+  <data name="MainPage_GalleryNotSupported_Message" xml:space="preserve">
+    <value>æ­¤è£ç½®ä¸æ”¯æ´ç›¸ç°¿</value>
+  </data>
+  <data name="MainPage_PhotoPermissionNeeded_Message" xml:space="preserve">
+    <value>éœ€è¦ç…§ç‰‡æ¬Šé™</value>
+  </data>
+  <data name="MainPage_PhotoPickFailed_Message" xml:space="preserve">
+    <value>ç„¡æ³•é¸å–ç…§ç‰‡: {0}</value>
+  </data>
+  <data name="MainPage_ImageProcessingFailed_Message" xml:space="preserve">
+    <value>ç„¡æ³•è™•ç†åœ–ç‰‡: {0}</value>
+  </data>
+  <data name="MainPage_NotAllowed_Title" xml:space="preserve">
+    <value>ä¸å…è¨±</value>
+  </data>
+  <data name="MainPage_OwnMessagesOnly_Message" xml:space="preserve">
+    <value>æ‚¨åªèƒ½åˆªé™¤è‡ªå·±çš„è¨Šæ¯</value>
+  </data>
+  <data name="MainPage_ConfirmDelete_Title" xml:space="preserve">
+    <value>ç¢ºèªåˆªé™¤</value>
+  </data>
+  <data name="MainPage_ConfirmDeleteMessage_Message" xml:space="preserve">
+    <value>æ‚¨ç¢ºå®šè¦åˆªé™¤æ­¤è¨Šæ¯å—Žï¼Ÿ</value>
+  </data>
+  <data name="MainPage_Yes" xml:space="preserve">
+    <value>æ˜¯</value>
+  </data>
+  <data name="MainPage_No" xml:space="preserve">
+    <value>å¦</value>
+  </data>
+  <data name="MainPage_MessageDeleteFailedRetry_Message" xml:space="preserve">
+    <value>ç„¡æ³•åˆªé™¤è¨Šæ¯ã€‚è«‹ç¨å¾Œå†è©¦ä¸€æ¬¡ã€‚</value>
+  </data>
+  <data name="MainPage_MessageDeleteFailed_Message" xml:space="preserve">
+    <value>ç„¡æ³•åˆªé™¤è¨Šæ¯</value>
+  </data>
+  <data name="MainPage_ImagePreviewFailed_Message" xml:space="preserve">
+    <value>ç„¡æ³•é¡¯ç¤ºåœ–ç‰‡é è¦½</value>
+  </data>
+  <data name="MainPage_TranslationError_Message" xml:space="preserve">
+    <value>ç¿»è­¯æ™‚ç™¼ç”ŸéŒ¯èª¤: {0}</value>
+  </data>
+  <data name="MainPage_FetchNotPossible_Title" xml:space="preserve">
+    <value>ç„¡æ³•æ“·å–ï¼</value>
+  </data>
+  <data name="MainPage_SelectObjectFirst_Message" xml:space="preserve">
+    <value>åœ¨è£œç™»é …ç›®å‰ï¼Œè«‹å…ˆé¸æ“‡ä¸€å€‹ç‰©ä»¶ã€‚</value>
+  </data>
+  <data name="MainPage_ObjectHasNoOrders_Message" xml:space="preserve">
+    <value>æ‰€é¸ç‰©ä»¶æ²’æœ‰è¨‚å–®ã€‚</value>
+  </data>
+  <data name="MainPage_RebookOpenFailed_Message" xml:space="preserve">
+    <value>é–‹å•Ÿè£œç™»æ™‚ç™¼ç”ŸéŒ¯èª¤: {0}</value>
+  </data>
+  <data name="MainPage_NoObjectData_Message" xml:space="preserve">
+    <value>ç„¡å¯ç”¨çš„ç‰©ä»¶è³‡æ–™ã€‚è«‹é¸æ“‡ä¸€å€‹ç‰©ä»¶ã€‚</value>
+  </data>
+  <data name="MainPage_NoOrdersAvailable_Message" xml:space="preserve">
+    <value>æ²’æœ‰å¯ç”¨çš„è¨‚å–®ã€‚</value>
+  </data>
+  <data name="MainPage_RebookListLoadFailed_Message" xml:space="preserve">
+    <value>è¼‰å…¥è£œç™»æ¸…å–®æ™‚ç™¼ç”ŸéŒ¯èª¤: {0}</value>
+  </data>
+  <data name="MainPage_NoOrderSelected_Message" xml:space="preserve">
+    <value>æœªé¸æ“‡è¨‚å–®ã€‚è«‹é‡æ–°è¼‰å…¥è³‡æ–™ã€‚</value>
+  </data>
+  <data name="MainPage_CategoriesLoadFailed_Message" xml:space="preserve">
+    <value>è¼‰å…¥åˆ†é¡žæ™‚ç™¼ç”ŸéŒ¯èª¤: {0}</value>
+  </data>
+  <data name="MainPage_InvalidCategorySelected_Message" xml:space="preserve">
+    <value>æ‰€é¸åˆ†é¡žç„¡æ•ˆã€‚</value>
+  </data>
+  <data name="MainPage_CategorySelectFailed_Message" xml:space="preserve">
+    <value>é¸æ“‡åˆ†é¡žæ™‚ç™¼ç”ŸéŒ¯èª¤: {0}</value>
+  </data>
+  <data name="MainPage_NoCategorySelected_Message" xml:space="preserve">
+    <value>æœªé¸æ“‡åˆ†é¡žã€‚</value>
+  </data>
+  <data name="MainPage_PositionsLoadFailed_Message" xml:space="preserve">
+    <value>è¼‰å…¥é …ç›®æ™‚ç™¼ç”ŸéŒ¯èª¤: {0}</value>
+  </data>
+  <data name="MainPage_ObjectCheckNotPossible_Title" xml:space="preserve">
+    <value>ç„¡æ³•é€²è¡Œç‰©ä»¶æª¢æŸ¥ï¼</value>
+  </data>
+  <data name="MainPage_MustGoOnlineError_Message" xml:space="preserve">
+    <value>éŒ¯èª¤ï¼šå¿…é ˆé€£ç·šï¼Œä½†ç›®å‰ç„¡æ³•é€£ç·šï¼</value>
+  </data>
+  <data name="MainPage_OnlineConnectionNotPossible_Message" xml:space="preserve">
+    <value>éŒ¯èª¤ï¼šç„¡æ³•å»ºç«‹ç·šä¸Šé€£ç·šï¼</value>
+  </data>
+  <data name="MainPage_TicketOrder_Title" xml:space="preserve">
+    <value>ç¥¨å–®è¨‚å–®ï¼</value>
+  </data>
+  <data name="MainPage_TicketOrderLoadFailed_Message" xml:space="preserve">
+    <value>éŒ¯èª¤ï¼šç„¡æ³•å»ºç«‹ç·šä¸Šé€£ç·šï¼
+
+è«‹å˜—è©¦è®“æ‚¨çš„è¡Œå‹•è£ç½®é€£ç·šï¼Œä»¥è¼‰å…¥æ­¤ç¥¨å–®çš„è¨‚å–®ã€‚
+
+ç„¶å¾Œå†æŒ‰ä¸€æ¬¡ã€Œé‡æ–°è¼‰å…¥ã€ã€‚</value>
+  </data>
+  <data name="MainPage_Attention_Title" xml:space="preserve">
+    <value>æ³¨æ„ï¼</value>
+  </data>
+  <data name="MainPage_WorkStillActive_SelectObject_Message" xml:space="preserve">
+    <value>ä»æœ‰å°šæœªå®Œæˆçš„å·¥ä½œæ­£åœ¨é€²è¡Œä¸­ã€‚è«‹å…ˆçµæŸï¼Œå†ç›´æŽ¥é¸æ“‡å…¶ä»–ç‰©ä»¶ã€‚</value>
+  </data>
+  <data name="MainPage_WorkStillActive_SelectObjectOrChecklist_Message" xml:space="preserve">
+    <value>ä»æœ‰å°šæœªå®Œæˆçš„å·¥ä½œæ­£åœ¨é€²è¡Œä¸­ã€‚è«‹å…ˆçµæŸï¼Œå†ç›´æŽ¥é¸æ“‡å…¶ä»–ç‰©ä»¶æˆ–ç·¨è¼¯æ¸…å–®ã€‚</value>
+  </data>
+  <data name="MainPage_TotalQuestions_Format" xml:space="preserve">
+    <value>å…± {0} å€‹å•é¡Œ</value>
+  </data>
+  <data name="MainPage_OnlyOptionalPositionsActive_Message" xml:space="preserve">
+    <value>åƒ…é¸æ“‡æ€§é …ç›®å’Œç”¢å“ç‚ºå•Ÿç”¨ç‹€æ…‹ï¼</value>
+  </data>
+  <data name="MainPage_OnlyPlannedPositionsActive_Message" xml:space="preserve">
+    <value>åƒ…è¨ˆç•«é …ç›®å’Œç”¢å“ç‚ºå•Ÿç”¨ç‹€æ…‹ï¼</value>
+  </data>
+  <data name="MainPage_OnlyProductsSelectedSoFar_Message" xml:space="preserve">
+    <value>ç›®å‰åƒ…é¸æ“‡äº†ç”¢å“ï¼</value>
+  </data>
+  <data name="MainPage_MyPlan" xml:space="preserve">
+    <value>æˆ‘çš„è¨ˆç•«</value>
+  </data>
+  <data name="MainPage_OtherPlanListNotLoaded_Message" xml:space="preserve">
+    <value>å…¶ä»–è¨ˆç•«æ¸…å–®: - ç„¡æ³•è¼‰å…¥ï¼</value>
+  </data>
+  <data name="MainPage_Reload" xml:space="preserve">
+    <value>é‡æ–°è¼‰å…¥</value>
+  </data>
+  <data name="MainPage_Worker" xml:space="preserve">
+    <value>å“¡å·¥</value>
+  </data>
+  <data name="MainPage_MyPlanListNotLoadedYet_Message" xml:space="preserve">
+    <value>æˆ‘çš„è¨ˆç•«æ¸…å–®: - å°šç„¡æ³•é‡æ–°è¼‰å…¥ï¼</value>
+  </data>
+  <data name="MainPage_MyPlanListFromCache_Format" xml:space="preserve">
+    <value>æˆ‘çš„è¨ˆç•«æ¸…å–®: ({0}) - å·²å¾žå¿«å–å–å¾—ï¼</value>
+  </data>
+  <data name="MainPage_MyPlanListNoData_Message" xml:space="preserve">
+    <value>æˆ‘çš„è¨ˆç•«æ¸…å–®: ç„¡è³‡æ–™ï¼</value>
+  </data>
+  <data name="MainPage_PastOpen_Text" xml:space="preserve">
+    <value>éŽåŽ»
+æœªå®Œæˆ</value>
+  </data>
+  <data name="MainPage_TodayDone_Text" xml:space="preserve">
+    <value>ä»Šæ—¥
+å·²å®Œæˆ</value>
+  </data>
+  <data name="MainPage_Open_Text" xml:space="preserve">
+    <value>æœªå®Œæˆ</value>
+  </data>
+  <data name="MainPage_TodayOpen_Text" xml:space="preserve">
+    <value>ä»Šæ—¥
+æœªå®Œæˆ</value>
+  </data>
+  <data name="MainPage_OnDemand_Text" xml:space="preserve">
+    <value>æŒ‰éœ€æ±‚</value>
+  </data>
+  <data name="MainPage_TodayDone2_Text" xml:space="preserve">
+    <value>ä»Šæ—¥å·²å®Œæˆ</value>
+  </data>
+  <data name="MainPage_Open2_Text" xml:space="preserve">
+    <value>æœªå®Œæˆ</value>
+  </data>
+  <data name="MainPage_InProgress_Text" xml:space="preserve">
+    <value>é€²è¡Œä¸­</value>
+  </data>
+  <data name="MainPage_Paused_Text" xml:space="preserve">
+    <value>å·²æš«åœ</value>
+  </data>
+  <data name="MainPage_ServiceCommentCombined_Format" xml:space="preserve">
+    <value>æœå‹™: {0} 
+å‚™è¨»: {1}</value>
+  </data>
+  <data name="MainPage_ShowAll_Text" xml:space="preserve">
+    <value>é¡¯ç¤ºå…¨éƒ¨</value>
+  </data>
+  <data name="MainPage_ConfirmRebookSelection_Message" xml:space="preserve">
+    <value>æ‚¨ç¢ºå®šè¦å°‡é¸æ“‡çš„é …ç›®è£œç™»åˆ°ç›®å‰çš„åŸ·è¡Œé …ç›®å—Žï¼Ÿ</value>
+  </data>
+  <data name="MainPage_EndWork_Title" xml:space="preserve">
+    <value>çµæŸå·¥ä½œ</value>
+  </data>
+  <data name="MainPage_ConfirmEndWork_Message" xml:space="preserve">
+    <value>æ‚¨ç¢ºå®šè¦çµæŸç›®å‰çš„å·¥ä½œå—Žï¼Ÿ</value>
+  </data>
+  <data name="MainPage_EndNow_Upper" xml:space="preserve">
+    <value>ç«‹å³çµæŸ</value>
+  </data>
+  <data name="MainPage_PauseWork_Title" xml:space="preserve">
+    <value>æš«åœå·¥ä½œ</value>
+  </data>
+  <data name="MainPage_ConfirmPauseWork_Message" xml:space="preserve">
+    <value>æ‚¨ç¢ºå®šè¦æš«åœç›®å‰çš„å·¥ä½œå—Žï¼Ÿ</value>
+  </data>
+  <data name="MainPage_PauseNow_Upper" xml:space="preserve">
+    <value>ç«‹å³æš«åœ</value>
+  </data>
+  <data name="MainPage_SearchCraftsman_Label" xml:space="preserve">
+    <value>æœå°‹æŠ€å¸«:</value>
+  </data>
+  <data name="MainPage_SearchObject_Label" xml:space="preserve">
+    <value>æœå°‹ç‰©ä»¶:</value>
+  </data>
+  <data name="MainPage_SyncProgress_Format" xml:space="preserve">
+    <value>åŒæ­¥ä¸­ ({0}%)</value>
+  </data>
+  <data name="MainPage_Comment_Title" xml:space="preserve">
+    <value>å‚™è¨»</value>
+  </data>
+  <data name="MainPage_AddImages_Title" xml:space="preserve">
+    <value>æ–°å¢žåœ–ç‰‡</value>
+  </data>
+  <data name="MainPage_ShowMine_Text" xml:space="preserve">
+    <value>é¡¯ç¤ºæˆ‘çš„</value>
+  </data>
+  <data name="MainPage_NoTickets_Text" xml:space="preserve">
+    <value>ç„¡ç¥¨å–®</value>
+  </data>
+  <data name="MainPage_ImportantInfo_Text" xml:space="preserve">
+    <value>é‡è¦è³‡è¨Š</value>
+  </data>
+  <data name="MainPage_NoTitle_Text" xml:space="preserve">
+    <value>ç„¡æ¨™é¡Œ</value>
+  </data>
+  <data name="MainPage_NoInformation_Text" xml:space="preserve">
+    <value>ç„¡è³‡è¨Š</value>
+  </data>
+  <data name="MainPage_Immediately_Text" xml:space="preserve">
+    <value>ç«‹å³</value>
+  </data>
+  <data name="MainPage_NoData_Text" xml:space="preserve">
+    <value>ç„¡è³‡æ–™</value>
+  </data>
+  <data name="MainPage_OrderNotFound_Format" xml:space="preserve">
+    <value>æ‰¾ä¸åˆ°è¨‚å–® #{0}ã€‚è«‹é€²è¡ŒåŒæ­¥ã€‚</value>
+  </data>
+  <data name="MainPage_Order_Title" xml:space="preserve">
+    <value>è¨‚å–®</value>
+  </data>
+  <data name="MainPage_NoWork_Text" xml:space="preserve">
+    <value>ç„¡å·¥ä½œ</value>
+  </data>
+  <data name="MainPage_NoCategoriesForOrder_Message" xml:space="preserve">
+    <value>æ­¤è¨‚å–®æ²’æœ‰åˆ†é¡ž/å·¥ä½œé …ç›®ã€‚</value>
+  </data>
+  <data name="MainPage_Start_Label" xml:space="preserve">
+    <value>é–‹å§‹: </value>
+  </data>
+  <data name="MainPage_End_Label" xml:space="preserve">
+    <value>çµæŸ: </value>
+  </data>
+  <data name="MainPage_CountdownDays_Format" xml:space="preserve">
+    <value>ï¼ˆ{0} å¤©{1}å¾Œï¼‰</value>
+  </data>
+  <data name="MainPage_CountdownDaysPlural_Suffix" xml:space="preserve">
+    <value></value>
+  </data>
+  <data name="MainPage_CountdownHours_Format" xml:space="preserve">
+    <value>ï¼ˆ{0} å°æ™‚å¾Œï¼‰</value>
+  </data>
+  <data name="MainPage_CountdownMinutes_Format" xml:space="preserve">
+    <value>ï¼ˆ{0} åˆ†é˜å¾Œï¼‰</value>
+  </data>
+  <data name="MainPage_MyPlanList_Format" xml:space="preserve">
+    <value>æˆ‘çš„è¨ˆç•«æ¸…å–®: {0}</value>
+  </data>
+  <data name="MainPage_OtherPlanList_Format" xml:space="preserve">
+    <value>å…¶ä»–è¨ˆç•«æ¸…å–®: {0}</value>
+  </data>
+  <data name="BuildingWSO_Select_Button" xml:space="preserve">
+    <value>é¸æ“‡</value>
+  </data>
+  <data name="BuildingWSO_Objects_Label" xml:space="preserve">
+    <value>ç‰©ä»¶: </value>
+  </data>
+  <data name="BuildingWSO_AsOf_Label" xml:space="preserve">
+    <value> - æˆªè‡³: </value>
+  </data>
+  <data name="BuildingWSO_PermissionProblem_Title" xml:space="preserve">
+    <value>æ¬Šé™å•é¡Œï¼</value>
+  </data>
+  <data name="BuildingWSO_GPS_Title" xml:space="preserve">
+    <value>GPS</value>
+  </data>
+  <data name="BuildingWSO_CurrentPositionNotDetermined_Message" xml:space="preserve">
+    <value>ç„¡æ³•ç¢ºå®šç›®å‰ä½ç½®ã€‚</value>
+  </data>
+  <data name="SignatureModalPage_Clear_Label" xml:space="preserve">
+    <value>清除</value>
+  </data>
+  <data name="SignatureModalPage_Done_Upper" xml:space="preserve">
+    <value>完成</value>
+  </data>
+  <data name="MainPage_Delete_Label" xml:space="preserve">
+    <value>刪除</value>
+  </data>
+  <data name="StartPage_ReadAndUnderstood_Upper" xml:space="preserve">
+    <value>已閱讀並瞭解</value>
+  </data>
+  <data name="MainPage_Edit_Label" xml:space="preserve">
+    <value>編輯</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_NoImage_Message" xml:space="preserve">
+    <value>沒有可用的圖片！</value>
+  </data>
+  <data name="NoticeModalPage_BemerkungColon_Label" xml:space="preserve">
+    <value>備註：</value>
+  </data>
+  <data name="DayOverPage_Title" xml:space="preserve">
+    <value>休息/下班</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_Title" xml:space="preserve">
+    <value>儀表照片</value>
+  </data>
+  <data name="MainPage_OK_Label" xml:space="preserve">
+    <value>確定</value>
+  </data>
+  <data name="MainPage_SampleDate_Label" xml:space="preserve">
+    <value>日期：2023年4月28日</value>
+  </data>
+  <data name="DayOverPage_LastConfirmations_Message" xml:space="preserve">
+    <value>您最近的20次下班確認：</value>
+  </data>
+  <data name="MainPage_Accept_Label" xml:space="preserve">
+    <value>接受</value>
+  </data>
+  <data name="DayOverPage_LastEntry_Prefix" xml:space="preserve">
+    <value>上次：</value>
+  </data>
+  <data name="ScanModalPage_Title" xml:space="preserve">
+    <value>掃描QR碼</value>
+  </data>
+  <data name="SignatureModalPage_Clear_Upper" xml:space="preserve">
+    <value>清除</value>
+  </data>
+  <data name="NoticeModalPage_Stoermeldung_Title" xml:space="preserve">
+    <value>故障報告</value>
+  </data>
+  <data name="MainPage_PriorityHigh_Label" xml:space="preserve">
+    <value>優先級：高</value>
+  </data>
+  <data name="DayOverPage_FeierabendForToday_Label" xml:space="preserve">
+    <value>結束今天的班次</value>
+  </data>
+  <data name="NoticeModalPage_AddCommentForArea_Message" xml:space="preserve">
+    <value>為所選區域新增備註</value>
+  </data>
+  <data name="MainPage_NewMessages_Title" xml:space="preserve">
+    <value>新訊息</value>
+  </data>
+  <data name="MainPage_Instruction_Label" xml:space="preserve">
+    <value>說明</value>
+  </data>
+  <data name="NoticeModalPage_InternalComment_Label" xml:space="preserve">
+    <value>內部備註</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_Cancel_Label" xml:space="preserve">
+    <value>取消</value>
+  </data>
+  <data name="NoticeModalPage_AddNow_Upper" xml:space="preserve">
+    <value>立即新增</value>
+  </data>
+  <data name="NoticeModalPage_MaxPhotosAllowed_Format" xml:space="preserve">
+    <value>最多允許{0}張照片</value>
+  </data>
+  <data name="MainPage_Reject_Label" xml:space="preserve">
+    <value>拒絕</value>
+  </data>
+  <data name="SignatureModalPage_Title" xml:space="preserve">
+    <value>簽名</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_TakePhoto_Title" xml:space="preserve">
+    <value>拍攝儀表照片</value>
+  </data>
+  <data name="MainPage_Reply_Label" xml:space="preserve">
+    <value>回覆</value>
+  </data>
+  <data name="MainPage_LoadCompletedServiceError_Message" xml:space="preserve">
+    <value>載入已完成服務時發生錯誤：</value>
+  </data>
+  <data name="NoticeModalPage_Intro_Message" xml:space="preserve">
+    <value>為該物件建立報告。從相簿或相機新增照片。</value>
+  </data>
+  <data name="DayOverPage_Back_Upper" xml:space="preserve">
+    <value>返回</value>
+  </data>
+  <data name="ScanModalPage_CancelScan_Label" xml:space="preserve">
+    <value>取消掃描</value>
+  </data>
+  <data name="NoticeModalPage_ForPosition_Message" xml:space="preserve">
+    <value>備註將新增到以下位置：</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_SendNow_Label" xml:space="preserve">
+    <value>立即傳送</value>
+  </data>
+  <data name="SignatureModalPage_Back_Upper" xml:space="preserve">
+    <value>返回</value>
+  </data>
+  <data name="NoticeModalPage_MaxFiveImages_Message" xml:space="preserve">
+    <value>最多5張圖片</value>
+  </data>
+  <data name="DayOverPage_ConfirmInfo_Message" xml:space="preserve">
+    <value>此操作確認您現在停止工作時間。這會在您的時間軸上建立一個終點。如果您今天稍後再次開始工作，時間軸上將出現空隙。</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_Comment_Label" xml:space="preserve">
+    <value>儀表備註：</value>
+  </data>
+  <data name="ScanModalPage_Info_Message" xml:space="preserve">
+    <value>掃描公司的QR碼以將其新增到您的應用程式。</value>
+  </data>
+  <data name="TicketPage_Title" xml:space="preserve">
+    <value>工單</value>
+  </data>
+  <data name="SignatureModalPage_PleaseSign_Label" xml:space="preserve">
+    <value>請簽名</value>
+  </data>
+  <data name="ObjektDataWSO_Standort_Prefix" xml:space="preserve">
+    <value>??:</value>
+  </data>
+  <data name="ObjektDataWSO_Eichjahr_Prefix" xml:space="preserve">
+    <value>????:</value>
+  </data>
+  <data name="ObjektDataWSO_Zuletzt_Prefix" xml:space="preserve">
+    <value>??:</value>
+  </data>
+  <data name="ObjektDataWSO_Jahresendablesung_Label" xml:space="preserve">
+    <value>????</value>
+  </data>
+  <data name="ObjektDataWSO_Ablesung_Label" xml:space="preserve">
+    <value>??</value>
+  </data>
+  <data name="ObjektDataWSO_Erstablesung_Label" xml:space="preserve">
+    <value>????</value>
+  </data>
+  <data name="ObjektDataWSO_Zwischenstand_Label" xml:space="preserve">
+    <value>????</value>
+  </data>
+  <data name="ObjektDataWSO_Zaehlerwechsel_Label" xml:space="preserve">
+    <value>????</value>
+  </data>
+  <data name="ObjektDataWSO_Auffuellung_Label" xml:space="preserve">
+    <value>??</value>
+  </data>
+  <data name="ObjektDataWSO_MieterNutzerwechsel_Label" xml:space="preserve">
+    <value>??/?????</value>
+  </data>
+  <data name="ObjektDataWSO_Kontrolle_Label" xml:space="preserve">
+    <value>??</value>
+  </data>
+  <data name="ObjektDataWSO_JetztUebernehmen_Upper" xml:space="preserve">
+    <value>????</value>
+  </data>
+  <data name="LeistungWSO_Direkterfassung_Prefix" xml:space="preserve">
+	<value>Direct recording: </value>
+  </data>
+  <data name="LeistungWSO_NotKnown_Text" xml:space="preserve">
+	<value>Not known!</value>
+  </data>
+  <data name="LeistungWSO_Zuletzt_Prefix" xml:space="preserve">
+	<value> --- Last: </value>
+  </data>
+  <data name="LeistungWSO_Remove_Text" xml:space="preserve">
+	<value>Remove</value>
+  </data>
+  <data name="LeistungWSO_Count_Prefix" xml:space="preserve">
+	<value>Count (</value>
+  </data>
+  <data name="LeistungWSO_Count_Suffix" xml:space="preserve">
+	<value>):</value>
+  </data>
+  <data name="LeistungWSO_CountInputHint_Text" xml:space="preserve">
+	<value>Enter the quantity when finishing!</value>
+  </data>
+  <data name="LeistungWSO_OnDemand_Text" xml:space="preserve">
+	<value>On demand!</value>
+  </data>
+  <data name="LeistungWSO_Change_Upper" xml:space="preserve">
+	<value>CHANGE</value>
+  </data>
+  <data name="LeistungWSO_NoPositionsInProgress_Text" xml:space="preserve">
+	<value>No positions in progress.</value>
+  </data>
+  <data name="LeistungWSO_NoOrder_Text" xml:space="preserve">
+	<value>Order: No order</value>
+  </data>
+  <data name="LeistungWSO_Order_Prefix" xml:space="preserve">
+	<value>Order: </value>
+  </data>
+  <data name="LeistungWSO_Category_Prefix" xml:space="preserve">
+	<value>Category: </value>
+  </data>
+  <data name="LeistungWSO_CountSimple_Prefix" xml:space="preserve">
+	<value>Count: </value>
+  </data>
+  <data name="LeistungWSO_CurrentlyInProgress_Text" xml:space="preserve">
+	<value>Currently in progress!</value>
+  </data>
+  <data name="LeistungWSO_Execution_Prefix" xml:space="preserve">
+	<value>Execution </value>
+  </data>
+  <data name="LeistungWSO_Optional_Suffix" xml:space="preserve">
+	<value> (Optional)</value>
+  </data>
+  <data name="LeistungWSO_NotExecutedYet_Text" xml:space="preserve">
+	<value>Has not been executed yet!</value>
+  </data>
+  <data name="LeistungWSO_Overdue_Prefix" xml:space="preserve">
+	<value>Overdue since (days): </value>
+  </data>
+  <data name="LeistungWSO_DueToday_Text" xml:space="preserve">
+	<value>Due today! </value>
+  </data>
+  <data name="LeistungWSO_DueInDays_Prefix" xml:space="preserve">
+	<value>Due in (days) </value>
+  </data>
+  <data name="KategorieWSO_NoCategorySync_Text" xml:space="preserve">
+	<value>No category - please synchronize manually!</value>
+  </data>
+  <data name="KategorieWSO_Direkterfassung_Text" xml:space="preserve">
+	<value>Direct recording</value>
+  </data>
+  <data name="KategorieWSO_Type_Prefix" xml:space="preserve">
+	<value>Type: </value>
+  </data>
+  <data name="KategorieWSO_Season_Summer_Text" xml:space="preserve">
+	<value>Season: Summer</value>
+  </data>
+  <data name="KategorieWSO_Season_Winter_Text" xml:space="preserve">
+	<value>Season: Winter</value>
+  </data>
+  <data name="KategorieWSO_Season_Custom_Text" xml:space="preserve">
+	<value>Season: Custom</value>
+  </data>
+  <data name="WSO_OrderNumber_Prefix" xml:space="preserve">
+	<value>No.: </value>
+  </data>
+  <data name="AuftragWSO_Type_Prefix" xml:space="preserve">
+	<value>Type: </value>
+  </data>
+  <data name="AuftragWSO_UpTo_Text" xml:space="preserve">
+	<value>to</value>
+  </data>
+  <data name="AuftragWSO_NoOrdersAvailable_Suffix" xml:space="preserve">
+	<value> :: No orders available. Please synchronize the data.</value>
+  </data>
+  <data name="AuftragWSO_NoOrdersNoBuilding_Text" xml:space="preserve">
+	<value>No object/orders available. Please synchronize the data.</value>
+  </data>
+  <data name="PersonWSO_Day_Label" xml:space="preserve">
+	<value>Day</value>
+  </data>
+  <data name="PersonWSO_Times_Label" xml:space="preserve">
+	<value>Times</value>
+  </data>
+  <data name="PersonWSO_Pause_Label" xml:space="preserve">
+	<value>Break</value>
+  </data>
+  <data name="Ticket_Priority_Low" xml:space="preserve">
+	<value>Low</value>
+  </data>
+  <data name="Ticket_Priority_Normal" xml:space="preserve">
+	<value>Normal</value>
+  </data>
+  <data name="Ticket_Priority_High" xml:space="preserve">
+	<value>High</value>
+  </data>
+  <data name="Ticket_Priority_Emergency" xml:space="preserve">
+	<value>EMERGENCY</value>
+  </data>
+  <data name="Ticket_Start_Prefix" xml:space="preserve">
+	<value>START: </value>
+  </data>
+  <data name="Ticket_End_Prefix" xml:space="preserve">
+	<value>END: </value>
+  </data>
+  <data name="PersonWSO_NoTimesRetrieved_Text" xml:space="preserve">
+	<value>No times could be retrieved!</value>
+  </data>
+  <data name="MainPage_Pause" xml:space="preserve">
+	<value>??</value>
+  </data>
+  <data name="MainPage_FinishNow" xml:space="preserve">
+	<value>????</value>
+  </data>
+</root>

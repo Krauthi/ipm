@@ -1,0 +1,1464 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>ANNULLER</value>
+  </data>
+  <data name="Login" xml:space="preserve">
+    <value>Log ind</value>
+  </data>
+  <data name="LoginButton" xml:space="preserve">
+    <value>LOG IND</value>
+  </data>
+  <data name="Username" xml:space="preserve">
+    <value>Brugernavn:</value>
+  </data>
+  <data name="Password" xml:space="preserve">
+    <value>Adgangskode:</value>
+  </data>
+  <data name="RememberLogin" xml:space="preserve">
+    <value>Husk login</value>
+  </data>
+  <data name="StartPage_Title1" xml:space="preserve">
+    <value>En løsning</value>
+  </data>
+  <data name="StartPage_Title2" xml:space="preserve">
+    <value>til din virksomhed</value>
+  </data>
+  <data name="RegisteredAt" xml:space="preserve">
+    <value>Registreret hos:</value>
+  </data>
+  <data name="AddCompany" xml:space="preserve">
+    <value>Tilføj virksomhed</value>
+  </data>
+  <data name="AddAnotherCompany" xml:space="preserve">
+    <value>Tilføj en anden virksomhed</value>
+  </data>
+  <data name="SwitchCompany" xml:space="preserve">
+    <value>Skift virksomhed</value>
+  </data>
+  <data name="Settings_Language" xml:space="preserve">
+    <value>Sprog</value>
+  </data>
+  <data name="Settings_Back" xml:space="preserve">
+    <value>TILBAGE</value>
+  </data>
+  <data name="Settings_Title" xml:space="preserve">
+    <value>Indstillinger</value>
+  </data>
+  <data name="Settings_OpenUploads_Title" xml:space="preserve">
+    <value>Endnu ikke overførte data</value>
+  </data>
+  <data name="Settings_Positionen" xml:space="preserve">
+    <value>Positioner: </value>
+  </data>
+  <data name="Settings_OpenUploads_Description" xml:space="preserve">
+    <value>Data, der endnu ikke er overført på grund af utilstrækkelig netdækning, kan uploades manuelt her.</value>
+  </data>
+  <data name="Settings_UploadNow" xml:space="preserve">
+    <value>UPLOAD NU</value>
+  </data>
+  <data name="Settings_NoOpenUploads" xml:space="preserve">
+    <value>Ingen data tilgængelige</value>
+  </data>
+  <data name="Settings_SyncInterval_Title" xml:space="preserve">
+    <value>Tidsinterval for synkronisering</value>
+  </data>
+  <data name="Settings_SyncInterval_Description" xml:space="preserve">
+    <value>Angiv selv tidsintervallet for synkronisering af centrale data.</value>
+  </data>
+  <data name="Settings_Hours" xml:space="preserve">
+    <value>Timer</value>
+  </data>
+  <data name="Settings_Translation_Title" xml:space="preserve">
+    <value>Oversættelse</value>
+  </data>
+  <data name="Settings_Translation_Description" xml:space="preserve">
+    <value>Oversæt kategorititler og servicetekster til følgende sprog:</value>
+  </data>
+  <data name="Settings_Translation_ControlledByBackend" xml:space="preserve">
+    <value>Valget af sprog er blevet fastlagt af din hovedafdeling!</value>
+  </data>
+  <data name="Settings_SendLog_Title" xml:space="preserve">
+    <value>Send logdata til support</value>
+  </data>
+  <data name="Settings_SendLog_Description" xml:space="preserve">
+    <value>I tilfælde af problemer kan du sende os app-logdata hermed. Med disse data kan vi analysere og evaluere problemtilfælde. Du hjælper os også med at gøre den mobile app endnu mere stabil for dig.</value>
+  </data>
+  <data name="Settings_SendLog_Now" xml:space="preserve">
+    <value>SEND NU</value>
+  </data>
+  <data name="Settings_SendLog_IncludeCache" xml:space="preserve">
+    <value>Send inklusive cache-data</value>
+  </data>
+  <data name="Settings_SendLog_ConfirmTitle" xml:space="preserve">
+    <value>Send support-log</value>
+  </data>
+  <data name="Settings_SendLog_ConfirmMessage" xml:space="preserve">
+    <value>Vil du sende logdataene til support nu?</value>
+  </data>
+  <data name="Settings_SendLog_ConfirmAccept" xml:space="preserve">
+    <value>Send</value>
+  </data>
+  <data name="Settings_SendLog_ConfirmCancel" xml:space="preserve">
+    <value>Annuller</value>
+  </data>
+  <data name="Settings_SendLog_Error" xml:space="preserve">
+    <value>Fejl</value>
+  </data>
+  <data name="Settings_SendLog_ErrorMessage" xml:space="preserve">
+    <value>Logdata kunne ikke sendes.</value>
+  </data>
+  <data name="StartPage_LeftBlock" xml:space="preserve">
+    <value>Alt omkring ejendommen til
+Vicevær-service
+Ejendomsservice
+Bygningsrengøring
+Landskabs- og haveanlæg
+Facility Management
+Tjenesteudbydere
+og mange flere...</value>
+  </data>
+  <data name="StartPage_RightBlock" xml:space="preserve">
+    <value>Mere KONTROL
+hurtig HANDLING
+mindre INDSATS
+stor VIRKNING
+bedre TILSTEDEVÆRELSE
+alt fra én HÅND
+og DER kan stadig
+være MERE...</value>
+  </data>
+  <data name="StartPage_ThankYouForInterest" xml:space="preserve">
+    <value>Tak for din interesse</value>
+  </data>
+  <data name="StartPage_AppUsageInfo" xml:space="preserve">
+    <value>Denne app må kun bruges sammen med vores hovedapplikation. For at bruge denne app skal du have en virksomheds-QR-kode fra os. Du får kun denne QR-kode som medlem af iPM-Cloud.</value>
+  </data>
+  <data name="StartPage_LearnMore" xml:space="preserve">
+    <value>Lær mere på www.iPM-Cloud.de</value>
+  </data>
+  <data name="StartPage_ScanQrCode" xml:space="preserve">
+    <value>Scan din QR-kode nu</value>
+  </data>
+  <data name="StartPage_MultipleCompanies" xml:space="preserve">
+    <value>Du arbejder for flere virksomheder</value>
+  </data>
+  <data name="StartPage_OpenUploadsWarning_Title" xml:space="preserve">
+    <value>Der er åbne uploads!</value>
+  </data>
+  <data name="StartPage_OpenUploadsWarning_Description" xml:space="preserve">
+    <value>Upload før skift!</value>
+  </data>
+  <data name="StartPage_SwitchCompany_Description1" xml:space="preserve">
+    <value>Vælg en registreret virksomhed, som du vil arbejde for nu, eller tilføj en virksomhed mere.</value>
+  </data>
+  <data name="StartPage_SwitchCompany_Description2" xml:space="preserve">
+    <value>Før du skifter, skal alt arbejde være afsluttet og uploadet!</value>
+  </data>
+  <data name="StartPage_RegisteredCompaniesInApp" xml:space="preserve">
+    <value>Allerede registrerede virksomheder i din app</value>
+  </data>
+  <data name="StartPage_DataImport_Title" xml:space="preserve">
+    <value>Dataimport (engangs)</value>
+  </data>
+  <data name="StartPage_DataImport_Description1" xml:space="preserve">
+    <value>Data fra den tidligere version overføres til den nye version 3.x.x.</value>
+  </data>
+  <data name="StartPage_DataImport_Description2" xml:space="preserve">
+    <value>Vent venligst, indtil data er migreret.</value>
+  </data>
+  <data name="StartPage_PleaseWaitDoNotClose" xml:space="preserve">
+    <value>VENT VENLIGST - LUK IKKE</value>
+  </data>
+  <data name="StartPage_MigrationWillUnlock" xml:space="preserve">
+    <value>Vi frigiver vinduet, så snart migreringen er færdig</value>
+  </data>
+  <data name="StartPage_GpsLocation_Title" xml:space="preserve">
+    <value>GPS-placering</value>
+  </data>
+  <data name="StartPage_GpsLocation_Description" xml:space="preserve">
+    <value>Vi vil gøre dig opmærksom på, at denne app henter GPS-placeringsdata og stiller dem til rådighed for din virksomhed.
+
+GPS-placeringsdataene hentes, når appen altid er i brug, i baggrunden, når appen er lukket, eller når appen ikke bruges.
+
+Din virksomhed har brug for disse data for at sikre din operationelle beredskab i spontane indsatsområder i nærheden.
+
+GPS-dataene bruges også til at navigere til indsatsstedet fra TODO-listen.
+
+Disse placeringsdata bruges IKKE til annoncer eller support-reklame/support-annoncer.</value>
+  </data>
+  <data name="StartPage_QrInvalid_Title" xml:space="preserve">
+    <value>QR-kode ikke gyldig!</value>
+  </data>
+  <data name="StartPage_QrInvalid_RegisterCompany" xml:space="preserve">
+    <value>Denne QR-kode kan ikke bruges til registrering af virksomheden med iPM-Cloud-appen.</value>
+  </data>
+  <data name="StartPage_QrInvalid_AddCompany" xml:space="preserve">
+    <value>Denne QR-kode kan ikke bruges til registrering af en anden virksomhed med iPM-Cloud-appen.</value>
+  </data>
+  <data name="StartPage_QrNotRecognized_Title" xml:space="preserve">
+    <value>QR-kode ikke genkendt!</value>
+  </data>
+  <data name="StartPage_QrNotRecognizedOrExists_Title" xml:space="preserve">
+    <value>QR-kode ikke genkendt eller eksisterer allerede!</value>
+  </data>
+  <data name="Common_OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="Common_Cancel" xml:space="preserve">
+    <value>ANNULLER</value>
+  </data>
+  <data name="StartPage_RemoveCompany_Title" xml:space="preserve">
+    <value>Fjern virksomhed?</value>
+  </data>
+  <data name="StartPage_RemoveCompany_Message" xml:space="preserve">
+    <value>
+
+Vil du virkelig fjerne den valgte virksomhed fra din app?</value>
+  </data>
+  <data name="StartPage_RemoveCompany_Accept" xml:space="preserve">
+    <value>FJERN NU</value>
+  </data>
+  <data name="StartPage_NoInternet_Title" xml:space="preserve">
+    <value>INGEN INTERNETFORBINDELSE!</value>
+  </data>
+  <data name="StartPage_NoInternet_Message" xml:space="preserve">
+    <value>Du skal bruge en internetforbindelse til denne handling!</value>
+  </data>
+  <data name="StartPage_LoginError_Title" xml:space="preserve">
+    <value>FEJL!</value>
+  </data>
+  <data name="StartPage_LoginError_Message" xml:space="preserve">
+    <value>Der opstod en fejl under login. Prøv igen!</value>
+  </data>
+  <data name="StartPage_AddCompany_Title" xml:space="preserve">
+    <value>Tilføj virksomhed?</value>
+  </data>
+  <data name="StartPage_AddCompany_Message" xml:space="preserve">
+    <value>Vil du virkelig registrere en anden virksomhed?
+
+Med flere registrerede virksomheder kan du vælge, hvilken du i øjeblikket arbejder for.
+
+Du skal dog sørge for, at arbejde/ydelser i én virksomhed er afsluttet, for at kunne være aktiv i en anden registreret virksomhed.</value>
+  </data>
+  <data name="StartPage_DeleteRegistration_Title" xml:space="preserve">
+    <value>Slet registrering?</value>
+  </data>
+  <data name="StartPage_DeleteRegistration_Message" xml:space="preserve">
+    <value>Er du sikker på, at du vil slette denne registrering?</value>
+  </data>
+  <data name="StartPage_DeleteRegistration_Accept" xml:space="preserve">
+    <value>SLET NU</value>
+  </data>
+  <data name="StartPage_LoginFailed_Title" xml:space="preserve">
+    <value>Login ikke muligt!</value>
+  </data>
+  <data name="StartPage_LoginFailed_MustGoOnline" xml:space="preserve">
+    <value>FEJL: Skal gå online, men kan ikke!</value>
+  </data>
+  <data name="Common_Back" xml:space="preserve">
+    <value>Tilbage</value>
+  </data>
+  <data name="MainPage_TextColon" xml:space="preserve">
+    <value>Tekst:</value>
+  </data>
+  <data name="MainPage_Orders" xml:space="preserve">
+    <value>Ordrer</value>
+  </data>
+  <data name="MainPage_LogFileSendFailedDetail" xml:space="preserve">
+    <value>Der blev forsøgt at sende en logfil til iPM-Cloud support. Desværre kunne dette ikke gennemføres. Tjek venligst, om du er online eller kan nå internettet.</value>
+  </data>
+  <data name="MainPage_MyTimes" xml:space="preserve">
+    <value>Mine tider</value>
+  </data>
+  <data name="MainPage_Max3Images" xml:space="preserve">
+    <value>Maksimalt 3 billeder</value>
+  </data>
+  <data name="MainPage_Todos" xml:space="preserve">
+    <value>Todo's</value>
+  </data>
+  <data name="MainPage_FinishOpenExecutionsQuestion" xml:space="preserve">
+    <value>Vil du afslutte de åbne udførelser nu?</value>
+  </data>
+  <data name="MainPage_Checklists" xml:space="preserve">
+    <value>Tjeklister</value>
+  </data>
+  <data name="MainPage_Synchronize" xml:space="preserve">
+    <value>Synkroniser</value>
+  </data>
+  <data name="MainPage_ChoosePositions" xml:space="preserve">
+    <value>Vælg positioner</value>
+  </data>
+  <data name="MainPage_Select" xml:space="preserve">
+    <value>Vælg</value>
+  </data>
+  <data name="MainPage_ViewSelection" xml:space="preserve">
+    <value>Se valg</value>
+  </data>
+  <data name="MainPage_StayInNetworkRange" xml:space="preserve">
+    <value>Bliv venligst inden for et netværks rækkevidde eller WiFi!</value>
+  </data>
+  <data name="MainPage_Since" xml:space="preserve">
+    <value>Siden</value>
+  </data>
+  <data name="MainPage_SelectPersonForPlannedWorks" xml:space="preserve">
+    <value>Vælg den person, hvis planlagte arbejde du vil se:</value>
+  </data>
+  <data name="MainPage_PleaseMakeSelection" xml:space="preserve">
+    <value>Lav venligst et valg!</value>
+  </data>
+  <data name="MainPage_EndOfWork" xml:space="preserve">
+    <value>Fyraften</value>
+  </data>
+  <data name="MainPage_Ticket_Upper" xml:space="preserve">
+    <value>TICKET</value>
+  </data>
+  <data name="MainPage_All" xml:space="preserve">
+    <value>Alle</value>
+  </data>
+  <data name="MainPage_Paused" xml:space="preserve">
+    <value>Pause</value>
+  </data>
+  <data name="MainPage_Apply_Upper" xml:space="preserve">
+    <value>ANVEND</value>
+  </data>
+  <data name="MainPage_SettingsAndMore" xml:space="preserve">
+    <value>Indstillinger og andet</value>
+  </data>
+  <data name="MainPage_BookNow_Upper" xml:space="preserve">
+    <value>BESTIL NU</value>
+  </data>
+  <data name="MainPage_AboutIpmCloud" xml:space="preserve">
+    <value>Om iPM-Cloud(c)</value>
+  </data>
+  <data name="MainPage_DecideWhatToDo" xml:space="preserve">
+    <value>Beslut her, hvad du virkelig vil gøre.</value>
+  </data>
+  <data name="MainPage_Finish_Upper" xml:space="preserve">
+    <value>AFSLUT</value>
+  </data>
+  <data name="MainPage_SubmitChecklist" xml:space="preserve">
+    <value>Indsend tjekliste</value>
+  </data>
+  <data name="MainPage_Login" xml:space="preserve">
+    <value>Login</value>
+  </data>
+  <data name="MainPage_Rebook" xml:space="preserve">
+    <value>Efterbestil</value>
+  </data>
+  <data name="MainPage_Done" xml:space="preserve">
+    <value>Udført</value>
+  </data>
+  <data name="MainPage_Complete" xml:space="preserve">
+    <value>Fuldfør</value>
+  </data>
+  <data name="MainPage_ChooseCategory" xml:space="preserve">
+    <value>Vælg kategori</value>
+  </data>
+  <data name="MainPage_AllMandatoryQuestionsRequired" xml:space="preserve">
+    <value>Alle obligatoriske spørgsmål skal besvares!</value>
+  </data>
+  <data name="MainPage_MyBookedTimes" xml:space="preserve">
+    <value>Mine bestilte tider</value>
+  </data>
+  <data name="MainPage_More" xml:space="preserve">
+    <value>Flere</value>
+  </data>
+  <data name="MainPage_DeleteChecklistQuestion" xml:space="preserve">
+    <value>Slet tjekliste?</value>
+  </data>
+  <data name="MainPage_AddPhotosFromGalleryOrCamera" xml:space="preserve">
+    <value>Tilføj fotos fra galleriet eller direkte via kameraet her.</value>
+  </data>
+  <data name="MainPage_FinishExecutionsQuestion" xml:space="preserve">
+    <value>Vil du virkelig afslutte dine udførelser nu?</value>
+  </data>
+  <data name="MainPage_Craftsman" xml:space="preserve">
+    <value>Håndværker</value>
+  </data>
+  <data name="MainPage_SyncColon" xml:space="preserve">
+    <value>SYNKRONISERING:</value>
+  </data>
+  <data name="MainPage_MayTakeMinutesDoNotTurnOff" xml:space="preserve">
+    <value>Dette kan tage et par minutter! Sluk venligst ikke!</value>
+  </data>
+  <data name="MainPage_Document_Upper" xml:space="preserve">
+    <value>DOKUMENTER</value>
+  </data>
+  <data name="MainPage_StartExecutionQuestion" xml:space="preserve">
+    <value>Vil du virkelig begynde udførelsen af dit valg?</value>
+  </data>
+  <data name="MainPage_FinishTicket_Upper" xml:space="preserve">
+    <value>AFSLUT TICKET</value>
+  </data>
+  <data name="MainPage_Optional" xml:space="preserve">
+    <value>Valgfri</value>
+  </data>
+  <data name="MainPage_CurrentlyWorkingOn" xml:space="preserve">
+    <value>Her arbejder du lige nu</value>
+  </data>
+  <data name="MainPage_ScanQrCode" xml:space="preserve">
+    <value>Scan QR-kode</value>
+  </data>
+  <data name="MainPage_Last" xml:space="preserve">
+    <value>Sidst</value>
+  </data>
+  <data name="MainPage_Settings" xml:space="preserve">
+    <value>Indstillinger</value>
+  </data>
+  <data name="MainPage_Current" xml:space="preserve">
+    <value>Aktuel</value>
+  </data>
+  <data name="MainPage_PointCameraAtQrCode" xml:space="preserve">
+    <value>Ret kameraet mod QR-koden.</value>
+  </data>
+  <data name="MainPage_OpenPlural" xml:space="preserve">
+    <value>Åbne</value>
+  </data>
+  <data name="MainPage_Monday" xml:space="preserve">
+    <value>Mandag</value>
+  </data>
+  <data name="MainPage_DeleteNow_Upper" xml:space="preserve">
+    <value>SLET NU</value>
+  </data>
+  <data name="MainPage_OnDemand" xml:space="preserve">
+    <value>Efter behov</value>
+  </data>
+  <data name="MainPage_Positions" xml:space="preserve">
+    <value>Positioner</value>
+  </data>
+  <data name="MainPage_InProgress" xml:space="preserve">
+    <value>I gang</value>
+  </data>
+  <data name="MainPage_BackToLogin" xml:space="preserve">
+    <value>Tilbage til login</value>
+  </data>
+  <data name="MainPage_OpenDue" xml:space="preserve">
+    <value>Åbne/forfaldne</value>
+  </data>
+  <data name="MainPage_Open" xml:space="preserve">
+    <value>Åben</value>
+  </data>
+  <data name="MainPage_SelectPerson" xml:space="preserve">
+    <value>Vælg person</value>
+  </data>
+  <data name="MainPage_WorksServices" xml:space="preserve">
+    <value>Arbejder/ydelser</value>
+  </data>
+  <data name="MainPage_OpenExecutionsWarning" xml:space="preserve">
+    <value>Du har stadig udførelser, der ikke er afsluttet. Det er vigtigt, at de åbne positioner på den tilhørende ejendom afsluttes, før du forlader ejendommen!</value>
+  </data>
+  <data name="MainPage_MyTour" xml:space="preserve">
+    <value>Min tur</value>
+  </data>
+  <data name="MainPage_EditChecklist" xml:space="preserve">
+    <value>Rediger tjekliste</value>
+  </data>
+  <data name="MainPage_LastObject" xml:space="preserve">
+    <value>Sidste ejendom:</value>
+  </data>
+  <data name="MainPage_LeaveObject_Upper" xml:space="preserve">
+    <value>FORLAD EJENDOM</value>
+  </data>
+  <data name="MainPage_CounterReadings" xml:space="preserve">
+    <value>Målerstande</value>
+  </data>
+  <data name="MainPage_ControlTasks" xml:space="preserve">
+    <value>Kontrolopgaver</value>
+  </data>
+  <data name="MainPage_Products" xml:space="preserve">
+    <value>Produkter</value>
+  </data>
+  <data name="MainPage_SendLogDataQuestion" xml:space="preserve">
+    <value>Hermed sender du dine LOG-data til analyse af problemtilfælde til iPM-Cloud support. Vil du virkelig sende disse LOG-data nu?</value>
+  </data>
+  <data name="MainPage_Order_Upper" xml:space="preserve">
+    <value>ORDRE</value>
+  </data>
+  <data name="MainPage_FinishNowQuestion" xml:space="preserve">
+    <value>Afslut nu?</value>
+  </data>
+  <data name="MainPage_OneMomentPlease" xml:space="preserve">
+    <value>Et øjeblik, tak</value>
+  </data>
+  <data name="MainPage_AllAnswersLost" xml:space="preserve">
+    <value>Alle hidtil besvarede spørgsmål vil gå tabt!</value>
+  </data>
+  <data name="MainPage_ReadToday" xml:space="preserve">
+    <value>Aflæst i dag</value>
+  </data>
+  <data name="MainPage_FinishTicketQuestion" xml:space="preserve">
+    <value>Vil du virkelig afslutte denne ticket nu?</value>
+  </data>
+  <data name="MainPage_PlannedTasks" xml:space="preserve">
+    <value>Planlagte opgaver</value>
+  </data>
+  <data name="MainPage_Status0Of0" xml:space="preserve">
+    <value>STATUS: 0 af 0</value>
+  </data>
+  <data name="MainPage_PutOut_Upper" xml:space="preserve">
+    <value>STIL UD</value>
+  </data>
+  <data name="MainPage_TicketsTrailingSpace" xml:space="preserve">
+    <value>Tickets </value>
+  </data>
+  <data name="MainPage_ChecklistTimeTrackedInfo" xml:space="preserve">
+    <value>Når du har startet tjeklisten, måles også arbejdstiden for den. Derfor bør den udføres i ét arbejdsforløb.</value>
+  </data>
+  <data name="MainPage_SendToSupport" xml:space="preserve">
+    <value>Send til support (iPM-Cloud)</value>
+  </data>
+  <data name="MainPage_Categories" xml:space="preserve">
+    <value>Kategorier</value>
+  </data>
+  <data name="MainPage_Close_Upper" xml:space="preserve">
+    <value>LUK</value>
+  </data>
+  <data name="MainPage_ChangeWastePosition_Upper" xml:space="preserve">
+    <value>ÆNDRE AFFALDSPOSITION</value>
+  </data>
+  <data name="MainPage_DueWithin7Days" xml:space="preserve">
+    <value>Forfalder inden for 7 dage</value>
+  </data>
+  <data name="MainPage_PutIn_Upper" xml:space="preserve">
+    <value>STIL IND</value>
+  </data>
+  <data name="MainPage_EgWinterService" xml:space="preserve">
+    <value>f.eks. vintertjeneste</value>
+  </data>
+  <data name="MainPage_ChecklistColon" xml:space="preserve">
+    <value>Tjekliste:</value>
+  </data>
+  <data name="MainPage_PastOpen" xml:space="preserve">
+    <value>Tidligere åbne</value>
+  </data>
+  <data name="MainPage_ObjectSelection" xml:space="preserve">
+    <value>Ejendomsvalg</value>
+  </data>
+  <data name="MainPage_Reload" xml:space="preserve">
+    <value>Genindlæs</value>
+  </data>
+  <data name="MainPage_StartNow_Upper" xml:space="preserve">
+    <value>START NU</value>
+  </data>
+  <data name="MainPage_CraftsmanListForObjects" xml:space="preserve">
+    <value>Håndværkerliste til ejendommene</value>
+  </data>
+  <data name="MainPage_Object" xml:space="preserve">
+    <value>Ejendom</value>
+  </data>
+  <data name="MainPage_ToSelectedObject" xml:space="preserve">
+    <value>til den valgte ejendom</value>
+  </data>
+  <data name="MainPage_SelectDay" xml:space="preserve">
+    <value>Vælg dag</value>
+  </data>
+  <data name="MainPage_SelectWorks" xml:space="preserve">
+    <value>Vælg arbejder</value>
+  </data>
+  <data name="MainPage_FinishNow_Upper" xml:space="preserve">
+    <value>AFSLUT NU</value>
+  </data>
+  <data name="MainPage_CorrectWastePosition" xml:space="preserve">
+    <value>Hvis affaldspositionen er anderledes end forventet, kan du korrigere positionen her.</value>
+  </data>
+  <data name="MainPage_EditChecklistNowQuestion" xml:space="preserve">
+    <value>Vil du redigere tjeklisten nu?</value>
+  </data>
+  <data name="MainPage_PrivacyImprint" xml:space="preserve">
+    <value>GDPR-aftryk</value>
+  </data>
+  <data name="MainPage_AdditionalInformation" xml:space="preserve">
+    <value>Yderligere information</value>
+  </data>
+  <data name="MainPage_Description" xml:space="preserve">
+    <value>Beskrivelse</value>
+  </data>
+  <data name="MainPage_UploadBeforeCompanySwitch" xml:space="preserve">
+    <value>Upload før skift af virksomhed!</value>
+  </data>
+  <data name="MainPage_DataSyncing" xml:space="preserve">
+    <value>Data synkroniseres</value>
+  </data>
+  <data name="MainPage_Done_Upper" xml:space="preserve">
+    <value>FÆRDIG</value>
+  </data>
+  <data name="MainPage_DoNotCloseWaitForSync" xml:space="preserve">
+    <value>Luk ikke, vent til synkroniseringen er fuldført.</value>
+  </data>
+  <data name="MainPage_CounterColon" xml:space="preserve">
+    <value>Måler:</value>
+  </data>
+  <data name="MainPage_RebookNow_Upper" xml:space="preserve">
+    <value>EFTERBESTIL NU</value>
+  </data>
+  <data name="MainPage_CompletedToday" xml:space="preserve">
+    <value>Fuldført i dag</value>
+  </data>
+  <data name="MainPage_InfoNote" xml:space="preserve">
+    <value>Til information!</value>
+  </data>
+  <data name="MainPage_SyncFailed" xml:space="preserve">
+    <value>SYNKRONISERING MISLYKKEDES!</value>
+  </data>
+  <data name="MainPage_ShowAll" xml:space="preserve">
+    <value>Vis alle</value>
+  </data>
+  <data name="MainPage_DirectBookWithoutScan_Upper" xml:space="preserve">
+    <value>DIREKTE BESTILLING UDEN SCAN</value>
+  </data>
+  <data name="MainPage_CancelDeleteChecklistQuestion" xml:space="preserve">
+    <value>Vil du virkelig afbryde og slette den åbne tjekliste nu?</value>
+  </data>
+  <data name="MainPage_BookDirectServiceInfo" xml:space="preserve">
+    <value>Her bestiller du en ydelse, hvor direkte bestilling er mulig, uden at skanne ind og ud på ejendommen.</value>
+  </data>
+  <data name="MainPage_YourSelection_Upper" xml:space="preserve">
+    <value>DIT VALG</value>
+  </data>
+  <data name="MainPage_PhotoNote" xml:space="preserve">
+    <value>Foto/bemærkning</value>
+  </data>
+  <data name="MainPage_CurrentWorks" xml:space="preserve">
+    <value>Aktuelt arbejde</value>
+  </data>
+  <data name="MainPage_DoNotCloseAppDuringDownload" xml:space="preserve">
+    <value>Luk ikke appen eller send den i baggrunden! Denne download skal gennemføres korrekt!</value>
+  </data>
+  <data name="MainPage_SendNow_Upper" xml:space="preserve">
+    <value>SEND NU</value>
+  </data>
+  <data name="MainPage_CancelScan" xml:space="preserve">
+    <value>Annuller scanning</value>
+  </data>
+  <data name="MainPage_StartChecklistNowQuestion" xml:space="preserve">
+    <value>Start tjekliste nu?</value>
+  </data>
+  <data name="MainPage_RestartNow_Upper" xml:space="preserve">
+    <value>START IGEN NU</value>
+  </data>
+  <data name="MainPage_SearchResultLimited30" xml:space="preserve">
+    <value>Resultat af ejendomssøgning begrænset til maks. 30 ejendomme</value>
+  </data>
+  <data name="MainPage_Cancel_Upper" xml:space="preserve">
+    <value>ANNULLER</value>
+  </data>
+  <data name="MainPage_Next_Upper" xml:space="preserve">
+    <value>NÆSTE</value>
+  </data>
+  <data name="MainPage_AndSave" xml:space="preserve">
+    <value>og gem</value>
+  </data>
+  <data name="MainPage_Worker" xml:space="preserve">
+    <value>Arbejder</value>
+  </data>
+  <data name="MainPage_DueTasks" xml:space="preserve">
+    <value>Forfaldne opgaver</value>
+  </data>
+  <data name="MainPage_AddedToQuestion" xml:space="preserve">
+    <value>Tilføjes til følgende spørgsmål:</value>
+  </data>
+  <data name="MainPage_DataTranslating" xml:space="preserve">
+    <value>Data oversættes</value>
+  </data>
+  <data name="MainPage_CurrentTicket" xml:space="preserve">
+    <value>Aktuel ticket</value>
+  </data>
+  <data name="MainPage_ToCurrentExecutions" xml:space="preserve">
+    <value>til aktuelle udførelser</value>
+  </data>
+  <data name="MainPage_Total" xml:space="preserve">
+    <value>I alt</value>
+  </data>
+  <data name="MainPage_Counter" xml:space="preserve">
+    <value>Måler</value>
+  </data>
+  <data name="MainPage_Menu_Upper" xml:space="preserve">
+    <value>MENU</value>
+  </data>
+  <data name="MainPage_ScanObject" xml:space="preserve">
+    <value>Scan ejendom</value>
+  </data>
+  <data name="MainPage_SendToSupportFailed" xml:space="preserve">
+    <value>Afsendelsen til iPM-Cloud support lykkedes ikke!</value>
+  </data>
+  <data name="MainPage_ScanningAutomatic" xml:space="preserve">
+    <value>Scanningen sker automatisk</value>
+  </data>
+  <data name="MainPage_TranslationColon" xml:space="preserve">
+    <value>OVERSÆTTELSE:</value>
+  </data>
+  <data name="MainPage_SearchObject" xml:space="preserve">
+    <value>Søg ejendom:</value>
+  </data>
+  <data name="MainPage_OriginalObjectNotScanned" xml:space="preserve">
+    <value>For at afslutte de seneste udførelser blev oprindelsesejendommen ikke scannet!</value>
+  </data>
+  <data name="MainPage_Signature" xml:space="preserve">
+    <value>Underskrift</value>
+  </data>
+  <data name="MainPage_OpenUploadsExist" xml:space="preserve">
+    <value>Der er åbne uploads!</value>
+  </data>
+  <data name="MainPage_StartManualSync" xml:space="preserve">
+    <value>Start manuel synkronisering</value>
+  </data>
+  <data name="MainPage_NoneAvailable" xml:space="preserve">
+    <value>Ingen tilgængelige!</value>
+  </data>
+  <data name="MainPage_MyPlanListNotLoaded" xml:space="preserve">
+    <value>Min planliste: - Ikke indlæst!</value>
+  </data>
+  <data name="MainPage_RebookQuestion" xml:space="preserve">
+    <value>Efterbestille?</value>
+  </data>
+  <data name="MainPage_Document" xml:space="preserve">
+    <value>Dokumenter</value>
+  </data>
+  <data name="Common_Back_Upper" xml:space="preserve">
+    <value>TILBAGE</value>
+  </data>
+  <data name="MainPage_GenericError_Title" xml:space="preserve">
+    <value>Fejl!</value>
+  </data>
+  <data name="MainPage_GenericError_Message" xml:space="preserve">
+    <value>Der opstod en fejl! Send os venligst Mobile LOG via indstillingerne, så vi kan analysere problemet.</value>
+  </data>
+  <data name="MainPage_OpenWork_Title" xml:space="preserve">
+    <value>ÅBENT ARBEJDE</value>
+  </data>
+  <data name="MainPage_ChecklistCannotBeEdited_Message" xml:space="preserve">
+    <value>Tjeklisten kan ikke redigeres! Der er stadig åbent arbejde aktivt. Du skal først afslutte dette.</value>
+  </data>
+  <data name="MainPage_Checklist_Title" xml:space="preserve">
+    <value>TJEKLISTE</value>
+  </data>
+  <data name="MainPage_ChecklistInProgress_Message" xml:space="preserve">
+    <value>Denne tjekliste kan ikke startes, da du i øjeblikket har en anden tjekliste under behandling, som du først skal gøre færdig.</value>
+  </data>
+  <data name="MainPage_NotOnline_Title" xml:space="preserve">
+    <value>Du er ikke online!</value>
+  </data>
+  <data name="MainPage_NotOnline_ChecklistMessage" xml:space="preserve">
+    <value>For at starte en tjekliste skal du være online for at downloade tjeklistedataene!</value>
+  </data>
+  <data name="MainPage_ChecklistStartError_Title" xml:space="preserve">
+    <value>Fejl ved start af tjekliste!</value>
+  </data>
+  <data name="MainPage_ChecklistStartError_Message" xml:space="preserve">
+    <value>Der kunne ikke downloades nogen tjeklistedata! Gå venligst til indstillinger og send os Mobile LOG. Vi vil forsøge at analysere problemet.</value>
+  </data>
+  <data name="MainPage_LimitReached_Title" xml:space="preserve">
+    <value>Grænse nået</value>
+  </data>
+  <data name="MainPage_MaxThreePhotos_Message" xml:space="preserve">
+    <value>Maksimalt 3 fotos tilladt</value>
+  </data>
+  <data name="MainPage_Error_Title" xml:space="preserve">
+    <value>Fejl</value>
+  </data>
+  <data name="MainPage_PhotoNotCaptured_Message" xml:space="preserve">
+    <value>Foto kunne ikke tages.</value>
+  </data>
+  <data name="MainPage_CameraNotAvailable_Message" xml:space="preserve">
+    <value>Kamera ikke tilgængeligt</value>
+  </data>
+  <data name="MainPage_BackgroundDataUsage_Title" xml:space="preserve">
+    <value>Baggrundsdatanvendelse</value>
+  </data>
+  <data name="MainPage_BackgroundDataUsage_Message" xml:space="preserve">
+    <value>Baggrundsdatanvendelse er deaktiveret for iPM-Cloud. For at synkronisering og notifikationer fungerer pålideligt, skal du aktivere "Tillad baggrundsdatanvendelse" i app-indstillingerne.</value>
+  </data>
+  <data name="MainPage_OpenSettings" xml:space="preserve">
+    <value>Åbn indstillinger</value>
+  </data>
+  <data name="MainPage_Later" xml:space="preserve">
+    <value>Senere</value>
+  </data>
+  <data name="MainPage_Hint_Title" xml:space="preserve">
+    <value>Bemærk</value>
+  </data>
+  <data name="MainPage_DontAskAgainQuestion_Message" xml:space="preserve">
+    <value>Vil du ikke længere blive mindet om denne indstilling ved fremtidige app-starter?</value>
+  </data>
+  <data name="MainPage_DontAskAgain" xml:space="preserve">
+    <value>Spørg ikke igen</value>
+  </data>
+  <data name="MainPage_AskAgain" xml:space="preserve">
+    <value>Bliv ved med at spørge</value>
+  </data>
+  <data name="MainPage_CameraPermissionDenied_Title" xml:space="preserve">
+    <value>Kameraadgang nægtet</value>
+  </data>
+  <data name="MainPage_CameraPermissionDenied_Message" xml:space="preserve">
+    <value>Tillad venligst kameraadgang i indstillingerne.</value>
+  </data>
+  <data name="MainPage_ScanError_Title" xml:space="preserve">
+    <value>Fejl ved scanning!</value>
+  </data>
+  <data name="MainPage_ScanError_Message" xml:space="preserve">
+    <value>QR-koden kunne ikke læses.</value>
+  </data>
+  <data name="MainPage_SettingsNotLoaded_Message" xml:space="preserve">
+    <value>Indstillinger kunne ikke indlæses.</value>
+  </data>
+  <data name="MainPage_QrNotRecognized_Title" xml:space="preserve">
+    <value>QR-kode ikke genkendt!</value>
+  </data>
+  <data name="MainPage_QrWrongCompany_Message" xml:space="preserve">
+    <value>Denne QR-kode er ganske vist en iPM-Cloud-kode, men den tilhører ikke den registrerede virksomhed! Prøv venligst igen, eller kontakt din hovedafdeling.</value>
+  </data>
+  <data name="MainPage_QrNotUsable_Message" xml:space="preserve">
+    <value>Denne QR-kode kan ikke bruges. Prøv venligst igen.</value>
+  </data>
+  <data name="MainPage_UnexpectedError_Message" xml:space="preserve">
+    <value>Der opstod en uventet fejl.</value>
+  </data>
+  <data name="MainPage_TicketCloseError_Title" xml:space="preserve">
+    <value>Fejl ved afslutning af ticket!</value>
+  </data>
+  <data name="MainPage_OpenWorkTicketStart_Message" xml:space="preserve">
+    <value>Der er stadig igangværende arbejde. Ticket kan derfor ikke startes. Afslut først dit igangværende arbejde!</value>
+  </data>
+  <data name="MainPage_TicketUpdateFailed_Title" xml:space="preserve">
+    <value>OPDATERING AF TICKET MISLYKKEDES!</value>
+  </data>
+  <data name="MainPage_TicketUpdateFailed_Message" xml:space="preserve">
+    <value>Ticket kunne ikke opdateres. Du har sandsynligvis ingen forbindelse/netværk. Gå til et område med forbindelse, og prøv at opdatere denne ticket igen.</value>
+  </data>
+  <data name="MainPage_NoTicketSelected_Message" xml:space="preserve">
+    <value>Ingen ticket valgt</value>
+  </data>
+  <data name="MainPage_MessageNotSent_Message" xml:space="preserve">
+    <value>Besked kunne ikke sendes</value>
+  </data>
+  <data name="MainPage_PermissionRequired_Title" xml:space="preserve">
+    <value>Tilladelse påkrævet</value>
+  </data>
+  <data name="MainPage_CameraPermissionDeniedSettings_Message" xml:space="preserve">
+    <value>Kameraadgang blev nægtet. Aktiver venligst kameratilladelsen i app-indstillingerne.</value>
+  </data>
+  <data name="MainPage_NotAvailable_Title" xml:space="preserve">
+    <value>Ikke tilgængelig</value>
+  </data>
+  <data name="MainPage_CameraNotAvailableOnDevice_Message" xml:space="preserve">
+    <value>Kamera er ikke tilgængeligt på denne enhed</value>
+  </data>
+  <data name="MainPage_NotSupported_Title" xml:space="preserve">
+    <value>Ikke understøttet</value>
+  </data>
+  <data name="MainPage_CameraNotSupported_Message" xml:space="preserve">
+    <value>Kamera understøttes ikke på denne enhed</value>
+  </data>
+  <data name="MainPage_CameraPermissionNeeded_Message" xml:space="preserve">
+    <value>Kameratilladelse er påkrævet</value>
+  </data>
+  <data name="MainPage_PhotoCaptureFailed_Message" xml:space="preserve">
+    <value>Foto kunne ikke tages: {0}</value>
+  </data>
+  <data name="MainPage_PhotoPermissionDeniedSettings_Message" xml:space="preserve">
+    <value>Fotoadgang blev nægtet. Aktiver venligst fototilladelsen i app-indstillingerne.</value>
+  </data>
+  <data name="MainPage_GalleryNotSupported_Message" xml:space="preserve">
+    <value>Galleri understøttes ikke på denne enhed</value>
+  </data>
+  <data name="MainPage_PhotoPermissionNeeded_Message" xml:space="preserve">
+    <value>Fototilladelse er påkrævet</value>
+  </data>
+  <data name="MainPage_PhotoPickFailed_Message" xml:space="preserve">
+    <value>Foto kunne ikke vælges: {0}</value>
+  </data>
+  <data name="MainPage_ImageProcessingFailed_Message" xml:space="preserve">
+    <value>Billede kunne ikke behandles: {0}</value>
+  </data>
+  <data name="MainPage_NotAllowed_Title" xml:space="preserve">
+    <value>Ikke tilladt</value>
+  </data>
+  <data name="MainPage_OwnMessagesOnly_Message" xml:space="preserve">
+    <value>Du kan kun slette dine egne beskeder</value>
+  </data>
+  <data name="MainPage_ConfirmDelete_Title" xml:space="preserve">
+    <value>Bekræft sletning</value>
+  </data>
+  <data name="MainPage_ConfirmDeleteMessage_Message" xml:space="preserve">
+    <value>Vil du virkelig slette denne besked?</value>
+  </data>
+  <data name="MainPage_Yes" xml:space="preserve">
+    <value>Ja</value>
+  </data>
+  <data name="MainPage_No" xml:space="preserve">
+    <value>Nej</value>
+  </data>
+  <data name="MainPage_MessageDeleteFailedRetry_Message" xml:space="preserve">
+    <value>Besked kunne ikke slettes. Prøv venligst igen senere.</value>
+  </data>
+  <data name="MainPage_MessageDeleteFailed_Message" xml:space="preserve">
+    <value>Besked kunne ikke slettes</value>
+  </data>
+  <data name="MainPage_ImagePreviewFailed_Message" xml:space="preserve">
+    <value>Billedvisning kunne ikke vises</value>
+  </data>
+  <data name="MainPage_TranslationError_Message" xml:space="preserve">
+    <value>Fejl ved oversættelse: {0}</value>
+  </data>
+  <data name="MainPage_FetchNotPossible_Title" xml:space="preserve">
+    <value>Hentning ikke mulig!</value>
+  </data>
+  <data name="MainPage_SelectObjectFirst_Message" xml:space="preserve">
+    <value>Vælg venligst først en ejendom, før du kan efterbestille positioner.</value>
+  </data>
+  <data name="MainPage_ObjectHasNoOrders_Message" xml:space="preserve">
+    <value>Den valgte ejendom har ingen ordrer.</value>
+  </data>
+  <data name="MainPage_RebookOpenFailed_Message" xml:space="preserve">
+    <value>Fejl ved åbning af efterbestilling: {0}</value>
+  </data>
+  <data name="MainPage_NoObjectData_Message" xml:space="preserve">
+    <value>Ingen ejendomsdata tilgængelige. Vælg venligst en ejendom.</value>
+  </data>
+  <data name="MainPage_NoOrdersAvailable_Message" xml:space="preserve">
+    <value>Ingen ordrer tilgængelige.</value>
+  </data>
+  <data name="MainPage_RebookListLoadFailed_Message" xml:space="preserve">
+    <value>Fejl ved indlæsning af efterbestillingsliste: {0}</value>
+  </data>
+  <data name="MainPage_NoOrderSelected_Message" xml:space="preserve">
+    <value>Ingen ordre valgt. Indlæs venligst dataene igen.</value>
+  </data>
+  <data name="MainPage_CategoriesLoadFailed_Message" xml:space="preserve">
+    <value>Fejl ved indlæsning af kategorier: {0}</value>
+  </data>
+  <data name="MainPage_InvalidCategorySelected_Message" xml:space="preserve">
+    <value>Ugyldig kategori valgt.</value>
+  </data>
+  <data name="MainPage_CategorySelectFailed_Message" xml:space="preserve">
+    <value>Fejl ved valg af kategori: {0}</value>
+  </data>
+  <data name="MainPage_NoCategorySelected_Message" xml:space="preserve">
+    <value>Ingen kategori valgt.</value>
+  </data>
+  <data name="MainPage_PositionsLoadFailed_Message" xml:space="preserve">
+    <value>Fejl ved indlæsning af positioner: {0}</value>
+  </data>
+  <data name="MainPage_ObjectCheckNotPossible_Title" xml:space="preserve">
+    <value>Ejendomskontrol ikke mulig!</value>
+  </data>
+  <data name="MainPage_MustGoOnlineError_Message" xml:space="preserve">
+    <value>FEJL: Skal gå online, men kan ikke!</value>
+  </data>
+  <data name="MainPage_OnlineConnectionNotPossible_Message" xml:space="preserve">
+    <value>FEJL: Online-forbindelse ikke mulig!</value>
+  </data>
+  <data name="MainPage_TicketOrder_Title" xml:space="preserve">
+    <value>TICKET-ORDRE!</value>
+  </data>
+  <data name="MainPage_TicketOrderLoadFailed_Message" xml:space="preserve">
+    <value>FEJL: Online-forbindelse ikke mulig!
+
+Prøv at få forbindelse til netværket med din mobil for at indlæse ordren til denne ticket.
+
+Tryk derefter på 'Genindlæs' igen.</value>
+  </data>
+  <data name="MainPage_Attention_Title" xml:space="preserve">
+    <value>BEMÆRK!</value>
+  </data>
+  <data name="MainPage_WorkStillActive_SelectObject_Message" xml:space="preserve">
+    <value>Der er stadig uafsluttet arbejde aktivt. Afslut venligst dette, før du vælger en anden ejendom direkte.</value>
+  </data>
+  <data name="MainPage_WorkStillActive_SelectObjectOrChecklist_Message" xml:space="preserve">
+    <value>Der er stadig uafsluttet arbejde aktivt. Afslut venligst dette, før du vælger en anden ejendom direkte eller vil redigere en tjekliste.</value>
+  </data>
+  <data name="MainPage_TotalQuestions_Format" xml:space="preserve">
+    <value>I alt {0} spørgsmål</value>
+  </data>
+  <data name="MainPage_OnlyOptionalPositionsActive_Message" xml:space="preserve">
+    <value>Kun valgfrie positioner og produkter aktive!</value>
+  </data>
+  <data name="MainPage_OnlyPlannedPositionsActive_Message" xml:space="preserve">
+    <value>Kun planlagte positioner og produkter aktive!</value>
+  </data>
+  <data name="MainPage_OnlyProductsSelectedSoFar_Message" xml:space="preserve">
+    <value>Indtil videre kun produkter valgt!</value>
+  </data>
+  <data name="MainPage_MyPlan" xml:space="preserve">
+    <value>Min plan</value>
+  </data>
+  <data name="MainPage_OtherPlanListNotLoaded_Message" xml:space="preserve">
+    <value>Anden planliste: - Kunne ikke indlæses!</value>
+  </data>
+  <data name="MainPage_Reload" xml:space="preserve">
+    <value>Genindlæs</value>
+  </data>
+  <data name="MainPage_Worker" xml:space="preserve">
+    <value>Arbejder</value>
+  </data>
+  <data name="MainPage_MyPlanListNotLoadedYet_Message" xml:space="preserve">
+    <value>Min planliste: - Kunne endnu ikke genindlæses!</value>
+  </data>
+  <data name="MainPage_MyPlanListFromCache_Format" xml:space="preserve">
+    <value>Min planliste: ({0}) - hentet fra cache!</value>
+  </data>
+  <data name="MainPage_MyPlanListNoData_Message" xml:space="preserve">
+    <value>Min planliste: INGEN DATA!</value>
+  </data>
+  <data name="MainPage_PastOpen_Text" xml:space="preserve">
+    <value>Tidligere
+Åbne</value>
+  </data>
+  <data name="MainPage_TodayDone_Text" xml:space="preserve">
+    <value>I dag
+Fuldført</value>
+  </data>
+  <data name="MainPage_Open_Text" xml:space="preserve">
+    <value>Åben</value>
+  </data>
+  <data name="MainPage_TodayOpen_Text" xml:space="preserve">
+    <value>I dag
+Åben</value>
+  </data>
+  <data name="MainPage_OnDemand_Text" xml:space="preserve">
+    <value>Efter behov</value>
+  </data>
+  <data name="MainPage_TodayDone2_Text" xml:space="preserve">
+    <value>Fuldført i dag</value>
+  </data>
+  <data name="MainPage_Open2_Text" xml:space="preserve">
+    <value>Åbne</value>
+  </data>
+  <data name="MainPage_InProgress_Text" xml:space="preserve">
+    <value>I gang</value>
+  </data>
+  <data name="MainPage_Paused_Text" xml:space="preserve">
+    <value>Pause</value>
+  </data>
+  <data name="MainPage_ServiceCommentCombined_Format" xml:space="preserve">
+    <value>YDELSE: {0} 
+BEMÆRKNING: {1}</value>
+  </data>
+  <data name="MainPage_ShowAll_Text" xml:space="preserve">
+    <value>Vis alle</value>
+  </data>
+  <data name="MainPage_ConfirmRebookSelection_Message" xml:space="preserve">
+    <value>Vil du virkelig efterbestille dit valg til den igangværende udførelse nu?</value>
+  </data>
+  <data name="MainPage_EndWork_Title" xml:space="preserve">
+    <value>Afslut arbejde</value>
+  </data>
+  <data name="MainPage_ConfirmEndWork_Message" xml:space="preserve">
+    <value>Vil du virkelig afslutte det igangværende arbejde?</value>
+  </data>
+  <data name="MainPage_EndNow_Upper" xml:space="preserve">
+    <value>AFSLUT NU</value>
+  </data>
+  <data name="MainPage_PauseWork_Title" xml:space="preserve">
+    <value>Sæt arbejde på pause</value>
+  </data>
+  <data name="MainPage_ConfirmPauseWork_Message" xml:space="preserve">
+    <value>Vil du virkelig sætte det igangværende arbejde på pause?</value>
+  </data>
+  <data name="MainPage_PauseNow_Upper" xml:space="preserve">
+    <value>SÆT PÅ PAUSE NU</value>
+  </data>
+  <data name="MainPage_SearchCraftsman_Label" xml:space="preserve">
+    <value>Søg håndværker:</value>
+  </data>
+  <data name="MainPage_SearchObject_Label" xml:space="preserve">
+    <value>Søg ejendom:</value>
+  </data>
+  <data name="MainPage_SyncProgress_Format" xml:space="preserve">
+    <value>SYNKRONISERING ({0}%)</value>
+  </data>
+  <data name="MainPage_Comment_Title" xml:space="preserve">
+    <value>Bemærkning</value>
+  </data>
+  <data name="MainPage_AddImages_Title" xml:space="preserve">
+    <value>Tilføj billeder</value>
+  </data>
+  <data name="MainPage_ShowMine_Text" xml:space="preserve">
+    <value>Vis mine</value>
+  </data>
+  <data name="MainPage_NoTickets_Text" xml:space="preserve">
+    <value>Ingen tickets</value>
+  </data>
+  <data name="MainPage_ImportantInfo_Text" xml:space="preserve">
+    <value>Vigtig information</value>
+  </data>
+  <data name="MainPage_NoTitle_Text" xml:space="preserve">
+    <value>Uden titel</value>
+  </data>
+  <data name="MainPage_NoInformation_Text" xml:space="preserve">
+    <value>Uden oplysninger</value>
+  </data>
+  <data name="MainPage_Immediately_Text" xml:space="preserve">
+    <value>ØJEBLIKKELIGT</value>
+  </data>
+  <data name="MainPage_NoData_Text" xml:space="preserve">
+    <value>INGEN DATA</value>
+  </data>
+  <data name="MainPage_OrderNotFound_Format" xml:space="preserve">
+    <value>Ordre #{0} kunne ikke findes. Synkroniser venligst.</value>
+  </data>
+  <data name="MainPage_Order_Title" xml:space="preserve">
+    <value>ORDRE</value>
+  </data>
+  <data name="MainPage_NoWork_Text" xml:space="preserve">
+    <value>INTET ARBEJDE</value>
+  </data>
+  <data name="MainPage_NoCategoriesForOrder_Message" xml:space="preserve">
+    <value>Ingen kategorier/arbejder findes for denne ordre.</value>
+  </data>
+  <data name="MainPage_Start_Label" xml:space="preserve">
+    <value>START: </value>
+  </data>
+  <data name="MainPage_End_Label" xml:space="preserve">
+    <value>SLUT: </value>
+  </data>
+  <data name="MainPage_CountdownDays_Format" xml:space="preserve">
+    <value>(om {0} dag{1})</value>
+  </data>
+  <data name="MainPage_CountdownDaysPlural_Suffix" xml:space="preserve">
+    <value>e</value>
+  </data>
+  <data name="MainPage_CountdownHours_Format" xml:space="preserve">
+    <value>(om {0} t.)</value>
+  </data>
+  <data name="MainPage_CountdownMinutes_Format" xml:space="preserve">
+    <value>(om {0} min.)</value>
+  </data>
+  <data name="MainPage_MyPlanList_Format" xml:space="preserve">
+    <value>Min planliste: {0}</value>
+  </data>
+  <data name="MainPage_OtherPlanList_Format" xml:space="preserve">
+    <value>Anden planliste: {0}</value>
+  </data>
+  <data name="BuildingWSO_Select_Button" xml:space="preserve">
+    <value>Vælg</value>
+  </data>
+  <data name="BuildingWSO_Objects_Label" xml:space="preserve">
+    <value>Ejendomme: </value>
+  </data>
+  <data name="BuildingWSO_AsOf_Label" xml:space="preserve">
+    <value> - Pr.: </value>
+  </data>
+  <data name="BuildingWSO_PermissionProblem_Title" xml:space="preserve">
+    <value>Tilladelsesproblem!</value>
+  </data>
+  <data name="BuildingWSO_GPS_Title" xml:space="preserve">
+    <value>GPS</value>
+  </data>
+  <data name="BuildingWSO_CurrentPositionNotDetermined_Message" xml:space="preserve">
+    <value>Nuværende position kunne ikke bestemmes.</value>
+  </data>
+  <data name="SignatureModalPage_Clear_Label" xml:space="preserve">
+    <value>Ryd</value>
+  </data>
+  <data name="SignatureModalPage_Done_Upper" xml:space="preserve">
+    <value>FÆRDIG</value>
+  </data>
+  <data name="MainPage_Delete_Label" xml:space="preserve">
+    <value>Slet</value>
+  </data>
+  <data name="StartPage_ReadAndUnderstood_Upper" xml:space="preserve">
+    <value>LÆST OG FORSTÆET</value>
+  </data>
+  <data name="MainPage_Edit_Label" xml:space="preserve">
+    <value>Rediger</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_NoImage_Message" xml:space="preserve">
+    <value>Intet billede tilgÆngeligt!</value>
+  </data>
+  <data name="NoticeModalPage_BemerkungColon_Label" xml:space="preserve">
+    <value>BemÆrkning:</value>
+  </data>
+  <data name="DayOverPage_Title" xml:space="preserve">
+    <value>Pause / fyraften</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_Title" xml:space="preserve">
+    <value>Foto af mÆler</value>
+  </data>
+  <data name="MainPage_OK_Label" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="MainPage_SampleDate_Label" xml:space="preserve">
+    <value>Dato: 28.04.2023</value>
+  </data>
+  <data name="DayOverPage_LastConfirmations_Message" xml:space="preserve">
+    <value>Dine seneste 20 fyraftensbekrÆftelser:</value>
+  </data>
+  <data name="MainPage_Accept_Label" xml:space="preserve">
+    <value>Accepter</value>
+  </data>
+  <data name="DayOverPage_LastEntry_Prefix" xml:space="preserve">
+    <value>Senest:</value>
+  </data>
+  <data name="ScanModalPage_Title" xml:space="preserve">
+    <value>Scan QR-kode</value>
+  </data>
+  <data name="SignatureModalPage_Clear_Upper" xml:space="preserve">
+    <value>RYD</value>
+  </data>
+  <data name="NoticeModalPage_Stoermeldung_Title" xml:space="preserve">
+    <value>Fejlmelding</value>
+  </data>
+  <data name="MainPage_PriorityHigh_Label" xml:space="preserve">
+    <value>Prioritet: HØJ</value>
+  </data>
+  <data name="DayOverPage_FeierabendForToday_Label" xml:space="preserve">
+    <value>Afslut vagten for i dag</value>
+  </data>
+  <data name="NoticeModalPage_AddCommentForArea_Message" xml:space="preserve">
+    <value>TilfØj bemÆrkning for valgt omrÆde</value>
+  </data>
+  <data name="MainPage_NewMessages_Title" xml:space="preserve">
+    <value>Nye beskeder</value>
+  </data>
+  <data name="MainPage_Instruction_Label" xml:space="preserve">
+    <value>Instruktion</value>
+  </data>
+  <data name="NoticeModalPage_InternalComment_Label" xml:space="preserve">
+    <value>Intern bemÆrkning</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_Cancel_Label" xml:space="preserve">
+    <value>Annuller</value>
+  </data>
+  <data name="NoticeModalPage_AddNow_Upper" xml:space="preserve">
+    <value>TILFØJ NU</value>
+  </data>
+  <data name="NoticeModalPage_MaxPhotosAllowed_Format" xml:space="preserve">
+    <value>Maks. {0} billeder tilladt</value>
+  </data>
+  <data name="MainPage_Reject_Label" xml:space="preserve">
+    <value>Afvis</value>
+  </data>
+  <data name="SignatureModalPage_Title" xml:space="preserve">
+    <value>Underskrift</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_TakePhoto_Title" xml:space="preserve">
+    <value>Tag billede af mÆler</value>
+  </data>
+  <data name="MainPage_Reply_Label" xml:space="preserve">
+    <value>Svar</value>
+  </data>
+  <data name="MainPage_LoadCompletedServiceError_Message" xml:space="preserve">
+    <value>Fejl ved indlÆsning af afsluttet service:</value>
+  </data>
+  <data name="NoticeModalPage_Intro_Message" xml:space="preserve">
+    <value>Opret en melding for objektet. TilfØj billeder fra galleriet eller kameraet.</value>
+  </data>
+  <data name="DayOverPage_Back_Upper" xml:space="preserve">
+    <value>TILBAGE</value>
+  </data>
+  <data name="ScanModalPage_CancelScan_Label" xml:space="preserve">
+    <value>Annuller scanning</value>
+  </data>
+  <data name="NoticeModalPage_ForPosition_Message" xml:space="preserve">
+    <value>BemÆrkning tilfØjes til fØlgende position:</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_SendNow_Label" xml:space="preserve">
+    <value>Send nu</value>
+  </data>
+  <data name="SignatureModalPage_Back_Upper" xml:space="preserve">
+    <value>TILBAGE</value>
+  </data>
+  <data name="NoticeModalPage_MaxFiveImages_Message" xml:space="preserve">
+    <value>Maks. 5 billeder</value>
+  </data>
+  <data name="DayOverPage_ConfirmInfo_Message" xml:space="preserve">
+    <value>Hermed bekrÆfter du, at du nu stopper din arbejdstid. Dette skaber en slutning pÆ din tidslinje. Hvis du begynder at arbejde igen senere i dag, opstÆr der et hul i din tidslinje.</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_Comment_Label" xml:space="preserve">
+    <value>BemÆrkning om mÆler:</value>
+  </data>
+  <data name="ScanModalPage_Info_Message" xml:space="preserve">
+    <value>Scan virksomhedens QR-kode for at tilfØje den til din app.</value>
+  </data>
+  <data name="TicketPage_Title" xml:space="preserve">
+    <value>Sager</value>
+  </data>
+  <data name="SignatureModalPage_PleaseSign_Label" xml:space="preserve">
+    <value>Underskriv venligst</value>
+  </data>
+  <data name="ObjektDataWSO_Standort_Prefix" xml:space="preserve">
+    <value>Placering: </value>
+  </data>
+  <data name="ObjektDataWSO_Eichjahr_Prefix" xml:space="preserve">
+    <value>Kalibrerings?r: </value>
+  </data>
+  <data name="ObjektDataWSO_Zuletzt_Prefix" xml:space="preserve">
+    <value>Senest:  </value>
+  </data>
+  <data name="ObjektDataWSO_Jahresendablesung_Label" xml:space="preserve">
+    <value>?rsafslutningsafl?sning</value>
+  </data>
+  <data name="ObjektDataWSO_Ablesung_Label" xml:space="preserve">
+    <value>Afl?sning</value>
+  </data>
+  <data name="ObjektDataWSO_Erstablesung_Label" xml:space="preserve">
+    <value>F?rste afl?sning</value>
+  </data>
+  <data name="ObjektDataWSO_Zwischenstand_Label" xml:space="preserve">
+    <value>Mellemafl?sning</value>
+  </data>
+  <data name="ObjektDataWSO_Zaehlerwechsel_Label" xml:space="preserve">
+    <value>M?lerudskiftning</value>
+  </data>
+  <data name="ObjektDataWSO_Auffuellung_Label" xml:space="preserve">
+    <value>Opfyldning</value>
+  </data>
+  <data name="ObjektDataWSO_MieterNutzerwechsel_Label" xml:space="preserve">
+    <value>Lejer-/brugerskift</value>
+  </data>
+  <data name="ObjektDataWSO_Kontrolle_Label" xml:space="preserve">
+    <value>Kontrol</value>
+  </data>
+  <data name="ObjektDataWSO_JetztUebernehmen_Upper" xml:space="preserve">
+    <value>ANVEND NU</value>
+  </data>
+  <data name="LeistungWSO_Direkterfassung_Prefix" xml:space="preserve">
+	<value>Direct recording: </value>
+  </data>
+  <data name="LeistungWSO_NotKnown_Text" xml:space="preserve">
+	<value>Not known!</value>
+  </data>
+  <data name="LeistungWSO_Zuletzt_Prefix" xml:space="preserve">
+	<value> --- Last: </value>
+  </data>
+  <data name="LeistungWSO_Remove_Text" xml:space="preserve">
+	<value>Remove</value>
+  </data>
+  <data name="LeistungWSO_Count_Prefix" xml:space="preserve">
+	<value>Count (</value>
+  </data>
+  <data name="LeistungWSO_Count_Suffix" xml:space="preserve">
+	<value>):</value>
+  </data>
+  <data name="LeistungWSO_CountInputHint_Text" xml:space="preserve">
+	<value>Enter the quantity when finishing!</value>
+  </data>
+  <data name="LeistungWSO_OnDemand_Text" xml:space="preserve">
+	<value>On demand!</value>
+  </data>
+  <data name="LeistungWSO_Change_Upper" xml:space="preserve">
+	<value>CHANGE</value>
+  </data>
+  <data name="LeistungWSO_NoPositionsInProgress_Text" xml:space="preserve">
+	<value>No positions in progress.</value>
+  </data>
+  <data name="LeistungWSO_NoOrder_Text" xml:space="preserve">
+	<value>Order: No order</value>
+  </data>
+  <data name="LeistungWSO_Order_Prefix" xml:space="preserve">
+	<value>Order: </value>
+  </data>
+  <data name="LeistungWSO_Category_Prefix" xml:space="preserve">
+	<value>Category: </value>
+  </data>
+  <data name="LeistungWSO_CountSimple_Prefix" xml:space="preserve">
+	<value>Count: </value>
+  </data>
+  <data name="LeistungWSO_CurrentlyInProgress_Text" xml:space="preserve">
+	<value>Currently in progress!</value>
+  </data>
+  <data name="LeistungWSO_Execution_Prefix" xml:space="preserve">
+	<value>Execution </value>
+  </data>
+  <data name="LeistungWSO_Optional_Suffix" xml:space="preserve">
+	<value> (Optional)</value>
+  </data>
+  <data name="LeistungWSO_NotExecutedYet_Text" xml:space="preserve">
+	<value>Has not been executed yet!</value>
+  </data>
+  <data name="LeistungWSO_Overdue_Prefix" xml:space="preserve">
+	<value>Overdue since (days): </value>
+  </data>
+  <data name="LeistungWSO_DueToday_Text" xml:space="preserve">
+	<value>Due today! </value>
+  </data>
+  <data name="LeistungWSO_DueInDays_Prefix" xml:space="preserve">
+	<value>Due in (days) </value>
+  </data>
+  <data name="KategorieWSO_NoCategorySync_Text" xml:space="preserve">
+	<value>No category - please synchronize manually!</value>
+  </data>
+  <data name="KategorieWSO_Direkterfassung_Text" xml:space="preserve">
+	<value>Direct recording</value>
+  </data>
+  <data name="KategorieWSO_Type_Prefix" xml:space="preserve">
+	<value>Type: </value>
+  </data>
+  <data name="KategorieWSO_Season_Summer_Text" xml:space="preserve">
+	<value>Season: Summer</value>
+  </data>
+  <data name="KategorieWSO_Season_Winter_Text" xml:space="preserve">
+	<value>Season: Winter</value>
+  </data>
+  <data name="KategorieWSO_Season_Custom_Text" xml:space="preserve">
+	<value>Season: Custom</value>
+  </data>
+  <data name="WSO_OrderNumber_Prefix" xml:space="preserve">
+	<value>No.: </value>
+  </data>
+  <data name="AuftragWSO_Type_Prefix" xml:space="preserve">
+	<value>Type: </value>
+  </data>
+  <data name="AuftragWSO_UpTo_Text" xml:space="preserve">
+	<value>to</value>
+  </data>
+  <data name="AuftragWSO_NoOrdersAvailable_Suffix" xml:space="preserve">
+	<value> :: No orders available. Please synchronize the data.</value>
+  </data>
+  <data name="AuftragWSO_NoOrdersNoBuilding_Text" xml:space="preserve">
+	<value>No object/orders available. Please synchronize the data.</value>
+  </data>
+  <data name="PersonWSO_Day_Label" xml:space="preserve">
+	<value>Day</value>
+  </data>
+  <data name="PersonWSO_Times_Label" xml:space="preserve">
+	<value>Times</value>
+  </data>
+  <data name="PersonWSO_Pause_Label" xml:space="preserve">
+	<value>Break</value>
+  </data>
+  <data name="Ticket_Priority_Low" xml:space="preserve">
+	<value>Low</value>
+  </data>
+  <data name="Ticket_Priority_Normal" xml:space="preserve">
+	<value>Normal</value>
+  </data>
+  <data name="Ticket_Priority_High" xml:space="preserve">
+	<value>High</value>
+  </data>
+  <data name="Ticket_Priority_Emergency" xml:space="preserve">
+	<value>EMERGENCY</value>
+  </data>
+  <data name="Ticket_Start_Prefix" xml:space="preserve">
+	<value>START: </value>
+  </data>
+  <data name="Ticket_End_Prefix" xml:space="preserve">
+	<value>END: </value>
+  </data>
+  <data name="PersonWSO_NoTimesRetrieved_Text" xml:space="preserve">
+	<value>No times could be retrieved!</value>
+  </data>
+  <data name="MainPage_Pause" xml:space="preserve">
+	<value>PAUSE</value>
+  </data>
+  <data name="MainPage_FinishNow" xml:space="preserve">
+	<value>AFSLUT NU</value>
+  </data>
+</root>

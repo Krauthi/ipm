@@ -290,69 +290,81 @@ namespace iPMCloud.Mobile.vo
         public bool MigrationFailed { get; set; } = false;
 
         public bool HasInitAppmodel { get; set; } = false;
+        public bool isRunningInitAppmodel { get; set; } = false;
 
         public bool InitAppModel()
         {
             try
             {
-                if (HasInitAppmodel) { return true; }
-                AppOnStart = DateTime.Now;
-
-                Version = AppInfo.Current.VersionString;
-                Build = AppInfo.Current.BuildString;
-
-                AppSet.Load();
-                SettingModel.InitializeSettings();
-                Lang = Lang.Load();
-                Companies = Company.LoadCompanies();
-                PageNavigator = new TFPageNavigator();
-                State = new State();
-                Connections = new Connections(this);
-                //Scan = new Scanner();
-                Person = PersonWSO.LoadPerson();// Wenn keine Person dann "null" !!
-
-                // CRITICAL ANR FIX: Don't block UI thread with Task.WaitAll
-                // Initialize buildings asynchronously in background to prevent ANR on startup
-                _ = Task.Run(async () =>
+                if (HasInitAppmodel)
                 {
-                    try
-                    {
-                        var swBuildings = System.Diagnostics.Stopwatch.StartNew();
-                        await InitBuildingsAsync();
-                        swBuildings.Stop();
-                        Logger.Info($"PERF: InitBuildings took {swBuildings.ElapsedMilliseconds} ms");
-
-                        var swKategorien = System.Diagnostics.Stopwatch.StartNew();
-                        SetAllKategorieNames();
-                        swKategorien.Stop();
-                        Logger.Info($"PERF: SetAllKategorieNames took {swKategorien.ElapsedMilliseconds} ms");
-                    }
-                    catch (Exception ex)
-                    {
-                        Logger.Error($"ERROR: Background InitBuildings failed: {ex.Message}");
-                    }
-                });
-
-                AppControll = AppControll.Load(this);
-                InitLangs();
-
-                _ = IsInternet; // Initial abfragen 
-                connectionProfiles = new List<string>();
-                var profiles = Connectivity.Current.ConnectionProfiles;
-                if (profiles != null && profiles.Any())
-                {
-                    connectionProfiles = profiles.Select(p => p.ToString()).ToList();
+                    isRunningInitAppmodel = false; 
+                    return true; 
                 }
+                if (!isRunningInitAppmodel)
+                {
+                    isRunningInitAppmodel = true;
+                    AppOnStart = DateTime.Now;
 
-                Connectivity.Current.ConnectivityChanged -= OnConnectivityChanged;
-                Connectivity.Current.ConnectivityChanged += OnConnectivityChanged;
+                    Version = AppInfo.Current.VersionString;
+                    Build = AppInfo.Current.BuildString;
 
-                //ChekAppVersion();
+                    AppSet.Load();
+                    SettingModel.InitializeSettings();
+                    Lang = Lang.Load();
+                    Companies = Company.LoadCompanies();
+                    PageNavigator = new TFPageNavigator();
+                    State = new State();
+                    Connections = new Connections(this);
+                    //Scan = new Scanner();
+                    Person = PersonWSO.LoadPerson();// Wenn keine Person dann "null" !!
 
+                    // CRITICAL ANR FIX: Don't block UI thread with Task.WaitAll
+                    // Initialize buildings asynchronously in background to prevent ANR on startup
+                    _ = Task.Run(async () =>
+                    {
+                        try
+                        {
+                            var swBuildings = System.Diagnostics.Stopwatch.StartNew();
+                            await InitBuildingsAsync();
+                            swBuildings.Stop();
+                            Logger.Info($"PERF: InitBuildings took {swBuildings.ElapsedMilliseconds} ms");
+
+                            var swKategorien = System.Diagnostics.Stopwatch.StartNew();
+                            SetAllKategorieNames();
+                            swKategorien.Stop();
+                            Logger.Info($"PERF: SetAllKategorieNames took {swKategorien.ElapsedMilliseconds} ms");
+                        }
+                        catch (Exception ex)
+                        {
+                            Logger.Error($"ERROR: Background InitBuildings failed: {ex.Message}");
+                        }
+                    });
+
+                    AppControll = AppControll.Load(this);
+                    InitLangs();
+                    ApplyBackendLanguage();
+
+                    _ = IsInternet; // Initial abfragen 
+                    connectionProfiles = new List<string>();
+                    var profiles = Connectivity.Current.ConnectionProfiles;
+                    if (profiles != null && profiles.Any())
+                    {
+                        connectionProfiles = profiles.Select(p => p.ToString()).ToList();
+                    }
+
+                    Connectivity.Current.ConnectivityChanged -= OnConnectivityChanged;
+                    Connectivity.Current.ConnectivityChanged += OnConnectivityChanged;
+
+                    //ChekAppVersion();
+
+                    isRunningInitAppmodel = false;
+                }
                 return true;
             }
             catch (Exception ex)
             {
+                isRunningInitAppmodel = false;
                 Logger.Error("ERROR: InitAppModel -> " + ex.Message + " | StackTrace: " + ex.StackTrace);
                 return false;
             }
@@ -1186,6 +1198,8 @@ namespace iPMCloud.Mobile.vo
                         AppModel.Instance.SettingModel.SettingDTO.LastBuildingSyncedDateTimeTicks = null;
                     }
 
+                    AppModel.Instance.ApplyBackendLanguage();
+
                     PersonWSO.SavePerson(AppModel.Instance, AppModel.Instance.Person);
                     AppModel.Instance.SettingModel.SettingDTO.LoginToken = ipmLoginResponse.sessionkey;
                     AppModel.Instance.SettingModel.SettingDTO.LastTokenDateTimeTicks = "" + DateTime.Now.Ticks;
@@ -1249,6 +1263,31 @@ namespace iPMCloud.Mobile.vo
 
 
 
+        /// <summary>
+        /// Wendet die vom Backend zentral gesteuerte Sprache auf die App-UI an.
+        /// AppControll.translation bestimmt, ob überhaupt übersetzt werden darf (Default: Deutsch).
+        /// AppControll.lang ist die vom Backend vorgegebene Sprache. Die tatsächlich angewendete/
+        /// gespeicherte Sprache wird in Lang.lang persistiert.
+        /// Muss immer dann aufgerufen werden, wenn AppControll neu geladen/gesetzt wurde
+        /// (Start, Login, Sync).
+        /// </summary>
+        public void ApplyBackendLanguage()
+        {
+            bool translationEnabled = AppControll?.translation ?? false;
+            string backendLang = translationEnabled ? (AppControll?.lang ?? "de") : "de";
+
+            Services.LocalizationResourceManager.Instance.ApplyLanguage(translationEnabled, backendLang);
+
+            if (Lang == null) { Lang = new Lang(); }
+            if (Lang.lang != backendLang)
+            {
+                Lang.lang = backendLang;
+                var matched = Langs?.Find(l => l != null && l.lang == backendLang);
+                Lang.text = matched?.text ?? Lang.text;
+                Lang.Save(Lang);
+            }
+        }
+
         public void InitLangs()
         {
             Langs = new List<Lang>();
@@ -1265,109 +1304,141 @@ namespace iPMCloud.Mobile.vo
 
         private List<string> langsStr { get; set; } = new List<string>
             {
+                "Deutsch  (Standard),de",
                 "Afrikaans,af",
+                "Albanisch,sq",
                 "Amharisch,am",
                 "Arabisch,ar",
+                "Armenisch,hy",
                 "Aserbaidschanisch,az",
-                "Belarussisch, sei",
-                "Bulgarisch,bg",
-                "Bengali, Milliarden",
+                "Assamesisch,as",
+                "Aymara,ay",
+                "Bambara,bm",
+                "Baskisch,eu",
+                "Belarussisch,be",
+                "Bengalisch,bn",
+                "Bhojpuri,bho",
+                "Birmanisch,my",
                 "Bosnisch,bs",
-                "Katalanisch,ca",
+                "Bulgarisch,bg",
                 "Cebuano,ceb",
-                "Korsisch,co",
-                "Tschechisch,cs",
-                "Walisisch,cy",
-                "Dänisch, da",
-                "Deutsch  (Standard),de",
-                "Griechisch,el",
+                "Chichewa,ny",
+                "Chinesisch (traditionell zh-TW),zh-TW",
+                "Chinesisch (vereinfacht zh),zh",
+                "Chinesisch (vereinfacht zh-CN),zh-CN",
+                "Dänisch,da",
+                "Dhivehi,dv",
+                "Dogri,doi",
                 "Englisch,en",
                 "Esperanto,eo",
-                "Spanisch,es",
                 "Estnisch,et",
-                "Baskisch,eu",
-                "Persisch,fa",
+                "Ewe,ee",
+                "Filipino,tl",
                 "Finnisch,fi",
                 "Französisch,fr",
-                "Friesisch, fy",
-                "Irisch,ga",
-                "Schottisch-Gälisch,gd",
+                "Friesisch,fy",
                 "Galizisch,gl",
-                "Gujarati,gu",
-                "Hausa,ha",
-                "Hawaiianisch, haw",
-                "Hindi, hallo",
-                "Hmong,hmn",
-                "Kroatisch,hr",
-                "HaitianCreole,ht",
-                "Ungarisch, hu",
-                "Armenisch, hy",
-                "Indonesisch,id",
-                "Igbo,ig",
-                "Isländisch,ist",
-                "Italienisch,es",
-                "Hebräisch,iw",
-                "Japanisch,ja",
-                "Javanisch, Zeuge Jehovas",
                 "Georgisch,ka",
-                "Kasachisch,kk",
-                "Khmer,km",
+                "Griechisch,el",
+                "Guarani,gn",
+                "Gujarati,gu",
+                "Haitianisch,ht",
+                "Hausa,ha",
+                "Hawaiisch,haw",
+                "Hebräisch,iw",
+                "Hebräisch he,he",
+                "Hindi,hi",
+                "Hmong,hmn",
+                "Igbo,ig",
+                "Ilokano,ilo",
+                "Indonesisch,id",
+                "Irisch,ga",
+                "Isländisch,is",
+                "Italienisch,it",
+                "Japanisch,ja",
+                "Javanisch,jw",
+                "Javanisch jv,jv",
+                "Jiddisch,yi",
                 "Kannada,kn",
-                "Koreanisch, ko",
-                "Kurdisch Kurmanji,ku",
+                "Kasachisch,kk",
+                "Katalanisch,ca",
+                "Khmer,km",
+                "Kinyarwanda,rw",
                 "Kirgisisch,ky",
-                "Latein,la",
-                "Luxemburgisch,lb",
+                "Konkani,gom",
+                "Koreanisch,ko",
+                "Korsisch,co",
+                "Krio,kri",
+                "Kroatisch,hr",
+                "Kurdisch (Kurmandschi),ku",
+                "Kurdisch (Sorani),ckb",
                 "Lao,lo",
-                "Litauisch,lt",
+                "Latein,la",
                 "Lettisch,lv",
-                "Madagassisch,mg",
-                "Maori, mi",
-                "Mazedonisch,mk",
+                "Lingala,ln",
+                "Litauisch,lt",
+                "Luganda,lg",
+                "Luxemburgisch,lb",
+                "Maithili,mai",
+                "Malagasy,mg",
                 "Malayalam,ml",
-                "Mongolisch,mn",
-                "Marathi, Herr",
-                "Malaiisch, Frau",
+                "Malaysisch,ms",
                 "Maltesisch,mt",
-                "Myanmar Burmesisch, mein",
-                "Nepali,ne",
+                "Maori,mi",
+                "Marathi,mr",
+                "Mazedonisch,mk",
+                "Meitei (Manipuri),mni-Mtei",
+                "Mizo,lus",
+                "Mongolisch,mn",
+                "Nepalesisch,ne",
                 "Niederländisch,nl",
-                "Norwegisch, nein",
-                "Chichewa,ny",
-                "Punjabi, pa",
-                "Polnisch,pl",
+                "Nord-Sotho,nso",
+                "Norwegisch,no",
+                "Odia (Oriya),or",
+                "Oromo,om",
                 "Paschtu,ps",
+                "Persisch,fa",
+                "Polnisch,pl",
                 "Portugiesisch,pt",
+                "Punjabi,pa",
+                "Quechua,qu",
                 "Rumänisch,ro",
                 "Russisch,ru",
+                "Samoanisch,sm",
+                "Sanskrit,sa",
+                "Schottisch-Gälisch,gd",
+                "Schwedisch,sv",
+                "Serbisch,sr",
+                "Sesotho,st",
+                "Shona,sn",
                 "Sindhi,sd",
                 "Singhalesisch,si",
                 "Slowakisch,sk",
                 "Slowenisch,sl",
-                "Samoanisch,sm",
-                "Shona,sn",
-                "Somali, also",
-                "Albanisch,sq",
-                "Serbisch, sr",
-                "Sesotho,st",
+                "Somali,so",
+                "Spanisch,es",
                 "Sundanesisch,su",
-                "Schwedisch,sv",
                 "Swahili,sw",
-                "Tamil,ta",
-                "Telugu,te",
                 "Tadschikisch,tg",
-                "Thai,th",
-                "Philippinisch, tl",
+                "Tamil,ta",
+                "Tatarisch,tt",
+                "Telugu,te",
+                "Thailändisch,th",
+                "Tigrinya,ti",
+                "Tschechisch,cs",
+                "Tsonga,ts",
                 "Türkisch,tr",
-                "Ukrainisch, Großbritannien",
+                "Turkmenisch,tk",
+                "Twi,ak",
+                "Uigurisch,ug",
+                "Ukrainisch,uk",
+                "Ungarisch,hu",
                 "Urdu,ur",
                 "Usbekisch,uz",
                 "Vietnamesisch,vi",
+                "Walisisch,cy",
                 "Xhosa,xh",
-                "Jiddisch,yi",
-                "Yoruba, yo",
-                "Chinesisch vereinfacht,zh",
-                "Chinesisch traditionell,zh-TW",
+                "Yoruba,yo",
                 "Zulu,zu",
             };
 

@@ -118,9 +118,9 @@ namespace iPMCloud.Mobile
                 {
                     await Task.Delay(1);
                     overlay.IsVisible = false;
-                    await DisplayAlertAsync("QR-Code nicht gültig!",
-                                            "Dieser QR-Code kann für die Registrierung des Unternehmens mit der iPM-Cloud-App nicht verwendet werden.",
-                                            "OK");
+                    await DisplayAlertAsync(Services.LocalizationResourceManager.Instance["StartPage_QrInvalid_Title"],
+                                            Services.LocalizationResourceManager.Instance["StartPage_QrInvalid_RegisterCompany"],
+                                            Services.LocalizationResourceManager.Instance["Common_OK"]);
                     return;
                 }
                 else
@@ -171,9 +171,9 @@ namespace iPMCloud.Mobile
                         await Task.Delay(1);
                         overlay.IsVisible = false;
                         AppModel.Logger.Error("QR-Code nicht erkannt!" + " Dieser QR-Code kann für die Registrierung des Unternehmens mit der iPM-Cloud-App nicht verwendet werden!");
-                        await DisplayAlertAsync("QR-Code nicht erkannt!",
-                                                "Dieser QR-Code kann für die Registrierung des Unternehmens mit der iPM-Cloud-App nicht verwendet werden.",
-                                                "OK");
+                        await DisplayAlertAsync(Services.LocalizationResourceManager.Instance["StartPage_QrNotRecognized_Title"],
+                                                Services.LocalizationResourceManager.Instance["StartPage_QrInvalid_RegisterCompany"],
+                                                Services.LocalizationResourceManager.Instance["Common_OK"]);
                         AppModel.Instance.UseExternHardware = false;
                     }
                 }
@@ -322,9 +322,9 @@ namespace iPMCloud.Mobile
                 {
                     await Task.Delay(1);
                     overlay.IsVisible = false;
-                    await DisplayAlertAsync("QR-Code nicht gültig!",
-                                            "Dieser QR-Code kann für die Registrierung eines weiteren Unternehmens mit der iPM-Cloud-App nicht verwendet werden.",
-                                            "OK");
+                    await DisplayAlertAsync(Services.LocalizationResourceManager.Instance["StartPage_QrInvalid_Title"],
+                                            Services.LocalizationResourceManager.Instance["StartPage_QrInvalid_AddCompany"],
+                                            Services.LocalizationResourceManager.Instance["Common_OK"]);
                     return;
                 }
 
@@ -376,9 +376,9 @@ namespace iPMCloud.Mobile
                     await Task.Delay(1);
                     overlay.IsVisible = false;
                     AppModel.Logger.Error("QR-Code nicht erkannt oder existiert schon!" + " Dieser QR-Code kann für die Registrierung eines weiteren Unternehmens mit der iPM-Cloud-App nicht verwendet werden!");
-                    await DisplayAlertAsync("QR-Code nicht erkannt oder existiert schon!",
-                                            "Dieser QR-Code kann für die Registrierung eines weiteren Unternehmens mit der iPM-Cloud-App nicht verwendet werden.",
-                                            "OK");
+                    await DisplayAlertAsync(Services.LocalizationResourceManager.Instance["StartPage_QrNotRecognizedOrExists_Title"],
+                                            Services.LocalizationResourceManager.Instance["StartPage_QrInvalid_AddCompany"],
+                                            Services.LocalizationResourceManager.Instance["Common_OK"]);
                     AppModel.Instance.UseExternHardware = false;
                 }
             }
@@ -567,8 +567,8 @@ namespace iPMCloud.Mobile
                             AppModel.Instance.SelectedBuilding = null;
                             AppModel.Instance.SetAllObjectAndValuesToNoSelectedBuilding(); // incl. SaveSettings
                             AppModel.Instance.Lang = Lang.Load();
+                            AppModel.Instance.ApplyBackendLanguage();
                             await AppModel.Instance.InitBuildings();
-                            AppModel.Logger.Info("INFO: Wechsel starte mit -- " + company.CustomerName);
                         }
 
                         AppModel.Instance.Connections.InitConnections();
@@ -607,7 +607,7 @@ namespace iPMCloud.Mobile
         private async void CompanyDeleted(object s, EventArgs e)
         {
 
-            var a = await DisplayAlertAsync("Unternehmen entfernen?", "\n\nMöchten Sie wirklich das gewählte Unternehmen aus Ihrer App entfernen?", "JETZT ENTFERNEN", "ABBRECHEN");
+            var a = await DisplayAlertAsync(Services.LocalizationResourceManager.Instance["StartPage_RemoveCompany_Title"], Services.LocalizationResourceManager.Instance["StartPage_RemoveCompany_Message"], Services.LocalizationResourceManager.Instance["StartPage_RemoveCompany_Accept"], Services.LocalizationResourceManager.Instance["Common_Cancel"]);
             if (a)
             {
                 var child = ((StackLayout)((Border)s).Content);
@@ -669,13 +669,13 @@ namespace iPMCloud.Mobile
                 }
                 else
                 {
-                    await DisplayAlertAsync("KEIN INTERNET!", "Für diese Aktion brauchen Sie eine Internetverbindung!", "OK");
+                    await DisplayAlertAsync(Services.LocalizationResourceManager.Instance["StartPage_NoInternet_Title"], Services.LocalizationResourceManager.Instance["StartPage_NoInternet_Message"], Services.LocalizationResourceManager.Instance["Common_OK"]);
                 }
             }
             catch (Exception ex)
             {
                 AppModel.Logger.Error("ERROR: Btn_LoginTapped failed: " + ex.Message + " - " + (ex.StackTrace ?? ""));
-                await DisplayAlertAsync("FEHLER!", "Beim Anmelden ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut!", "OK");
+                await DisplayAlertAsync(Services.LocalizationResourceManager.Instance["StartPage_LoginError_Title"], Services.LocalizationResourceManager.Instance["StartPage_LoginError_Message"], Services.LocalizationResourceManager.Instance["Common_OK"]);
             }
         }
 
@@ -684,8 +684,8 @@ namespace iPMCloud.Mobile
         {
             if (showAddRegScanTapped) { return; }
             showAddRegScanTapped = true;
-            var a = await DisplayAlertAsync("Unternehmen hinzufügen?",
-                "Möchten Sie wirklich ein weiteres Unternehmen registrieren? \n\nBei mehreren registrieten Unternehmen können sie wählen für welches Sie gerade Arbeiten. \n\nSie müssen jedoch darauf achten, das Arbeiten/Leistungen in einem Unternehmen abgeschlossen sein müssen, um in einem anderen registrierten Unternehmen tätig zu sein.", "OK", "ABBRECHEN");
+            var a = await DisplayAlertAsync(Services.LocalizationResourceManager.Instance["StartPage_AddCompany_Title"],
+                Services.LocalizationResourceManager.Instance["StartPage_AddCompany_Message"], Services.LocalizationResourceManager.Instance["Common_OK"], Services.LocalizationResourceManager.Instance["Common_Cancel"]);
             if (a)
             {
                 showAddRegScanTapped = false;
@@ -703,7 +703,7 @@ namespace iPMCloud.Mobile
         }
         public async void Btn_DeleteRegScanTapped(object sender, EventArgs e)
         {
-            var a = await DisplayAlertAsync("Registrierung löschen?", "Sind Sie sich sicher das Sie diese Registrierung löschen möchten?\n\n", "JETZT LÖSCHEN", "ABBRECHEN");
+            var a = await DisplayAlertAsync(Services.LocalizationResourceManager.Instance["StartPage_DeleteRegistration_Title"], Services.LocalizationResourceManager.Instance["StartPage_DeleteRegistration_Message"], Services.LocalizationResourceManager.Instance["StartPage_DeleteRegistration_Accept"], Services.LocalizationResourceManager.Instance["Common_Cancel"]);
             if (a)
             {
                 //model.SettingModel.SettingDTO.ServerUrl = "";
@@ -972,6 +972,8 @@ namespace iPMCloud.Mobile
                         AppModel.Instance.SettingModel.SettingDTO.LastBuildingSyncedDateTimeTicks = null;
                     }
 
+                    AppModel.Instance.ApplyBackendLanguage();
+
                     PersonWSO.SavePerson(AppModel.Instance, AppModel.Instance.Person);
                     AppModel.Instance.SettingModel.SettingDTO.LoginToken = ipmLoginResponse.sessionkey;
                     AppModel.Instance.SettingModel.SettingDTO.LastTokenDateTimeTicks = "" + DateTime.Now.Ticks;
@@ -1004,7 +1006,7 @@ namespace iPMCloud.Mobile
             }
             else
             {
-                m = "FEHLER: Muss Online gehen, kann aber nicht!";
+                m = Services.LocalizationResourceManager.Instance["StartPage_LoginFailed_MustGoOnline"];
             }
             if (m.ToLower().Contains("zugangsdaten unbekannt"))
             {
@@ -1017,7 +1019,7 @@ namespace iPMCloud.Mobile
                 isInitialize = false;
                 AppModel.Instance.SettingModel.SaveSettings();
             }
-            await DisplayAlertAsync("Anmeldung nicht möglich!", m, "Zurück");
+            await DisplayAlertAsync(Services.LocalizationResourceManager.Instance["StartPage_LoginFailed_Title"], m, Services.LocalizationResourceManager.Instance["Common_Back"]);
         }
 
         //public async void SetAppControll()

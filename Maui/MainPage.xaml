@@ -4,6 +4,7 @@
     xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
     xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
     xmlns:ios="clr-namespace:Microsoft.Maui.Controls.PlatformConfiguration.iOSSpecific;assembly=Microsoft.Maui.Controls"
+    xmlns:loc="clr-namespace:iPMCloud.Mobile.Services"
     xmlns:vo="clr-namespace:iPMCloud.Mobile.vo"
     xmlns:zxing="clr-namespace:ZXing.Net.Maui.Controls;assembly=ZXing.Net.Maui.Controls"
     xmlns:zxingOptions="clr-namespace:ZXing.Net.Maui;assembly=ZXing.Net.Maui"
@@ -324,7 +325,7 @@
                                 <Label
                                     Margin="0"
                                     FontSize="12"
-                                    Text="Letztes Objekt:"
+                                    Text="{loc:Translate Key=MainPage_LastObject}"
                                     TextColor="#aaaaaa" />
                                 <Label
                                     x:Name="last_building_name"
@@ -512,7 +513,7 @@
                                 FontSize="18"
                                 HorizontalOptions="Fill"
                                 HorizontalTextAlignment="Start"
-                                Text="Arbeiten auswählen"
+                                Text="{loc:Translate Key=MainPage_SelectWorks}"
                                 TextColor="#ffffff" />
                             <Label
                                 Margin="0,-4,0,0"
@@ -520,7 +521,7 @@
                                 FontSize="13"
                                 HorizontalOptions="Fill"
                                 HorizontalTextAlignment="Start"
-                                Text="zum ausgewählten Objekt"
+                                Text="{loc:Translate Key=MainPage_ToSelectedObject}"
                                 TextColor="#aaaaaa" />
                         </VerticalStackLayout>
                         <Border
@@ -595,7 +596,7 @@
                                 FontSize="18"
                                 HorizontalOptions="Fill"
                                 HorizontalTextAlignment="Start"
-                                Text="Aktuelle Arbeiten"
+                                Text="{loc:Translate Key=MainPage_CurrentWorks}"
                                 TextColor="#ffffff" />
                             <Label
                                 Margin="0,-3,0,0"
@@ -603,7 +604,7 @@
                                 FontSize="13"
                                 HorizontalOptions="Fill"
                                 HorizontalTextAlignment="Start"
-                                Text="Hier sind Sie gerade dabei"
+                                Text="{loc:Translate Key=MainPage_CurrentlyWorkingOn}"
                                 TextColor="#dddddd" />
                         </VerticalStackLayout>
                         <Border
@@ -636,7 +637,7 @@
                                 FontSize="12"
                                 HorizontalOptions="Fill"
                                 HorizontalTextAlignment="Start"
-                                Text="Seit"
+                                Text="{loc:Translate Key=MainPage_Since}"
                                 TextColor="#aaaaaa" />
                             <Label
                                 x:Name="inwork_starttime_text"
@@ -693,7 +694,7 @@
                                 FontSize="18"
                                 HorizontalOptions="Fill"
                                 HorizontalTextAlignment="Start"
-                                Text="Aktuelles Ticket"
+                                Text="{loc:Translate Key=MainPage_CurrentTicket}"
                                 TextColor="#ffffff" />
                             <Label
                                 Margin="0,-3,0,0"
@@ -701,7 +702,7 @@
                                 FontSize="13"
                                 HorizontalOptions="Fill"
                                 HorizontalTextAlignment="Start"
-                                Text="Hier sind Sie gerade dabei"
+                                Text="{loc:Translate Key=MainPage_CurrentlyWorkingOn}"
                                 TextColor="#aaaaaa" />
                         </VerticalStackLayout>
                         <Border
@@ -734,7 +735,7 @@
                                 FontSize="12"
                                 HorizontalOptions="Fill"
                                 HorizontalTextAlignment="Start"
-                                Text="Seit"
+                                Text="{loc:Translate Key=MainPage_Since}"
                                 TextColor="#aaaaaa" />
                             <Label
                                 x:Name="ticketinwork_starttime_text"
@@ -810,7 +811,7 @@
                                 FontSize="18"
                                 HorizontalOptions="Fill"
                                 HorizontalTextAlignment="Start"
-                                Text="Nachbuchen"
+                                Text="{loc:Translate Key=MainPage_Rebook}"
                                 TextColor="#ffffff" />
                             <Label
                                 Margin="0,-3,0,0"
@@ -818,7 +819,7 @@
                                 FontSize="13"
                                 HorizontalOptions="Fill"
                                 HorizontalTextAlignment="Start"
-                                Text="zu aktuellen Ausführungen"
+                                Text="{loc:Translate Key=MainPage_ToCurrentExecutions}"
                                 TextColor="#aaaaaa" />
                         </VerticalStackLayout>
                         <Image
@@ -869,12 +870,11 @@
                     Padding="0,10"
                     BackgroundColor="Transparent"
                     ColumnSpacing="0"
-                    HorizontalOptions="Fill"
+                    HorizontalOptions="Start"
                     VerticalOptions="Start">
                     <Grid.ColumnDefinitions>
                         <ColumnDefinition Width="Auto" />
-                        <ColumnDefinition Width="Auto" />
-                        <ColumnDefinition Width="Auto" />
+                        <ColumnDefinition Width="*" />
                         <ColumnDefinition Width="Auto" />
                     </Grid.ColumnDefinitions>
 
@@ -882,7 +882,7 @@
                         x:Name="btn_exitwork"
                         Grid.Column="0"
                         BackgroundColor="#04532d"
-                        HeightRequest="44"
+                        HeightRequest="44" MaximumWidthRequest="140"
                         HorizontalOptions="Fill"
                         IsVisible="True">
                         <Grid
@@ -913,8 +913,7 @@
                                     Padding="0"
                                     FontSize="16"
                                     HorizontalOptions="Fill"
-                                    HorizontalTextAlignment="Start"
-                                    Text="Feierabend"
+                                    Text="{loc:Translate Key=MainPage_EndOfWork}"
                                     TextColor="#ffffff" />
                                 <Grid
                                     Margin="0,-4,0,0"
@@ -933,7 +932,7 @@
                                         FontSize="9"
                                         HorizontalOptions="Fill"
                                         HorizontalTextAlignment="Start"
-                                        Text="Zuletzt"
+                                        Text="{loc:Translate Key=MainPage_Last}"
                                         TextColor="#ffcc00" />
                                 </Grid>
                             </VerticalStackLayout>
@@ -973,18 +972,17 @@
                                 <Label
                                     Margin="0"
                                     Padding="0"
-                                    FontSize="18"
+                                    FontSize="16"
                                     HorizontalOptions="Fill"
-                                    HorizontalTextAlignment="Start"
-                                    Text="Objekt scannen"
+                                    Text="{loc:Translate Key=MainPage_ScanObject}"
                                     TextColor="#ffffff" />
                                 <Label
                                     Margin="0,-4,0,0"
                                     Padding="0"
-                                    FontSize="13"
+                                    FontSize="12"
                                     HorizontalOptions="Fill"
                                     HorizontalTextAlignment="Start"
-                                    Text="QR-Code einlesen"
+                                    Text="{loc:Translate Key=MainPage_ScanQrCode}"
                                     TextColor="#aaaaaa" />
                             </VerticalStackLayout>
                             <Image
@@ -998,7 +996,7 @@
                     </Border>
                     <Border
                         x:Name="btn_objNotScan"
-                        Grid.Column="2"
+                        Grid.Column="1"
                         Margin="10,0,0,0"
                         BackgroundColor="#043d63"
                         HeightRequest="44"
@@ -1034,7 +1032,7 @@
                                     FontSize="18"
                                     HorizontalOptions="Fill"
                                     HorizontalTextAlignment="Start"
-                                    Text="Objekt"
+                                    Text="{loc:Translate Key=MainPage_Object}"
                                     TextColor="#ffffff" />
                                 <Label
                                     Margin="0,-4,0,0"
@@ -1042,7 +1040,7 @@
                                     FontSize="12"
                                     HorizontalOptions="Fill"
                                     HorizontalTextAlignment="Start"
-                                    Text="Auswählen"
+                                    Text="{loc:Translate Key=MainPage_Select}"
                                     TextColor="#aaaaaa" />
                             </VerticalStackLayout>
                             <Image
@@ -1072,14 +1070,15 @@
 
 
                 <!--  Tabreiter  -->
-                <HorizontalStackLayout
+                <FlexLayout
                     x:Name="ObjektPlanWeekMobil_Stack_A"
                     Grid.Row="1"
                     Margin="0,15,0,0"
-                    Padding="0"
-                    HeightRequest="40"
+                    Padding="0" 
+                    Wrap="Wrap" MaximumHeightRequest="80"
+                    JustifyContent="Start"
+                    AlignItems="Start"
                     HorizontalOptions="Fill"
-                    Spacing="4"
                     VerticalOptions="Start">
                     <Border
                         x:Name="frame_plantabA"
@@ -1120,14 +1119,14 @@
                                     Padding="0"
                                     FontSize="14"
                                     HorizontalTextAlignment="Start"
-                                    Text="Meine Tour"
+                                    Text="{loc:Translate Key=MainPage_MyTour}"
                                     TextColor="#ffffff" />
                                 <Label
                                     Margin="0,-2,0,0"
                                     Padding="0"
                                     FontSize="9.5"
                                     HorizontalTextAlignment="Start"
-                                    Text="Geplante Aufgaben"
+                                    Text="{loc:Translate Key=MainPage_PlannedTasks}"
                                     TextColor="#cccccc" />
                             </VerticalStackLayout>
 
@@ -1197,17 +1196,17 @@
                                 <Label
                                     Margin="0"
                                     Padding="0"
-                                    FontSize="14"
+                                    FontSize="13"
                                     HorizontalTextAlignment="Start"
-                                    Text="Optionale"
+                                    Text="{loc:Translate Key=MainPage_Optional}"
                                     TextColor="#ffffff" />
                                 <Label
                                     Margin="0,-2,0,0"
                                     Padding="0"
                                     FontSize="9.5"
                                     HorizontalTextAlignment="Start"
-                                    LineBreakMode="NoWrap"
-                                    Text="z.B.Winterdienst"
+                                    LineBreakMode="TailTruncation"
+                                    Text="{loc:Translate Key=MainPage_EgWinterService}"
                                     TextColor="#cccccc" />
                             </VerticalStackLayout>
                         </Grid>
@@ -1251,16 +1250,16 @@
                                 <Label
                                     Margin="0"
                                     Padding="0"
-                                    FontSize="14"
+                                    FontSize="13"
                                     HorizontalTextAlignment="Start"
-                                    Text="Checklisten"
+                                    Text="{loc:Translate Key=MainPage_Checklists}"
                                     TextColor="#ffffff" />
                                 <Label
                                     Margin="0,-2,0,0"
                                     Padding="0"
                                     FontSize="9.5"
                                     HorizontalTextAlignment="Start"
-                                    Text="Kontrollaufgaben"
+                                    Text="{loc:Translate Key=MainPage_ControlTasks}"
                                     TextColor="#ffffff" />
                             </VerticalStackLayout>
                             <AbsoluteLayout
@@ -1329,7 +1328,7 @@
                         Padding="1"
                         BackgroundColor="#04532d"
                         HorizontalOptions="Start"
-                        IsVisible="False">
+                        IsVisible="True">
                         <Border.Shadow>
                             <Shadow
                                 Brush="Black"
@@ -1361,16 +1360,16 @@
                                 <Label
                                     Margin="0"
                                     Padding="0"
-                                    FontSize="14"
+                                    FontSize="13"
                                     HorizontalTextAlignment="Start"
-                                    Text="Tickets "
+                                    Text="{loc:Translate Key=MainPage_TicketsTrailingSpace}"
                                     TextColor="#ffffff" />
                                 <Label
                                     Margin="0,-2,0,0"
                                     Padding="0"
                                     FontSize="9"
                                     HorizontalTextAlignment="Start"
-                                    Text="Erledigen"
+                                    Text="{loc:Translate Key=MainPage_Complete}"
                                     TextColor="#ffffff" />
                             </VerticalStackLayout>
 
@@ -1427,7 +1426,7 @@
                             </AbsoluteLayout>
                         </Grid>
                     </Border>
-                </HorizontalStackLayout>
+                </FlexLayout>
 
                 <Grid
                     x:Name="ObjektPlanWeekMobil_Stack_B"
@@ -1538,9 +1537,9 @@
                                         x:Name="frame_planConA_reload_text"
                                         Margin="2,3,0,0"
                                         Padding="0,2,2,0"
-                                        FontSize="15"
+                                        FontSize="12"
                                         HorizontalOptions="Center"
-                                        Text="Neu laden"
+                                        Text="{loc:Translate Key=MainPage_Reload}"
                                         TextColor="#ffffff"
                                         VerticalOptions="Center" />
                                 </HorizontalStackLayout>
@@ -1563,9 +1562,9 @@
                                         x:Name="frame_planConA_otherperson_name"
                                         Margin="2,3,0,0"
                                         Padding="0,2,2,0"
-                                        FontSize="15"
+                                        FontSize="12"
                                         LineBreakMode="TailTruncation"
-                                        Text="Arbeiter"
+                                        Text="{loc:Translate Key=MainPage_Worker}"
                                         TextColor="#ffffff"
                                         VerticalOptions="Center" />
                                 </HorizontalStackLayout>
@@ -1581,10 +1580,10 @@
                                         x:Name="frame_planConA_daytext"
                                         Margin="2,3,0,0"
                                         Padding="0,2,2,0"
-                                        FontSize="15"
+                                        FontSize="12"
                                         HorizontalOptions="Start"
                                         LineBreakMode="TailTruncation"
-                                        Text="Montag"
+                                        Text="{loc:Translate Key=MainPage_Monday}"
                                         TextColor="#ffffff"
                                         VerticalOptions="Center" />
                                     <Image
@@ -1626,7 +1625,7 @@
                                         Padding="0"
                                         HorizontalOptions="Fill"
                                         IsVisible="True"
-                                        RowSpacing="0" 
+                                        RowSpacing="0"
                                         VerticalOptions="Fill">
                                         <Grid.RowDefinitions>
                                             <RowDefinition Height="Auto" />
@@ -1634,7 +1633,7 @@
                                             <RowDefinition Height="*" />
                                             <RowDefinition Height="Auto" />
                                         </Grid.RowDefinitions>
-                                        
+
 
                                         <Border
                                             Grid.Row="0"
@@ -1659,13 +1658,13 @@
                                                 Padding="0"
                                                 FontSize="18"
                                                 HorizontalOptions="Start"
-                                                Text="Offene"
+                                                Text="{loc:Translate Key=MainPage_OpenPlural}"
                                                 TextColor="#ffffff"
                                                 VerticalOptions="Start" />
                                         </HorizontalStackLayout>
                                         <ScrollView
                                             Grid.Row="2"
-                                            Margin="0" 
+                                            Margin="0"
                                             Padding="0"
                                             BackgroundColor="#44000000"
                                             HorizontalOptions="Fill"
@@ -1673,7 +1672,7 @@
                                             VerticalOptions="Fill">
                                             <VerticalStackLayout
                                                 x:Name="frame_planListA"
-                                                Margin="0" 
+                                                Margin="0"
                                                 Padding="0"
                                                 HorizontalOptions="Fill"
                                                 IsVisible="True"
@@ -1690,8 +1689,8 @@
                                     </Grid>
                                     <Grid
                                         x:Name="frame_planConA_erlGrid"
-                                        Grid.Column="0"
                                         Grid.Row="0"
+                                        Grid.Column="0"
                                         Margin="0"
                                         Padding="0"
                                         HorizontalOptions="Fill"
@@ -1727,7 +1726,7 @@
                                                 Padding="0"
                                                 FontSize="18"
                                                 HorizontalOptions="Start"
-                                                Text="Heute Erledigte"
+                                                Text="{loc:Translate Key=MainPage_CompletedToday}"
                                                 TextColor="#ffffff"
                                                 VerticalOptions="Start" />
                                         </HorizontalStackLayout>
@@ -1737,7 +1736,7 @@
                                             Padding="0"
                                             BackgroundColor="#44000000"
                                             HorizontalOptions="Fill"
-                                            Orientation="Vertical" 
+                                            Orientation="Vertical"
                                             VerticalOptions="Fill">
                                             <VerticalStackLayout
                                                 x:Name="frame_planListAb"
@@ -1757,8 +1756,8 @@
                                     </Grid>
                                     <Grid
                                         x:Name="frame_planConA_veroffenGrid"
-                                        Grid.Column="0"
                                         Grid.Row="0"
+                                        Grid.Column="0"
                                         Margin="0"
                                         Padding="0"
                                         HorizontalOptions="Fill"
@@ -1794,7 +1793,7 @@
                                                 Padding="0"
                                                 FontSize="18"
                                                 HorizontalOptions="Start"
-                                                Text="Vergangene Offene"
+                                                Text="{loc:Translate Key=MainPage_PastOpen}"
                                                 TextColor="#ffffff"
                                                 VerticalOptions="Start" />
                                         </HorizontalStackLayout>
@@ -2027,9 +2026,9 @@
                                         x:Name="frame_planConA_reload2_text"
                                         Margin="3,3,5,0"
                                         Padding="0,2,2,0"
-                                        FontSize="15"
+                                        FontSize="12"
                                         HorizontalOptions="Center"
-                                        Text="Neu laden"
+                                        Text="{loc:Translate Key=MainPage_Reload}"
                                         TextColor="#ffffff"
                                         VerticalOptions="Center" />
                                 </HorizontalStackLayout>
@@ -2053,9 +2052,9 @@
                                         x:Name="frame_planConA_otherperson_name2"
                                         Margin="3,3,0,0"
                                         Padding="0,2,2,0"
-                                        FontSize="15"
+                                        FontSize="12"
                                         LineBreakMode="TailTruncation"
-                                        Text="Arbeiter"
+                                        Text="{loc:Translate Key=MainPage_Worker}"
                                         TextColor="#ffffff"
                                         VerticalOptions="Center" />
                                 </HorizontalStackLayout>
@@ -2112,7 +2111,7 @@
                                             Padding="0"
                                             FontSize="18"
                                             HorizontalOptions="Start"
-                                            Text="Nach Bedarf"
+                                            Text="{loc:Translate Key=MainPage_OnDemand}"
                                             TextColor="#ffffff"
                                             VerticalOptions="Start" />
                                     </HorizontalStackLayout>
@@ -2136,7 +2135,7 @@
                                                 Padding="0"
                                                 FontSize="12"
                                                 HorizontalOptions="Fill"
-                                                Text="Keine vorhanden!"
+                                                Text="{loc:Translate Key=MainPage_NoneAvailable}"
                                                 TextColor="#ffcc00"
                                                 VerticalOptions="Start" />
                                         </VerticalStackLayout>
@@ -2187,7 +2186,7 @@
                                             Padding="0"
                                             FontSize="18"
                                             HorizontalOptions="Start"
-                                            Text="Heute Erledigte"
+                                            Text="{loc:Translate Key=MainPage_CompletedToday}"
                                             TextColor="#ffffff"
                                             VerticalOptions="Start" />
                                     </HorizontalStackLayout>
@@ -2211,7 +2210,7 @@
                                                 Padding="0"
                                                 FontSize="12"
                                                 HorizontalOptions="Fill"
-                                                Text="Keine vorhanden!"
+                                                Text="{loc:Translate Key=MainPage_NoneAvailable}"
                                                 TextColor="#00ff00"
                                                 VerticalOptions="Start" />
                                         </VerticalStackLayout>
@@ -2256,7 +2255,7 @@
                                         FontSize="15"
                                         HorizontalOptions="Start"
                                         LineHeight="0.9"
-                                        Text="Nach bedarf"
+                                        Text="{loc:Translate Key=MainPage_OnDemand}"
                                         TextColor="#ffffff"
                                         VerticalOptions="Center" />
                                     <Border
@@ -2303,7 +2302,7 @@
                                         FontSize="15"
                                         HorizontalOptions="Start"
                                         LineHeight="0.9"
-                                        Text="Heute Erledigte"
+                                        Text="{loc:Translate Key=MainPage_CompletedToday}"
                                         TextColor="#ffffff"
                                         VerticalOptions="Center" />
                                     <Border
@@ -2379,9 +2378,9 @@
                                     <Label
                                         Margin="3,3,5,0"
                                         Padding="0,2,2,0"
-                                        FontSize="15"
+                                        FontSize="12"
                                         HorizontalOptions="Center"
-                                        Text="Neu laden"
+                                        Text="{loc:Translate Key=MainPage_Reload}"
                                         TextColor="#ffffff"
                                         VerticalOptions="Center" />
                                 </HorizontalStackLayout>
@@ -2405,9 +2404,9 @@
                                         x:Name="frame_planConCe_txt_LoadAll1"
                                         Margin="3,3,5,0"
                                         Padding="0,2,2,0"
-                                        FontSize="15"
+                                        FontSize="12"
                                         HorizontalOptions="Center"
-                                        Text="Offene/Fällige"
+                                        Text="{loc:Translate Key=MainPage_OpenDue}"
                                         TextColor="#ffffff"
                                         VerticalOptions="Center" />
                                 </HorizontalStackLayout>
@@ -2431,9 +2430,9 @@
                                         x:Name="frame_planConCe_txt_LoadAll2"
                                         Margin="3,3,5,0"
                                         Padding="0,2,2,0"
-                                        FontSize="15"
+                                        FontSize="12"
                                         HorizontalOptions="Center"
-                                        Text="Alle"
+                                        Text="{loc:Translate Key=MainPage_All}"
                                         TextColor="#ffffff"
                                         VerticalOptions="Center" />
                                 </HorizontalStackLayout>
@@ -2497,7 +2496,7 @@
                                                 Margin="3,0,0,1"
                                                 Padding="0"
                                                 FontSize="18"
-                                                Text="Offene"
+                                                Text="{loc:Translate Key=MainPage_OpenPlural}"
                                                 TextColor="#ffffff" />
                                         </HorizontalStackLayout>
                                         <VerticalStackLayout
@@ -2534,7 +2533,7 @@
                                                 Margin="3,0,0,1"
                                                 Padding="0"
                                                 FontSize="18"
-                                                Text="Fällig innerhalb 7 Tagen"
+                                                Text="{loc:Translate Key=MainPage_DueWithin7Days}"
                                                 TextColor="#ffffff" />
                                         </HorizontalStackLayout>
                                         <VerticalStackLayout
@@ -2572,7 +2571,7 @@
                                                 Margin="3,0,0,1"
                                                 Padding="0"
                                                 FontSize="18"
-                                                Text="Weitere"
+                                                Text="{loc:Translate Key=MainPage_More}"
                                                 TextColor="#ffffff" />
                                         </HorizontalStackLayout>
                                         <VerticalStackLayout
@@ -2628,9 +2627,9 @@
                                     Grid.Row="0"
                                     Clicked="touch_ReloadTickets"
                                     ContentLayout="Left,10"
-                                    FontSize="15"
+                                    FontSize="12"
                                     ImageSource="refresh2_img.png"
-                                    Text="Neu laden"
+                                    Text="{loc:Translate Key=MainPage_Reload}"
                                     TextColor="#fff" />
 
                             </Grid>
@@ -2679,7 +2678,7 @@
                                             Padding="0"
                                             FontSize="18"
                                             HorizontalOptions="Start"
-                                            Text="Offen"
+                                            Text="{loc:Translate Key=MainPage_Open}"
                                             TextColor="#ffffff"
                                             VerticalOptions="Start" />
                                         <Label
@@ -2735,7 +2734,7 @@
                                             Padding="0"
                                             FontSize="18"
                                             HorizontalOptions="Start"
-                                            Text="In Arbeit"
+                                            Text="{loc:Translate Key=MainPage_InProgress}"
                                             TextColor="#ffffff"
                                             VerticalOptions="Start" />
                                     </HorizontalStackLayout>
@@ -2780,7 +2779,7 @@
                                             Padding="0"
                                             FontSize="18"
                                             HorizontalOptions="Start"
-                                            Text="Pausiert"
+                                            Text="{loc:Translate Key=MainPage_Paused}"
                                             TextColor="#ffffff"
                                             VerticalOptions="Start" />
                                         <Label
@@ -2835,7 +2834,7 @@
                                             Padding="0"
                                             FontSize="18"
                                             HorizontalOptions="Start"
-                                            Text="Erledigt"
+                                            Text="{loc:Translate Key=MainPage_Done}"
                                             TextColor="#ffffff"
                                             VerticalOptions="Start" />
                                     </HorizontalStackLayout>
@@ -2894,7 +2893,7 @@
                                         Margin="5,0,0,0"
                                         Padding="3,0,3,0"
                                         FontSize="13"
-                                        Text="Offen"
+                                        Text="{loc:Translate Key=MainPage_Open}"
                                         TextColor="#ffffff"
                                         VerticalOptions="Center" />
                                     <Border
@@ -2939,7 +2938,7 @@
                                         Margin="5,0,0,0"
                                         Padding="3,0,3,0"
                                         FontSize="13"
-                                        Text="In Arbeit"
+                                        Text="{loc:Translate Key=MainPage_InProgress}"
                                         TextColor="#ffffff"
                                         VerticalOptions="Center" />
                                     <Border
@@ -2984,7 +2983,7 @@
                                         Margin="5,0,0,0"
                                         Padding="3,0,3,0"
                                         FontSize="13"
-                                        Text="Pausiert"
+                                        Text="{loc:Translate Key=MainPage_Paused}"
                                         TextColor="#ffffff"
                                         VerticalOptions="Center" />
                                     <Border
@@ -3030,7 +3029,7 @@
                                         Margin="5,0,0,0"
                                         Padding="3,0,3,0"
                                         FontSize="13"
-                                        Text="Erledigt"
+                                        Text="{loc:Translate Key=MainPage_Done}"
                                         TextColor="#ffffff"
                                         VerticalOptions="Center" />
                                     <Border
@@ -3104,7 +3103,7 @@
                                     ContentLayout="Left,10"
                                     FontSize="15"
                                     ImageSource="permission_edit.png"
-                                    Text="Dokumentieren"
+                                    Text="{loc:Translate Key=MainPage_Document}"
                                     TextColor="#fff" />
                                 <Button
                                     Grid.Column="0"
@@ -3113,7 +3112,7 @@
                                     ContentLayout="Left,10"
                                     FontSize="15"
                                     ImageSource="ic_info.png"
-                                    Text="Beschreibung"
+                                    Text="{loc:Translate Key=MainPage_Description}"
                                     TextColor="#fff" />
                             </Grid>
 
@@ -3198,7 +3197,7 @@
                         FontSize="12"
                         HorizontalOptions="Fill"
                         HorizontalTextAlignment="Start"
-                        Text="Meine Planliste: - Nicht geladen!"
+                        Text="{loc:Translate Key=MainPage_MyPlanListNotLoaded}"
                         TextColor="Yellow" />
                 </StackLayout>
 
@@ -3280,7 +3279,7 @@
                                 Margin="0"
                                 Padding="0"
                                 FontSize="16"
-                                Text="Auswahl ansehen"
+                                Text="{loc:Translate Key=MainPage_ViewSelection}"
                                 TextColor="#ffffff"
                                 VerticalOptions="Center" />
                         </HorizontalStackLayout>
@@ -3376,7 +3375,7 @@
                             HorizontalOptions="Fill"
                             HorizontalTextAlignment="Start"
                             LineBreakMode="TailTruncation"
-                            Text="ZURÜCK"
+                            Text="{loc:Translate Key=Common_Back_Upper}"
                             TextColor="#2f94cd"
                             VerticalOptions="Center" />
                     </Grid>
@@ -3394,7 +3393,7 @@
                         Padding="10,0,10,0"
                         FontSize="24"
                         HorizontalOptions="Center"
-                        Text="Nachbuchen"
+                        Text="{loc:Translate Key=MainPage_Rebook}"
                         TextColor="#ffffff"
                         VerticalOptions="Center" />
                 </StackLayout>
@@ -3438,7 +3437,7 @@
                             Padding="10,4,10,0"
                             FontSize="16"
                             HorizontalOptions="Center"
-                            Text="Arbeiten/Leistungen"
+                            Text="{loc:Translate Key=MainPage_WorksServices}"
                             TextColor="#ffffff"
                             VerticalOptions="Center" />
                     </StackLayout>
@@ -3464,7 +3463,7 @@
                             Padding="10,4,10,0"
                             FontSize="16"
                             HorizontalOptions="Center"
-                            Text="Produkte"
+                            Text="{loc:Translate Key=MainPage_Products}"
                             TextColor="#ffffff"
                             VerticalOptions="Center" />
                     </StackLayout>
@@ -3645,7 +3644,7 @@
                         FontSize="16"
                         HorizontalOptions="Start"
                         LineBreakMode="TailTruncation"
-                        Text="Kategorie wählen"
+                        Text="{loc:Translate Key=MainPage_ChooseCategory}"
                         TextColor="#ffffff"
                         VerticalOptions="Center" />
 
@@ -3672,7 +3671,7 @@
                                 Padding="5,2,5,0"
                                 FontSize="16"
                                 HorizontalOptions="Center"
-                                Text="Alle zeigen"
+                                Text="{loc:Translate Key=MainPage_ShowAll}"
                                 TextColor="#ffffff"
                                 VerticalOptions="Center" />
                         </StackLayout>
@@ -3728,7 +3727,7 @@
                         HorizontalOptions="Start"
                         HorizontalTextAlignment="End"
                         LineBreakMode="TailTruncation"
-                        Text="Positionen wählen"
+                        Text="{loc:Translate Key=MainPage_ChoosePositions}"
                         TextColor="#ffffff"
                         VerticalOptions="Center" />
                 </Grid>
@@ -3811,7 +3810,7 @@
                                 Margin="10,0,0,0"
                                 Padding="0"
                                 FontSize="16"
-                                Text="Auswahl ansehen"
+                                Text="{loc:Translate Key=MainPage_ViewSelection}"
                                 TextColor="#ffffff"
                                 VerticalOptions="Center" />
                         </HorizontalStackLayout>
@@ -3907,7 +3906,7 @@
                             HorizontalOptions="Fill"
                             HorizontalTextAlignment="Start"
                             LineBreakMode="TailTruncation"
-                            Text="ZURÜCK"
+                            Text="{loc:Translate Key=Common_Back_Upper}"
                             TextColor="#2f84bd"
                             VerticalOptions="Center" />
                     </Grid>
@@ -3925,7 +3924,7 @@
                         Padding="2,0,5,0"
                         FontSize="24"
                         HorizontalOptions="Center"
-                        Text="Objektauswahl"
+                        Text="{loc:Translate Key=MainPage_ObjectSelection}"
                         TextColor="#ffffff"
                         VerticalOptions="Center" />
                 </StackLayout>
@@ -3963,7 +3962,7 @@
                         FontSize="12"
                         HorizontalOptions="Fill"
                         HorizontalTextAlignment="Start"
-                        Text="Objekt suchen:"
+                        Text="{loc:Translate Key=MainPage_SearchObject}"
                         TextColor="#aaaaaa"
                         VerticalOptions="Start" />
                     <vo:CustomEntry
@@ -4019,7 +4018,7 @@
                         FontSize="12"
                         HorizontalOptions="Fill"
                         HorizontalTextAlignment="Start"
-                        Text="Ergebnis der Objektsuche auf max. 30 Objekte begrenzt"
+                        Text="{loc:Translate Key=MainPage_SearchResultLimited30}"
                         TextColor="#cccccc"
                         VerticalOptions="Start" />
                 </VerticalStackLayout>
@@ -4140,7 +4139,7 @@
                                 HorizontalOptions="Start"
                                 HorizontalTextAlignment="Start"
                                 LineBreakMode="TailTruncation"
-                                Text="ABBRECHEN"
+                                Text="{loc:Translate Key=MainPage_Cancel_Upper}"
                                 TextColor="#3f94cd"
                                 VerticalOptions="Center" />
                         </Grid>
@@ -4153,7 +4152,7 @@
                         HorizontalOptions="End"
                         HorizontalTextAlignment="End"
                         LineBreakMode="TailTruncation"
-                        Text="Aufträge"
+                        Text="{loc:Translate Key=MainPage_Orders}"
                         TextColor="#ffffff"
                         VerticalOptions="Center" />
                 </Grid>
@@ -4247,7 +4246,7 @@
                                 HorizontalOptions="Start"
                                 HorizontalTextAlignment="Start"
                                 LineBreakMode="TailTruncation"
-                                Text="ZURÜCK"
+                                Text="{loc:Translate Key=Common_Back_Upper}"
                                 TextColor="#2f84bd"
                                 VerticalOptions="Center" />
                         </Grid>
@@ -4259,7 +4258,7 @@
                         HorizontalOptions="End"
                         HorizontalTextAlignment="End"
                         LineBreakMode="TailTruncation"
-                        Text="Kategorien"
+                        Text="{loc:Translate Key=MainPage_Categories}"
                         TextColor="#ffffff"
                         VerticalOptions="Center" />
 
@@ -4286,7 +4285,7 @@
                                 Padding="5,0,5,0"
                                 FontSize="14"
                                 HorizontalOptions="Center"
-                                Text="Alle zeigen"
+                                Text="{loc:Translate Key=MainPage_ShowAll}"
                                 TextColor="#ffffff"
                                 VerticalOptions="Center" />
                         </StackLayout>
@@ -4422,7 +4421,7 @@
                                 HorizontalOptions="Start"
                                 HorizontalTextAlignment="Start"
                                 LineBreakMode="TailTruncation"
-                                Text="ZURÜCK"
+                                Text="{loc:Translate Key=Common_Back_Upper}"
                                 TextColor="#3f94cd"
                                 VerticalOptions="Center" />
                         </Grid>
@@ -4434,7 +4433,7 @@
                         HorizontalOptions="End"
                         HorizontalTextAlignment="End"
                         LineBreakMode="TailTruncation"
-                        Text="Positionen"
+                        Text="{loc:Translate Key=MainPage_Positions}"
                         TextColor="#ffffff"
                         VerticalOptions="Center" />
                 </Grid>
@@ -4598,7 +4597,7 @@
                                 Margin="0"
                                 Padding="0"
                                 FontSize="16"
-                                Text="Auswahl ansehen"
+                                Text="{loc:Translate Key=MainPage_ViewSelection}"
                                 TextColor="#ffffff"
                                 VerticalOptions="Center" />
                         </HorizontalStackLayout>
@@ -4710,7 +4709,7 @@
                                 HorizontalOptions="Start"
                                 HorizontalTextAlignment="Start"
                                 LineBreakMode="TailTruncation"
-                                Text="ZURÜCK"
+                                Text="{loc:Translate Key=Common_Back_Upper}"
                                 TextColor="#3f94cd"
                                 VerticalOptions="Center" />
                         </Grid>
@@ -4722,7 +4721,7 @@
                         HorizontalOptions="End"
                         HorizontalTextAlignment="End"
                         LineBreakMode="TailTruncation"
-                        Text="Aktuelle Arbeiten"
+                        Text="{loc:Translate Key=MainPage_CurrentWorks}"
                         TextColor="#ffffff"
                         VerticalOptions="Center" />
                 </Grid>
@@ -4806,7 +4805,7 @@
                         HeightRequest="42"
                         HorizontalOptions="Start"
                         ImageSource="check_white.png"
-                        Text="JETZT BEENDEN"
+                        Text="{loc:Translate Key=MainPage_FinishNow}"
                         TextColor="#ffffff" />
                     <Button
                         x:Name="btn_RunningWorksOverP_Name"
@@ -4819,7 +4818,7 @@
                         HeightRequest="42"
                         HorizontalOptions="End"
                         ImageSource="time128.png"
-                        Text="PAUSIEREN"
+                        Text="{loc:Translate Key=MainPage_PauseNow_Upper}"
                         TextColor="#ffffff" />
                 </HorizontalStackLayout>
             </VerticalStackLayout>
@@ -4875,7 +4874,7 @@
                         HorizontalOptions="Fill"
                         HorizontalTextAlignment="Start"
                         LineBreakMode="TailTruncation"
-                        Text="Scan abbrechen"
+                        Text="{loc:Translate Key=MainPage_CancelScan}"
                         TextColor="#4fa4ed"
                         VerticalOptions="Center" />
                 </HorizontalStackLayout>
@@ -4894,7 +4893,7 @@
                     FontSize="18"
                     HorizontalOptions="Fill"
                     HorizontalTextAlignment="Start"
-                    Text="Richten Sie die Kamera auf den QR-Code."
+                    Text="{loc:Translate Key=MainPage_PointCameraAtQrCode}"
                     TextColor="#ffffff"
                     VerticalOptions="Start" />
             </VerticalStackLayout>
@@ -4939,7 +4938,7 @@
                 <Label
                     FontSize="18"
                     HorizontalOptions="Center"
-                    Text="Das Scannen erfolgt automatisch"
+                    Text="{loc:Translate Key=MainPage_ScanningAutomatic}"
                     TextColor="White" />
 
                 <!--  Flash Button  -->
@@ -5006,7 +5005,7 @@
                         HorizontalOptions="Start"
                         HorizontalTextAlignment="Start"
                         LineBreakMode="TailTruncation"
-                        Text="ZURÜCK"
+                        Text="{loc:Translate Key=Common_Back_Upper}"
                         TextColor="#3f94cd"
                         VerticalOptions="Center" />
                 </HorizontalStackLayout>
@@ -5017,7 +5016,7 @@
                     HorizontalOptions="End"
                     HorizontalTextAlignment="End"
                     LineBreakMode="TailTruncation"
-                    Text="Zählerstände"
+                    Text="{loc:Translate Key=MainPage_CounterReadings}"
                     TextColor="#ffffff"
                     VerticalOptions="Center" />
             </Grid>
@@ -5074,7 +5073,7 @@
                         HeightRequest="38"
                         HorizontalOptions="Start"
                         HorizontalTextAlignment="Start"
-                        Text="Zähler:"
+                        Text="{loc:Translate Key=MainPage_CounterColon}"
                         TextColor="#ffffff"
                         VerticalTextAlignment="End" />
                     <Border
@@ -5099,7 +5098,7 @@
                                 Padding="5,0,5,0"
                                 FontSize="18"
                                 HorizontalOptions="Center"
-                                Text="Aktuell"
+                                Text="{loc:Translate Key=MainPage_Current}"
                                 TextColor="#ffffff"
                                 VerticalOptions="Center" />
                         </StackLayout>
@@ -5126,7 +5125,7 @@
                                 Padding="5,0,5,0"
                                 FontSize="18"
                                 HorizontalOptions="Center"
-                                Text="Heute abgelesen"
+                                Text="{loc:Translate Key=MainPage_ReadToday}"
                                 TextColor="#ffffff"
                                 VerticalOptions="Center" />
                         </StackLayout>
@@ -5216,7 +5215,7 @@
                             HorizontalOptions="Start"
                             HorizontalTextAlignment="Start"
                             LineBreakMode="TailTruncation"
-                            Text="ABBRECHEN"
+                            Text="{loc:Translate Key=MainPage_Cancel_Upper}"
                             TextColor="#3f94cd"
                             VerticalOptions="Center" />
                     </HorizontalStackLayout>
@@ -5228,7 +5227,7 @@
                         HorizontalOptions="End"
                         HorizontalTextAlignment="End"
                         LineBreakMode="TailTruncation"
-                        Text="Zähler"
+                        Text="{loc:Translate Key=MainPage_Counter}"
                         TextColor="#ffffff"
                         VerticalOptions="Center" />
 
@@ -5267,7 +5266,7 @@
             AbsoluteLayout.LayoutFlags="All"
             BackgroundColor="#000000"
             HorizontalOptions="Start"
-            IsVisible="False" 
+            IsVisible="False"
             VerticalOptions="Start">
 
             <Image
@@ -5283,11 +5282,11 @@
             <Grid
                 x:Name="CheckPage_position_Container"
                 Margin="0"
+                Padding="0"
                 AbsoluteLayout.LayoutBounds="0,0,1,1"
                 AbsoluteLayout.LayoutFlags="All"
-                Padding="0"
                 HorizontalOptions="Fill"
-                RowSpacing="0" 
+                RowSpacing="0"
                 VerticalOptions="Fill">
                 <Grid.RowDefinitions>
                     <RowDefinition Height="Auto" />
@@ -5302,8 +5301,8 @@
                 <VerticalStackLayout
                     x:Name="img_info_check_typ_containerxx"
                     Grid.Row="4"
-                    Padding="0" 
                     Margin="0,0,0,0"
+                    Padding="0"
                     BackgroundColor="#042d53"
                     HorizontalOptions="Fill"
                     Spacing="0">
@@ -5331,14 +5330,14 @@
                                 Margin="0,5,0,0"
                                 Padding="0"
                                 FontSize="20"
-                                Text="FERTIG"
+                                Text="{loc:Translate Key=MainPage_Done_Upper}"
                                 TextColor="#ffffff" />
                             <Label
                                 Margin="0,-3,0,0"
                                 Padding="0"
                                 FontSize="12"
                                 LineBreakMode="TailTruncation"
-                                Text="Checkliste abgeben"
+                                Text="{loc:Translate Key=MainPage_SubmitChecklist}"
                                 TextColor="#ffffff" />
                         </VerticalStackLayout>
                         <VerticalStackLayout
@@ -5353,7 +5352,7 @@
                                 FontSize="14"
                                 HorizontalOptions="Start"
                                 LineBreakMode="TailTruncation"
-                                Text="Gesamt"
+                                Text="{loc:Translate Key=MainPage_Total}"
                                 TextColor="#cccccc"
                                 VerticalOptions="Start" />
                             <Label
@@ -5375,7 +5374,7 @@
                                 HorizontalOptions="Start"
                                 IsVisible="False"
                                 LineBreakMode="TailTruncation"
-                                Text="Es müssen alle Pflichtfragen beantwortet werden!"
+                                Text="{loc:Translate Key=MainPage_AllMandatoryQuestionsRequired}"
                                 TextColor="#ffcc00"
                                 VerticalOptions="Start" />
                         </VerticalStackLayout>
@@ -5434,7 +5433,7 @@
                                     HorizontalOptions="Start"
                                     HorizontalTextAlignment="Start"
                                     LineBreakMode="TailTruncation"
-                                    Text="ZURÜCK"
+                                    Text="{loc:Translate Key=Common_Back_Upper}"
                                     TextColor="#2f84bd"
                                     VerticalOptions="Center" />
                                 <Label
@@ -5444,7 +5443,7 @@
                                     HorizontalOptions="Start"
                                     HorizontalTextAlignment="Start"
                                     LineBreakMode="TailTruncation"
-                                    Text="und Speichern"
+                                    Text="{loc:Translate Key=MainPage_AndSave}"
                                     TextColor="#4fa4dd"
                                     VerticalOptions="Center" />
                             </VerticalStackLayout>
@@ -5457,7 +5456,7 @@
                         HorizontalOptions="End"
                         HorizontalTextAlignment="End"
                         LineBreakMode="TailTruncation"
-                        Text="Checkliste bearbeiten"
+                        Text="{loc:Translate Key=MainPage_EditChecklist}"
                         TextColor="#ffffff"
                         VerticalOptions="Center" />
 
@@ -5491,17 +5490,17 @@
                         Source="check_symbol.png"
                         VerticalOptions="Start"
                         WidthRequest="30" />
-                        <Label
+                    <Label
+                        x:Name="btn_info_check_text1"
                         Grid.Column="1"
-                            x:Name="btn_info_check_text1"
-                            Margin="0"
+                        Margin="0"
                         Padding="10,0,10,5"
-                            FontSize="14"
-                            HorizontalOptions="Start"
-                            LineBreakMode="WordWrap"
-                            Text="Checkliste:"
-                            TextColor="#cccccc"
-                            VerticalOptions="Start" />
+                        FontSize="14"
+                        HorizontalOptions="Start"
+                        LineBreakMode="WordWrap"
+                        Text="{loc:Translate Key=MainPage_ChecklistColon}"
+                        TextColor="#cccccc"
+                        VerticalOptions="Start" />
                     <VerticalStackLayout
                         x:Name="frame_info_check_badge"
                         Grid.Column="2"
@@ -5551,12 +5550,12 @@
                     x:Name="checkQuestStack_scroll"
                     Grid.Row="5"
                     Margin="0,0,0,0"
-                    Padding="0" 
+                    Padding="0"
                     HorizontalOptions="Fill"
                     VerticalOptions="Fill">
                     <VerticalStackLayout
                         x:Name="checkQuestStack"
-                        Margin="0"  
+                        Margin="0"
                         Padding="0,0,0,60"
                         HorizontalOptions="Fill"
                         Spacing="0"
@@ -5638,7 +5637,7 @@
                                 HorizontalOptions="Start"
                                 HorizontalTextAlignment="Start"
                                 LineBreakMode="TailTruncation"
-                                Text="ZURÜCK"
+                                Text="{loc:Translate Key=Common_Back_Upper}"
                                 TextColor="#2f84bd"
                                 VerticalOptions="Center" />
                         </Grid>
@@ -5649,7 +5648,7 @@
                         Padding="0"
                         FontSize="22"
                         HorizontalOptions="End"
-                        Text="Unterschrift"
+                        Text="{loc:Translate Key=MainPage_Signature}"
                         TextColor="#ffffff"
                         VerticalOptions="Center" />
                 </Grid>
@@ -5746,7 +5745,7 @@
                                 HorizontalOptions="Start"
                                 HorizontalTextAlignment="Start"
                                 LineBreakMode="TailTruncation"
-                                Text="ABBRECHEN"
+                                Text="{loc:Translate Key=MainPage_Cancel_Upper}"
                                 TextColor="#2f84bd"
                                 VerticalOptions="Center" />
                         </Grid>
@@ -5759,7 +5758,7 @@
                         HorizontalOptions="End"
                         HorizontalTextAlignment="End"
                         LineBreakMode="TailTruncation"
-                        Text="Foto/Bemerkung"
+                        Text="{loc:Translate Key=MainPage_PhotoNote}"
                         TextColor="#ffffff"
                         VerticalOptions="Center" />
                 </Grid>
@@ -5781,7 +5780,7 @@
                         Padding="0"
                         FontSize="12"
                         HorizontalOptions="Start"
-                        Text="Fügen Sie hier Fotos aus der Galerie oder direkt über die Kamera hinzu."
+                        Text="{loc:Translate Key=MainPage_AddPhotosFromGalleryOrCamera}"
                         TextColor="#cccccc"
                         VerticalOptions="Center" />
                     <Label
@@ -5790,7 +5789,7 @@
                         FontSize="13"
                         HorizontalOptions="Start"
                         LineBreakMode="WordWrap"
-                        Text="Wird zur folgender Frage hinzugefügt:"
+                        Text="{loc:Translate Key=MainPage_AddedToQuestion}"
                         TextColor="#cccccc"
                         VerticalOptions="Center" />
                     <VerticalStackLayout
@@ -5822,7 +5821,7 @@
                         FontSize="12"
                         HorizontalOptions="Fill"
                         HorizontalTextAlignment="Start"
-                        Text="Text:"
+                        Text="{loc:Translate Key=MainPage_TextColon}"
                         TextColor="#aaaaaa" />
                     <vo:CustomEditor
                         x:Name="entry_notice_check_bem"
@@ -5872,7 +5871,7 @@
                             FontSize="12"
                             HorizontalOptions="Start"
                             LineBreakMode="WordWrap"
-                            Text="Maximal 3 Bilder"
+                            Text="{loc:Translate Key=MainPage_Max3Images}"
                             TextColor="#ffcc00"
                             VerticalOptions="Center" />
                         <Border
@@ -5972,7 +5971,7 @@
                                     Margin="0"
                                     Padding="0"
                                     FontSize="18"
-                                    Text="ÜBERNEHMEN"
+                                    Text="{loc:Translate Key=MainPage_Apply_Upper}"
                                     TextColor="#ffffff" />
                             </VerticalStackLayout>
                         </HorizontalStackLayout>
@@ -6045,7 +6044,7 @@
                             FontSize="18"
                             HorizontalOptions="Start"
                             LineBreakMode="TailTruncation"
-                            Text="ZURÜCK"
+                            Text="{loc:Translate Key=Common_Back_Upper}"
                             TextColor="#2f94ed"
                             VerticalOptions="Center" />
                     </HorizontalStackLayout>
@@ -6060,7 +6059,7 @@
                             FontSize="22"
                             HorizontalOptions="End"
                             LineBreakMode="TailTruncation"
-                            Text="TICKET"
+                            Text="{loc:Translate Key=MainPage_Ticket_Upper}"
                             TextColor="#2f94ed"
                             VerticalOptions="Center" />
                         <Label
@@ -6117,7 +6116,7 @@
                         CornerRadius="0"
                         FontAttributes="Bold"
                         FontSize="11"
-                        Text="TICKET"
+                        Text="{loc:Translate Key=MainPage_Ticket_Upper}"
                         TextColor="#ffffff" />
 
                     <Button
@@ -6132,7 +6131,7 @@
                         FontAttributes="Bold"
                         FontSize="11"
                         IsVisible="True"
-                        Text="AUFTRAG"
+                        Text="{loc:Translate Key=MainPage_Order_Upper}"
                         TextColor="#ccc" />
 
                     <Button
@@ -6146,7 +6145,7 @@
                         CornerRadius="0"
                         FontAttributes="Bold"
                         FontSize="11"
-                        Text="DOKUMENTIEREN"
+                        Text="{loc:Translate Key=MainPage_Document_Upper}"
                         TextColor="#ccc" />
                 </Grid>
 
@@ -6158,7 +6157,7 @@
                     Margin="0,10,0,10"
                     IsVisible="False"
                     Spacing="0" />
-                
+
                 <!--  Tab Content Area  -->
                 <Grid
                     Grid.Row="5"
@@ -6252,7 +6251,7 @@
                         CornerRadius="0"
                         FontAttributes="Bold"
                         FontSize="16"
-                        Text="JETZT STARTEN"
+                        Text="{loc:Translate Key=MainPage_StartNow_Upper}"
                         TextColor="White" />
                     <!--<Button
                         x:Name="ticket_breaknow_btn"
@@ -6264,7 +6263,7 @@
                         CornerRadius="0"
                         FontAttributes="Bold"
                         FontSize="16"
-                        Text="PAUSIEREN"
+                        Text="{loc:Translate Key=MainPage_Pause}"
                         TextColor="White" />-->
                     <Button
                         x:Name="ticket_closenow_btn"
@@ -6278,7 +6277,7 @@
                         FontAttributes="Bold"
                         FontSize="16"
                         IsVisible="False"
-                        Text="ABSCHLIESSEN"
+                        Text="{loc:Translate Key=MainPage_Finish_Upper}"
                         TextColor="White" />
                     <Button
                         Grid.Row="1"
@@ -6378,7 +6377,7 @@
                             HorizontalOptions="Start"
                             HorizontalTextAlignment="Start"
                             LineBreakMode="TailTruncation"
-                            Text="IHRE AUSWAHL"
+                            Text="{loc:Translate Key=MainPage_YourSelection_Upper}"
                             TextColor="#ffffff"
                             VerticalOptions="Center" />
                         <ImageButton
@@ -6449,7 +6448,7 @@
                                 Margin="0"
                                 Padding="0"
                                 FontSize="16"
-                                Text="JETZT STARTEN"
+                                Text="{loc:Translate Key=MainPage_StartNow_Upper}"
                                 TextColor="#ffffff"
                                 VerticalOptions="Center" />
                         </HorizontalStackLayout>
@@ -6520,7 +6519,7 @@
                             HorizontalOptions="Start"
                             HorizontalTextAlignment="Start"
                             LineBreakMode="TailTruncation"
-                            Text="IHRE AUSWAHL"
+                            Text="{loc:Translate Key=MainPage_YourSelection_Upper}"
                             TextColor="#ffffff"
                             VerticalOptions="Center" />
                         <ImageButton
@@ -6591,7 +6590,7 @@
                                 Margin="0"
                                 Padding="0"
                                 FontSize="16"
-                                Text="JETZT STARTEN"
+                                Text="{loc:Translate Key=MainPage_StartNow_Upper}"
                                 TextColor="#ffffff"
                                 VerticalOptions="Center" />
                         </HorizontalStackLayout>
@@ -6664,7 +6663,7 @@
                                 FontSize="28"
                                 HorizontalOptions="Start"
                                 HorizontalTextAlignment="Start"
-                                Text="MENÜ"
+                                Text="{loc:Translate Key=MainPage_Menu_Upper}"
                                 TextColor="#ffffff"
                                 VerticalOptions="Start" />
 
@@ -6731,14 +6730,14 @@
                                             Padding="0"
                                             FontSize="18"
                                             HorizontalTextAlignment="Start"
-                                            Text="Todo's"
+                                            Text="{loc:Translate Key=MainPage_Todos}"
                                             TextColor="#ffffff" />
                                         <Label
                                             Margin="0,-3,0,0"
                                             Padding="0"
                                             FontSize="11"
                                             HorizontalTextAlignment="Start"
-                                            Text="Fällige Aufagben"
+                                            Text="{loc:Translate Key=MainPage_DueTasks}"
                                             TextColor="#aaaaaa" />
                                     </VerticalStackLayout>
 
@@ -6790,14 +6789,14 @@
                                             Padding="0"
                                             FontSize="18"
                                             HorizontalTextAlignment="Start"
-                                            Text="Meine Zeiten"
+                                            Text="{loc:Translate Key=MainPage_MyTimes}"
                                             TextColor="#ffffff" />
                                         <Label
                                             Margin="0,-3,0,0"
                                             Padding="0"
                                             FontSize="11"
                                             HorizontalTextAlignment="Start"
-                                            Text="Meine gebuchten Zeiten"
+                                            Text="{loc:Translate Key=MainPage_MyBookedTimes}"
                                             TextColor="#aaaaaa" />
                                     </VerticalStackLayout>
                                 </Grid>
@@ -6855,14 +6854,14 @@
                                             Padding="0"
                                             FontSize="18"
                                             HorizontalTextAlignment="Start"
-                                            Text="Handwerker"
+                                            Text="{loc:Translate Key=MainPage_Craftsman}"
                                             TextColor="#ffffff" />
                                         <Label
                                             Margin="0,-3,0,0"
                                             Padding="0"
                                             FontSize="11"
                                             HorizontalTextAlignment="Start"
-                                            Text="Handwerkerliste zu den Objekten"
+                                            Text="{loc:Translate Key=MainPage_CraftsmanListForObjects}"
                                             TextColor="#aaaaaa" />
                                     </VerticalStackLayout>
                                 </Grid>
@@ -6929,14 +6928,14 @@
                                             Padding="0"
                                             FontSize="18"
                                             HorizontalTextAlignment="Start"
-                                            Text="Synchronisieren"
+                                            Text="{loc:Translate Key=MainPage_Synchronize}"
                                             TextColor="#ffffff" />
                                         <Label
                                             Margin="0,-3,0,0"
                                             Padding="0"
                                             FontSize="11"
                                             HorizontalTextAlignment="Start"
-                                            Text="Manuelle Synchronisation starten"
+                                            Text="{loc:Translate Key=MainPage_StartManualSync}"
                                             TextColor="#aaaaaa" />
                                     </VerticalStackLayout>
                                 </Grid>
@@ -6997,14 +6996,14 @@
                                             Padding="0"
                                             FontSize="18"
                                             HorizontalTextAlignment="Start"
-                                            Text="Einstellungen"
+                                            Text="{loc:Translate Key=MainPage_Settings}"
                                             TextColor="#ffffff" />
                                         <Label
                                             Margin="0,-2,0,0"
                                             Padding="0"
                                             FontSize="11"
                                             HorizontalTextAlignment="Start"
-                                            Text="Einstellungen und Sontiges"
+                                            Text="{loc:Translate Key=MainPage_SettingsAndMore}"
                                             TextColor="#aaaaaa" />
                                     </VerticalStackLayout>
                                     <HorizontalStackLayout
@@ -7108,13 +7107,13 @@
                                             Margin="0"
                                             Padding="0"
                                             FontSize="15.5"
-                                            Text="DSGVO &amp; Impressum"
+                                            Text="{loc:Translate Key=MainPage_PrivacyImprint}"
                                             TextColor="#ffffff" />
                                         <Label
                                             Margin="0,-3,0,0"
                                             Padding="0"
                                             FontSize="11"
-                                            Text="Über iPM-Cloud(c)"
+                                            Text="{loc:Translate Key=MainPage_AboutIpmCloud}"
                                             TextColor="#aaaaaa" />
                                     </VerticalStackLayout>
                                 </Grid>
@@ -7171,14 +7170,14 @@
                                             Padding="0"
                                             FontSize="18"
                                             HorizontalTextAlignment="Start"
-                                            Text="Anmeldung"
+                                            Text="{loc:Translate Key=MainPage_Login}"
                                             TextColor="#ffffff" />
                                         <Label
                                             Margin="0,-3,0,0"
                                             Padding="0"
                                             FontSize="11"
                                             HorizontalTextAlignment="Start"
-                                            Text="Zur Anmeldung zurück"
+                                            Text="{loc:Translate Key=MainPage_BackToLogin}"
                                             TextColor="#cccccc" />
                                     </VerticalStackLayout>
                                 </Grid>
@@ -7228,14 +7227,14 @@
                                             Padding="0"
                                             FontSize="16"
                                             HorizontalTextAlignment="Start"
-                                            Text="Es gibt offene Uploads!"
+                                            Text="{loc:Translate Key=MainPage_OpenUploadsExist}"
                                             TextColor="#ffffff" />
                                         <Label
                                             Margin="0,-3,0,0"
                                             Padding="0"
                                             FontSize="11"
                                             HorizontalTextAlignment="Start"
-                                            Text="Vor einem Unternehmenwechsel hochladen!"
+                                            Text="{loc:Translate Key=MainPage_UploadBeforeCompanySwitch}"
                                             TextColor="#cccccc" />
                                     </VerticalStackLayout>
                                 </Grid>
@@ -7271,7 +7270,7 @@
                     FontSize="24"
                     HorizontalOptions="Fill"
                     HorizontalTextAlignment="Start"
-                    Text="SYNCHRONISATION:"
+                    Text="{loc:Translate Key=MainPage_SyncColon}"
                     TextColor="#ffffff"
                     VerticalOptions="Center" />
                 <Border
@@ -7291,7 +7290,7 @@
                         FontSize="18"
                         HorizontalOptions="Fill"
                         HorizontalTextAlignment="Start"
-                        Text="Daten werden synchronisiert"
+                        Text="{loc:Translate Key=MainPage_DataSyncing}"
                         TextColor="#ffffff"
                         VerticalOptions="Center" />
                     <Label
@@ -7299,7 +7298,7 @@
                         FontSize="18"
                         HorizontalOptions="Fill"
                         HorizontalTextAlignment="Start"
-                        Text="Einen Moment bitte"
+                        Text="{loc:Translate Key=MainPage_OneMomentPlease}"
                         TextColor="#ffffff"
                         VerticalOptions="Center" />
                     <Label
@@ -7307,7 +7306,7 @@
                         FontSize="16"
                         HorizontalOptions="Fill"
                         HorizontalTextAlignment="Start"
-                        Text="Nicht schliessen, warten Sie bis der Synchronisationsvorgang abgeschlossen ist."
+                        Text="{loc:Translate Key=MainPage_DoNotCloseWaitForSync}"
                         TextColor="#ffcc00"
                         VerticalOptions="Center" />
                 </VerticalStackLayout>
@@ -7356,7 +7355,7 @@
                     FontSize="24"
                     HorizontalOptions="Fill"
                     HorizontalTextAlignment="Start"
-                    Text="SYNC Fehlgeschlagen!"
+                    Text="{loc:Translate Key=MainPage_SyncFailed}"
                     TextColor="#ffffff"
                     VerticalOptions="Center" />
                 <Border
@@ -7372,7 +7371,7 @@
                     FontSize="18"
                     HorizontalOptions="Fill"
                     HorizontalTextAlignment="Start"
-                    Text="Bitte bleiben Sie im empfangbereich eines Netzes oder im WLAN!"
+                    Text="{loc:Translate Key=MainPage_StayInNetworkRange}"
                     TextColor="#ffffff"
                     VerticalOptions="Center" />
                 <Label
@@ -7381,7 +7380,7 @@
                     FontSize="18"
                     HorizontalOptions="Fill"
                     HorizontalTextAlignment="Start"
-                    Text="Beenden Sie nicht die App oder legen Sie diese nicht in den Hintergrund! Diese Download muss einwandfrei durchlaufen!"
+                    Text="{loc:Translate Key=MainPage_DoNotCloseAppDuringDownload}"
                     TextColor="#ffcc00"
                     VerticalOptions="Center" />
 
@@ -7397,7 +7396,7 @@
                         FontSize="18"
                         HorizontalOptions="Center"
                         HorizontalTextAlignment="Center"
-                        Text="JETZT NOCHMAL STARTEN"
+                        Text="{loc:Translate Key=MainPage_RestartNow_Upper}"
                         TextColor="#ffffff" />
                 </VerticalStackLayout>
             </Grid>
@@ -7426,7 +7425,7 @@
                     FontSize="24"
                     HorizontalOptions="Fill"
                     HorizontalTextAlignment="Start"
-                    Text="ÜBERSETZUNG:"
+                    Text="{loc:Translate Key=MainPage_TranslationColon}"
                     TextColor="#ffffff"
                     VerticalOptions="Center" />
                 <Border
@@ -7446,7 +7445,7 @@
                         FontSize="18"
                         HorizontalOptions="Fill"
                         HorizontalTextAlignment="Start"
-                        Text="Daten werden übersetzt"
+                        Text="{loc:Translate Key=MainPage_DataTranslating}"
                         TextColor="#ffffff"
                         VerticalOptions="Center" />
                     <Label
@@ -7454,7 +7453,7 @@
                         FontSize="16"
                         HorizontalOptions="Fill"
                         HorizontalTextAlignment="Start"
-                        Text="Dies kann einige Minuten dauern! Bitte nicht ausschalten!"
+                        Text="{loc:Translate Key=MainPage_MayTakeMinutesDoNotTurnOff}"
                         TextColor="#ffffff"
                         VerticalOptions="Center" />
                     <Label
@@ -7463,7 +7462,7 @@
                         FontSize="18"
                         HorizontalOptions="Fill"
                         HorizontalTextAlignment="Start"
-                        Text="STATUS: 0 von 0"
+                        Text="{loc:Translate Key=MainPage_Status0Of0}"
                         TextColor="#ffcc00"
                         VerticalOptions="Center" />
                 </VerticalStackLayout>
@@ -7509,7 +7508,7 @@
                     FontAttributes="Bold"
                     FontSize="24"
                     HorizontalOptions="Fill"
-                    Text="Nachbuchen?"
+                    Text="{loc:Translate Key=MainPage_RebookQuestion}"
                     TextColor="#ffffff"
                     VerticalOptions="Center" />
                 <Border
@@ -7526,7 +7525,7 @@
                     FontSize="18"
                     HorizontalOptions="Fill"
                     HorizontalTextAlignment="Start"
-                    Text="Möchten Sie wirklich mit der Ausführung Ihrer Auswahl beginnen?"
+                    Text="{loc:Translate Key=MainPage_StartExecutionQuestion}"
                     TextColor="#ffffff" />
                 <Border
                     Grid.Row="3"
@@ -7557,7 +7556,7 @@
                             Margin="0"
                             Padding="0"
                             FontSize="18"
-                            Text="JETZT NACHBUCHEN"
+                            Text="{loc:Translate Key=MainPage_RebookNow_Upper}"
                             TextColor="#ffffff" />
                     </Border>
                     <Border
@@ -7571,7 +7570,7 @@
                             Margin="0"
                             Padding="0"
                             FontSize="18"
-                            Text="Abbrechen"
+                            Text="{loc:Translate Key=Common_Cancel}"
                             TextColor="#ffffff" />
                     </Border>
                 </Grid>
@@ -7604,7 +7603,7 @@
                     FontSize="24"
                     HorizontalOptions="Fill"
                     HorizontalTextAlignment="Start"
-                    Text="Checkliste jetzt starten?"
+                    Text="{loc:Translate Key=MainPage_StartChecklistNowQuestion}"
                     TextColor="#ffffff"
                     VerticalOptions="Center" />
                 <Border
@@ -7620,7 +7619,7 @@
                     FontSize="18"
                     HorizontalOptions="Fill"
                     HorizontalTextAlignment="Start"
-                    Text="Möchten Sie jetzt die Checkliste bearbeiten?"
+                    Text="{loc:Translate Key=MainPage_EditChecklistNowQuestion}"
                     TextColor="#ffffff"
                     VerticalOptions="Center" />
                 <Label
@@ -7629,7 +7628,7 @@
                     FontSize="18"
                     HorizontalOptions="Fill"
                     HorizontalTextAlignment="Start"
-                    Text="Wenn Sie die Checkliste gestartet haben, wird auch die Arbeitszeit dafür gemessen. Deshalb sollte diese auch in einem Arbeitsdurchgang durchgeführt werden."
+                    Text="{loc:Translate Key=MainPage_ChecklistTimeTrackedInfo}"
                     TextColor="#ffcc00"
                     VerticalOptions="Center" />
                 <Border
@@ -7661,7 +7660,7 @@
                             Margin="0"
                             Padding="0"
                             FontSize="18"
-                            Text="ABBRECHEN"
+                            Text="{loc:Translate Key=MainPage_Cancel_Upper}"
                             TextColor="#ffffff" />
                     </Border>
                     <Border
@@ -7675,7 +7674,7 @@
                             Margin="0"
                             Padding="0"
                             FontSize="18"
-                            Text="JETZT STARTEN"
+                            Text="{loc:Translate Key=MainPage_StartNow_Upper}"
                             TextColor="#ffffff" />
                     </Border>
                 </Grid>
@@ -7707,7 +7706,7 @@
                     FontAttributes="Bold"
                     FontSize="26"
                     HorizontalOptions="Fill"
-                    Text="Checkliste löschen?"
+                    Text="{loc:Translate Key=MainPage_DeleteChecklistQuestion}"
                     TextColor="#ffcc00"
                     VerticalOptions="Center" />
                 <Border
@@ -7723,7 +7722,7 @@
                     FontSize="18"
                     HorizontalOptions="Fill"
                     HorizontalTextAlignment="Start"
-                    Text="Möchten Sie jetzt wirklich die offene Checkliste abbrechen und löschen?"
+                    Text="{loc:Translate Key=MainPage_CancelDeleteChecklistQuestion}"
                     TextColor="#ffffff"
                     VerticalOptions="Center" />
                 <Label
@@ -7732,7 +7731,7 @@
                     FontSize="18"
                     HorizontalOptions="Fill"
                     HorizontalTextAlignment="Start"
-                    Text="Alle bisher bearbeitete Fragen gehen dadurch verloren!"
+                    Text="{loc:Translate Key=MainPage_AllAnswersLost}"
                     TextColor="#ffcc00"
                     VerticalOptions="Center" />
                 <Border
@@ -7763,7 +7762,7 @@
                             Margin="0"
                             Padding="0"
                             FontSize="18"
-                            Text="ABBRECHEN"
+                            Text="{loc:Translate Key=MainPage_Cancel_Upper}"
                             TextColor="#ffffff" />
                     </Border>
                     <Border
@@ -7777,7 +7776,7 @@
                             Margin="0"
                             Padding="0"
                             FontSize="18"
-                            Text="JETZT LÖSCHEN"
+                            Text="{loc:Translate Key=MainPage_DeleteNow_Upper}"
                             TextColor="#ffffff" />
                     </Border>
                 </Grid>
@@ -7857,7 +7856,7 @@
                             Margin="0"
                             Padding="10,0,10,0"
                             FontSize="18"
-                            Text="OK"
+                            Text="{loc:Translate Key=MainPage_OK_Label}"
                             TextColor="#ffffff" />
                     </Border>
                 </Grid>
@@ -7890,7 +7889,7 @@
                     FontAttributes="Bold"
                     FontSize="26"
                     HorizontalOptions="Fill"
-                    Text="Jetzt beenden?"
+                    Text="{loc:Translate Key=MainPage_FinishNowQuestion}"
                     TextColor="#ffffff"
                     VerticalOptions="Center" />
                 <Border
@@ -7907,7 +7906,7 @@
                     FontSize="18"
                     HorizontalOptions="Fill"
                     HorizontalTextAlignment="Start"
-                    Text="Möchten Sie wirklich Ihre Ausführungen jetzt beenden?"
+                    Text="{loc:Translate Key=MainPage_FinishExecutionsQuestion}"
                     TextColor="#ffffff"
                     VerticalOptions="Center" />
                 <Border
@@ -7939,7 +7938,7 @@
                             Margin="0"
                             Padding="0"
                             FontSize="18"
-                            Text="JETZT BEENDEN"
+                            Text="{loc:Translate Key=MainPage_FinishNow}"
                             TextColor="#ffffff" />
                     </Border>
                     <Border
@@ -7953,7 +7952,7 @@
                             Margin="0"
                             Padding="0"
                             FontSize="18"
-                            Text="Abbrechen"
+                            Text="{loc:Translate Key=Common_Cancel}"
                             TextColor="#ffffff" />
                     </Border>
                 </Grid>
@@ -7988,7 +7987,7 @@
                     FontSize="20"
                     HorizontalOptions="Fill"
                     HorizontalTextAlignment="Start"
-                    Text="Senden an den Support (iPM-Cloud)"
+                    Text="{loc:Translate Key=MainPage_SendToSupport}"
                     TextColor="#ffffff"
                     VerticalOptions="Center" />
                 <Border
@@ -8002,7 +8001,7 @@
                     Grid.Row="2"
                     Margin="0,0,0,20"
                     FontSize="18"
-                    Text="Hier mit senden Sie Ihre LOG-Daten zur Analyse bei Problemfällen an den Support der iPM-Cloud. Möchte Sie wircklich diese LOG-Daten jetzt senden?"
+                    Text="{loc:Translate Key=MainPage_SendLogDataQuestion}"
                     TextColor="#ffffff" />
                 <Border
                     Grid.Row="3"
@@ -8032,7 +8031,7 @@
                             Margin="0"
                             Padding="0"
                             FontSize="18"
-                            Text="JETZT SENDEN"
+                            Text="{loc:Translate Key=MainPage_SendNow_Upper}"
                             TextColor="#ffffff" />
                     </Border>
                     <Border
@@ -8046,7 +8045,7 @@
                             Margin="0"
                             Padding="0"
                             FontSize="18"
-                            Text="Abbrechen"
+                            Text="{loc:Translate Key=Common_Cancel}"
                             TextColor="#ffffff" />
                     </Border>
                 </Grid>
@@ -8098,7 +8097,7 @@
                         FontAttributes="Bold"
                         FontSize="18"
                         HorizontalOptions="Fill"
-                        Text="Das Senden an den Support der iPM-Cloud war nicht erfolgreich!"
+                        Text="{loc:Translate Key=MainPage_SendToSupportFailed}"
                         TextColor="#ffdd00"
                         VerticalOptions="Center" />
                 </Grid>
@@ -8115,7 +8114,7 @@
                     FontSize="18"
                     HorizontalOptions="Fill"
                     HorizontalTextAlignment="Start"
-                    Text="Es wurde versucht ein LogFile an den Support der iPM-Cloud zu senden. Leider konnte dies nicht ausgeführt werden. Bitte prüfen Sie ob Sie Online sind bzw. das Internet erreichen können."
+                    Text="{loc:Translate Key=MainPage_LogFileSendFailedDetail}"
                     TextColor="#ffffff"
                     VerticalOptions="Center" />
                 <Border
@@ -8145,7 +8144,7 @@
                             Margin="0"
                             Padding="0"
                             FontSize="16"
-                            Text="ZURÜCK"
+                            Text="{loc:Translate Key=Common_Back_Upper}"
                             TextColor="#ffffff" />
                     </Border>
                 </Grid>
@@ -8178,7 +8177,7 @@
                     FontSize="24"
                     HorizontalOptions="Fill"
                     HorizontalTextAlignment="Start"
-                    Text="Zur Info!"
+                    Text="{loc:Translate Key=MainPage_InfoNote}"
                     TextColor="#ffffff"
                     VerticalOptions="Center" />
                 <Border
@@ -8194,7 +8193,7 @@
                     FontSize="18"
                     HorizontalOptions="Fill"
                     HorizontalTextAlignment="Start"
-                    Text="Für das Beenden der letzten Ausführungen wurde nicht das Ursprungsobjekt gescannt!"
+                    Text="{loc:Translate Key=MainPage_OriginalObjectNotScanned}"
                     TextColor="#ffffff"
                     VerticalOptions="Center" />
                 <Border
@@ -8221,7 +8220,7 @@
                             Margin="0"
                             Padding="10,2,10,2"
                             FontSize="16"
-                            Text="WEITER"
+                            Text="{loc:Translate Key=MainPage_Next_Upper}"
                             TextColor="#ffffff" />
                     </Border>
                 </Grid>
@@ -8254,7 +8253,7 @@
                     FontSize="24"
                     HorizontalOptions="Fill"
                     HorizontalTextAlignment="Start"
-                    Text="TICKET ABSCHLIESSEN"
+                    Text="{loc:Translate Key=MainPage_FinishTicket_Upper}"
                     TextColor="#ffcc00"
                     VerticalOptions="Center" />
                 <Border
@@ -8270,7 +8269,7 @@
                     FontSize="18"
                     HorizontalOptions="Fill"
                     HorizontalTextAlignment="Start"
-                    Text="Möchten Sie jetzt wirklich dieses Ticket abschliessen?"
+                    Text="{loc:Translate Key=MainPage_FinishTicketQuestion}"
                     TextColor="#ffffff"
                     VerticalOptions="Center" />
                 <!--
@@ -8280,7 +8279,7 @@
                     FontSize="18"
                     HorizontalOptions="Fill"
                     HorizontalTextAlignment="Start"
-                    Text="Wollen Sie die offenen Ausführungen jetzt beenden? "
+                    Text="{loc:Translate Key=MainPage_FinishOpenExecutionsQuestion}"
                     TextColor="#ffcc00"
                     VerticalOptions="Center" />
                 -->
@@ -8309,7 +8308,7 @@
                         ContentLayout="Left,10"
                         FontSize="15"
                         HorizontalOptions="Start"
-                        Text="JETZT ABSCHLIESSEN"
+                        Text="{loc:Translate Key=MainPage_FinishNow_Upper}"
                         TextColor="#fff" />
                     <Button
                         Grid.Column="1"
@@ -8318,7 +8317,7 @@
                         ContentLayout="Left,10"
                         FontSize="15"
                         HorizontalOptions="End"
-                        Text="Abbrechen"
+                        Text="{loc:Translate Key=Common_Cancel}"
                         TextColor="#fff" />
                 </Grid>
             </Grid>
@@ -8351,7 +8350,7 @@
                     FontSize="24"
                     HorizontalOptions="Fill"
                     HorizontalTextAlignment="Start"
-                    Text="OBJEKT VERLASSEN"
+                    Text="{loc:Translate Key=MainPage_LeaveObject_Upper}"
                     TextColor="#ffcc00"
                     VerticalOptions="Center" />
                 <Border
@@ -8367,7 +8366,7 @@
                     FontSize="18"
                     HorizontalOptions="Fill"
                     HorizontalTextAlignment="Start"
-                    Text="Sie haben noch Ausführungen die noch nicht beendet wurden. Es ist wichtig bevor sie das Objekt verlassen, dass die offenen Positionen am zugehörigen Objekt beendet werden!"
+                    Text="{loc:Translate Key=MainPage_OpenExecutionsWarning}"
                     TextColor="#ffffff"
                     VerticalOptions="Center" />
                 <Label
@@ -8376,7 +8375,7 @@
                     FontSize="18"
                     HorizontalOptions="Fill"
                     HorizontalTextAlignment="Start"
-                    Text="Wollen Sie die offenen Ausführungen jetzt beenden? "
+                    Text="{loc:Translate Key=MainPage_FinishOpenExecutionsQuestion}"
                     TextColor="#ffcc00"
                     VerticalOptions="Center" />
                 <Border
@@ -8407,7 +8406,7 @@
                             Margin="0"
                             Padding="0"
                             FontSize="16"
-                            Text="JETZT BEENDEN"
+                            Text="{loc:Translate Key=MainPage_FinishNow}"
                             TextColor="#ffffff" />
                     </Border>
                     <Border
@@ -8421,7 +8420,7 @@
                             Margin="0"
                             Padding="0"
                             FontSize="16"
-                            Text="Abbrechen"
+                            Text="{loc:Translate Key=Common_Cancel}"
                             TextColor="#ffffff" />
                     </Border>
                 </Grid>
@@ -8455,7 +8454,7 @@
                     FontAttributes="Bold"
                     FontSize="24"
                     HorizontalOptions="Fill"
-                    Text="MÜLLPOSITION ÄNDERN"
+                    Text="{loc:Translate Key=MainPage_ChangeWastePosition_Upper}"
                     TextColor="#ffcc00" />
                 <Border
                     Grid.Row="1"
@@ -8468,7 +8467,7 @@
                     Margin="0,0,0,10"
                     FontSize="18"
                     LineBreakMode="WordWrap"
-                    Text="Falls die Müllposition anderes ist als erwartet, können Sie hier die Position berichtigen."
+                    Text="{loc:Translate Key=MainPage_CorrectWastePosition}"
                     TextColor="#ffffff" />
                 <Label
                     Grid.Row="3"
@@ -8476,7 +8475,7 @@
                     FontSize="18"
                     HorizontalOptions="Fill"
                     HorizontalTextAlignment="Start"
-                    Text="Entscheiden Sie hier was Sie wircklich tun werden."
+                    Text="{loc:Translate Key=MainPage_DecideWhatToDo}"
                     TextColor="#ffffff"
                     VerticalOptions="Center" />
                 <Border
@@ -8507,7 +8506,7 @@
                             Margin="0"
                             Padding="0"
                             FontSize="18"
-                            Text="REINSTELLEN"
+                            Text="{loc:Translate Key=MainPage_PutIn_Upper}"
                             TextColor="#ffffff" />
                     </Border>
                     <Border
@@ -8521,7 +8520,7 @@
                             Margin="0"
                             Padding="0"
                             FontSize="18"
-                            Text="RAUSSTELLEN"
+                            Text="{loc:Translate Key=MainPage_PutOut_Upper}"
                             TextColor="#ffffff" />
                     </Border>
                 </Grid>
@@ -8560,7 +8559,7 @@
                     FontAttributes="Bold"
                     FontSize="22"
                     HorizontalOptions="Fill"
-                    Text="DIREKTBUCHEN OHNE SCAN"
+                    Text="{loc:Translate Key=MainPage_DirectBookWithoutScan_Upper}"
                     TextColor="#ffcc00"
                     VerticalOptions="Center" />
                 <Border
@@ -8576,7 +8575,7 @@
                     FontSize="16"
                     HorizontalOptions="Fill"
                     HorizontalTextAlignment="Start"
-                    Text="Hier buchen Sie eine Leistung, für die das Direktbuchen möglich ist, ohne sich am Objekt ein- und wieder auszuscannen."
+                    Text="{loc:Translate Key=MainPage_BookDirectServiceInfo}"
                     TextColor="#ffffff"
                     VerticalOptions="Center" />
                 <Border
@@ -8630,7 +8629,7 @@
                             Margin="0"
                             Padding="0"
                             FontSize="16"
-                            Text="ABBRECHEN"
+                            Text="{loc:Translate Key=MainPage_Cancel_Upper}"
                             TextColor="#ffffff" />
                     </Border>
                     <Border
@@ -8645,7 +8644,7 @@
                             Margin="0"
                             Padding="0"
                             FontSize="16"
-                            Text="JETZT BUCHEN"
+                            Text="{loc:Translate Key=MainPage_BookNow_Upper}"
                             TextColor="#ffffff" />
                     </Border>
                     <Border
@@ -8660,7 +8659,7 @@
                             Margin="0"
                             Padding="0"
                             FontSize="16"
-                            Text="ABBRECHEN"
+                            Text="{loc:Translate Key=MainPage_Cancel_Upper}"
                             TextColor="#ffffff" />
                     </Border>
                     <Border
@@ -8675,7 +8674,7 @@
                             Margin="0"
                             Padding="0"
                             FontSize="16"
-                            Text="JETZT BUCHEN"
+                            Text="{loc:Translate Key=MainPage_BookNow_Upper}"
                             TextColor="#ffffff" />
                     </Border>
 
@@ -8687,7 +8686,7 @@
                         HorizontalOptions="End"
                         HorizontalTextAlignment="End"
                         IsVisible="False"
-                        Text="Bitte eine Auswahl treffen!"
+                        Text="{loc:Translate Key=MainPage_PleaseMakeSelection}"
                         TextColor="#ffcc00"
                         VerticalOptions="Center" />
                 </Grid>
@@ -8739,7 +8738,7 @@
                         FontSize="22"
                         HorizontalOptions="Fill"
                         HorizontalTextAlignment="Start"
-                        Text="Zusätzliche Information"
+                        Text="{loc:Translate Key=MainPage_AdditionalInformation}"
                         TextColor="#ffffff"
                         VerticalOptions="Center" />
                 </Grid>
@@ -8789,7 +8788,7 @@
                             Margin="0"
                             Padding="0"
                             FontSize="18"
-                            Text="SCHLIESSEN"
+                            Text="{loc:Translate Key=MainPage_Close_Upper}"
                             TextColor="#ffffff" />
                     </Border>
                 </Grid>
@@ -8851,7 +8850,7 @@
                         FontAttributes="Bold"
                         FontSize="24"
                         HorizontalOptions="Fill"
-                        Text="Person auswählen"
+                        Text="{loc:Translate Key=MainPage_SelectPerson}"
                         TextColor="#ffffff"
                         VerticalOptions="Center" />
                 </Grid>
@@ -8869,7 +8868,7 @@
                     BackgroundColor="#99042d53"
                     FontSize="18"
                     LineBreakMode="WordWrap"
-                    Text="Wählen sie die Person von dem Sie die geplanten Arbeiten einsehen möchten:"
+                    Text="{loc:Translate Key=MainPage_SelectPersonForPlannedWorks}"
                     TextColor="#eee" />
                 <Border
                     Grid.Row="3"
@@ -8978,7 +8977,7 @@
                             Margin="0"
                             Padding="0"
                             FontSize="18"
-                            Text="ABBRECHEN"
+                            Text="{loc:Translate Key=MainPage_Cancel_Upper}"
                             TextColor="#ffffff" />
                     </Border>
                 </Grid>
@@ -9010,7 +9009,7 @@
                     FontSize="24"
                     HorizontalOptions="Fill"
                     HorizontalTextAlignment="Start"
-                    Text="Tag auswählen"
+                    Text="{loc:Translate Key=MainPage_SelectDay}"
                     TextColor="#ffffff"
                     VerticalOptions="Center" />
                 <Border
@@ -9055,7 +9054,7 @@
                             Margin="0"
                             Padding="0"
                             FontSize="16"
-                            Text="ABBRECHEN"
+                            Text="{loc:Translate Key=MainPage_Cancel_Upper}"
                             TextColor="#ffffff" />
                     </Border>
                 </Grid>
@@ -9167,7 +9166,7 @@
                                 HorizontalOptions="Start"
                                 HorizontalTextAlignment="Start"
                                 LineBreakMode="TailTruncation"
-                                Text="ZURÜCK"
+                                Text="{loc:Translate Key=Common_Back_Upper}"
                                 TextColor="#2f84bd"
                                 VerticalOptions="Center" />
                         </Grid>
@@ -9180,7 +9179,7 @@
                         HorizontalOptions="End"
                         HorizontalTextAlignment="End"
                         LineBreakMode="TailTruncation"
-                        Text="Neue Nachrichten"
+                        Text="{loc:Translate Key=MainPage_NewMessages_Title}"
                         TextColor="#ffffff"
                         VerticalOptions="Center" />
                 </Grid>
@@ -9239,7 +9238,7 @@
                                         Padding="10,3,10,3"
                                         FontSize="18"
                                         HorizontalOptions="Start"
-                                        Text="Anweisung"
+                                        Text="{loc:Translate Key=MainPage_Instruction_Label}"
                                         TextColor="#ffffff"
                                         VerticalOptions="Start" />
 
@@ -9265,7 +9264,7 @@
                                                 Padding="2,0,2,0"
                                                 FontSize="14"
                                                 HorizontalOptions="Center"
-                                                Text="Bearbeiten"
+                                                Text="{loc:Translate Key=MainPage_Edit_Label}"
                                                 TextColor="#ffffff"
                                                 VerticalOptions="Center" />
                                         </StackLayout>
@@ -9292,7 +9291,7 @@
                                                 Padding="2,0,2,0"
                                                 FontSize="14"
                                                 HorizontalOptions="Center"
-                                                Text="Löschen"
+                                                Text="{loc:Translate Key=MainPage_Delete_Label}"
                                                 TextColor="#ffffff"
                                                 VerticalOptions="Center" />
                                         </StackLayout>
@@ -9323,7 +9322,7 @@
                                         FontAttributes="Bold"
                                         FontSize="14"
                                         HorizontalOptions="Start"
-                                        Text="Priorität: HOCH"
+                                        Text="{loc:Translate Key=MainPage_PriorityHigh_Label}"
                                         TextColor="#fff"
                                         VerticalOptions="Start" />
                                     <Label
@@ -9333,7 +9332,7 @@
                                         FontAttributes="Bold"
                                         FontSize="14"
                                         HorizontalOptions="End"
-                                        Text="Datum: 28.04.2023"
+                                        Text="{loc:Translate Key=MainPage_SampleDate_Label}"
                                         TextColor="#fff"
                                         VerticalOptions="Start" />
                                 </Grid>
@@ -9429,7 +9428,7 @@
                                                 Padding="2,0,2,0"
                                                 FontSize="14"
                                                 HorizontalOptions="Center"
-                                                Text="Antworten"
+                                                Text="{loc:Translate Key=MainPage_Reply_Label}"
                                                 TextColor="#ffffff"
                                                 VerticalOptions="Center" />
                                         </StackLayout>
@@ -9456,7 +9455,7 @@
                                                 Padding="2,0,2,0"
                                                 FontSize="14"
                                                 HorizontalOptions="Center"
-                                                Text="Annehmen"
+                                                Text="{loc:Translate Key=MainPage_Accept_Label}"
                                                 TextColor="#ffffff"
                                                 VerticalOptions="Center" />
                                         </StackLayout>
@@ -9483,7 +9482,7 @@
                                                 Padding="2,0,2,0"
                                                 FontSize="14"
                                                 HorizontalOptions="Center"
-                                                Text="Ablehnen"
+                                                Text="{loc:Translate Key=MainPage_Reject_Label}"
                                                 TextColor="#ffffff"
                                                 VerticalOptions="Center" />
                                         </StackLayout>

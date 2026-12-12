@@ -78,7 +78,7 @@
                 HorizontalOptions="End"
                 HorizontalTextAlignment="End"
                 LineBreakMode="TailTruncation"
-                Text="DSGVO &amp; Impressum"
+                Text="DSGVO Impressum"
                 TextColor="#ffffff"
                 VerticalOptions="Center" />
         </Grid>
@@ -155,7 +155,7 @@
                     FontSize="16"
                     HorizontalOptions="Fill"
                     LineBreakMode="WordWrap"
-                    Text="DSGVO Datenschutzerklärung &amp; Haftungsausschluss"
+                    Text="DSGVO Datenschutzerklärung Haftungsausschluss"
                     TextColor="#007acc"
                     TextDecorations="Underline" />
                 <Label

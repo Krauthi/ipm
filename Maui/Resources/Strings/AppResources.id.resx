@@ -1,0 +1,1466 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>BATAL</value>
+  </data>
+  <data name="Login" xml:space="preserve">
+    <value>Masuk</value>
+  </data>
+  <data name="LoginButton" xml:space="preserve">
+    <value>MASUK</value>
+  </data>
+  <data name="Username" xml:space="preserve">
+    <value>Nama pengguna:</value>
+  </data>
+  <data name="Password" xml:space="preserve">
+    <value>Kata sandi:</value>
+  </data>
+  <data name="RememberLogin" xml:space="preserve">
+    <value>Ingat login</value>
+  </data>
+  <data name="StartPage_Title1" xml:space="preserve">
+    <value>Solusi</value>
+  </data>
+  <data name="StartPage_Title2" xml:space="preserve">
+    <value>untuk perusahaan Anda</value>
+  </data>
+  <data name="RegisteredAt" xml:space="preserve">
+    <value>Terdaftar di:</value>
+  </data>
+  <data name="AddCompany" xml:space="preserve">
+    <value>Tambahkan perusahaan</value>
+  </data>
+  <data name="AddAnotherCompany" xml:space="preserve">
+    <value>Tambahkan perusahaan lain</value>
+  </data>
+  <data name="SwitchCompany" xml:space="preserve">
+    <value>Ganti perusahaan</value>
+  </data>
+  <data name="Settings_Language" xml:space="preserve">
+    <value>Bahasa</value>
+  </data>
+  <data name="Settings_Back" xml:space="preserve">
+    <value>KEMBALI</value>
+  </data>
+  <data name="Settings_Title" xml:space="preserve">
+    <value>Pengaturan</value>
+  </data>
+  <data name="Settings_OpenUploads_Title" xml:space="preserve">
+    <value>Data yang belum diunggah</value>
+  </data>
+  <data name="Settings_Positionen" xml:space="preserve">
+    <value>Posisi: </value>
+  </data>
+  <data name="Settings_OpenUploads_Description" xml:space="preserve">
+    <value>Data yang belum dikirim karena jangkauan jaringan tidak memadai dapat diunggah secara manual di sini.</value>
+  </data>
+  <data name="Settings_UploadNow" xml:space="preserve">
+    <value>UNGGAH SEKARANG</value>
+  </data>
+  <data name="Settings_NoOpenUploads" xml:space="preserve">
+    <value>Tidak ada data</value>
+  </data>
+  <data name="Settings_SyncInterval_Title" xml:space="preserve">
+    <value>Interval waktu sinkronisasi</value>
+  </data>
+  <data name="Settings_SyncInterval_Description" xml:space="preserve">
+    <value>Tentukan sendiri interval waktu untuk sinkronisasi data pusat.</value>
+  </data>
+  <data name="Settings_Hours" xml:space="preserve">
+    <value>Jam</value>
+  </data>
+  <data name="Settings_Translation_Title" xml:space="preserve">
+    <value>Terjemahan</value>
+  </data>
+  <data name="Settings_Translation_Description" xml:space="preserve">
+    <value>Terjemahkan judul kategori dan teks layanan ke bahasa berikut:</value>
+  </data>
+  <data name="Settings_Translation_ControlledByBackend" xml:space="preserve">
+    <value>Pilihan bahasa telah ditentukan oleh kantor pusat Anda!</value>
+  </data>
+  <data name="Settings_SendLog_Title" xml:space="preserve">
+    <value>Kirim data log ke dukungan</value>
+  </data>
+  <data name="Settings_SendLog_Description" xml:space="preserve">
+    <value>Jika terjadi masalah, Anda dapat mengirimkan data log aplikasi kepada kami. Dengan data ini kami dapat menganalisis dan mengevaluasi masalah. Anda juga membantu kami mengembangkan aplikasi mobile yang lebih stabil.</value>
+  </data>
+  <data name="Settings_SendLog_Now" xml:space="preserve">
+    <value>KIRIM SEKARANG</value>
+  </data>
+  <data name="Settings_SendLog_IncludeCache" xml:space="preserve">
+    <value>Sertakan data cache saat mengirim</value>
+  </data>
+  <data name="Settings_SendLog_ConfirmTitle" xml:space="preserve">
+    <value>Kirim log dukungan</value>
+  </data>
+  <data name="Settings_SendLog_ConfirmMessage" xml:space="preserve">
+    <value>Apakah Anda ingin mengirim data log ke dukungan sekarang?</value>
+  </data>
+  <data name="Settings_SendLog_ConfirmAccept" xml:space="preserve">
+    <value>Kirim</value>
+  </data>
+  <data name="Settings_SendLog_ConfirmCancel" xml:space="preserve">
+    <value>Batal</value>
+  </data>
+  <data name="Settings_SendLog_Error" xml:space="preserve">
+    <value>Kesalahan</value>
+  </data>
+  <data name="Settings_SendLog_ErrorMessage" xml:space="preserve">
+    <value>Data log tidak dapat dikirim.</value>
+  </data>
+  <data name="StartPage_LeftBlock" xml:space="preserve">
+    <value>Seputar properti untuk 
+Layanan pengurus gedung 
+Layanan perawatan properti 
+Petugas kebersihan gedung 
+Pertanian dan lansekap 
+Manajemen fasilitas 
+Penyedia layanan 
+dan masih banyak lagi...</value>
+  </data>
+  <data name="StartPage_RightBlock" xml:space="preserve">
+    <value>Lebih banyak KONTROL 
+tindakan CEPAT
+upaya KECIL
+dampak BESAR
+PRESENSI lebih baik
+semua dalam SATU tangan
+dan MASIH banyak 
+lagi yang bisa...</value>
+  </data>
+  <data name="StartPage_ThankYouForInterest" xml:space="preserve">
+    <value>Terima kasih atas minat Anda</value>
+  </data>
+  <data name="StartPage_AppUsageInfo" xml:space="preserve">
+    <value>Aplikasi ini hanya dapat digunakan bersama aplikasi utama kami. Untuk menggunakan aplikasi ini, Anda memerlukan kode QR perusahaan dari kami. Kode QR ini hanya tersedia untuk anggota iPM-Cloud.</value>
+  </data>
+  <data name="StartPage_LearnMore" xml:space="preserve">
+    <value>Pelajari lebih lanjut di www.iPM-Cloud.de</value>
+  </data>
+  <data name="StartPage_ScanQrCode" xml:space="preserve">
+    <value>Pindai kode QR Anda sekarang</value>
+  </data>
+  <data name="StartPage_MultipleCompanies" xml:space="preserve">
+    <value>Anda bekerja untuk beberapa perusahaan</value>
+  </data>
+  <data name="StartPage_OpenUploadsWarning_Title" xml:space="preserve">
+    <value>Ada unggahan yang belum selesai!</value>
+  </data>
+  <data name="StartPage_OpenUploadsWarning_Description" xml:space="preserve">
+    <value>Unggah sebelum berpindah!</value>
+  </data>
+  <data name="StartPage_SwitchCompany_Description1" xml:space="preserve">
+    <value>Pilih perusahaan terdaftar tempat Anda ingin bekerja sekarang, atau tambahkan perusahaan baru.</value>
+  </data>
+  <data name="StartPage_SwitchCompany_Description2" xml:space="preserve">
+    <value>Sebelum berpindah, semua pekerjaan harus diselesaikan dan diunggah!</value>
+  </data>
+  <data name="StartPage_RegisteredCompaniesInApp" xml:space="preserve">
+    <value>Perusahaan yang sudah terdaftar di aplikasi Anda</value>
+  </data>
+  <data name="StartPage_DataImport_Title" xml:space="preserve">
+    <value>Impor data (satu kali)</value>
+  </data>
+  <data name="StartPage_DataImport_Description1" xml:space="preserve">
+    <value>Data dari versi sebelumnya akan dipindahkan ke versi baru 3.x.x.</value>
+  </data>
+  <data name="StartPage_DataImport_Description2" xml:space="preserve">
+    <value>Harap tunggu hingga data selesai dimigrasi.</value>
+  </data>
+  <data name="StartPage_PleaseWaitDoNotClose" xml:space="preserve">
+    <value>HARAP TUNGGU - JANGAN TUTUP</value>
+  </data>
+  <data name="StartPage_MigrationWillUnlock" xml:space="preserve">
+    <value>Kami akan membuka jendela setelah migrasi selesai</value>
+  </data>
+  <data name="StartPage_GpsLocation_Title" xml:space="preserve">
+    <value>Lokasi GPS</value>
+  </data>
+  <data name="StartPage_GpsLocation_Description" xml:space="preserve">
+    <value>Kami ingin memberi tahu Anda bahwa aplikasi ini mengambil data lokasi GPS dan menyediakannya kepada perusahaan Anda.
+
+Data lokasi GPS diambil selama aplikasi digunakan, di latar belakang saat aplikasi ditutup, atau saat aplikasi tidak digunakan.
+
+Perusahaan Anda memerlukan data ini untuk kesiapan Anda di area kerja spontan yang berada di dekat Anda.
+
+Data GPS juga membantu Anda navigasi ke lokasi kerja dari daftar TODO.
+
+Data lokasi ini TIDAK digunakan untuk iklan atau promosi dukungan.</value>
+  </data>
+  <data name="StartPage_QrInvalid_Title" xml:space="preserve">
+    <value>Kode QR tidak valid!</value>
+  </data>
+  <data name="StartPage_QrInvalid_RegisterCompany" xml:space="preserve">
+    <value>Kode QR ini tidak dapat digunakan untuk mendaftarkan perusahaan dengan aplikasi iPM-Cloud.</value>
+  </data>
+  <data name="StartPage_QrInvalid_AddCompany" xml:space="preserve">
+    <value>Kode QR ini tidak dapat digunakan untuk mendaftarkan perusahaan tambahan dengan aplikasi iPM-Cloud.</value>
+  </data>
+  <data name="StartPage_QrNotRecognized_Title" xml:space="preserve">
+    <value>Kode QR tidak dikenali!</value>
+  </data>
+  <data name="StartPage_QrNotRecognizedOrExists_Title" xml:space="preserve">
+    <value>Kode QR tidak dikenali atau sudah ada!</value>
+  </data>
+  <data name="Common_OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="Common_Cancel" xml:space="preserve">
+    <value>BATAL</value>
+  </data>
+  <data name="StartPage_RemoveCompany_Title" xml:space="preserve">
+    <value>Hapus perusahaan?</value>
+  </data>
+  <data name="StartPage_RemoveCompany_Message" xml:space="preserve">
+    <value>
+
+Apakah Anda yakin ingin menghapus perusahaan yang dipilih dari aplikasi Anda?</value>
+  </data>
+  <data name="StartPage_RemoveCompany_Accept" xml:space="preserve">
+    <value>HAPUS SEKARANG</value>
+  </data>
+  <data name="StartPage_NoInternet_Title" xml:space="preserve">
+    <value>TIDAK ADA INTERNET!</value>
+  </data>
+  <data name="StartPage_NoInternet_Message" xml:space="preserve">
+    <value>Anda memerlukan koneksi internet untuk tindakan ini!</value>
+  </data>
+  <data name="StartPage_LoginError_Title" xml:space="preserve">
+    <value>KESALAHAN!</value>
+  </data>
+  <data name="StartPage_LoginError_Message" xml:space="preserve">
+    <value>Terjadi kesalahan saat masuk. Silakan coba lagi!</value>
+  </data>
+  <data name="StartPage_AddCompany_Title" xml:space="preserve">
+    <value>Tambahkan perusahaan?</value>
+  </data>
+  <data name="StartPage_AddCompany_Message" xml:space="preserve">
+    <value>Apakah Anda benar-benar ingin mendaftarkan perusahaan lain? 
+
+Dengan beberapa perusahaan terdaftar, Anda dapat memilih untuk perusahaan mana Anda sedang bekerja. 
+
+Namun Anda harus memastikan bahwa pekerjaan/layanan di satu perusahaan telah diselesaikan sebelum bekerja di perusahaan terdaftar lainnya.</value>
+  </data>
+  <data name="StartPage_DeleteRegistration_Title" xml:space="preserve">
+    <value>Hapus pendaftaran?</value>
+  </data>
+  <data name="StartPage_DeleteRegistration_Message" xml:space="preserve">
+    <value>Apakah Anda yakin ingin menghapus pendaftaran ini?
+
+</value>
+  </data>
+  <data name="StartPage_DeleteRegistration_Accept" xml:space="preserve">
+    <value>HAPUS SEKARANG</value>
+  </data>
+  <data name="StartPage_LoginFailed_Title" xml:space="preserve">
+    <value>Masuk tidak memungkinkan!</value>
+  </data>
+  <data name="StartPage_LoginFailed_MustGoOnline" xml:space="preserve">
+    <value>KESALAHAN: Harus online, tetapi tidak bisa!</value>
+  </data>
+  <data name="Common_Back" xml:space="preserve">
+    <value>Kembali</value>
+  </data>
+  <data name="MainPage_TextColon" xml:space="preserve">
+    <value>Teks:</value>
+  </data>
+  <data name="MainPage_Orders" xml:space="preserve">
+    <value>Pesanan</value>
+  </data>
+  <data name="MainPage_LogFileSendFailedDetail" xml:space="preserve">
+    <value>Sebuah file log mencoba dikirim ke dukungan iPM-Cloud. Sayangnya hal ini tidak dapat dilakukan. Silakan periksa apakah Anda online atau dapat mengakses internet.</value>
+  </data>
+  <data name="MainPage_MyTimes" xml:space="preserve">
+    <value>Waktu saya</value>
+  </data>
+  <data name="MainPage_Max3Images" xml:space="preserve">
+    <value>Maksimal 3 gambar</value>
+  </data>
+  <data name="MainPage_Todos" xml:space="preserve">
+    <value>Todo</value>
+  </data>
+  <data name="MainPage_FinishOpenExecutionsQuestion" xml:space="preserve">
+    <value>Apakah Anda ingin menyelesaikan pelaksanaan yang terbuka sekarang? </value>
+  </data>
+  <data name="MainPage_Checklists" xml:space="preserve">
+    <value>Daftar periksa</value>
+  </data>
+  <data name="MainPage_Synchronize" xml:space="preserve">
+    <value>Sinkronkan</value>
+  </data>
+  <data name="MainPage_ChoosePositions" xml:space="preserve">
+    <value>Pilih posisi</value>
+  </data>
+  <data name="MainPage_Select" xml:space="preserve">
+    <value>Pilih</value>
+  </data>
+  <data name="MainPage_ViewSelection" xml:space="preserve">
+    <value>Lihat pilihan</value>
+  </data>
+  <data name="MainPage_StayInNetworkRange" xml:space="preserve">
+    <value>Harap tetap dalam jangkauan jaringan atau WLAN!</value>
+  </data>
+  <data name="MainPage_Since" xml:space="preserve">
+    <value>Sejak</value>
+  </data>
+  <data name="MainPage_SelectPersonForPlannedWorks" xml:space="preserve">
+    <value>Pilih</value>
+  </data>
+  <data name="MainPage_PleaseMakeSelection" xml:space="preserve">
+    <value>Harap buat pilihan!</value>
+  </data>
+  <data name="MainPage_EndOfWork" xml:space="preserve">
+    <value>Selesai bekerja</value>
+  </data>
+  <data name="MainPage_Ticket_Upper" xml:space="preserve">
+    <value>TIKET</value>
+  </data>
+  <data name="MainPage_All" xml:space="preserve">
+    <value>Semua</value>
+  </data>
+  <data name="MainPage_Paused" xml:space="preserve">
+    <value>Dijeda</value>
+  </data>
+  <data name="MainPage_Apply_Upper" xml:space="preserve">
+    <value>TERAPKAN</value>
+  </data>
+  <data name="MainPage_SettingsAndMore" xml:space="preserve">
+    <value>Pengaturan dan lainnya</value>
+  </data>
+  <data name="MainPage_BookNow_Upper" xml:space="preserve">
+    <value>PESAN SEKARANG</value>
+  </data>
+  <data name="MainPage_AboutIpmCloud" xml:space="preserve">
+    <value>Tentang iPM-Cloud(c)</value>
+  </data>
+  <data name="MainPage_DecideWhatToDo" xml:space="preserve">
+    <value>Putuskan di sini apa yang sebenarnya ingin Anda lakukan.</value>
+  </data>
+  <data name="MainPage_Finish_Upper" xml:space="preserve">
+    <value>SELESAIKAN</value>
+  </data>
+  <data name="MainPage_SubmitChecklist" xml:space="preserve">
+    <value>Kirim daftar periksa</value>
+  </data>
+  <data name="MainPage_Login" xml:space="preserve">
+    <value>Masuk</value>
+  </data>
+  <data name="MainPage_Rebook" xml:space="preserve">
+    <value>Pesan ulang</value>
+  </data>
+  <data name="MainPage_Done" xml:space="preserve">
+    <value>Selesai</value>
+  </data>
+  <data name="MainPage_Complete" xml:space="preserve">
+    <value>Selesaikan</value>
+  </data>
+  <data name="MainPage_ChooseCategory" xml:space="preserve">
+    <value>Pilih kategori</value>
+  </data>
+  <data name="MainPage_AllMandatoryQuestionsRequired" xml:space="preserve">
+    <value>Semua pertanyaan wajib harus dijawab!</value>
+  </data>
+  <data name="MainPage_MyBookedTimes" xml:space="preserve">
+    <value>Waktu yang saya pesan</value>
+  </data>
+  <data name="MainPage_More" xml:space="preserve">
+    <value>Lainnya</value>
+  </data>
+  <data name="MainPage_DeleteChecklistQuestion" xml:space="preserve">
+    <value>Hapus daftar periksa?</value>
+  </data>
+  <data name="MainPage_AddPhotosFromGalleryOrCamera" xml:space="preserve">
+    <value>Tambahkan foto dari galeri atau langsung dari kamera di sini.</value>
+  </data>
+  <data name="MainPage_FinishExecutionsQuestion" xml:space="preserve">
+    <value>Apakah Anda benar-benar ingin menyelesaikan pelaksanaan Anda sekarang?</value>
+  </data>
+  <data name="MainPage_Craftsman" xml:space="preserve">
+    <value>Tukang</value>
+  </data>
+  <data name="MainPage_SyncColon" xml:space="preserve">
+    <value>SINKRONISASI:</value>
+  </data>
+  <data name="MainPage_MayTakeMinutesDoNotTurnOff" xml:space="preserve">
+    <value>Ini dapat memakan waktu beberapa menit! Harap jangan dimatikan!</value>
+  </data>
+  <data name="MainPage_Document_Upper" xml:space="preserve">
+    <value>DOKUMENTASIKAN</value>
+  </data>
+  <data name="MainPage_StartExecutionQuestion" xml:space="preserve">
+    <value>Apakah Anda benar-benar ingin memulai pelaksanaan pilihan Anda?</value>
+  </data>
+  <data name="MainPage_FinishTicket_Upper" xml:space="preserve">
+    <value>SELESAIKAN TIKET</value>
+  </data>
+  <data name="MainPage_Optional" xml:space="preserve">
+    <value>Opsional</value>
+  </data>
+  <data name="MainPage_CurrentlyWorkingOn" xml:space="preserve">
+    <value>Ini yang sedang Anda kerjakan</value>
+  </data>
+  <data name="MainPage_ScanQrCode" xml:space="preserve">
+    <value>Pindai kode QR</value>
+  </data>
+  <data name="MainPage_Last" xml:space="preserve">
+    <value>Terakhir</value>
+  </data>
+  <data name="MainPage_Settings" xml:space="preserve">
+    <value>Pengaturan</value>
+  </data>
+  <data name="MainPage_Current" xml:space="preserve">
+    <value>Saat ini</value>
+  </data>
+  <data name="MainPage_PointCameraAtQrCode" xml:space="preserve">
+    <value>Arahkan kamera ke kode QR.</value>
+  </data>
+  <data name="MainPage_OpenPlural" xml:space="preserve">
+    <value>Terbuka</value>
+  </data>
+  <data name="MainPage_Monday" xml:space="preserve">
+    <value>Senin</value>
+  </data>
+  <data name="MainPage_DeleteNow_Upper" xml:space="preserve">
+    <value>HAPUS SEKARANG</value>
+  </data>
+  <data name="MainPage_OnDemand" xml:space="preserve">
+    <value>Sesuai kebutuhan</value>
+  </data>
+  <data name="MainPage_Positions" xml:space="preserve">
+    <value>Posisi</value>
+  </data>
+  <data name="MainPage_InProgress" xml:space="preserve">
+    <value>Sedang berlangsung</value>
+  </data>
+  <data name="MainPage_BackToLogin" xml:space="preserve">
+    <value>Kembali ke halaman masuk</value>
+  </data>
+  <data name="MainPage_OpenDue" xml:space="preserve">
+    <value>Terbuka/Jatuh tempo</value>
+  </data>
+  <data name="MainPage_Open" xml:space="preserve">
+    <value>Terbuka</value>
+  </data>
+  <data name="MainPage_SelectPerson" xml:space="preserve">
+    <value>Pilih orang</value>
+  </data>
+  <data name="MainPage_WorksServices" xml:space="preserve">
+    <value>Pekerjaan/Layanan</value>
+  </data>
+  <data name="MainPage_OpenExecutionsWarning" xml:space="preserve">
+    <value>Anda masih memiliki pelaksanaan yang belum diselesaikan. Penting sebelum Anda meninggalkan properti, agar posisi terbuka pada properti terkait diselesaikan!</value>
+  </data>
+  <data name="MainPage_MyTour" xml:space="preserve">
+    <value>Rute saya</value>
+  </data>
+  <data name="MainPage_EditChecklist" xml:space="preserve">
+    <value>Edit daftar periksa</value>
+  </data>
+  <data name="MainPage_LastObject" xml:space="preserve">
+    <value>Properti terakhir:</value>
+  </data>
+  <data name="MainPage_LeaveObject_Upper" xml:space="preserve">
+    <value>TINGGALKAN PROPERTI</value>
+  </data>
+  <data name="MainPage_CounterReadings" xml:space="preserve">
+    <value>Pembacaan meter</value>
+  </data>
+  <data name="MainPage_ControlTasks" xml:space="preserve">
+    <value>Tugas kontrol</value>
+  </data>
+  <data name="MainPage_Products" xml:space="preserve">
+    <value>Produk</value>
+  </data>
+  <data name="MainPage_SendLogDataQuestion" xml:space="preserve">
+    <value>Dengan ini Anda mengirim data LOG Anda untuk analisis masalah ke dukungan iPM-Cloud. Apakah Anda benar-benar ingin mengirim data LOG ini sekarang?</value>
+  </data>
+  <data name="MainPage_Order_Upper" xml:space="preserve">
+    <value>PESANAN</value>
+  </data>
+  <data name="MainPage_FinishNowQuestion" xml:space="preserve">
+    <value>Selesaikan sekarang?</value>
+  </data>
+  <data name="MainPage_OneMomentPlease" xml:space="preserve">
+    <value>Tunggu sebentar</value>
+  </data>
+  <data name="MainPage_AllAnswersLost" xml:space="preserve">
+    <value>Semua pertanyaan yang telah dijawab akan hilang!</value>
+  </data>
+  <data name="MainPage_ReadToday" xml:space="preserve">
+    <value>Dibaca hari ini</value>
+  </data>
+  <data name="MainPage_FinishTicketQuestion" xml:space="preserve">
+    <value>Apakah Anda benar-benar ingin menyelesaikan tiket ini sekarang?</value>
+  </data>
+  <data name="MainPage_PlannedTasks" xml:space="preserve">
+    <value>Tugas yang direncanakan</value>
+  </data>
+  <data name="MainPage_Status0Of0" xml:space="preserve">
+    <value>STATUS: 0 dari 0</value>
+  </data>
+  <data name="MainPage_PutOut_Upper" xml:space="preserve">
+    <value>KELUARKAN</value>
+  </data>
+  <data name="MainPage_TicketsTrailingSpace" xml:space="preserve">
+    <value>Tiket </value>
+  </data>
+  <data name="MainPage_ChecklistTimeTrackedInfo" xml:space="preserve">
+    <value>Jika Anda telah memulai daftar periksa, waktu kerja juga akan diukur. Oleh karena itu, ini harus diselesaikan dalam satu sesi kerja.</value>
+  </data>
+  <data name="MainPage_SendToSupport" xml:space="preserve">
+    <value>Kirim ke dukungan (iPM-Cloud)</value>
+  </data>
+  <data name="MainPage_Categories" xml:space="preserve">
+    <value>Kategori</value>
+  </data>
+  <data name="MainPage_Close_Upper" xml:space="preserve">
+    <value>TUTUP</value>
+  </data>
+  <data name="MainPage_ChangeWastePosition_Upper" xml:space="preserve">
+    <value>UBAH POSISI SAMPAH</value>
+  </data>
+  <data name="MainPage_DueWithin7Days" xml:space="preserve">
+    <value>Jatuh tempo dalam 7 hari</value>
+  </data>
+  <data name="MainPage_PutIn_Upper" xml:space="preserve">
+    <value>MASUKKAN</value>
+  </data>
+  <data name="MainPage_EgWinterService" xml:space="preserve">
+    <value>mis. Layanan musim dingin</value>
+  </data>
+  <data name="MainPage_ChecklistColon" xml:space="preserve">
+    <value>Daftar periksa:</value>
+  </data>
+  <data name="MainPage_PastOpen" xml:space="preserve">
+    <value>Terbuka sebelumnya</value>
+  </data>
+  <data name="MainPage_ObjectSelection" xml:space="preserve">
+    <value>Pemilihan properti</value>
+  </data>
+  <data name="MainPage_Reload" xml:space="preserve">
+    <value>Muat ulang</value>
+  </data>
+  <data name="MainPage_StartNow_Upper" xml:space="preserve">
+    <value>MULAI SEKARANG</value>
+  </data>
+  <data name="MainPage_CraftsmanListForObjects" xml:space="preserve">
+    <value>Daftar tukang untuk properti</value>
+  </data>
+  <data name="MainPage_Object" xml:space="preserve">
+    <value>Properti</value>
+  </data>
+  <data name="MainPage_ToSelectedObject" xml:space="preserve">
+    <value>ke properti yang dipilih</value>
+  </data>
+  <data name="MainPage_SelectDay" xml:space="preserve">
+    <value>Pilih hari</value>
+  </data>
+  <data name="MainPage_SelectWorks" xml:space="preserve">
+    <value>Pilih pekerjaan</value>
+  </data>
+  <data name="MainPage_FinishNow_Upper" xml:space="preserve">
+    <value>SELESAIKAN SEKARANG</value>
+  </data>
+  <data name="MainPage_CorrectWastePosition" xml:space="preserve">
+    <value>Jika posisi sampah berbeda dari yang diharapkan, Anda dapat mengoreksi posisi di sini.</value>
+  </data>
+  <data name="MainPage_EditChecklistNowQuestion" xml:space="preserve">
+    <value>Apakah Anda ingin mengedit daftar periksa sekarang?</value>
+  </data>
+  <data name="MainPage_PrivacyImprint" xml:space="preserve">
+    <value>Impresum GDPR</value>
+  </data>
+  <data name="MainPage_AdditionalInformation" xml:space="preserve">
+    <value>Informasi tambahan</value>
+  </data>
+  <data name="MainPage_Description" xml:space="preserve">
+    <value>Deskripsi</value>
+  </data>
+  <data name="MainPage_UploadBeforeCompanySwitch" xml:space="preserve">
+    <value>Unggah sebelum berganti perusahaan!</value>
+  </data>
+  <data name="MainPage_DataSyncing" xml:space="preserve">
+    <value>Data sedang disinkronkan</value>
+  </data>
+  <data name="MainPage_Done_Upper" xml:space="preserve">
+    <value>SELESAI</value>
+  </data>
+  <data name="MainPage_DoNotCloseWaitForSync" xml:space="preserve">
+    <value>Jangan tutup, tunggu hingga proses sinkronisasi selesai.</value>
+  </data>
+  <data name="MainPage_CounterColon" xml:space="preserve">
+    <value>Meter:</value>
+  </data>
+  <data name="MainPage_RebookNow_Upper" xml:space="preserve">
+    <value>PESAN ULANG SEKARANG</value>
+  </data>
+  <data name="MainPage_CompletedToday" xml:space="preserve">
+    <value>Diselesaikan hari ini</value>
+  </data>
+  <data name="MainPage_InfoNote" xml:space="preserve">
+    <value>Untuk informasi!</value>
+  </data>
+  <data name="MainPage_SyncFailed" xml:space="preserve">
+    <value>SINKRONISASI GAGAL!</value>
+  </data>
+  <data name="MainPage_ShowAll" xml:space="preserve">
+    <value>Tampilkan semua</value>
+  </data>
+  <data name="MainPage_DirectBookWithoutScan_Upper" xml:space="preserve">
+    <value>PESAN LANGSUNG TANPA PINDAI</value>
+  </data>
+  <data name="MainPage_CancelDeleteChecklistQuestion" xml:space="preserve">
+    <value>Apakah Anda benar-benar ingin membatalkan dan menghapus daftar periksa yang terbuka?</value>
+  </data>
+  <data name="MainPage_BookDirectServiceInfo" xml:space="preserve">
+    <value>Di sini Anda memesan layanan yang dapat dipesan langsung tanpa harus memindai masuk dan keluar dari properti.</value>
+  </data>
+  <data name="MainPage_YourSelection_Upper" xml:space="preserve">
+    <value>PILIHAN ANDA</value>
+  </data>
+  <data name="MainPage_PhotoNote" xml:space="preserve">
+    <value>Foto/Catatan</value>
+  </data>
+  <data name="MainPage_CurrentWorks" xml:space="preserve">
+    <value>Pekerjaan saat ini</value>
+  </data>
+  <data name="MainPage_DoNotCloseAppDuringDownload" xml:space="preserve">
+    <value>Jangan tutup aplikasi atau menjalankannya di latar belakang! Unduhan ini harus berjalan lancar tanpa gangguan!</value>
+  </data>
+  <data name="MainPage_SendNow_Upper" xml:space="preserve">
+    <value>KIRIM SEKARANG</value>
+  </data>
+  <data name="MainPage_CancelScan" xml:space="preserve">
+    <value>Batalkan pemindaian</value>
+  </data>
+  <data name="MainPage_StartChecklistNowQuestion" xml:space="preserve">
+    <value>Mulai daftar periksa sekarang?</value>
+  </data>
+  <data name="MainPage_RestartNow_Upper" xml:space="preserve">
+    <value>MULAI ULANG SEKARANG</value>
+  </data>
+  <data name="MainPage_SearchResultLimited30" xml:space="preserve">
+    <value>Hasil pencarian properti dibatasi maksimal 30 properti</value>
+  </data>
+  <data name="MainPage_Cancel_Upper" xml:space="preserve">
+    <value>BATAL</value>
+  </data>
+  <data name="MainPage_Next_Upper" xml:space="preserve">
+    <value>LANJUT</value>
+  </data>
+  <data name="MainPage_AndSave" xml:space="preserve">
+    <value>dan Simpan</value>
+  </data>
+  <data name="MainPage_Worker" xml:space="preserve">
+    <value>Pekerja</value>
+  </data>
+  <data name="MainPage_DueTasks" xml:space="preserve">
+    <value>Tugas jatuh tempo</value>
+  </data>
+  <data name="MainPage_AddedToQuestion" xml:space="preserve">
+    <value>Akan ditambahkan ke pertanyaan berikut:</value>
+  </data>
+  <data name="MainPage_DataTranslating" xml:space="preserve">
+    <value>Data sedang diterjemahkan</value>
+  </data>
+  <data name="MainPage_CurrentTicket" xml:space="preserve">
+    <value>Tiket saat ini</value>
+  </data>
+  <data name="MainPage_ToCurrentExecutions" xml:space="preserve">
+    <value>ke pelaksanaan saat ini</value>
+  </data>
+  <data name="MainPage_Total" xml:space="preserve">
+    <value>Total</value>
+  </data>
+  <data name="MainPage_Counter" xml:space="preserve">
+    <value>Meter</value>
+  </data>
+  <data name="MainPage_Menu_Upper" xml:space="preserve">
+    <value>MENU</value>
+  </data>
+  <data name="MainPage_ScanObject" xml:space="preserve">
+    <value>Pindai properti</value>
+  </data>
+  <data name="MainPage_SendToSupportFailed" xml:space="preserve">
+    <value>Pengiriman ke dukungan iPM-Cloud tidak berhasil!</value>
+  </data>
+  <data name="MainPage_ScanningAutomatic" xml:space="preserve">
+    <value>Pemindaian dilakukan secara otomatis</value>
+  </data>
+  <data name="MainPage_TranslationColon" xml:space="preserve">
+    <value>TERJEMAHAN:</value>
+  </data>
+  <data name="MainPage_SearchObject" xml:space="preserve">
+    <value>Cari properti:</value>
+  </data>
+  <data name="MainPage_OriginalObjectNotScanned" xml:space="preserve">
+    <value>Properti asli tidak dipindai untuk menyelesaikan pelaksanaan terakhir!</value>
+  </data>
+  <data name="MainPage_Signature" xml:space="preserve">
+    <value>Tanda tangan</value>
+  </data>
+  <data name="MainPage_OpenUploadsExist" xml:space="preserve">
+    <value>Ada unggahan yang belum selesai!</value>
+  </data>
+  <data name="MainPage_StartManualSync" xml:space="preserve">
+    <value>Mulai sinkronisasi manual</value>
+  </data>
+  <data name="MainPage_NoneAvailable" xml:space="preserve">
+    <value>Tidak ada!</value>
+  </data>
+  <data name="MainPage_MyPlanListNotLoaded" xml:space="preserve">
+    <value>Daftar rencana saya: - Tidak dimuat!</value>
+  </data>
+  <data name="MainPage_RebookQuestion" xml:space="preserve">
+    <value>Pesan ulang?</value>
+  </data>
+  <data name="MainPage_Document" xml:space="preserve">
+    <value>Dokumen</value>
+  </data>
+  <data name="Common_Back_Upper" xml:space="preserve">
+    <value>KEMBALI</value>
+  </data>
+  <data name="MainPage_GenericError_Title" xml:space="preserve">
+    <value>Kesalahan!</value>
+  </data>
+  <data name="MainPage_GenericError_Message" xml:space="preserve">
+    <value>Terjadi kesalahan! Harap kirimkan log mobile kami melalui pengaturan agar kami dapat menganalisis masalahnya.</value>
+  </data>
+  <data name="MainPage_OpenWork_Title" xml:space="preserve">
+    <value>PEKERJAAN TERBUKA</value>
+  </data>
+  <data name="MainPage_ChecklistCannotBeEdited_Message" xml:space="preserve">
+    <value>Daftar periksa tidak dapat diedit! Masih ada pekerjaan terbuka yang aktif. Anda harus menyelesaikannya terlebih dahulu.</value>
+  </data>
+  <data name="MainPage_Checklist_Title" xml:space="preserve">
+    <value>DAFTAR PERIKSA</value>
+  </data>
+  <data name="MainPage_ChecklistInProgress_Message" xml:space="preserve">
+    <value>Daftar periksa ini tidak dapat dimulai karena Anda saat ini masih mengerjakan daftar periksa lain dan harus menyelesaikannya terlebih dahulu.</value>
+  </data>
+  <data name="MainPage_NotOnline_Title" xml:space="preserve">
+    <value>Anda tidak online!</value>
+  </data>
+  <data name="MainPage_NotOnline_ChecklistMessage" xml:space="preserve">
+    <value>Untuk memulai daftar periksa, Anda harus online untuk mengunduh data daftar periksa!</value>
+  </data>
+  <data name="MainPage_ChecklistStartError_Title" xml:space="preserve">
+    <value>Kesalahan saat memulai daftar periksa!</value>
+  </data>
+  <data name="MainPage_ChecklistStartError_Message" xml:space="preserve">
+    <value>Data daftar periksa tidak dapat diunduh! Harap buka pengaturan dan kirimkan log mobile kami. Kami akan mencoba menganalisis masalahnya.</value>
+  </data>
+  <data name="MainPage_LimitReached_Title" xml:space="preserve">
+    <value>Batas tercapai</value>
+  </data>
+  <data name="MainPage_MaxThreePhotos_Message" xml:space="preserve">
+    <value>Maksimal 3 foto diizinkan</value>
+  </data>
+  <data name="MainPage_Error_Title" xml:space="preserve">
+    <value>Kesalahan</value>
+  </data>
+  <data name="MainPage_PhotoNotCaptured_Message" xml:space="preserve">
+    <value>Foto tidak dapat diambil.</value>
+  </data>
+  <data name="MainPage_CameraNotAvailable_Message" xml:space="preserve">
+    <value>Kamera tidak tersedia</value>
+  </data>
+  <data name="MainPage_BackgroundDataUsage_Title" xml:space="preserve">
+    <value>Penggunaan data latar belakang</value>
+  </data>
+  <data name="MainPage_BackgroundDataUsage_Message" xml:space="preserve">
+    <value>Penggunaan data latar belakang dinonaktifkan untuk iPM-Cloud. Agar sinkronisasi dan notifikasi berfungsi dengan andal, harap aktifkan "Izinkan penggunaan data latar belakang" di pengaturan aplikasi.</value>
+  </data>
+  <data name="MainPage_OpenSettings" xml:space="preserve">
+    <value>Buka pengaturan</value>
+  </data>
+  <data name="MainPage_Later" xml:space="preserve">
+    <value>Nanti</value>
+  </data>
+  <data name="MainPage_Hint_Title" xml:space="preserve">
+    <value>Petunjuk</value>
+  </data>
+  <data name="MainPage_DontAskAgainQuestion_Message" xml:space="preserve">
+    <value>Apakah Anda tidak ingin diberi tahu lagi tentang pengaturan ini pada peluncuran aplikasi di masa mendatang?</value>
+  </data>
+  <data name="MainPage_DontAskAgain" xml:space="preserve">
+    <value>Jangan tanya lagi</value>
+  </data>
+  <data name="MainPage_AskAgain" xml:space="preserve">
+    <value>Tetap tanya</value>
+  </data>
+  <data name="MainPage_CameraPermissionDenied_Title" xml:space="preserve">
+    <value>Akses kamera ditolak</value>
+  </data>
+  <data name="MainPage_CameraPermissionDenied_Message" xml:space="preserve">
+    <value>Harap izinkan akses kamera di pengaturan.</value>
+  </data>
+  <data name="MainPage_ScanError_Title" xml:space="preserve">
+    <value>Kesalahan saat memindai!</value>
+  </data>
+  <data name="MainPage_ScanError_Message" xml:space="preserve">
+    <value>Kode QR tidak dapat dibaca.</value>
+  </data>
+  <data name="MainPage_SettingsNotLoaded_Message" xml:space="preserve">
+    <value>Pengaturan tidak dapat dimuat.</value>
+  </data>
+  <data name="MainPage_QrNotRecognized_Title" xml:space="preserve">
+    <value>Kode QR tidak dikenali!</value>
+  </data>
+  <data name="MainPage_QrWrongCompany_Message" xml:space="preserve">
+    <value>Kode QR ini memang kode iPM-Cloud tetapi tidak terkait dengan perusahaan yang terdaftar! Harap coba lagi atau hubungi kantor pusat Anda.</value>
+  </data>
+  <data name="MainPage_QrNotUsable_Message" xml:space="preserve">
+    <value>Kode QR ini tidak dapat digunakan. Harap coba lagi.</value>
+  </data>
+  <data name="MainPage_UnexpectedError_Message" xml:space="preserve">
+    <value>Terjadi kesalahan yang tidak terduga.</value>
+  </data>
+  <data name="MainPage_TicketCloseError_Title" xml:space="preserve">
+    <value>Kesalahan saat menutup tiket!</value>
+  </data>
+  <data name="MainPage_OpenWorkTicketStart_Message" xml:space="preserve">
+    <value>Saat ini masih ada pekerjaan yang sedang berlangsung. Tiket tidak dapat dimulai. Selesaikan dulu pekerjaan Anda yang sedang berlangsung!</value>
+  </data>
+  <data name="MainPage_TicketUpdateFailed_Title" xml:space="preserve">
+    <value>PEMBARUAN TIKET GAGAL!</value>
+  </data>
+  <data name="MainPage_TicketUpdateFailed_Message" xml:space="preserve">
+    <value>Tiket tidak dapat diperbarui. Kemungkinan Anda tidak memiliki sinyal/jaringan. Pindah ke area dengan sinyal dan coba perbarui tiket ini lagi.</value>
+  </data>
+  <data name="MainPage_NoTicketSelected_Message" xml:space="preserve">
+    <value>Tidak ada tiket yang dipilih</value>
+  </data>
+  <data name="MainPage_MessageNotSent_Message" xml:space="preserve">
+    <value>Pesan tidak dapat dikirim</value>
+  </data>
+  <data name="MainPage_PermissionRequired_Title" xml:space="preserve">
+    <value>Izin diperlukan</value>
+  </data>
+  <data name="MainPage_CameraPermissionDeniedSettings_Message" xml:space="preserve">
+    <value>Akses kamera ditolak. Harap aktifkan izin kamera di pengaturan aplikasi.</value>
+  </data>
+  <data name="MainPage_NotAvailable_Title" xml:space="preserve">
+    <value>Tidak tersedia</value>
+  </data>
+  <data name="MainPage_CameraNotAvailableOnDevice_Message" xml:space="preserve">
+    <value>Kamera tidak tersedia di perangkat ini</value>
+  </data>
+  <data name="MainPage_NotSupported_Title" xml:space="preserve">
+    <value>Tidak didukung</value>
+  </data>
+  <data name="MainPage_CameraNotSupported_Message" xml:space="preserve">
+    <value>Kamera tidak didukung di perangkat ini</value>
+  </data>
+  <data name="MainPage_CameraPermissionNeeded_Message" xml:space="preserve">
+    <value>Izin kamera diperlukan</value>
+  </data>
+  <data name="MainPage_PhotoCaptureFailed_Message" xml:space="preserve">
+    <value>Foto tidak dapat diambil: {0}</value>
+  </data>
+  <data name="MainPage_PhotoPermissionDeniedSettings_Message" xml:space="preserve">
+    <value>Akses foto ditolak. Harap aktifkan izin foto di pengaturan aplikasi.</value>
+  </data>
+  <data name="MainPage_GalleryNotSupported_Message" xml:space="preserve">
+    <value>Galeri tidak didukung di perangkat ini</value>
+  </data>
+  <data name="MainPage_PhotoPermissionNeeded_Message" xml:space="preserve">
+    <value>Izin foto diperlukan</value>
+  </data>
+  <data name="MainPage_PhotoPickFailed_Message" xml:space="preserve">
+    <value>Foto tidak dapat dipilih: {0}</value>
+  </data>
+  <data name="MainPage_ImageProcessingFailed_Message" xml:space="preserve">
+    <value>Gambar tidak dapat diproses: {0}</value>
+  </data>
+  <data name="MainPage_NotAllowed_Title" xml:space="preserve">
+    <value>Tidak diizinkan</value>
+  </data>
+  <data name="MainPage_OwnMessagesOnly_Message" xml:space="preserve">
+    <value>Anda hanya dapat menghapus pesan Anda sendiri</value>
+  </data>
+  <data name="MainPage_ConfirmDelete_Title" xml:space="preserve">
+    <value>Konfirmasi penghapusan</value>
+  </data>
+  <data name="MainPage_ConfirmDeleteMessage_Message" xml:space="preserve">
+    <value>Apakah Anda benar-benar ingin menghapus pesan ini?</value>
+  </data>
+  <data name="MainPage_Yes" xml:space="preserve">
+    <value>Ya</value>
+  </data>
+  <data name="MainPage_No" xml:space="preserve">
+    <value>Tidak</value>
+  </data>
+  <data name="MainPage_MessageDeleteFailedRetry_Message" xml:space="preserve">
+    <value>Pesan tidak dapat dihapus. Silakan coba lagi nanti.</value>
+  </data>
+  <data name="MainPage_MessageDeleteFailed_Message" xml:space="preserve">
+    <value>Pesan tidak dapat dihapus</value>
+  </data>
+  <data name="MainPage_ImagePreviewFailed_Message" xml:space="preserve">
+    <value>Pratinjau gambar tidak dapat ditampilkan</value>
+  </data>
+  <data name="MainPage_TranslationError_Message" xml:space="preserve">
+    <value>Kesalahan saat menerjemahkan: {0}</value>
+  </data>
+  <data name="MainPage_FetchNotPossible_Title" xml:space="preserve">
+    <value>Pengambilan tidak memungkinkan!</value>
+  </data>
+  <data name="MainPage_SelectObjectFirst_Message" xml:space="preserve">
+    <value>Harap pilih properti terlebih dahulu sebelum Anda dapat memesan ulang posisi.</value>
+  </data>
+  <data name="MainPage_ObjectHasNoOrders_Message" xml:space="preserve">
+    <value>Properti yang dipilih tidak memiliki pesanan.</value>
+  </data>
+  <data name="MainPage_RebookOpenFailed_Message" xml:space="preserve">
+    <value>Kesalahan saat membuka pemesanan ulang: {0}</value>
+  </data>
+  <data name="MainPage_NoObjectData_Message" xml:space="preserve">
+    <value>Tidak ada data properti tersedia. Harap pilih properti.</value>
+  </data>
+  <data name="MainPage_NoOrdersAvailable_Message" xml:space="preserve">
+    <value>Tidak ada pesanan tersedia.</value>
+  </data>
+  <data name="MainPage_RebookListLoadFailed_Message" xml:space="preserve">
+    <value>Kesalahan saat memuat daftar pemesanan ulang: {0}</value>
+  </data>
+  <data name="MainPage_NoOrderSelected_Message" xml:space="preserve">
+    <value>Tidak ada pesanan yang dipilih. Harap muat ulang data.</value>
+  </data>
+  <data name="MainPage_CategoriesLoadFailed_Message" xml:space="preserve">
+    <value>Kesalahan saat memuat kategori: {0}</value>
+  </data>
+  <data name="MainPage_InvalidCategorySelected_Message" xml:space="preserve">
+    <value>Kategori yang dipilih tidak valid.</value>
+  </data>
+  <data name="MainPage_CategorySelectFailed_Message" xml:space="preserve">
+    <value>Kesalahan saat memilih kategori: {0}</value>
+  </data>
+  <data name="MainPage_NoCategorySelected_Message" xml:space="preserve">
+    <value>Tidak ada kategori yang dipilih.</value>
+  </data>
+  <data name="MainPage_PositionsLoadFailed_Message" xml:space="preserve">
+    <value>Kesalahan saat memuat posisi: {0}</value>
+  </data>
+  <data name="MainPage_ObjectCheckNotPossible_Title" xml:space="preserve">
+    <value>Pemeriksaan properti tidak memungkinkan!</value>
+  </data>
+  <data name="MainPage_MustGoOnlineError_Message" xml:space="preserve">
+    <value>KESALAHAN: Harus online, tetapi tidak bisa!</value>
+  </data>
+  <data name="MainPage_OnlineConnectionNotPossible_Message" xml:space="preserve">
+    <value>KESALAHAN: Koneksi online tidak memungkinkan!</value>
+  </data>
+  <data name="MainPage_TicketOrder_Title" xml:space="preserve">
+    <value>PESANAN TIKET!</value>
+  </data>
+  <data name="MainPage_TicketOrderLoadFailed_Message" xml:space="preserve">
+    <value>KESALAHAN: Koneksi online tidak memungkinkan!
+
+Coba sambungkan perangkat seluler Anda ke jaringan untuk memuat pesanan untuk tiket ini.
+
+Lalu tekan lagi 'Muat ulang'.</value>
+  </data>
+  <data name="MainPage_Attention_Title" xml:space="preserve">
+    <value>PERHATIAN!</value>
+  </data>
+  <data name="MainPage_WorkStillActive_SelectObject_Message" xml:space="preserve">
+    <value>Masih ada pekerjaan yang belum selesai aktif. Harap selesaikan terlebih dahulu sebelum memilih properti lain secara langsung.</value>
+  </data>
+  <data name="MainPage_WorkStillActive_SelectObjectOrChecklist_Message" xml:space="preserve">
+    <value>Masih ada pekerjaan yang belum selesai aktif. Harap selesaikan terlebih dahulu sebelum memilih properti lain secara langsung atau mengedit daftar periksa.</value>
+  </data>
+  <data name="MainPage_TotalQuestions_Format" xml:space="preserve">
+    <value>Total {0} pertanyaan</value>
+  </data>
+  <data name="MainPage_OnlyOptionalPositionsActive_Message" xml:space="preserve">
+    <value>Hanya posisi dan produk opsional yang aktif!</value>
+  </data>
+  <data name="MainPage_OnlyPlannedPositionsActive_Message" xml:space="preserve">
+    <value>Hanya posisi dan produk yang direncanakan yang aktif!</value>
+  </data>
+  <data name="MainPage_OnlyProductsSelectedSoFar_Message" xml:space="preserve">
+    <value>Sejauh ini hanya produk yang dipilih!</value>
+  </data>
+  <data name="MainPage_MyPlan" xml:space="preserve">
+    <value>Rencana saya</value>
+  </data>
+  <data name="MainPage_OtherPlanListNotLoaded_Message" xml:space="preserve">
+    <value>Daftar rencana lain: - Tidak dapat dimuat!</value>
+  </data>
+  <data name="MainPage_Reload" xml:space="preserve">
+    <value>Muat ulang</value>
+  </data>
+  <data name="MainPage_Worker" xml:space="preserve">
+    <value>Pekerja</value>
+  </data>
+  <data name="MainPage_MyPlanListNotLoadedYet_Message" xml:space="preserve">
+    <value>Daftar rencana saya: - Belum dapat dimuat ulang!</value>
+  </data>
+  <data name="MainPage_MyPlanListFromCache_Format" xml:space="preserve">
+    <value>Daftar rencana saya: ({0}) - diambil dari cache!</value>
+  </data>
+  <data name="MainPage_MyPlanListNoData_Message" xml:space="preserve">
+    <value>Daftar rencana saya: TIDAK ADA DATA!</value>
+  </data>
+  <data name="MainPage_PastOpen_Text" xml:space="preserve">
+    <value>Sebelumnya
+Terbuka</value>
+  </data>
+  <data name="MainPage_TodayDone_Text" xml:space="preserve">
+    <value>Hari ini
+Selesai</value>
+  </data>
+  <data name="MainPage_Open_Text" xml:space="preserve">
+    <value>Terbuka</value>
+  </data>
+  <data name="MainPage_TodayOpen_Text" xml:space="preserve">
+    <value>Hari ini
+Terbuka</value>
+  </data>
+  <data name="MainPage_OnDemand_Text" xml:space="preserve">
+    <value>Sesuai kebutuhan</value>
+  </data>
+  <data name="MainPage_TodayDone2_Text" xml:space="preserve">
+    <value>Diselesaikan hari ini</value>
+  </data>
+  <data name="MainPage_Open2_Text" xml:space="preserve">
+    <value>Terbuka</value>
+  </data>
+  <data name="MainPage_InProgress_Text" xml:space="preserve">
+    <value>Sedang berlangsung</value>
+  </data>
+  <data name="MainPage_Paused_Text" xml:space="preserve">
+    <value>Dijeda</value>
+  </data>
+  <data name="MainPage_ServiceCommentCombined_Format" xml:space="preserve">
+    <value>LAYANAN: {0} 
+CATATAN: {1}</value>
+  </data>
+  <data name="MainPage_ShowAll_Text" xml:space="preserve">
+    <value>Tampilkan semua</value>
+  </data>
+  <data name="MainPage_ConfirmRebookSelection_Message" xml:space="preserve">
+    <value>Apakah Anda benar-benar ingin memesan ulang pilihan Anda ke pelaksanaan yang sedang berjalan?</value>
+  </data>
+  <data name="MainPage_EndWork_Title" xml:space="preserve">
+    <value>Selesaikan pekerjaan</value>
+  </data>
+  <data name="MainPage_ConfirmEndWork_Message" xml:space="preserve">
+    <value>Apakah Anda benar-benar ingin menyelesaikan pekerjaan yang sedang berjalan?</value>
+  </data>
+  <data name="MainPage_EndNow_Upper" xml:space="preserve">
+    <value>SELESAIKAN SEKARANG</value>
+  </data>
+  <data name="MainPage_PauseWork_Title" xml:space="preserve">
+    <value>Jeda pekerjaan</value>
+  </data>
+  <data name="MainPage_ConfirmPauseWork_Message" xml:space="preserve">
+    <value>Apakah Anda benar-benar ingin menjeda pekerjaan yang sedang berjalan?</value>
+  </data>
+  <data name="MainPage_PauseNow_Upper" xml:space="preserve">
+    <value>JEDA SEKARANG</value>
+  </data>
+  <data name="MainPage_SearchCraftsman_Label" xml:space="preserve">
+    <value>Cari tukang:</value>
+  </data>
+  <data name="MainPage_SearchObject_Label" xml:space="preserve">
+    <value>Cari properti:</value>
+  </data>
+  <data name="MainPage_SyncProgress_Format" xml:space="preserve">
+    <value>SINKRONISASI ({0}%)</value>
+  </data>
+  <data name="MainPage_Comment_Title" xml:space="preserve">
+    <value>Catatan</value>
+  </data>
+  <data name="MainPage_AddImages_Title" xml:space="preserve">
+    <value>Tambahkan gambar</value>
+  </data>
+  <data name="MainPage_ShowMine_Text" xml:space="preserve">
+    <value>Tampilkan milik saya</value>
+  </data>
+  <data name="MainPage_NoTickets_Text" xml:space="preserve">
+    <value>Tidak ada tiket</value>
+  </data>
+  <data name="MainPage_ImportantInfo_Text" xml:space="preserve">
+    <value>Info penting</value>
+  </data>
+  <data name="MainPage_NoTitle_Text" xml:space="preserve">
+    <value>Tanpa judul</value>
+  </data>
+  <data name="MainPage_NoInformation_Text" xml:space="preserve">
+    <value>Tanpa keterangan</value>
+  </data>
+  <data name="MainPage_Immediately_Text" xml:space="preserve">
+    <value>SEGERA</value>
+  </data>
+  <data name="MainPage_NoData_Text" xml:space="preserve">
+    <value>TIDAK ADA DATA</value>
+  </data>
+  <data name="MainPage_OrderNotFound_Format" xml:space="preserve">
+    <value>Pesanan #{0} tidak ditemukan. Harap sinkronkan.</value>
+  </data>
+  <data name="MainPage_Order_Title" xml:space="preserve">
+    <value>PESANAN</value>
+  </data>
+  <data name="MainPage_NoWork_Text" xml:space="preserve">
+    <value>TIDAK ADA PEKERJAAN</value>
+  </data>
+  <data name="MainPage_NoCategoriesForOrder_Message" xml:space="preserve">
+    <value>Tidak ada kategori/pekerjaan untuk pesanan ini.</value>
+  </data>
+  <data name="MainPage_Start_Label" xml:space="preserve">
+    <value>MULAI: </value>
+  </data>
+  <data name="MainPage_End_Label" xml:space="preserve">
+    <value>SELESAI: </value>
+  </data>
+  <data name="MainPage_CountdownDays_Format" xml:space="preserve">
+    <value>(dalam {0} hari{1})</value>
+  </data>
+  <data name="MainPage_CountdownDaysPlural_Suffix" xml:space="preserve">
+    <value></value>
+  </data>
+  <data name="MainPage_CountdownHours_Format" xml:space="preserve">
+    <value>(dalam {0} jam)</value>
+  </data>
+  <data name="MainPage_CountdownMinutes_Format" xml:space="preserve">
+    <value>(dalam {0} mnt)</value>
+  </data>
+  <data name="MainPage_MyPlanList_Format" xml:space="preserve">
+    <value>Daftar rencana saya: {0}</value>
+  </data>
+  <data name="MainPage_OtherPlanList_Format" xml:space="preserve">
+    <value>Daftar rencana lain: {0}</value>
+  </data>
+  <data name="BuildingWSO_Select_Button" xml:space="preserve">
+    <value>Pilih</value>
+  </data>
+  <data name="BuildingWSO_Objects_Label" xml:space="preserve">
+    <value>Properti: </value>
+  </data>
+  <data name="BuildingWSO_AsOf_Label" xml:space="preserve">
+    <value> - Per tanggal: </value>
+  </data>
+  <data name="BuildingWSO_PermissionProblem_Title" xml:space="preserve">
+    <value>Masalah izin!</value>
+  </data>
+  <data name="BuildingWSO_GPS_Title" xml:space="preserve">
+    <value>GPS</value>
+  </data>
+  <data name="BuildingWSO_CurrentPositionNotDetermined_Message" xml:space="preserve">
+    <value>Posisi saat ini tidak dapat ditentukan.</value>
+  </data>
+  <data name="SignatureModalPage_Clear_Label" xml:space="preserve">
+    <value>Hapus</value>
+  </data>
+  <data name="SignatureModalPage_Done_Upper" xml:space="preserve">
+    <value>SELESAI</value>
+  </data>
+  <data name="MainPage_Delete_Label" xml:space="preserve">
+    <value>Hapus</value>
+  </data>
+  <data name="StartPage_ReadAndUnderstood_Upper" xml:space="preserve">
+    <value>TELAH DIBACA DAN DIPAHAMI</value>
+  </data>
+  <data name="MainPage_Edit_Label" xml:space="preserve">
+    <value>Edit</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_NoImage_Message" xml:space="preserve">
+    <value>Tidak ada gambar yang tersedia!</value>
+  </data>
+  <data name="NoticeModalPage_BemerkungColon_Label" xml:space="preserve">
+    <value>Catatan:</value>
+  </data>
+  <data name="DayOverPage_Title" xml:space="preserve">
+    <value>Istirahat / akhir shift</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_Title" xml:space="preserve">
+    <value>Foto meteran</value>
+  </data>
+  <data name="MainPage_OK_Label" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="MainPage_SampleDate_Label" xml:space="preserve">
+    <value>Tanggal: 28-04-2023</value>
+  </data>
+  <data name="DayOverPage_LastConfirmations_Message" xml:space="preserve">
+    <value>20 konfirmasi akhir shift terakhir Anda:</value>
+  </data>
+  <data name="MainPage_Accept_Label" xml:space="preserve">
+    <value>Terima</value>
+  </data>
+  <data name="DayOverPage_LastEntry_Prefix" xml:space="preserve">
+    <value>Terakhir:</value>
+  </data>
+  <data name="ScanModalPage_Title" xml:space="preserve">
+    <value>Pindai kode QR</value>
+  </data>
+  <data name="SignatureModalPage_Clear_Upper" xml:space="preserve">
+    <value>HAPUS</value>
+  </data>
+  <data name="NoticeModalPage_Stoermeldung_Title" xml:space="preserve">
+    <value>Laporan gangguan</value>
+  </data>
+  <data name="MainPage_PriorityHigh_Label" xml:space="preserve">
+    <value>Prioritas: TINGGI</value>
+  </data>
+  <data name="DayOverPage_FeierabendForToday_Label" xml:space="preserve">
+    <value>Akhiri shift untuk hari ini</value>
+  </data>
+  <data name="NoticeModalPage_AddCommentForArea_Message" xml:space="preserve">
+    <value>Tambahkan catatan untuk area yang dipilih</value>
+  </data>
+  <data name="MainPage_NewMessages_Title" xml:space="preserve">
+    <value>Pesan baru</value>
+  </data>
+  <data name="MainPage_Instruction_Label" xml:space="preserve">
+    <value>Instruksi</value>
+  </data>
+  <data name="NoticeModalPage_InternalComment_Label" xml:space="preserve">
+    <value>Catatan internal</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_Cancel_Label" xml:space="preserve">
+    <value>Batal</value>
+  </data>
+  <data name="NoticeModalPage_AddNow_Upper" xml:space="preserve">
+    <value>TAMBAH SEKARANG</value>
+  </data>
+  <data name="NoticeModalPage_MaxPhotosAllowed_Format" xml:space="preserve">
+    <value>Maksimal {0} foto diizinkan</value>
+  </data>
+  <data name="MainPage_Reject_Label" xml:space="preserve">
+    <value>Tolak</value>
+  </data>
+  <data name="SignatureModalPage_Title" xml:space="preserve">
+    <value>Tanda tangan</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_TakePhoto_Title" xml:space="preserve">
+    <value>Ambil foto meteran</value>
+  </data>
+  <data name="MainPage_Reply_Label" xml:space="preserve">
+    <value>Balas</value>
+  </data>
+  <data name="MainPage_LoadCompletedServiceError_Message" xml:space="preserve">
+    <value>Kesalahan saat memuat layanan yang selesai:</value>
+  </data>
+  <data name="NoticeModalPage_Intro_Message" xml:space="preserve">
+    <value>Buat laporan untuk objek. Tambahkan foto dari galeri atau kamera Anda.</value>
+  </data>
+  <data name="DayOverPage_Back_Upper" xml:space="preserve">
+    <value>KEMBALI</value>
+  </data>
+  <data name="ScanModalPage_CancelScan_Label" xml:space="preserve">
+    <value>Batalkan pemindaian</value>
+  </data>
+  <data name="NoticeModalPage_ForPosition_Message" xml:space="preserve">
+    <value>Catatan akan ditambahkan ke posisi berikut:</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_SendNow_Label" xml:space="preserve">
+    <value>Kirim sekarang</value>
+  </data>
+  <data name="SignatureModalPage_Back_Upper" xml:space="preserve">
+    <value>KEMBALI</value>
+  </data>
+  <data name="NoticeModalPage_MaxFiveImages_Message" xml:space="preserve">
+    <value>Maksimal 5 gambar</value>
+  </data>
+  <data name="DayOverPage_ConfirmInfo_Message" xml:space="preserve">
+    <value>Dengan ini Anda mengonfirmasi bahwa Anda menghentikan waktu kerja sekarang. Ini membuat titik akhir pada linimasa Anda. Jika Anda mulai bekerja lagi nanti hari ini, akan muncul celah pada linimasa Anda.</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_Comment_Label" xml:space="preserve">
+    <value>Catatan tentang meteran:</value>
+  </data>
+  <data name="ScanModalPage_Info_Message" xml:space="preserve">
+    <value>Pindai kode QR perusahaan untuk menambahkannya ke aplikasi Anda.</value>
+  </data>
+  <data name="TicketPage_Title" xml:space="preserve">
+    <value>Tiket</value>
+  </data>
+  <data name="SignatureModalPage_PleaseSign_Label" xml:space="preserve">
+    <value>Silakan tanda tangan</value>
+  </data>
+  <data name="ObjektDataWSO_Standort_Prefix" xml:space="preserve">
+    <value>Lokasi: </value>
+  </data>
+  <data name="ObjektDataWSO_Eichjahr_Prefix" xml:space="preserve">
+    <value>Tahun kalibrasi: </value>
+  </data>
+  <data name="ObjektDataWSO_Zuletzt_Prefix" xml:space="preserve">
+    <value>Terakhir:  </value>
+  </data>
+  <data name="ObjektDataWSO_Jahresendablesung_Label" xml:space="preserve">
+    <value>Pembacaan akhir tahun</value>
+  </data>
+  <data name="ObjektDataWSO_Ablesung_Label" xml:space="preserve">
+    <value>Pembacaan</value>
+  </data>
+  <data name="ObjektDataWSO_Erstablesung_Label" xml:space="preserve">
+    <value>Pembacaan awal</value>
+  </data>
+  <data name="ObjektDataWSO_Zwischenstand_Label" xml:space="preserve">
+    <value>Pembacaan antara</value>
+  </data>
+  <data name="ObjektDataWSO_Zaehlerwechsel_Label" xml:space="preserve">
+    <value>Penggantian meteran</value>
+  </data>
+  <data name="ObjektDataWSO_Auffuellung_Label" xml:space="preserve">
+    <value>Pengisian ulang</value>
+  </data>
+  <data name="ObjektDataWSO_MieterNutzerwechsel_Label" xml:space="preserve">
+    <value>Pergantian penyewa/pengguna</value>
+  </data>
+  <data name="ObjektDataWSO_Kontrolle_Label" xml:space="preserve">
+    <value>Pemeriksaan</value>
+  </data>
+  <data name="ObjektDataWSO_JetztUebernehmen_Upper" xml:space="preserve">
+    <value>TERAPKAN SEKARANG</value>
+  </data>
+  <data name="LeistungWSO_Direkterfassung_Prefix" xml:space="preserve">
+	<value>Direct recording: </value>
+  </data>
+  <data name="LeistungWSO_NotKnown_Text" xml:space="preserve">
+	<value>Not known!</value>
+  </data>
+  <data name="LeistungWSO_Zuletzt_Prefix" xml:space="preserve">
+	<value> --- Last: </value>
+  </data>
+  <data name="LeistungWSO_Remove_Text" xml:space="preserve">
+	<value>Remove</value>
+  </data>
+  <data name="LeistungWSO_Count_Prefix" xml:space="preserve">
+	<value>Count (</value>
+  </data>
+  <data name="LeistungWSO_Count_Suffix" xml:space="preserve">
+	<value>):</value>
+  </data>
+  <data name="LeistungWSO_CountInputHint_Text" xml:space="preserve">
+	<value>Enter the quantity when finishing!</value>
+  </data>
+  <data name="LeistungWSO_OnDemand_Text" xml:space="preserve">
+	<value>On demand!</value>
+  </data>
+  <data name="LeistungWSO_Change_Upper" xml:space="preserve">
+	<value>CHANGE</value>
+  </data>
+  <data name="LeistungWSO_NoPositionsInProgress_Text" xml:space="preserve">
+	<value>No positions in progress.</value>
+  </data>
+  <data name="LeistungWSO_NoOrder_Text" xml:space="preserve">
+	<value>Order: No order</value>
+  </data>
+  <data name="LeistungWSO_Order_Prefix" xml:space="preserve">
+	<value>Order: </value>
+  </data>
+  <data name="LeistungWSO_Category_Prefix" xml:space="preserve">
+	<value>Category: </value>
+  </data>
+  <data name="LeistungWSO_CountSimple_Prefix" xml:space="preserve">
+	<value>Count: </value>
+  </data>
+  <data name="LeistungWSO_CurrentlyInProgress_Text" xml:space="preserve">
+	<value>Currently in progress!</value>
+  </data>
+  <data name="LeistungWSO_Execution_Prefix" xml:space="preserve">
+	<value>Execution </value>
+  </data>
+  <data name="LeistungWSO_Optional_Suffix" xml:space="preserve">
+	<value> (Optional)</value>
+  </data>
+  <data name="LeistungWSO_NotExecutedYet_Text" xml:space="preserve">
+	<value>Has not been executed yet!</value>
+  </data>
+  <data name="LeistungWSO_Overdue_Prefix" xml:space="preserve">
+	<value>Overdue since (days): </value>
+  </data>
+  <data name="LeistungWSO_DueToday_Text" xml:space="preserve">
+	<value>Due today! </value>
+  </data>
+  <data name="LeistungWSO_DueInDays_Prefix" xml:space="preserve">
+	<value>Due in (days) </value>
+  </data>
+  <data name="KategorieWSO_NoCategorySync_Text" xml:space="preserve">
+	<value>No category - please synchronize manually!</value>
+  </data>
+  <data name="KategorieWSO_Direkterfassung_Text" xml:space="preserve">
+	<value>Direct recording</value>
+  </data>
+  <data name="KategorieWSO_Type_Prefix" xml:space="preserve">
+	<value>Type: </value>
+  </data>
+  <data name="KategorieWSO_Season_Summer_Text" xml:space="preserve">
+	<value>Season: Summer</value>
+  </data>
+  <data name="KategorieWSO_Season_Winter_Text" xml:space="preserve">
+	<value>Season: Winter</value>
+  </data>
+  <data name="KategorieWSO_Season_Custom_Text" xml:space="preserve">
+	<value>Season: Custom</value>
+  </data>
+  <data name="WSO_OrderNumber_Prefix" xml:space="preserve">
+	<value>No.: </value>
+  </data>
+  <data name="AuftragWSO_Type_Prefix" xml:space="preserve">
+	<value>Type: </value>
+  </data>
+  <data name="AuftragWSO_UpTo_Text" xml:space="preserve">
+	<value>to</value>
+  </data>
+  <data name="AuftragWSO_NoOrdersAvailable_Suffix" xml:space="preserve">
+	<value> :: No orders available. Please synchronize the data.</value>
+  </data>
+  <data name="AuftragWSO_NoOrdersNoBuilding_Text" xml:space="preserve">
+	<value>No object/orders available. Please synchronize the data.</value>
+  </data>
+  <data name="PersonWSO_Day_Label" xml:space="preserve">
+	<value>Day</value>
+  </data>
+  <data name="PersonWSO_Times_Label" xml:space="preserve">
+	<value>Times</value>
+  </data>
+  <data name="PersonWSO_Pause_Label" xml:space="preserve">
+	<value>Break</value>
+  </data>
+  <data name="Ticket_Priority_Low" xml:space="preserve">
+	<value>Low</value>
+  </data>
+  <data name="Ticket_Priority_Normal" xml:space="preserve">
+	<value>Normal</value>
+  </data>
+  <data name="Ticket_Priority_High" xml:space="preserve">
+	<value>High</value>
+  </data>
+  <data name="Ticket_Priority_Emergency" xml:space="preserve">
+	<value>EMERGENCY</value>
+  </data>
+  <data name="Ticket_Start_Prefix" xml:space="preserve">
+	<value>START: </value>
+  </data>
+  <data name="Ticket_End_Prefix" xml:space="preserve">
+	<value>END: </value>
+  </data>
+  <data name="PersonWSO_NoTimesRetrieved_Text" xml:space="preserve">
+	<value>No times could be retrieved!</value>
+  </data>
+  <data name="MainPage_Pause" xml:space="preserve">
+	<value>JEDA</value>
+  </data>
+  <data name="MainPage_FinishNow" xml:space="preserve">
+	<value>SELESAIKAN SEKARANG</value>
+  </data>
+</root>

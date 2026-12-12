@@ -1,0 +1,1466 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<root>
+  <resheader name="resmimetype">
+	<value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+	<value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+	<value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+	<value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="OK" xml:space="preserve">
+	<value>موافق</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+	<value>إلغاء</value>
+  </data>
+  <data name="Login" xml:space="preserve">
+	<value>تسجيل الدخول</value>
+  </data>
+  <data name="LoginButton" xml:space="preserve">
+	<value>تسجيل الدخول</value>
+  </data>
+  <data name="Username" xml:space="preserve">
+	<value>اسم المستخدم:</value>
+  </data>
+  <data name="Password" xml:space="preserve">
+	<value>كلمة المرور:</value>
+  </data>
+  <data name="RememberLogin" xml:space="preserve">
+	<value>تذكر تسجيل الدخول</value>
+  </data>
+  <data name="StartPage_Title1" xml:space="preserve">
+	<value>حل واحد</value>
+  </data>
+  <data name="StartPage_Title2" xml:space="preserve">
+	<value>لشركتك</value>
+  </data>
+  <data name="RegisteredAt" xml:space="preserve">
+	<value>مسجل لدى:</value>
+  </data>
+  <data name="AddCompany" xml:space="preserve">
+	<value>إضافة شركة</value>
+  </data>
+  <data name="AddAnotherCompany" xml:space="preserve">
+	<value>إضافة شركة أخرى</value>
+  </data>
+  <data name="SwitchCompany" xml:space="preserve">
+	<value>تبديل الشركة</value>
+  </data>
+  <data name="Settings_Language" xml:space="preserve">
+	<value>اللغة</value>
+  </data>
+  <data name="Settings_Back" xml:space="preserve">
+	<value>رجوع</value>
+  </data>
+  <data name="Settings_Title" xml:space="preserve">
+	<value>الإعدادات</value>
+  </data>
+  <data name="Settings_OpenUploads_Title" xml:space="preserve">
+	<value>بيانات لم تُرسل بعد</value>
+  </data>
+  <data name="Settings_Positionen" xml:space="preserve">
+	<value>البنود: </value>
+  </data>
+  <data name="Settings_OpenUploads_Description" xml:space="preserve">
+	<value>يمكنك هنا رفع البيانات يدويًا التي لم تُرسل بسبب ضعف تغطية الشبكة.</value>
+  </data>
+  <data name="Settings_UploadNow" xml:space="preserve">
+	<value>رفع الآن</value>
+  </data>
+  <data name="Settings_NoOpenUploads" xml:space="preserve">
+	<value>لا توجد بيانات</value>
+  </data>
+  <data name="Settings_SyncInterval_Title" xml:space="preserve">
+	<value>الفاصل الزمني للمزامنة</value>
+  </data>
+  <data name="Settings_SyncInterval_Description" xml:space="preserve">
+	<value>حدد الفاصل الزمني لمزامنة البيانات المركزية.</value>
+  </data>
+  <data name="Settings_Hours" xml:space="preserve">
+	<value>ساعات</value>
+  </data>
+  <data name="Settings_Translation_Title" xml:space="preserve">
+	<value>الترجمة</value>
+  </data>
+  <data name="Settings_Translation_Description" xml:space="preserve">
+	<value>ترجمة عناوين الفئات ونصوص الخدمات إلى اللغة التالية:</value>
+  </data>
+  <data name="Settings_Translation_ControlledByBackend" xml:space="preserve">
+	<value>تم تحديد اللغة من قبل الإدارة المركزية!</value>
+  </data>
+  <data name="Settings_SendLog_Title" xml:space="preserve">
+	<value>إرسال سجلات التطبيق إلى الدعم</value>
+  </data>
+  <data name="Settings_SendLog_Description" xml:space="preserve">
+	<value>عند حدوث مشكلة، يمكنك إرسال سجلات التطبيق إلينا لتحليلها وتقييمها. وبذلك تساعدنا أيضًا على تطوير تطبيق أكثر استقرارًا لك.</value>
+  </data>
+  <data name="Settings_SendLog_Now" xml:space="preserve">
+	<value>إرسال الآن</value>
+  </data>
+  <data name="Settings_SendLog_IncludeCache" xml:space="preserve">
+	<value>الإرسال مع بيانات ذاكرة التخزين المؤقت</value>
+  </data>
+  <data name="Settings_SendLog_ConfirmTitle" xml:space="preserve">
+	<value>إرسال سجل الدعم</value>
+  </data>
+  <data name="Settings_SendLog_ConfirmMessage" xml:space="preserve">
+	<value>هل تريد إرسال بيانات السجل إلى الدعم الآن؟</value>
+  </data>
+  <data name="Settings_SendLog_ConfirmAccept" xml:space="preserve">
+	<value>إرسال</value>
+  </data>
+  <data name="Settings_SendLog_ConfirmCancel" xml:space="preserve">
+	<value>إلغاء</value>
+  </data>
+  <data name="Settings_SendLog_Error" xml:space="preserve">
+	<value>خطأ</value>
+  </data>
+  <data name="Settings_SendLog_ErrorMessage" xml:space="preserve">
+	<value>تعذر إرسال بيانات السجل.</value>
+  </data>
+  <data name="StartPage_LeftBlock" xml:space="preserve">
+	<value>كل ما يتعلق بالعقارات لخدمات&#13;
+صيانة المباني&#13;
+العناية بالعقارات&#13;
+تنظيف المباني&#13;
+الزراعة وتنسيق الحدائق&#13;
+إدارة المرافق&#13;
+مقدمي الخدمات&#13;
+وغيرها الكثير...</value>
+  </data>
+  <data name="StartPage_RightBlock" xml:space="preserve">
+	<value>تحكم أكبر&#13;
+تصرف أسرع&#13;
+جهد أقل&#13;
+أثر أكبر&#13;
+حضور أفضل&#13;
+كل شيء من مصدر واحد&#13;
+والمزيد&#13;
+من الإمكانات...</value>
+  </data>
+  <data name="StartPage_ThankYouForInterest" xml:space="preserve">
+	<value>شكرًا لاهتمامك</value>
+  </data>
+  <data name="StartPage_AppUsageInfo" xml:space="preserve">
+	<value>لا يمكن استخدام هذا التطبيق إلا مع تطبيقنا الرئيسي. لاستخدامه تحتاج إلى رمز QR خاص بشركتك منا. تحصل على هذا الرمز فقط بصفتك عضوًا في iPM-Cloud.</value>
+  </data>
+  <data name="StartPage_LearnMore" xml:space="preserve">
+	<value>اعرف المزيد على www.iPM-Cloud.de</value>
+  </data>
+  <data name="StartPage_ScanQrCode" xml:space="preserve">
+	<value>امسح رمز QR الخاص بك الآن</value>
+  </data>
+  <data name="StartPage_MultipleCompanies" xml:space="preserve">
+	<value>أنت تعمل لدى عدة شركات</value>
+  </data>
+  <data name="StartPage_OpenUploadsWarning_Title" xml:space="preserve">
+	<value>توجد عمليات رفع معلقة!</value>
+  </data>
+  <data name="StartPage_OpenUploadsWarning_Description" xml:space="preserve">
+	<value>ارفع البيانات قبل التبديل!</value>
+  </data>
+  <data name="StartPage_SwitchCompany_Description1" xml:space="preserve">
+	<value>اختر شركة مسجلة تريد العمل لديها الآن أو أضف شركة أخرى.</value>
+  </data>
+  <data name="StartPage_SwitchCompany_Description2" xml:space="preserve">
+	<value>قبل التبديل يجب إكمال جميع الأعمال ورفع بياناتها!</value>
+  </data>
+  <data name="StartPage_RegisteredCompaniesInApp" xml:space="preserve">
+	<value>الشركات المسجلة بالفعل في تطبيقك</value>
+  </data>
+  <data name="StartPage_DataImport_Title" xml:space="preserve">
+	<value>استيراد البيانات (مرة واحدة)</value>
+  </data>
+  <data name="StartPage_DataImport_Description1" xml:space="preserve">
+	<value>يتم نقل البيانات من الإصدار السابق إلى الإصدار الجديد 3.x.x.</value>
+  </data>
+  <data name="StartPage_DataImport_Description2" xml:space="preserve">
+	<value>يرجى الانتظار حتى يتم ترحيل البيانات.</value>
+  </data>
+  <data name="StartPage_PleaseWaitDoNotClose" xml:space="preserve">
+	<value>يرجى الانتظار - لا تغلق التطبيق</value>
+  </data>
+  <data name="StartPage_MigrationWillUnlock" xml:space="preserve">
+	<value>سنفتح النافذة بمجرد اكتمال الترحيل</value>
+  </data>
+  <data name="StartPage_GpsLocation_Title" xml:space="preserve">
+	<value>موقع GPS</value>
+  </data>
+  <data name="StartPage_GpsLocation_Description" xml:space="preserve">
+	<value>نود إعلامك بأن هذا التطبيق يجمع بيانات الموقع عبر GPS ويتيحها لشركتك.
+
+يتم جمع بيانات الموقع أثناء استخدام التطبيق وفي الخلفية عند إغلاقه أو عدم استخدامه.
+
+تحتاج شركتك إلى هذه البيانات لتحديد إمكانية تكليفك بمهام طارئة في المناطق القريبة.
+
+تساعدك بيانات GPS أيضًا على التنقل إلى موقع العمل من قائمة المهام.
+
+لا تُستخدم بيانات الموقع هذه للإعلانات أو إعلانات الدعم.</value>
+  </data>
+  <data name="StartPage_QrInvalid_Title" xml:space="preserve">
+	<value>رمز QR غير صالح!</value>
+  </data>
+  <data name="StartPage_QrInvalid_RegisterCompany" xml:space="preserve">
+	<value>لا يمكن استخدام رمز QR هذا لتسجيل الشركة في تطبيق iPM-Cloud.</value>
+  </data>
+  <data name="StartPage_QrInvalid_AddCompany" xml:space="preserve">
+	<value>لا يمكن استخدام رمز QR هذا لتسجيل شركة أخرى في تطبيق iPM-Cloud.</value>
+  </data>
+  <data name="StartPage_QrNotRecognized_Title" xml:space="preserve">
+	<value>لم يتم التعرف على رمز QR!</value>
+  </data>
+  <data name="StartPage_QrNotRecognizedOrExists_Title" xml:space="preserve">
+	<value>لم يتم التعرف على رمز QR أو أنه موجود بالفعل!</value>
+  </data>
+  <data name="Common_OK" xml:space="preserve">
+	<value>موافق</value>
+  </data>
+  <data name="Common_Cancel" xml:space="preserve">
+	<value>إلغاء</value>
+  </data>
+  <data name="StartPage_RemoveCompany_Title" xml:space="preserve">
+	<value>إزالة الشركة؟</value>
+  </data>
+  <data name="StartPage_RemoveCompany_Message" xml:space="preserve">
+	<value>
+
+هل تريد حقًا إزالة الشركة المحددة من تطبيقك؟</value>
+  </data>
+  <data name="StartPage_RemoveCompany_Accept" xml:space="preserve">
+	<value>إزالة الآن</value>
+  </data>
+  <data name="StartPage_NoInternet_Title" xml:space="preserve">
+	<value>لا يوجد اتصال بالإنترنت!</value>
+  </data>
+  <data name="StartPage_NoInternet_Message" xml:space="preserve">
+	<value>تحتاج إلى اتصال بالإنترنت لتنفيذ هذا الإجراء!</value>
+  </data>
+  <data name="StartPage_LoginError_Title" xml:space="preserve">
+	<value>خطأ!</value>
+  </data>
+  <data name="StartPage_LoginError_Message" xml:space="preserve">
+	<value>حدث خطأ أثناء تسجيل الدخول. يرجى المحاولة مرة أخرى!</value>
+  </data>
+  <data name="StartPage_AddCompany_Title" xml:space="preserve">
+	<value>إضافة شركة؟</value>
+  </data>
+  <data name="StartPage_AddCompany_Message" xml:space="preserve">
+	<value>هل تريد حقًا تسجيل شركة أخرى؟
+
+عند تسجيل عدة شركات يمكنك اختيار الشركة التي تعمل لديها حاليًا.
+
+يجب إكمال الأعمال والخدمات في إحدى الشركات قبل العمل لدى شركة مسجلة أخرى.</value>
+  </data>
+  <data name="StartPage_DeleteRegistration_Title" xml:space="preserve">
+	<value>حذف التسجيل؟</value>
+  </data>
+  <data name="StartPage_DeleteRegistration_Message" xml:space="preserve">
+	<value>هل أنت متأكد من رغبتك في حذف هذا التسجيل؟
+
+</value>
+  </data>
+  <data name="StartPage_DeleteRegistration_Accept" xml:space="preserve">
+	<value>حذف الآن</value>
+  </data>
+  <data name="StartPage_LoginFailed_Title" xml:space="preserve">
+	<value>تعذر تسجيل الدخول!</value>
+  </data>
+  <data name="StartPage_LoginFailed_MustGoOnline" xml:space="preserve">
+	<value>خطأ: يلزم الاتصال بالإنترنت ولكن الاتصال غير ممكن!</value>
+  </data>
+  <data name="Common_Back" xml:space="preserve">
+	<value>رجوع</value>
+  </data>
+  <data name="MainPage_TextColon" xml:space="preserve">
+	<value>النص:</value>
+  </data>
+  <data name="MainPage_Orders" xml:space="preserve">
+	<value>أوامر العمل</value>
+  </data>
+  <data name="MainPage_LogFileSendFailedDetail" xml:space="preserve">
+	<value>تمت محاولة إرسال ملف سجل إلى دعم iPM-Cloud ولكن تعذر ذلك. يرجى التحقق من اتصالك بالإنترنت.</value>
+  </data>
+  <data name="MainPage_MyTimes" xml:space="preserve">
+	<value>أوقاتي</value>
+  </data>
+  <data name="MainPage_Max3Images" xml:space="preserve">
+	<value>3 صور كحد أقصى</value>
+  </data>
+  <data name="MainPage_Todos" xml:space="preserve">
+	<value>المهام</value>
+  </data>
+  <data name="MainPage_FinishOpenExecutionsQuestion" xml:space="preserve">
+	<value>هل تريد إنهاء الأعمال المفتوحة الآن؟ </value>
+  </data>
+  <data name="MainPage_Checklists" xml:space="preserve">
+	<value>قوائم التحقق</value>
+  </data>
+  <data name="MainPage_Synchronize" xml:space="preserve">
+	<value>مزامنة</value>
+  </data>
+  <data name="MainPage_ChoosePositions" xml:space="preserve">
+	<value>اختيار البنود</value>
+  </data>
+  <data name="MainPage_Select" xml:space="preserve">
+	<value>اختيار</value>
+  </data>
+  <data name="MainPage_ViewSelection" xml:space="preserve">
+	<value>عرض الاختيار</value>
+  </data>
+  <data name="MainPage_StayInNetworkRange" xml:space="preserve">
+	<value>يرجى البقاء ضمن نطاق تغطية الشبكة أو Wi-Fi!</value>
+  </data>
+  <data name="MainPage_Since" xml:space="preserve">
+	<value>منذ</value>
+  </data>
+  <data name="MainPage_SelectPersonForPlannedWorks" xml:space="preserve">
+	<value>اختر الشخص الذي تريد عرض أعماله المخططة:</value>
+  </data>
+  <data name="MainPage_PleaseMakeSelection" xml:space="preserve">
+	<value>يرجى الاختيار!</value>
+  </data>
+  <data name="MainPage_EndOfWork" xml:space="preserve">
+	<value>نهاية الدوام</value>
+  </data>
+  <data name="MainPage_Ticket_Upper" xml:space="preserve">
+	<value>تذكرة</value>
+  </data>
+  <data name="MainPage_All" xml:space="preserve">
+	<value>الكل</value>
+  </data>
+  <data name="MainPage_Paused" xml:space="preserve">
+	<value>متوقف مؤقتًا</value>
+  </data>
+  <data name="MainPage_Pause" xml:space="preserve">
+	<value>استراحة</value>
+  </data>
+  <data name="MainPage_FinishNow" xml:space="preserve">
+	<value>إنهاء الآن</value>
+  </data>
+  <data name="MainPage_Apply_Upper" xml:space="preserve">
+	<value>اعتماد</value>
+  </data>
+  <data name="MainPage_SettingsAndMore" xml:space="preserve">
+	<value>الإعدادات وأخرى</value>
+  </data>
+  <data name="MainPage_BookNow_Upper" xml:space="preserve">
+	<value>تسجيل الآن</value>
+  </data>
+  <data name="MainPage_AboutIpmCloud" xml:space="preserve">
+	<value>حول iPM-Cloud(c)</value>
+  </data>
+  <data name="MainPage_DecideWhatToDo" xml:space="preserve">
+	<value>حدد هنا ما ستقوم به فعليًا.</value>
+  </data>
+  <data name="MainPage_Finish_Upper" xml:space="preserve">
+	<value>إكمال</value>
+  </data>
+  <data name="MainPage_SubmitChecklist" xml:space="preserve">
+	<value>تسليم قائمة التحقق</value>
+  </data>
+  <data name="MainPage_Login" xml:space="preserve">
+	<value>تسجيل الدخول</value>
+  </data>
+  <data name="MainPage_Rebook" xml:space="preserve">
+	<value>إضافة تسجيل</value>
+  </data>
+  <data name="MainPage_Done" xml:space="preserve">
+	<value>مكتمل</value>
+  </data>
+  <data name="MainPage_Complete" xml:space="preserve">
+	<value>إكمال</value>
+  </data>
+  <data name="MainPage_ChooseCategory" xml:space="preserve">
+	<value>اختيار الفئة</value>
+  </data>
+  <data name="MainPage_AllMandatoryQuestionsRequired" xml:space="preserve">
+	<value>يجب الإجابة عن جميع الأسئلة الإلزامية!</value>
+  </data>
+  <data name="MainPage_MyBookedTimes" xml:space="preserve">
+	<value>أوقاتي المسجلة</value>
+  </data>
+  <data name="MainPage_More" xml:space="preserve">
+	<value>المزيد</value>
+  </data>
+  <data name="MainPage_DeleteChecklistQuestion" xml:space="preserve">
+	<value>حذف قائمة التحقق؟</value>
+  </data>
+  <data name="MainPage_AddPhotosFromGalleryOrCamera" xml:space="preserve">
+	<value>أضف صورًا من المعرض أو مباشرة عبر الكاميرا.</value>
+  </data>
+  <data name="MainPage_FinishExecutionsQuestion" xml:space="preserve">
+	<value>هل تريد حقًا إنهاء أعمالك الآن؟</value>
+  </data>
+  <data name="MainPage_Craftsman" xml:space="preserve">
+	<value>فني</value>
+  </data>
+  <data name="MainPage_SyncColon" xml:space="preserve">
+	<value>المزامنة:</value>
+  </data>
+  <data name="MainPage_MayTakeMinutesDoNotTurnOff" xml:space="preserve">
+	<value>قد يستغرق هذا عدة دقائق! يرجى عدم الإغلاق!</value>
+  </data>
+  <data name="MainPage_Document_Upper" xml:space="preserve">
+	<value>توثيق</value>
+  </data>
+  <data name="MainPage_StartExecutionQuestion" xml:space="preserve">
+	<value>هل تريد حقًا بدء تنفيذ البنود المحددة؟</value>
+  </data>
+  <data name="MainPage_FinishTicket_Upper" xml:space="preserve">
+	<value>إغلاق التذكرة</value>
+  </data>
+  <data name="MainPage_Optional" xml:space="preserve">
+	<value>اختيارية</value>
+  </data>
+  <data name="MainPage_CurrentlyWorkingOn" xml:space="preserve">
+	<value>ما تعمل عليه حاليًا</value>
+  </data>
+  <data name="MainPage_ScanQrCode" xml:space="preserve">
+	<value>مسح رمز QR</value>
+  </data>
+  <data name="MainPage_Last" xml:space="preserve">
+	<value>آخر مرة</value>
+  </data>
+  <data name="MainPage_Settings" xml:space="preserve">
+	<value>الإعدادات</value>
+  </data>
+  <data name="MainPage_Current" xml:space="preserve">
+	<value>حاليًا</value>
+  </data>
+  <data name="MainPage_PointCameraAtQrCode" xml:space="preserve">
+	<value>وجه الكاميرا نحو رمز QR.</value>
+  </data>
+  <data name="MainPage_OpenPlural" xml:space="preserve">
+	<value>مفتوحة</value>
+  </data>
+  <data name="MainPage_Monday" xml:space="preserve">
+	<value>الاثنين</value>
+  </data>
+  <data name="MainPage_DeleteNow_Upper" xml:space="preserve">
+	<value>حذف الآن</value>
+  </data>
+  <data name="MainPage_OnDemand" xml:space="preserve">
+	<value>حسب الحاجة</value>
+  </data>
+  <data name="MainPage_Positions" xml:space="preserve">
+	<value>البنود</value>
+  </data>
+  <data name="MainPage_InProgress" xml:space="preserve">
+	<value>قيد التنفيذ</value>
+  </data>
+  <data name="MainPage_BackToLogin" xml:space="preserve">
+	<value>العودة إلى تسجيل الدخول</value>
+  </data>
+  <data name="MainPage_OpenDue" xml:space="preserve">
+	<value>مفتوحة / مستحقة</value>
+  </data>
+  <data name="MainPage_Open" xml:space="preserve">
+	<value>مفتوح</value>
+  </data>
+  <data name="MainPage_SelectPerson" xml:space="preserve">
+	<value>اختيار شخص</value>
+  </data>
+  <data name="MainPage_WorksServices" xml:space="preserve">
+	<value>الأعمال / الخدمات</value>
+  </data>
+  <data name="MainPage_OpenExecutionsWarning" xml:space="preserve">
+	<value>لديك أعمال لم تُنهَ بعد. يجب إنهاء البنود المفتوحة في العقار المعني قبل مغادرته!</value>
+  </data>
+  <data name="MainPage_MyTour" xml:space="preserve">
+	<value>جولتي</value>
+  </data>
+  <data name="MainPage_EditChecklist" xml:space="preserve">
+	<value>تحرير قائمة التحقق</value>
+  </data>
+  <data name="MainPage_LastObject" xml:space="preserve">
+	<value>آخر عقار:</value>
+  </data>
+  <data name="MainPage_LeaveObject_Upper" xml:space="preserve">
+	<value>مغادرة العقار</value>
+  </data>
+  <data name="MainPage_CounterReadings" xml:space="preserve">
+	<value>قراءات العدادات</value>
+  </data>
+  <data name="MainPage_ControlTasks" xml:space="preserve">
+	<value>مهام التفتيش</value>
+  </data>
+  <data name="MainPage_Products" xml:space="preserve">
+	<value>المنتجات</value>
+  </data>
+  <data name="MainPage_SendLogDataQuestion" xml:space="preserve">
+	<value>بهذا ترسل بيانات السجل إلى دعم iPM-Cloud لتحليل المشكلات. هل تريد حقًا إرسال هذه البيانات الآن؟</value>
+  </data>
+  <data name="MainPage_Order_Upper" xml:space="preserve">
+	<value>أمر عمل</value>
+  </data>
+  <data name="MainPage_FinishNowQuestion" xml:space="preserve">
+	<value>إنهاء الآن؟</value>
+  </data>
+  <data name="MainPage_OneMomentPlease" xml:space="preserve">
+	<value>لحظة من فضلك</value>
+  </data>
+  <data name="MainPage_AllAnswersLost" xml:space="preserve">
+	<value>ستفقد جميع الإجابات التي أدخلتها حتى الآن!</value>
+  </data>
+  <data name="MainPage_ReadToday" xml:space="preserve">
+	<value>تمت القراءة اليوم</value>
+  </data>
+  <data name="MainPage_FinishTicketQuestion" xml:space="preserve">
+	<value>هل تريد حقًا إغلاق هذه التذكرة الآن؟</value>
+  </data>
+  <data name="MainPage_PlannedTasks" xml:space="preserve">
+	<value>المهام المخططة</value>
+  </data>
+  <data name="MainPage_Status0Of0" xml:space="preserve">
+	<value>الحالة: 0 من 0</value>
+  </data>
+  <data name="MainPage_PutOut_Upper" xml:space="preserve">
+	<value>إخراج الحاويات</value>
+  </data>
+  <data name="MainPage_TicketsTrailingSpace" xml:space="preserve">
+	<value>التذاكر </value>
+  </data>
+  <data name="MainPage_ChecklistTimeTrackedInfo" xml:space="preserve">
+	<value>عند بدء قائمة التحقق يتم قياس وقت العمل أيضًا. لذلك ينبغي إكمالها في جلسة عمل واحدة.</value>
+  </data>
+  <data name="MainPage_SendToSupport" xml:space="preserve">
+	<value>إرسال إلى الدعم (iPM-Cloud)</value>
+  </data>
+  <data name="MainPage_Categories" xml:space="preserve">
+	<value>الفئات</value>
+  </data>
+  <data name="MainPage_Close_Upper" xml:space="preserve">
+	<value>إغلاق</value>
+  </data>
+  <data name="MainPage_ChangeWastePosition_Upper" xml:space="preserve">
+	<value>تغيير موقع حاويات النفايات</value>
+  </data>
+  <data name="MainPage_DueWithin7Days" xml:space="preserve">
+	<value>مستحقة خلال 7 أيام</value>
+  </data>
+  <data name="MainPage_PutIn_Upper" xml:space="preserve">
+	<value>إعادة الحاويات إلى مكانها</value>
+  </data>
+  <data name="MainPage_EgWinterService" xml:space="preserve">
+	<value>مثل خدمة إزالة الثلوج</value>
+  </data>
+  <data name="MainPage_ChecklistColon" xml:space="preserve">
+	<value>قائمة التحقق:</value>
+  </data>
+  <data name="MainPage_PastOpen" xml:space="preserve">
+	<value>المهام السابقة المفتوحة</value>
+  </data>
+  <data name="MainPage_ObjectSelection" xml:space="preserve">
+	<value>اختيار العقار</value>
+  </data>
+  <data name="MainPage_Reload" xml:space="preserve">
+	<value>إعادة التحميل</value>
+  </data>
+  <data name="MainPage_StartNow_Upper" xml:space="preserve">
+	<value>بدء الآن</value>
+  </data>
+  <data name="MainPage_CraftsmanListForObjects" xml:space="preserve">
+	<value>قائمة الفنيين للعقارات</value>
+  </data>
+  <data name="MainPage_Object" xml:space="preserve">
+	<value>العقار</value>
+  </data>
+  <data name="MainPage_ToSelectedObject" xml:space="preserve">
+	<value>للعقار المحدد</value>
+  </data>
+  <data name="MainPage_SelectDay" xml:space="preserve">
+	<value>اختيار اليوم</value>
+  </data>
+  <data name="MainPage_SelectWorks" xml:space="preserve">
+	<value>اختيار الأعمال</value>
+  </data>
+  <data name="MainPage_FinishNow_Upper" xml:space="preserve">
+	<value>إكمال الآن</value>
+  </data>
+  <data name="MainPage_CorrectWastePosition" xml:space="preserve">
+	<value>إذا كان موقع حاويات النفايات مختلفًا عن المتوقع، يمكنك تصحيحه هنا.</value>
+  </data>
+  <data name="MainPage_EditChecklistNowQuestion" xml:space="preserve">
+	<value>هل تريد تحرير قائمة التحقق الآن؟</value>
+  </data>
+  <data name="MainPage_PrivacyImprint" xml:space="preserve">
+	<value>حماية البيانات والبيانات القانونية</value>
+  </data>
+  <data name="MainPage_AdditionalInformation" xml:space="preserve">
+	<value>معلومات إضافية</value>
+  </data>
+  <data name="MainPage_Description" xml:space="preserve">
+	<value>الوصف</value>
+  </data>
+  <data name="MainPage_UploadBeforeCompanySwitch" xml:space="preserve">
+	<value>ارفع البيانات قبل تبديل الشركة!</value>
+  </data>
+  <data name="MainPage_DataSyncing" xml:space="preserve">
+	<value>تتم مزامنة البيانات</value>
+  </data>
+  <data name="MainPage_Done_Upper" xml:space="preserve">
+	<value>تم</value>
+  </data>
+  <data name="MainPage_DoNotCloseWaitForSync" xml:space="preserve">
+	<value>لا تغلق التطبيق، انتظر حتى تكتمل المزامنة.</value>
+  </data>
+  <data name="MainPage_CounterColon" xml:space="preserve">
+	<value>العداد:</value>
+  </data>
+  <data name="MainPage_RebookNow_Upper" xml:space="preserve">
+	<value>إضافة تسجيل الآن</value>
+  </data>
+  <data name="MainPage_CompletedToday" xml:space="preserve">
+	<value>المكتملة اليوم</value>
+  </data>
+  <data name="MainPage_InfoNote" xml:space="preserve">
+	<value>للعلم!</value>
+  </data>
+  <data name="MainPage_SyncFailed" xml:space="preserve">
+	<value>فشلت المزامنة!</value>
+  </data>
+  <data name="MainPage_ShowAll" xml:space="preserve">
+	<value>عرض الكل</value>
+  </data>
+  <data name="MainPage_DirectBookWithoutScan_Upper" xml:space="preserve">
+	<value>تسجيل مباشر دون مسح</value>
+  </data>
+  <data name="MainPage_CancelDeleteChecklistQuestion" xml:space="preserve">
+	<value>هل تريد حقًا إلغاء قائمة التحقق المفتوحة وحذفها؟</value>
+  </data>
+  <data name="MainPage_BookDirectServiceInfo" xml:space="preserve">
+	<value>يمكنك هنا تسجيل خدمة مباشرة دون مسح رمز العقار عند الدخول والخروج.</value>
+  </data>
+  <data name="MainPage_YourSelection_Upper" xml:space="preserve">
+	<value>اختيارك</value>
+  </data>
+  <data name="MainPage_PhotoNote" xml:space="preserve">
+	<value>صورة / ملاحظة</value>
+  </data>
+  <data name="MainPage_CurrentWorks" xml:space="preserve">
+	<value>الأعمال الحالية</value>
+  </data>
+  <data name="MainPage_DoNotCloseAppDuringDownload" xml:space="preserve">
+	<value>لا تغلق التطبيق ولا تضعه في الخلفية! يجب أن يكتمل التنزيل دون مشاكل!</value>
+  </data>
+  <data name="MainPage_SendNow_Upper" xml:space="preserve">
+	<value>إرسال الآن</value>
+  </data>
+  <data name="MainPage_CancelScan" xml:space="preserve">
+	<value>إلغاء المسح</value>
+  </data>
+  <data name="MainPage_StartChecklistNowQuestion" xml:space="preserve">
+	<value>بدء قائمة التحقق الآن؟</value>
+  </data>
+  <data name="MainPage_RestartNow_Upper" xml:space="preserve">
+	<value>إعادة البدء الآن</value>
+  </data>
+  <data name="MainPage_SearchResultLimited30" xml:space="preserve">
+	<value>نتائج البحث محدودة بـ 30 عقارًا كحد أقصى</value>
+  </data>
+  <data name="MainPage_Cancel_Upper" xml:space="preserve">
+	<value>إلغاء</value>
+  </data>
+  <data name="MainPage_Next_Upper" xml:space="preserve">
+	<value>متابعة</value>
+  </data>
+  <data name="MainPage_AndSave" xml:space="preserve">
+	<value>وحفظ</value>
+  </data>
+  <data name="MainPage_Worker" xml:space="preserve">
+	<value>عامل</value>
+  </data>
+  <data name="MainPage_DueTasks" xml:space="preserve">
+	<value>المهام المستحقة</value>
+  </data>
+  <data name="MainPage_AddedToQuestion" xml:space="preserve">
+	<value>ستتم الإضافة إلى السؤال التالي:</value>
+  </data>
+  <data name="MainPage_DataTranslating" xml:space="preserve">
+	<value>تتم ترجمة البيانات</value>
+  </data>
+  <data name="MainPage_CurrentTicket" xml:space="preserve">
+	<value>التذكرة الحالية</value>
+  </data>
+  <data name="MainPage_ToCurrentExecutions" xml:space="preserve">
+	<value>للأعمال الحالية</value>
+  </data>
+  <data name="MainPage_Total" xml:space="preserve">
+	<value>الإجمالي</value>
+  </data>
+  <data name="MainPage_Counter" xml:space="preserve">
+	<value>العدادات</value>
+  </data>
+  <data name="MainPage_Menu_Upper" xml:space="preserve">
+	<value>القائمة</value>
+  </data>
+  <data name="MainPage_ScanObject" xml:space="preserve">
+	<value>مسح رمز العقار</value>
+  </data>
+  <data name="MainPage_SendToSupportFailed" xml:space="preserve">
+	<value>فشل الإرسال إلى دعم iPM-Cloud!</value>
+  </data>
+  <data name="MainPage_ScanningAutomatic" xml:space="preserve">
+	<value>يتم المسح تلقائيًا</value>
+  </data>
+  <data name="MainPage_TranslationColon" xml:space="preserve">
+	<value>الترجمة:</value>
+  </data>
+  <data name="MainPage_SearchObject" xml:space="preserve">
+	<value>البحث عن عقار:</value>
+  </data>
+  <data name="MainPage_OriginalObjectNotScanned" xml:space="preserve">
+	<value>لم يتم مسح رمز العقار الأصلي عند إنهاء الأعمال الأخيرة!</value>
+  </data>
+  <data name="MainPage_Signature" xml:space="preserve">
+	<value>التوقيع</value>
+  </data>
+  <data name="MainPage_OpenUploadsExist" xml:space="preserve">
+	<value>توجد عمليات رفع معلقة!</value>
+  </data>
+  <data name="MainPage_StartManualSync" xml:space="preserve">
+	<value>بدء المزامنة اليدوية</value>
+  </data>
+  <data name="MainPage_NoneAvailable" xml:space="preserve">
+	<value>لا يوجد شيء!</value>
+  </data>
+  <data name="MainPage_MyPlanListNotLoaded" xml:space="preserve">
+	<value>قائمة خطتي: لم يتم تحميلها!</value>
+  </data>
+  <data name="MainPage_RebookQuestion" xml:space="preserve">
+	<value>إضافة تسجيل؟</value>
+  </data>
+  <data name="MainPage_Document" xml:space="preserve">
+	<value>توثيق</value>
+  </data>
+  <data name="Common_Back_Upper" xml:space="preserve">
+	<value>رجوع</value>
+  </data>
+  <data name="MainPage_GenericError_Title" xml:space="preserve">
+	<value>خطأ!</value>
+  </data>
+  <data name="MainPage_GenericError_Message" xml:space="preserve">
+	<value>حدث خطأ! يرجى إرسال سجل التطبيق إلينا عبر الإعدادات حتى نتمكن من تحليل المشكلة.</value>
+  </data>
+  <data name="MainPage_OpenWork_Title" xml:space="preserve">
+	<value>أعمال مفتوحة</value>
+  </data>
+  <data name="MainPage_ChecklistCannotBeEdited_Message" xml:space="preserve">
+	<value>لا يمكن تحرير قائمة التحقق! لا تزال هناك أعمال مفتوحة نشطة. يجب إنهاؤها أولًا.</value>
+  </data>
+  <data name="MainPage_Checklist_Title" xml:space="preserve">
+	<value>قائمة التحقق</value>
+  </data>
+  <data name="MainPage_ChecklistInProgress_Message" xml:space="preserve">
+	<value>لا يمكن بدء قائمة التحقق هذه لأنك تعمل حاليًا على قائمة أخرى ويجب إكمالها أولًا.</value>
+  </data>
+  <data name="MainPage_NotOnline_Title" xml:space="preserve">
+	<value>أنت غير متصل بالإنترنت!</value>
+  </data>
+  <data name="MainPage_NotOnline_ChecklistMessage" xml:space="preserve">
+	<value>لبدء قائمة التحقق يجب الاتصال بالإنترنت لتنزيل بياناتها!</value>
+  </data>
+  <data name="MainPage_ChecklistStartError_Title" xml:space="preserve">
+	<value>خطأ عند بدء قائمة التحقق!</value>
+  </data>
+  <data name="MainPage_ChecklistStartError_Message" xml:space="preserve">
+	<value>تعذر تنزيل بيانات قائمة التحقق! يرجى إرسال سجل التطبيق إلينا عبر الإعدادات وسنحاول تحليل المشكلة.</value>
+  </data>
+  <data name="MainPage_LimitReached_Title" xml:space="preserve">
+	<value>تم بلوغ الحد الأقصى</value>
+  </data>
+  <data name="MainPage_MaxThreePhotos_Message" xml:space="preserve">
+	<value>يُسمح بثلاث صور كحد أقصى</value>
+  </data>
+  <data name="MainPage_Error_Title" xml:space="preserve">
+	<value>خطأ</value>
+  </data>
+  <data name="MainPage_PhotoNotCaptured_Message" xml:space="preserve">
+	<value>تعذر التقاط الصورة.</value>
+  </data>
+  <data name="MainPage_CameraNotAvailable_Message" xml:space="preserve">
+	<value>الكاميرا غير متاحة</value>
+  </data>
+  <data name="MainPage_BackgroundDataUsage_Title" xml:space="preserve">
+	<value>استخدام البيانات في الخلفية</value>
+  </data>
+  <data name="MainPage_BackgroundDataUsage_Message" xml:space="preserve">
+	<value>استخدام البيانات في الخلفية معطل لتطبيق iPM-Cloud. لضمان عمل المزامنة والإشعارات بشكل موثوق، يرجى تفعيل خيار السماح باستخدام البيانات في الخلفية في إعدادات التطبيق.</value>
+  </data>
+  <data name="MainPage_OpenSettings" xml:space="preserve">
+	<value>فتح الإعدادات</value>
+  </data>
+  <data name="MainPage_Later" xml:space="preserve">
+	<value>لاحقًا</value>
+  </data>
+  <data name="MainPage_Hint_Title" xml:space="preserve">
+	<value>تنبيه</value>
+  </data>
+  <data name="MainPage_DontAskAgainQuestion_Message" xml:space="preserve">
+	<value>هل تريد عدم إظهار هذا التنبيه عند تشغيل التطبيق مستقبلًا؟</value>
+  </data>
+  <data name="MainPage_DontAskAgain" xml:space="preserve">
+	<value>عدم السؤال مجددًا</value>
+  </data>
+  <data name="MainPage_AskAgain" xml:space="preserve">
+	<value>متابعة السؤال</value>
+  </data>
+  <data name="MainPage_CameraPermissionDenied_Title" xml:space="preserve">
+	<value>تم رفض الوصول إلى الكاميرا</value>
+  </data>
+  <data name="MainPage_CameraPermissionDenied_Message" xml:space="preserve">
+	<value>يرجى السماح بالوصول إلى الكاميرا في الإعدادات.</value>
+  </data>
+  <data name="MainPage_ScanError_Title" xml:space="preserve">
+	<value>خطأ أثناء المسح!</value>
+  </data>
+  <data name="MainPage_ScanError_Message" xml:space="preserve">
+	<value>تعذرت قراءة رمز QR.</value>
+  </data>
+  <data name="MainPage_SettingsNotLoaded_Message" xml:space="preserve">
+	<value>تعذر تحميل الإعدادات.</value>
+  </data>
+  <data name="MainPage_QrNotRecognized_Title" xml:space="preserve">
+	<value>لم يتم التعرف على رمز QR!</value>
+  </data>
+  <data name="MainPage_QrWrongCompany_Message" xml:space="preserve">
+	<value>هذا رمز iPM-Cloud لكنه لا ينتمي إلى الشركة المسجلة! يرجى المحاولة مرة أخرى أو الاتصال بإدارتك المركزية.</value>
+  </data>
+  <data name="MainPage_QrNotUsable_Message" xml:space="preserve">
+	<value>لا يمكن استخدام رمز QR هذا. يرجى المحاولة مرة أخرى.</value>
+  </data>
+  <data name="MainPage_UnexpectedError_Message" xml:space="preserve">
+	<value>حدث خطأ غير متوقع.</value>
+  </data>
+  <data name="MainPage_TicketCloseError_Title" xml:space="preserve">
+	<value>خطأ عند إغلاق التذكرة!</value>
+  </data>
+  <data name="MainPage_OpenWorkTicketStart_Message" xml:space="preserve">
+	<value>لا تزال هناك أعمال جارية. لا يمكن بدء التذكرة. أنهِ أعمالك الجارية أولًا!</value>
+  </data>
+  <data name="MainPage_TicketUpdateFailed_Title" xml:space="preserve">
+	<value>فشل تحديث التذكرة!</value>
+  </data>
+  <data name="MainPage_TicketUpdateFailed_Message" xml:space="preserve">
+	<value>تعذر تحديث التذكرة. ربما لا توجد تغطية للشبكة. انتقل إلى منطقة تتوفر فيها التغطية وحاول تحديث التذكرة مرة أخرى.</value>
+  </data>
+  <data name="MainPage_NoTicketSelected_Message" xml:space="preserve">
+	<value>لم يتم اختيار تذكرة</value>
+  </data>
+  <data name="MainPage_MessageNotSent_Message" xml:space="preserve">
+	<value>تعذر إرسال الرسالة</value>
+  </data>
+  <data name="MainPage_PermissionRequired_Title" xml:space="preserve">
+	<value>الإذن مطلوب</value>
+  </data>
+  <data name="MainPage_CameraPermissionDeniedSettings_Message" xml:space="preserve">
+	<value>تم رفض الوصول إلى الكاميرا. يرجى تفعيل إذن الكاميرا في إعدادات التطبيق.</value>
+  </data>
+  <data name="MainPage_NotAvailable_Title" xml:space="preserve">
+	<value>غير متاح</value>
+  </data>
+  <data name="MainPage_CameraNotAvailableOnDevice_Message" xml:space="preserve">
+	<value>الكاميرا غير متاحة على هذا الجهاز</value>
+  </data>
+  <data name="MainPage_NotSupported_Title" xml:space="preserve">
+	<value>غير مدعوم</value>
+  </data>
+  <data name="MainPage_CameraNotSupported_Message" xml:space="preserve">
+	<value>الكاميرا غير مدعومة على هذا الجهاز</value>
+  </data>
+  <data name="MainPage_CameraPermissionNeeded_Message" xml:space="preserve">
+	<value>إذن الكاميرا مطلوب</value>
+  </data>
+  <data name="MainPage_PhotoCaptureFailed_Message" xml:space="preserve">
+	<value>تعذر التقاط الصورة: {0}</value>
+  </data>
+  <data name="MainPage_PhotoPermissionDeniedSettings_Message" xml:space="preserve">
+	<value>تم رفض الوصول إلى الصور. يرجى تفعيل إذن الصور في إعدادات التطبيق.</value>
+  </data>
+  <data name="MainPage_GalleryNotSupported_Message" xml:space="preserve">
+	<value>معرض الصور غير مدعوم على هذا الجهاز</value>
+  </data>
+  <data name="MainPage_PhotoPermissionNeeded_Message" xml:space="preserve">
+	<value>إذن الصور مطلوب</value>
+  </data>
+  <data name="MainPage_PhotoPickFailed_Message" xml:space="preserve">
+	<value>تعذر اختيار الصورة: {0}</value>
+  </data>
+  <data name="MainPage_ImageProcessingFailed_Message" xml:space="preserve">
+	<value>تعذرت معالجة الصورة: {0}</value>
+  </data>
+  <data name="MainPage_NotAllowed_Title" xml:space="preserve">
+	<value>غير مسموح</value>
+  </data>
+  <data name="MainPage_OwnMessagesOnly_Message" xml:space="preserve">
+	<value>يمكنك حذف رسائلك فقط</value>
+  </data>
+  <data name="MainPage_ConfirmDelete_Title" xml:space="preserve">
+	<value>تأكيد الحذف</value>
+  </data>
+  <data name="MainPage_ConfirmDeleteMessage_Message" xml:space="preserve">
+	<value>هل تريد حقًا حذف هذه الرسالة؟</value>
+  </data>
+  <data name="MainPage_Yes" xml:space="preserve">
+	<value>نعم</value>
+  </data>
+  <data name="MainPage_No" xml:space="preserve">
+	<value>لا</value>
+  </data>
+  <data name="MainPage_MessageDeleteFailedRetry_Message" xml:space="preserve">
+	<value>تعذر حذف الرسالة. يرجى المحاولة مرة أخرى لاحقًا.</value>
+  </data>
+  <data name="MainPage_MessageDeleteFailed_Message" xml:space="preserve">
+	<value>تعذر حذف الرسالة</value>
+  </data>
+  <data name="MainPage_ImagePreviewFailed_Message" xml:space="preserve">
+	<value>تعذر عرض معاينة الصورة</value>
+  </data>
+  <data name="MainPage_TranslationError_Message" xml:space="preserve">
+	<value>خطأ أثناء الترجمة: {0}</value>
+  </data>
+  <data name="MainPage_FetchNotPossible_Title" xml:space="preserve">
+	<value>تعذر الاسترجاع!</value>
+  </data>
+  <data name="MainPage_SelectObjectFirst_Message" xml:space="preserve">
+	<value>يرجى اختيار عقار أولًا قبل إضافة تسجيل للبنود.</value>
+  </data>
+  <data name="MainPage_ObjectHasNoOrders_Message" xml:space="preserve">
+	<value>لا توجد أوامر عمل للعقار المحدد.</value>
+  </data>
+  <data name="MainPage_RebookOpenFailed_Message" xml:space="preserve">
+	<value>خطأ عند فتح التسجيل الإضافي: {0}</value>
+  </data>
+  <data name="MainPage_NoObjectData_Message" xml:space="preserve">
+	<value>لا توجد بيانات للعقار. يرجى اختيار عقار.</value>
+  </data>
+  <data name="MainPage_NoOrdersAvailable_Message" xml:space="preserve">
+	<value>لا توجد أوامر عمل.</value>
+  </data>
+  <data name="MainPage_RebookListLoadFailed_Message" xml:space="preserve">
+	<value>خطأ عند تحميل قائمة التسجيل الإضافي: {0}</value>
+  </data>
+  <data name="MainPage_NoOrderSelected_Message" xml:space="preserve">
+	<value>لم يتم اختيار أمر عمل. يرجى إعادة تحميل البيانات.</value>
+  </data>
+  <data name="MainPage_CategoriesLoadFailed_Message" xml:space="preserve">
+	<value>خطأ عند تحميل الفئات: {0}</value>
+  </data>
+  <data name="MainPage_InvalidCategorySelected_Message" xml:space="preserve">
+	<value>تم اختيار فئة غير صالحة.</value>
+  </data>
+  <data name="MainPage_CategorySelectFailed_Message" xml:space="preserve">
+	<value>خطأ عند اختيار الفئة: {0}</value>
+  </data>
+  <data name="MainPage_NoCategorySelected_Message" xml:space="preserve">
+	<value>لم يتم اختيار فئة.</value>
+  </data>
+  <data name="MainPage_PositionsLoadFailed_Message" xml:space="preserve">
+	<value>خطأ عند تحميل البنود: {0}</value>
+  </data>
+  <data name="MainPage_ObjectCheckNotPossible_Title" xml:space="preserve">
+	<value>تعذر التحقق من العقار!</value>
+  </data>
+  <data name="MainPage_MustGoOnlineError_Message" xml:space="preserve">
+	<value>خطأ: يلزم الاتصال بالإنترنت ولكن الاتصال غير ممكن!</value>
+  </data>
+  <data name="MainPage_OnlineConnectionNotPossible_Message" xml:space="preserve">
+	<value>خطأ: تعذر الاتصال بالإنترنت!</value>
+  </data>
+  <data name="MainPage_TicketOrder_Title" xml:space="preserve">
+	<value>أمر عمل للتذكرة!</value>
+  </data>
+  <data name="MainPage_TicketOrderLoadFailed_Message" xml:space="preserve">
+	<value>خطأ: تعذر الاتصال بالإنترنت!&#13;
+&#13;
+حاول توصيل جهازك بالشبكة لتحميل أمر العمل الخاص بهذه التذكرة.&#13;
+&#13;
+ثم اضغط على «إعادة التحميل» مرة أخرى.</value>
+  </data>
+  <data name="MainPage_Attention_Title" xml:space="preserve">
+	<value>انتباه!</value>
+  </data>
+  <data name="MainPage_WorkStillActive_SelectObject_Message" xml:space="preserve">
+	<value>لا تزال هناك أعمال غير مكتملة نشطة. يرجى إنهاؤها قبل اختيار عقار آخر مباشرة.</value>
+  </data>
+  <data name="MainPage_WorkStillActive_SelectObjectOrChecklist_Message" xml:space="preserve">
+	<value>لا تزال هناك أعمال غير مكتملة نشطة. يرجى إنهاؤها قبل اختيار عقار آخر مباشرة أو تحرير قائمة تحقق.</value>
+  </data>
+  <data name="MainPage_TotalQuestions_Format" xml:space="preserve">
+	<value>إجمالي الأسئلة: {0}</value>
+  </data>
+  <data name="MainPage_OnlyOptionalPositionsActive_Message" xml:space="preserve">
+	<value>البنود والمنتجات الاختيارية فقط نشطة!</value>
+  </data>
+  <data name="MainPage_OnlyPlannedPositionsActive_Message" xml:space="preserve">
+	<value>البنود والمنتجات المخططة فقط نشطة!</value>
+  </data>
+  <data name="MainPage_OnlyProductsSelectedSoFar_Message" xml:space="preserve">
+	<value>تم اختيار المنتجات فقط حتى الآن!</value>
+  </data>
+  <data name="MainPage_MyPlan" xml:space="preserve">
+	<value>خطتي</value>
+  </data>
+  <data name="MainPage_OtherPlanListNotLoaded_Message" xml:space="preserve">
+	<value>قائمة خطة أخرى: تعذر تحميلها!</value>
+  </data>
+  <data name="MainPage_Reload" xml:space="preserve">
+	<value>إعادة التحميل</value>
+  </data>
+  <data name="MainPage_Worker" xml:space="preserve">
+	<value>عامل</value>
+  </data>
+  <data name="MainPage_MyPlanListNotLoadedYet_Message" xml:space="preserve">
+	<value>قائمة خطتي: تعذرت إعادة تحميلها حتى الآن!</value>
+  </data>
+  <data name="MainPage_MyPlanListFromCache_Format" xml:space="preserve">
+	<value>قائمة خطتي: ({0}) - تم استرجاعها من ذاكرة التخزين المؤقت!</value>
+  </data>
+  <data name="MainPage_MyPlanListNoData_Message" xml:space="preserve">
+	<value>قائمة خطتي: لا توجد بيانات!</value>
+  </data>
+  <data name="MainPage_PastOpen_Text" xml:space="preserve">
+	<value>السابقة&#13;
+المفتوحة</value>
+  </data>
+  <data name="MainPage_TodayDone_Text" xml:space="preserve">
+	<value>اليوم&#13;
+مكتملة</value>
+  </data>
+  <data name="MainPage_Open_Text" xml:space="preserve">
+	<value>مفتوح</value>
+  </data>
+  <data name="MainPage_TodayOpen_Text" xml:space="preserve">
+	<value>اليوم&#13;
+مفتوحة</value>
+  </data>
+  <data name="MainPage_OnDemand_Text" xml:space="preserve">
+	<value>حسب الحاجة</value>
+  </data>
+  <data name="MainPage_TodayDone2_Text" xml:space="preserve">
+	<value>المكتملة اليوم</value>
+  </data>
+  <data name="MainPage_Open2_Text" xml:space="preserve">
+	<value>مفتوحة</value>
+  </data>
+  <data name="MainPage_InProgress_Text" xml:space="preserve">
+	<value>قيد التنفيذ</value>
+  </data>
+  <data name="MainPage_Paused_Text" xml:space="preserve">
+	<value>متوقف مؤقتًا</value>
+  </data>
+  <data name="MainPage_ServiceCommentCombined_Format" xml:space="preserve">
+	<value>الخدمة: {0}&#13;
+الملاحظة: {1}</value>
+  </data>
+  <data name="MainPage_ShowAll_Text" xml:space="preserve">
+	<value>عرض الكل</value>
+  </data>
+  <data name="MainPage_ConfirmRebookSelection_Message" xml:space="preserve">
+	<value>هل تريد حقًا إضافة البنود المحددة إلى العمل الجاري الآن؟</value>
+  </data>
+  <data name="MainPage_EndWork_Title" xml:space="preserve">
+	<value>إنهاء العمل</value>
+  </data>
+  <data name="MainPage_ConfirmEndWork_Message" xml:space="preserve">
+	<value>هل تريد حقًا إنهاء العمل الجاري؟</value>
+  </data>
+  <data name="MainPage_EndNow_Upper" xml:space="preserve">
+	<value>إنهاء الآن</value>
+  </data>
+  <data name="MainPage_PauseWork_Title" xml:space="preserve">
+	<value>إيقاف العمل مؤقتًا</value>
+  </data>
+  <data name="MainPage_ConfirmPauseWork_Message" xml:space="preserve">
+	<value>هل تريد حقًا إيقاف العمل الجاري مؤقتًا؟</value>
+  </data>
+  <data name="MainPage_PauseNow_Upper" xml:space="preserve">
+	<value>إيقاف مؤقت الآن</value>
+  </data>
+  <data name="MainPage_SearchCraftsman_Label" xml:space="preserve">
+	<value>البحث عن فني:</value>
+  </data>
+  <data name="MainPage_SearchObject_Label" xml:space="preserve">
+	<value>البحث عن عقار:</value>
+  </data>
+  <data name="MainPage_SyncProgress_Format" xml:space="preserve">
+	<value>المزامنة ({0}%)</value>
+  </data>
+  <data name="MainPage_Comment_Title" xml:space="preserve">
+	<value>ملاحظة</value>
+  </data>
+  <data name="MainPage_AddImages_Title" xml:space="preserve">
+	<value>إضافة صور</value>
+  </data>
+  <data name="MainPage_ShowMine_Text" xml:space="preserve">
+	<value>عرض الخاصة بي</value>
+  </data>
+  <data name="MainPage_NoTickets_Text" xml:space="preserve">
+	<value>لا توجد تذاكر</value>
+  </data>
+  <data name="MainPage_ImportantInfo_Text" xml:space="preserve">
+	<value>معلومات مهمة</value>
+  </data>
+  <data name="MainPage_NoTitle_Text" xml:space="preserve">
+	<value>بلا عنوان</value>
+  </data>
+  <data name="MainPage_NoInformation_Text" xml:space="preserve">
+	<value>بلا معلومات</value>
+  </data>
+  <data name="MainPage_Immediately_Text" xml:space="preserve">
+	<value>فورًا</value>
+  </data>
+  <data name="MainPage_NoData_Text" xml:space="preserve">
+	<value>لا توجد بيانات</value>
+  </data>
+  <data name="MainPage_OrderNotFound_Format" xml:space="preserve">
+	<value>تعذر العثور على أمر العمل رقم {0}. يرجى المزامنة.</value>
+  </data>
+  <data name="MainPage_Order_Title" xml:space="preserve">
+	<value>أمر عمل</value>
+  </data>
+  <data name="MainPage_NoWork_Text" xml:space="preserve">
+	<value>لا توجد أعمال</value>
+  </data>
+  <data name="MainPage_NoCategoriesForOrder_Message" xml:space="preserve">
+	<value>لا توجد فئات أو أعمال لأمر العمل هذا.</value>
+  </data>
+  <data name="MainPage_Start_Label" xml:space="preserve">
+	<value>البداية: </value>
+  </data>
+  <data name="MainPage_End_Label" xml:space="preserve">
+	<value>النهاية: </value>
+  </data>
+  <data name="MainPage_CountdownDays_Format" xml:space="preserve">
+	<value>(خلال {0} ي{1})</value>
+  </data>
+  <data name="MainPage_CountdownDaysPlural_Suffix" xml:space="preserve">
+	<value></value>
+  </data>
+  <data name="MainPage_CountdownHours_Format" xml:space="preserve">
+	<value>(خلال {0} ساعة)</value>
+  </data>
+  <data name="MainPage_CountdownMinutes_Format" xml:space="preserve">
+	<value>(خلال {0} دقيقة)</value>
+  </data>
+  <data name="MainPage_MyPlanList_Format" xml:space="preserve">
+	<value>قائمة خطتي: {0}</value>
+  </data>
+  <data name="MainPage_OtherPlanList_Format" xml:space="preserve">
+	<value>قائمة خطة أخرى: {0}</value>
+  </data>
+  <data name="BuildingWSO_Select_Button" xml:space="preserve">
+	<value>اختيار</value>
+  </data>
+  <data name="BuildingWSO_Objects_Label" xml:space="preserve">
+	<value>العقارات: </value>
+  </data>
+  <data name="BuildingWSO_AsOf_Label" xml:space="preserve">
+	<value> - بتاريخ: </value>
+  </data>
+  <data name="BuildingWSO_PermissionProblem_Title" xml:space="preserve">
+	<value>مشكلة في الأذونات!</value>
+  </data>
+  <data name="BuildingWSO_GPS_Title" xml:space="preserve">
+	<value>GPS</value>
+  </data>
+  <data name="BuildingWSO_CurrentPositionNotDetermined_Message" xml:space="preserve">
+	<value>تعذر تحديد الموقع الحالي.</value>
+  </data>
+  <data name="NoticeModalPage_Stoermeldung_Title" xml:space="preserve">
+	<value>بلاغ عطل</value>
+  </data>
+  <data name="NoticeModalPage_Intro_Message" xml:space="preserve">
+	<value>أنشئ بلاغًا عن العقار. أضف صورًا من المعرض أو عبر الكاميرا.</value>
+  </data>
+  <data name="NoticeModalPage_ForPosition_Message" xml:space="preserve">
+	<value>ستتم إضافة الملاحظة إلى البند التالي:</value>
+  </data>
+  <data name="NoticeModalPage_BemerkungColon_Label" xml:space="preserve">
+	<value>ملاحظة:</value>
+  </data>
+  <data name="NoticeModalPage_InternalComment_Label" xml:space="preserve">
+	<value>ملاحظة داخلية</value>
+  </data>
+  <data name="NoticeModalPage_MaxFiveImages_Message" xml:space="preserve">
+	<value>5 صور كحد أقصى</value>
+  </data>
+  <data name="NoticeModalPage_AddNow_Upper" xml:space="preserve">
+	<value>إضافة الآن</value>
+  </data>
+  <data name="NoticeModalPage_AddCommentForArea_Message" xml:space="preserve">
+	<value>إضافة ملاحظة إلى المنطقة المحددة</value>
+  </data>
+  <data name="NoticeModalPage_MaxPhotosAllowed_Format" xml:space="preserve">
+	<value>يُسمح بـ {0} صور كحد أقصى</value>
+  </data>
+  <data name="DayOverPage_Back_Upper" xml:space="preserve">
+	<value>رجوع</value>
+  </data>
+  <data name="DayOverPage_Title" xml:space="preserve">
+	<value>توقف مؤقت / نهاية الدوام</value>
+  </data>
+  <data name="DayOverPage_ConfirmInfo_Message" xml:space="preserve">
+	<value>بهذا تؤكد إيقاف تسجيل وقت عملك الآن. وبذلك ينتهي الخط الزمني للعمل. إذا استأنفت العمل لاحقًا اليوم، ستظهر فجوة في الخط الزمني لعملك.</value>
+  </data>
+  <data name="DayOverPage_FeierabendForToday_Label" xml:space="preserve">
+	<value>نهاية الدوام لهذا اليوم</value>
+  </data>
+  <data name="DayOverPage_LastConfirmations_Message" xml:space="preserve">
+	<value>آخر 20 تأكيدًا لنهاية دوامك:</value>
+  </data>
+  <data name="DayOverPage_LastEntry_Prefix" xml:space="preserve">
+	<value>آخر مرة:   </value>
+  </data>
+  <data name="ObjectValuesBildModalPage_Title" xml:space="preserve">
+	<value>صورة العداد</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_TakePhoto_Title" xml:space="preserve">
+	<value>التقاط صورة للعداد</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_Comment_Label" xml:space="preserve">
+	<value>ملاحظة حول العداد:</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_NoImage_Message" xml:space="preserve">
+	<value>لا توجد صورة!</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_Cancel_Label" xml:space="preserve">
+	<value>إلغاء</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_SendNow_Label" xml:space="preserve">
+	<value>إرسال الآن</value>
+  </data>
+  <data name="ScanModalPage_Title" xml:space="preserve">
+	<value>مسح رمز QR</value>
+  </data>
+  <data name="ScanModalPage_CancelScan_Label" xml:space="preserve">
+	<value>إلغاء المسح</value>
+  </data>
+  <data name="ScanModalPage_Info_Message" xml:space="preserve">
+	<value>امسح رمز QR الخاص بالشركة لإضافتها إلى تطبيقك. </value>
+  </data>
+  <data name="SignatureModalPage_Back_Upper" xml:space="preserve">
+	<value>رجوع</value>
+  </data>
+  <data name="SignatureModalPage_Title" xml:space="preserve">
+	<value>التوقيع</value>
+  </data>
+  <data name="SignatureModalPage_PleaseSign_Label" xml:space="preserve">
+	<value>يرجى التوقيع</value>
+  </data>
+  <data name="SignatureModalPage_Clear_Upper" xml:space="preserve">
+	<value>مسح</value>
+  </data>
+  <data name="SignatureModalPage_Done_Upper" xml:space="preserve">
+	<value>تم</value>
+  </data>
+  <data name="SignatureModalPage_Clear_Label" xml:space="preserve">
+	<value>مسح</value>
+  </data>
+  <data name="StartPage_ReadAndUnderstood_Upper" xml:space="preserve">
+	<value>قرأت وفهمت</value>
+  </data>
+  <data name="TicketPage_Title" xml:space="preserve">
+	<value>التذاكر</value>
+  </data>
+  <data name="MainPage_OK_Label" xml:space="preserve">
+	<value>موافق</value>
+  </data>
+  <data name="MainPage_NewMessages_Title" xml:space="preserve">
+	<value>رسائل جديدة</value>
+  </data>
+  <data name="MainPage_Instruction_Label" xml:space="preserve">
+	<value>تعليمات</value>
+  </data>
+  <data name="MainPage_Edit_Label" xml:space="preserve">
+	<value>تحرير</value>
+  </data>
+  <data name="MainPage_Delete_Label" xml:space="preserve">
+	<value>حذف</value>
+  </data>
+  <data name="MainPage_PriorityHigh_Label" xml:space="preserve">
+	<value>الأولوية: عالية</value>
+  </data>
+  <data name="MainPage_SampleDate_Label" xml:space="preserve">
+	<value>التاريخ: 28.04.2023</value>
+  </data>
+  <data name="MainPage_Reply_Label" xml:space="preserve">
+	<value>رد</value>
+  </data>
+  <data name="MainPage_Accept_Label" xml:space="preserve">
+	<value>قبول</value>
+  </data>
+  <data name="MainPage_Reject_Label" xml:space="preserve">
+	<value>رفض</value>
+  </data>
+  <data name="MainPage_LoadCompletedServiceError_Message" xml:space="preserve">
+	<value>خطأ عند تحميل الخدمة المكتملة: </value>
+  </data>
+  <data name="ObjektDataWSO_Standort_Prefix" xml:space="preserve">
+	<value>الموقع: </value>
+  </data>
+  <data name="ObjektDataWSO_Eichjahr_Prefix" xml:space="preserve">
+	<value>سنة المعايرة: </value>
+  </data>
+  <data name="ObjektDataWSO_Zuletzt_Prefix" xml:space="preserve">
+	<value>آخر مرة:  </value>
+  </data>
+  <data name="ObjektDataWSO_Jahresendablesung_Label" xml:space="preserve">
+	<value>قراءة نهاية السنة</value>
+  </data>
+  <data name="ObjektDataWSO_Ablesung_Label" xml:space="preserve">
+	<value>قراءة العداد</value>
+  </data>
+  <data name="ObjektDataWSO_Erstablesung_Label" xml:space="preserve">
+	<value>القراءة الأولى</value>
+  </data>
+  <data name="ObjektDataWSO_Zwischenstand_Label" xml:space="preserve">
+	<value>قراءة مرحلية</value>
+  </data>
+  <data name="ObjektDataWSO_Zaehlerwechsel_Label" xml:space="preserve">
+	<value>استبدال العداد</value>
+  </data>
+  <data name="ObjektDataWSO_Auffuellung_Label" xml:space="preserve">
+	<value>إعادة التعبئة</value>
+  </data>
+  <data name="ObjektDataWSO_MieterNutzerwechsel_Label" xml:space="preserve">
+	<value>تغيير المستأجر / المستخدم</value>
+  </data>
+  <data name="ObjektDataWSO_Kontrolle_Label" xml:space="preserve">
+	<value>فحص</value>
+  </data>
+  <data name="ObjektDataWSO_JetztUebernehmen_Upper" xml:space="preserve">
+	<value>اعتماد الآن</value>
+  </data>
+  <data name="LeistungWSO_Direkterfassung_Prefix" xml:space="preserve">
+	<value>تسجيل مباشر: </value>
+  </data>
+  <data name="LeistungWSO_NotKnown_Text" xml:space="preserve">
+	<value>غير معروف!</value>
+  </data>
+  <data name="LeistungWSO_Zuletzt_Prefix" xml:space="preserve">
+	<value> --- آخر مرة: </value>
+  </data>
+  <data name="LeistungWSO_Remove_Text" xml:space="preserve">
+	<value>إزالة</value>
+  </data>
+  <data name="LeistungWSO_Count_Prefix" xml:space="preserve">
+	<value>العدد (</value>
+  </data>
+  <data name="LeistungWSO_Count_Suffix" xml:space="preserve">
+	<value>):</value>
+  </data>
+  <data name="LeistungWSO_CountInputHint_Text" xml:space="preserve">
+	<value>أدخل العدد عند الإنهاء!</value>
+  </data>
+  <data name="LeistungWSO_OnDemand_Text" xml:space="preserve">
+	<value>حسب الحاجة!</value>
+  </data>
+  <data name="LeistungWSO_Change_Upper" xml:space="preserve">
+	<value>تغيير</value>
+  </data>
+  <data name="LeistungWSO_NoPositionsInProgress_Text" xml:space="preserve">
+	<value>لا توجد بنود قيد التنفيذ.</value>
+  </data>
+  <data name="LeistungWSO_NoOrder_Text" xml:space="preserve">
+	<value>أمر العمل: لا يوجد أمر عمل</value>
+  </data>
+  <data name="LeistungWSO_Order_Prefix" xml:space="preserve">
+	<value>أمر العمل: </value>
+  </data>
+  <data name="LeistungWSO_Category_Prefix" xml:space="preserve">
+	<value>الفئة: </value>
+  </data>
+  <data name="LeistungWSO_CountSimple_Prefix" xml:space="preserve">
+	<value>العدد: </value>
+  </data>
+  <data name="LeistungWSO_CurrentlyInProgress_Text" xml:space="preserve">
+	<value>قيد التنفيذ حاليًا!</value>
+  </data>
+  <data name="LeistungWSO_Execution_Prefix" xml:space="preserve">
+	<value>التنفيذ </value>
+  </data>
+  <data name="LeistungWSO_Optional_Suffix" xml:space="preserve">
+	<value> (اختياري)</value>
+  </data>
+  <data name="LeistungWSO_NotExecutedYet_Text" xml:space="preserve">
+	<value>لم يتم تنفيذه حتى الآن!</value>
+  </data>
+  <data name="LeistungWSO_Overdue_Prefix" xml:space="preserve">
+	<value>متأخر منذ (أيام): </value>
+  </data>
+  <data name="LeistungWSO_DueToday_Text" xml:space="preserve">
+	<value>مستحق اليوم! </value>
+  </data>
+  <data name="LeistungWSO_DueInDays_Prefix" xml:space="preserve">
+	<value>يستحق بعد (أيام) </value>
+  </data>
+  <data name="KategorieWSO_NoCategorySync_Text" xml:space="preserve">
+	<value>لا توجد فئة - يرجى المزامنة يدويًا!</value>
+  </data>
+  <data name="KategorieWSO_Direkterfassung_Text" xml:space="preserve">
+	<value>تسجيل مباشر</value>
+  </data>
+  <data name="KategorieWSO_Type_Prefix" xml:space="preserve">
+	<value>النوع: </value>
+  </data>
+  <data name="KategorieWSO_Season_Summer_Text" xml:space="preserve">
+	<value>الموسم: الصيف</value>
+  </data>
+  <data name="KategorieWSO_Season_Winter_Text" xml:space="preserve">
+	<value>الموسم: الشتاء</value>
+  </data>
+  <data name="KategorieWSO_Season_Custom_Text" xml:space="preserve">
+	<value>الموسم: مخصص</value>
+  </data>
+  <data name="WSO_OrderNumber_Prefix" xml:space="preserve">
+	<value>رقم: </value>
+  </data>
+  <data name="AuftragWSO_Type_Prefix" xml:space="preserve">
+	<value>النوع: </value>
+  </data>
+  <data name="AuftragWSO_UpTo_Text" xml:space="preserve">
+	<value>حتى</value>
+  </data>
+  <data name="AuftragWSO_NoOrdersAvailable_Suffix" xml:space="preserve">
+	<value> :: لا توجد أوامر عمل متاحة. يرجى مزامنة البيانات.</value>
+  </data>
+  <data name="AuftragWSO_NoOrdersNoBuilding_Text" xml:space="preserve">
+	<value>لا توجد عقارات أو أوامر عمل متاحة. يرجى مزامنة البيانات.</value>
+  </data>
+  <data name="PersonWSO_Day_Label" xml:space="preserve">
+	<value>اليوم</value>
+  </data>
+  <data name="PersonWSO_Times_Label" xml:space="preserve">
+	<value>الأوقات</value>
+  </data>
+  <data name="PersonWSO_Pause_Label" xml:space="preserve">
+	<value>استراحة</value>
+  </data>
+  <data name="PersonWSO_NoTimesRetrieved_Text" xml:space="preserve">
+	<value>تعذر استرجاع الأوقات!</value>
+  </data>
+  <data name="Ticket_Priority_Low" xml:space="preserve">
+	<value>منخفضة</value>
+  </data>
+  <data name="Ticket_Priority_Normal" xml:space="preserve">
+	<value>عادية</value>
+  </data>
+  <data name="Ticket_Priority_High" xml:space="preserve">
+	<value>عالية</value>
+  </data>
+  <data name="Ticket_Priority_Emergency" xml:space="preserve">
+	<value>طارئة</value>
+  </data>
+  <data name="Ticket_Start_Prefix" xml:space="preserve">
+	<value>البداية: </value>
+  </data>
+  <data name="Ticket_End_Prefix" xml:space="preserve">
+	<value>النهاية: </value>
+  </data>
+</root>

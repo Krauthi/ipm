@@ -1,0 +1,1466 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Cealaigh</value>
+  </data>
+  <data name="Login" xml:space="preserve">
+    <value>Logáil isteach</value>
+  </data>
+  <data name="LoginButton" xml:space="preserve">
+    <value>LOGÁIL ISTEACH</value>
+  </data>
+  <data name="Username" xml:space="preserve">
+    <value>Ainm úsáideora:</value>
+  </data>
+  <data name="Password" xml:space="preserve">
+    <value>Pasfhocal:</value>
+  </data>
+  <data name="RememberLogin" xml:space="preserve">
+    <value>Cuimhnigh an logáil isteach</value>
+  </data>
+  <data name="StartPage_Title1" xml:space="preserve">
+    <value>Réiteach</value>
+  </data>
+  <data name="StartPage_Title2" xml:space="preserve">
+    <value>do do chuideachta</value>
+  </data>
+  <data name="RegisteredAt" xml:space="preserve">
+    <value>Cláraithe ag:</value>
+  </data>
+  <data name="AddCompany" xml:space="preserve">
+    <value>Cuir cuideachta leis</value>
+  </data>
+  <data name="AddAnotherCompany" xml:space="preserve">
+    <value>Cuir cuideachta eile leis</value>
+  </data>
+  <data name="SwitchCompany" xml:space="preserve">
+    <value>Athraigh cuideachta</value>
+  </data>
+  <data name="Settings_Language" xml:space="preserve">
+    <value>Teanga</value>
+  </data>
+  <data name="Settings_Back" xml:space="preserve">
+    <value>AR AIS</value>
+  </data>
+  <data name="Settings_Title" xml:space="preserve">
+    <value>Socruithe</value>
+  </data>
+  <data name="Settings_OpenUploads_Title" xml:space="preserve">
+    <value>Sonraí nár seoladh fós</value>
+  </data>
+  <data name="Settings_Positionen" xml:space="preserve">
+    <value>Poist: </value>
+  </data>
+  <data name="Settings_OpenUploads_Description" xml:space="preserve">
+    <value>Is féidir sonraí nár seoladh fós mar gheall ar chlúdach líonra neamhleor a uaslódáil de láimh anseo.</value>
+  </data>
+  <data name="Settings_UploadNow" xml:space="preserve">
+    <value>UASLÓDÁIL ANOIS</value>
+  </data>
+  <data name="Settings_NoOpenUploads" xml:space="preserve">
+    <value>Gan sonraí</value>
+  </data>
+  <data name="Settings_SyncInterval_Title" xml:space="preserve">
+    <value>Eatramh sioncrónaithe</value>
+  </data>
+  <data name="Settings_SyncInterval_Description" xml:space="preserve">
+    <value>Socraigh an t-eatramh ama le haghaidh sioncrónú sonraí lárnacha tú féin.</value>
+  </data>
+  <data name="Settings_Hours" xml:space="preserve">
+    <value>Uaireanta</value>
+  </data>
+  <data name="Settings_Translation_Title" xml:space="preserve">
+    <value>Aistriúchán</value>
+  </data>
+  <data name="Settings_Translation_Description" xml:space="preserve">
+    <value>Aistrigh ainmneacha catagóirí agus téacsanna seirbhíse go dtí an teanga seo:</value>
+  </data>
+  <data name="Settings_Translation_ControlledByBackend" xml:space="preserve">
+    <value>Socraíonn d'oifig lárnach rogha na teanga!</value>
+  </data>
+  <data name="Settings_SendLog_Title" xml:space="preserve">
+    <value>Seol sonraí logála chuig tacaíocht</value>
+  </data>
+  <data name="Settings_SendLog_Description" xml:space="preserve">
+    <value>I gcás fadhbanna, is féidir leat sonraí logála na haipe a sheoladh chugainn. Leis na sonraí seo is féidir linn fadhbanna a anailísiú agus a mheas. Ar an mbealach sin cuidíonn tú linn aip soghluaiste níos seasmhaí a dhéanamh.</value>
+  </data>
+  <data name="Settings_SendLog_Now" xml:space="preserve">
+    <value>SEOL ANOIS</value>
+  </data>
+  <data name="Settings_SendLog_IncludeCache" xml:space="preserve">
+    <value>Cuir sonraí taisce san áireamh agus iad á seoladh</value>
+  </data>
+  <data name="Settings_SendLog_ConfirmTitle" xml:space="preserve">
+    <value>Sonraí logála á seoladh chuig tacaíocht</value>
+  </data>
+  <data name="Settings_SendLog_ConfirmMessage" xml:space="preserve">
+    <value>Ar mhaith leat sonraí logála a sheoladh chuig tacaíocht anois?</value>
+  </data>
+  <data name="Settings_SendLog_ConfirmAccept" xml:space="preserve">
+    <value>Seol</value>
+  </data>
+  <data name="Settings_SendLog_ConfirmCancel" xml:space="preserve">
+    <value>Cealaigh</value>
+  </data>
+  <data name="Settings_SendLog_Error" xml:space="preserve">
+    <value>Earráid</value>
+  </data>
+  <data name="Settings_SendLog_ErrorMessage" xml:space="preserve">
+    <value>Theip ar sheoladh na sonraí logála.</value>
+  </data>
+  <data name="StartPage_LeftBlock" xml:space="preserve">
+    <value>Gach rud faoin áitreabh 
+le haghaidh seirbhísí cúraim tí 
+le haghaidh seirbhísí cúraim maoine 
+le haghaidh glanadh foirgneamh 
+le haghaidh talmhaíocht agus gairneoireacht 
+le haghaidh bainistíocht áitribh 
+le haghaidh soláthraithe seirbhíse 
+agus go leor eile...</value>
+  </data>
+  <data name="StartPage_RightBlock" xml:space="preserve">
+    <value>níos mó SMACHTA 
+gníomh TAPA
+iarracht BHEAG
+tionchar MÓR
+láithreacht NÍOS FEARR
+gach rud in AON áit amháin
+agus go leor eile 
+is féidir é...</value>
+  </data>
+  <data name="StartPage_ThankYouForInterest" xml:space="preserve">
+    <value>Go raibh maith agat as do shuim</value>
+  </data>
+  <data name="StartPage_AppUsageInfo" xml:space="preserve">
+    <value>Ní féidir an aip seo a úsáid ach amháin i dteannta ár bpríomhaip. Chun an aip seo a úsáid teastaíonn cód QR cuideachta uainn. Ní bhfaigheann tú an cód QR seo ach mar bhall de iPM-Cloud.</value>
+  </data>
+  <data name="StartPage_LearnMore" xml:space="preserve">
+    <value>Faigh tuilleadh eolais ag www.iPM-Cloud.de</value>
+  </data>
+  <data name="StartPage_ScanQrCode" xml:space="preserve">
+    <value>Scan do chód QR anois</value>
+  </data>
+  <data name="StartPage_MultipleCompanies" xml:space="preserve">
+    <value>Oibríonn tú do roinnt cuideachtaí</value>
+  </data>
+  <data name="StartPage_OpenUploadsWarning_Title" xml:space="preserve">
+    <value>Tá uaslódálacha neamhchríochnaithe ann!</value>
+  </data>
+  <data name="StartPage_OpenUploadsWarning_Description" xml:space="preserve">
+    <value>Uaslódáil sula n-athraíonn tú!</value>
+  </data>
+  <data name="StartPage_SwitchCompany_Description1" xml:space="preserve">
+    <value>Roghnaigh an chuideachta chláraithe ar mhaith leat oibriú di anois, nó cuir cuideachta eile leis.</value>
+  </data>
+  <data name="StartPage_SwitchCompany_Description2" xml:space="preserve">
+    <value>Sula n-athraíonn tú, ní mór gach obair a bheith críochnaithe agus uaslódáilte!</value>
+  </data>
+  <data name="StartPage_RegisteredCompaniesInApp" xml:space="preserve">
+    <value>Cuideachtaí atá cláraithe cheana féin i d'aip</value>
+  </data>
+  <data name="StartPage_DataImport_Title" xml:space="preserve">
+    <value>Iompórtáil sonraí (uair amháin)</value>
+  </data>
+  <data name="StartPage_DataImport_Description1" xml:space="preserve">
+    <value>Aistreofar sonraí ón leagan roimhe seo go dtí an leagan nua 3.x.x.</value>
+  </data>
+  <data name="StartPage_DataImport_Description2" xml:space="preserve">
+    <value>Fan go dtí go n-aistreofar na sonraí.</value>
+  </data>
+  <data name="StartPage_PleaseWaitDoNotClose" xml:space="preserve">
+    <value>FAN LE DO THOIL - NÁ DÚN</value>
+  </data>
+  <data name="StartPage_MigrationWillUnlock" xml:space="preserve">
+    <value>Díghlasálfaimid an fhuinneog a luaithe a bheidh an t-aistriú críochnaithe</value>
+  </data>
+  <data name="StartPage_GpsLocation_Title" xml:space="preserve">
+    <value>Suíomh GPS</value>
+  </data>
+  <data name="StartPage_GpsLocation_Description" xml:space="preserve">
+    <value>Ba mhaith linn a chur in iúl duit go mbailíonn an aip seo sonraí suímh GPS agus go seolann sí iad chuig do chuideachta.
+
+Bailítear sonraí suímh GPS fad a úsáidtear an aip, sa chúlra nuair a dhúntar an aip, nó nuair nach n-úsáidtear an aip.
+
+Tá na sonraí seo ag teastáil ó do chuideachta chun d'infhaighteacht ag láithreacha oibre spontanacha in aice láimhe a chinntiú.
+
+Cuidíonn sonraí GPS leat freisin treo a aimsiú chuig an láthair oibre ón liosta tascanna.
+
+Ní úsáidtear na sonraí suímh seo le haghaidh fógraíochta nó chun tacaíocht a chur chun cinn.</value>
+  </data>
+  <data name="StartPage_QrInvalid_Title" xml:space="preserve">
+    <value>Tá an cód QR neamhbhailí!</value>
+  </data>
+  <data name="StartPage_QrInvalid_RegisterCompany" xml:space="preserve">
+    <value>Ní féidir an cód QR seo a úsáid chun cuideachta a chlárú leis an aip iPM-Cloud.</value>
+  </data>
+  <data name="StartPage_QrInvalid_AddCompany" xml:space="preserve">
+    <value>Ní féidir an cód QR seo a úsáid chun cuideachta eile a chlárú leis an aip iPM-Cloud.</value>
+  </data>
+  <data name="StartPage_QrNotRecognized_Title" xml:space="preserve">
+    <value>Níor aithníodh an cód QR!</value>
+  </data>
+  <data name="StartPage_QrNotRecognizedOrExists_Title" xml:space="preserve">
+    <value>Níor aithníodh an cód QR nó tá sé ann cheana!</value>
+  </data>
+  <data name="Common_OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="Common_Cancel" xml:space="preserve">
+    <value>Cealaigh</value>
+  </data>
+  <data name="StartPage_RemoveCompany_Title" xml:space="preserve">
+    <value>An chuideachta a bhaint?</value>
+  </data>
+  <data name="StartPage_RemoveCompany_Message" xml:space="preserve">
+    <value>
+
+An bhfuil tú cinnte gur mhaith leat an chuideachta roghnaithe a bhaint de d'aip?</value>
+  </data>
+  <data name="StartPage_RemoveCompany_Accept" xml:space="preserve">
+    <value>BAIN ANOIS</value>
+  </data>
+  <data name="StartPage_NoInternet_Title" xml:space="preserve">
+    <value>GAN IDIRLÍON!</value>
+  </data>
+  <data name="StartPage_NoInternet_Message" xml:space="preserve">
+    <value>Teastaíonn ceangal idirlín don ghníomhaíocht seo!</value>
+  </data>
+  <data name="StartPage_LoginError_Title" xml:space="preserve">
+    <value>EARRÁID!</value>
+  </data>
+  <data name="StartPage_LoginError_Message" xml:space="preserve">
+    <value>Tharla earráid le linn na logála isteach. Bain triail eile as le do thoil!</value>
+  </data>
+  <data name="StartPage_AddCompany_Title" xml:space="preserve">
+    <value>Cuideachta a chur leis?</value>
+  </data>
+  <data name="StartPage_AddCompany_Message" xml:space="preserve">
+    <value>An bhfuil tú cinnte gur mhaith leat cuideachta eile a chlárú? 
+
+Le roinnt cuideachtaí cláraithe is féidir leat roghnú cé acu a bhfuil tú ag obair di anois. 
+
+Ní mór duit a chinntiú go mbeidh an obair/seirbhísí in aon chuideachta amháin críochnaithe sula n-oibríonn tú i gcuideachta chláraithe eile.</value>
+  </data>
+  <data name="StartPage_DeleteRegistration_Title" xml:space="preserve">
+    <value>An clárú a scriosadh?</value>
+  </data>
+  <data name="StartPage_DeleteRegistration_Message" xml:space="preserve">
+    <value>An bhfuil tú cinnte gur mhaith leat an clárú seo a scriosadh?
+
+</value>
+  </data>
+  <data name="StartPage_DeleteRegistration_Accept" xml:space="preserve">
+    <value>SCRIOS ANOIS</value>
+  </data>
+  <data name="StartPage_LoginFailed_Title" xml:space="preserve">
+    <value>Ní féidir logáil isteach!</value>
+  </data>
+  <data name="StartPage_LoginFailed_MustGoOnline" xml:space="preserve">
+    <value>EARRÁID: Ní mór duit a bheith ar líne, ach ní féidir leat!</value>
+  </data>
+  <data name="Common_Back" xml:space="preserve">
+    <value>Ar ais</value>
+  </data>
+  <data name="MainPage_TextColon" xml:space="preserve">
+    <value>Téacs:</value>
+  </data>
+  <data name="MainPage_Orders" xml:space="preserve">
+    <value>Orduithe</value>
+  </data>
+  <data name="MainPage_LogFileSendFailedDetail" xml:space="preserve">
+    <value>Rinneadh iarracht an comhad logála a sheoladh chuig tacaíocht iPM-Cloud. Faraor theip air sin. Seiceáil an bhfuil tú ar líne nó an bhfuil rochtain agat ar an idirlíon.</value>
+  </data>
+  <data name="MainPage_MyTimes" xml:space="preserve">
+    <value>Mo chuid amanna</value>
+  </data>
+  <data name="MainPage_Max3Images" xml:space="preserve">
+    <value>Uasmhéid 3 phictiúr</value>
+  </data>
+  <data name="MainPage_Todos" xml:space="preserve">
+    <value>Tascanna</value>
+  </data>
+  <data name="MainPage_FinishOpenExecutionsQuestion" xml:space="preserve">
+    <value>Ar mhaith leat na feidhmithe oscailte a chríochnú anois? </value>
+  </data>
+  <data name="MainPage_Checklists" xml:space="preserve">
+    <value>Seicliostaí</value>
+  </data>
+  <data name="MainPage_Synchronize" xml:space="preserve">
+    <value>Sioncrónaigh</value>
+  </data>
+  <data name="MainPage_ChoosePositions" xml:space="preserve">
+    <value>Roghnaigh poist</value>
+  </data>
+  <data name="MainPage_Select" xml:space="preserve">
+    <value>Roghnaigh</value>
+  </data>
+  <data name="MainPage_ViewSelection" xml:space="preserve">
+    <value>Féach ar an roghnú</value>
+  </data>
+  <data name="MainPage_StayInNetworkRange" xml:space="preserve">
+    <value>Fan laistigh de raon an líonra nó WLAN le do thoil!</value>
+  </data>
+  <data name="MainPage_Since" xml:space="preserve">
+    <value>Ó</value>
+  </data>
+  <data name="MainPage_SelectPersonForPlannedWorks" xml:space="preserve">
+    <value>Roghnaigh</value>
+  </data>
+  <data name="MainPage_PleaseMakeSelection" xml:space="preserve">
+    <value>Déan roghnú le do thoil!</value>
+  </data>
+  <data name="MainPage_EndOfWork" xml:space="preserve">
+    <value>Deireadh an lae oibre</value>
+  </data>
+  <data name="MainPage_Ticket_Upper" xml:space="preserve">
+    <value>TICÉAD</value>
+  </data>
+  <data name="MainPage_All" xml:space="preserve">
+    <value>Gach rud</value>
+  </data>
+  <data name="MainPage_Paused" xml:space="preserve">
+    <value>Ar sos</value>
+  </data>
+  <data name="MainPage_Apply_Upper" xml:space="preserve">
+    <value>CUIR I BHFEIDHM</value>
+  </data>
+  <data name="MainPage_SettingsAndMore" xml:space="preserve">
+    <value>Socruithe agus tuilleadh</value>
+  </data>
+  <data name="MainPage_BookNow_Upper" xml:space="preserve">
+    <value>CUIR IN ÁIRITHE ANOIS</value>
+  </data>
+  <data name="MainPage_AboutIpmCloud" xml:space="preserve">
+    <value>Faoi iPM-Cloud(c)</value>
+  </data>
+  <data name="MainPage_DecideWhatToDo" xml:space="preserve">
+    <value>Socraigh anseo cad is mian leat a dhéanamh i ndáiríre.</value>
+  </data>
+  <data name="MainPage_Finish_Upper" xml:space="preserve">
+    <value>CRÍOCHNAIGH</value>
+  </data>
+  <data name="MainPage_SubmitChecklist" xml:space="preserve">
+    <value>Seol an seicliosta</value>
+  </data>
+  <data name="MainPage_Login" xml:space="preserve">
+    <value>Logáil isteach</value>
+  </data>
+  <data name="MainPage_Rebook" xml:space="preserve">
+    <value>Áirithintí arís</value>
+  </data>
+  <data name="MainPage_Done" xml:space="preserve">
+    <value>Déanta</value>
+  </data>
+  <data name="MainPage_Complete" xml:space="preserve">
+    <value>Críochnaigh</value>
+  </data>
+  <data name="MainPage_ChooseCategory" xml:space="preserve">
+    <value>Roghnaigh catagóir</value>
+  </data>
+  <data name="MainPage_AllMandatoryQuestionsRequired" xml:space="preserve">
+    <value>Ní mór freagra a thabhairt ar gach ceist éigeantach!</value>
+  </data>
+  <data name="MainPage_MyBookedTimes" xml:space="preserve">
+    <value>Mo chuid amanna áirithe</value>
+  </data>
+  <data name="MainPage_More" xml:space="preserve">
+    <value>Tuilleadh</value>
+  </data>
+  <data name="MainPage_DeleteChecklistQuestion" xml:space="preserve">
+    <value>An seicliosta a scriosadh?</value>
+  </data>
+  <data name="MainPage_AddPhotosFromGalleryOrCamera" xml:space="preserve">
+    <value>Cuir pictiúir leis anseo ón ngailearaí nó go díreach ón gceamara.</value>
+  </data>
+  <data name="MainPage_FinishExecutionsQuestion" xml:space="preserve">
+    <value>An bhfuil tú cinnte gur mhaith leat na feidhmithe a chríochnú anois?</value>
+  </data>
+  <data name="MainPage_Craftsman" xml:space="preserve">
+    <value>Ceardaí</value>
+  </data>
+  <data name="MainPage_SyncColon" xml:space="preserve">
+    <value>SIONCRÓNÚ:</value>
+  </data>
+  <data name="MainPage_MayTakeMinutesDoNotTurnOff" xml:space="preserve">
+    <value>D'fhéadfadh sé seo cúpla nóiméad a thógáil! Ná múch é le do thoil!</value>
+  </data>
+  <data name="MainPage_Document_Upper" xml:space="preserve">
+    <value>DOICIMÉADAIGH</value>
+  </data>
+  <data name="MainPage_StartExecutionQuestion" xml:space="preserve">
+    <value>An bhfuil tú cinnte gur mhaith leat tosú ar fheidhmiú do roghnaithe?</value>
+  </data>
+  <data name="MainPage_FinishTicket_Upper" xml:space="preserve">
+    <value>CRÍOCHNAIGH AN TICÉAD</value>
+  </data>
+  <data name="MainPage_Optional" xml:space="preserve">
+    <value>Roghnach</value>
+  </data>
+  <data name="MainPage_CurrentlyWorkingOn" xml:space="preserve">
+    <value>Anseo atá tú ag obair faoi láthair</value>
+  </data>
+  <data name="MainPage_ScanQrCode" xml:space="preserve">
+    <value>Scan cód QR</value>
+  </data>
+  <data name="MainPage_Last" xml:space="preserve">
+    <value>Deireanach</value>
+  </data>
+  <data name="MainPage_Settings" xml:space="preserve">
+    <value>Socruithe</value>
+  </data>
+  <data name="MainPage_Current" xml:space="preserve">
+    <value>Reatha</value>
+  </data>
+  <data name="MainPage_PointCameraAtQrCode" xml:space="preserve">
+    <value>Dírigh an ceamara ar an gcód QR.</value>
+  </data>
+  <data name="MainPage_OpenPlural" xml:space="preserve">
+    <value>Oscailte</value>
+  </data>
+  <data name="MainPage_Monday" xml:space="preserve">
+    <value>Dé Luain</value>
+  </data>
+  <data name="MainPage_DeleteNow_Upper" xml:space="preserve">
+    <value>SCRIOS ANOIS</value>
+  </data>
+  <data name="MainPage_OnDemand" xml:space="preserve">
+    <value>Ar éileamh</value>
+  </data>
+  <data name="MainPage_Positions" xml:space="preserve">
+    <value>Poist</value>
+  </data>
+  <data name="MainPage_InProgress" xml:space="preserve">
+    <value>Ar siúl</value>
+  </data>
+  <data name="MainPage_BackToLogin" xml:space="preserve">
+    <value>Ar ais go dtí logáil isteach</value>
+  </data>
+  <data name="MainPage_OpenDue" xml:space="preserve">
+    <value>Oscailte/Spriocdháta</value>
+  </data>
+  <data name="MainPage_Open" xml:space="preserve">
+    <value>Oscailte</value>
+  </data>
+  <data name="MainPage_SelectPerson" xml:space="preserve">
+    <value>Roghnaigh duine</value>
+  </data>
+  <data name="MainPage_WorksServices" xml:space="preserve">
+    <value>Obair/Seirbhísí</value>
+  </data>
+  <data name="MainPage_OpenExecutionsWarning" xml:space="preserve">
+    <value>Tá feidhmithe neamhchríochnaithe agat fós. Sula bhfágann tú an t-áitreabh, tá sé tábhachtach go gcríochnófar poist oscailte an áitribh ábhartha!</value>
+  </data>
+  <data name="MainPage_MyTour" xml:space="preserve">
+    <value>Mo thuras</value>
+  </data>
+  <data name="MainPage_EditChecklist" xml:space="preserve">
+    <value>Cuir an seicliosta in eagar</value>
+  </data>
+  <data name="MainPage_LastObject" xml:space="preserve">
+    <value>Áitreabh deireanach:</value>
+  </data>
+  <data name="MainPage_LeaveObject_Upper" xml:space="preserve">
+    <value>FÁG AN T-ÁITREABH</value>
+  </data>
+  <data name="MainPage_CounterReadings" xml:space="preserve">
+    <value>Léamha méadair</value>
+  </data>
+  <data name="MainPage_ControlTasks" xml:space="preserve">
+    <value>Tascanna rialaithe</value>
+  </data>
+  <data name="MainPage_Products" xml:space="preserve">
+    <value>Táirgí</value>
+  </data>
+  <data name="MainPage_SendLogDataQuestion" xml:space="preserve">
+    <value>Leis seo seolann tú do chuid sonraí logála chun fadhbanna a anailísiú chuig tacaíocht iPM-Cloud. An bhfuil tú cinnte gur mhaith leat na sonraí logála seo a sheoladh anois?</value>
+  </data>
+  <data name="MainPage_Order_Upper" xml:space="preserve">
+    <value>ORDÚ</value>
+  </data>
+  <data name="MainPage_FinishNowQuestion" xml:space="preserve">
+    <value>Críochnaigh anois?</value>
+  </data>
+  <data name="MainPage_OneMomentPlease" xml:space="preserve">
+    <value>Nóiméad amháin le do thoil</value>
+  </data>
+  <data name="MainPage_AllAnswersLost" xml:space="preserve">
+    <value>Caillfear gach ceist a freagraíodh go dtí seo!</value>
+  </data>
+  <data name="MainPage_ReadToday" xml:space="preserve">
+    <value>Léite inniu</value>
+  </data>
+  <data name="MainPage_FinishTicketQuestion" xml:space="preserve">
+    <value>An bhfuil tú cinnte gur mhaith leat an ticéad seo a chríochnú anois?</value>
+  </data>
+  <data name="MainPage_PlannedTasks" xml:space="preserve">
+    <value>Tascanna pleanáilte</value>
+  </data>
+  <data name="MainPage_Status0Of0" xml:space="preserve">
+    <value>STÁDAS: 0 as 0</value>
+  </data>
+  <data name="MainPage_PutOut_Upper" xml:space="preserve">
+    <value>CUIR AMACH</value>
+  </data>
+  <data name="MainPage_TicketsTrailingSpace" xml:space="preserve">
+    <value>Ticéid </value>
+  </data>
+  <data name="MainPage_ChecklistTimeTrackedInfo" xml:space="preserve">
+    <value>Má thosaigh tú seicliosta, déanfar am oibre a thomhas freisin. Dá bhrí sin ba cheart é seo a dhéanamh i dtimthriall oibre amháin.</value>
+  </data>
+  <data name="MainPage_SendToSupport" xml:space="preserve">
+    <value>Seol chuig tacaíocht (iPM-Cloud)</value>
+  </data>
+  <data name="MainPage_Categories" xml:space="preserve">
+    <value>Catagóirí</value>
+  </data>
+  <data name="MainPage_Close_Upper" xml:space="preserve">
+    <value>DÚN</value>
+  </data>
+  <data name="MainPage_ChangeWastePosition_Upper" xml:space="preserve">
+    <value>ATHRAIGH SUÍOMH DRAMHAÍOLA</value>
+  </data>
+  <data name="MainPage_DueWithin7Days" xml:space="preserve">
+    <value>Spriocdháta laistigh de 7 lá</value>
+  </data>
+  <data name="MainPage_PutIn_Upper" xml:space="preserve">
+    <value>CUIR ISTEACH</value>
+  </data>
+  <data name="MainPage_EgWinterService" xml:space="preserve">
+    <value>m.sh. seirbhís gheimhridh</value>
+  </data>
+  <data name="MainPage_ChecklistColon" xml:space="preserve">
+    <value>Seicliosta:</value>
+  </data>
+  <data name="MainPage_PastOpen" xml:space="preserve">
+    <value>Oscailte roimhe seo</value>
+  </data>
+  <data name="MainPage_ObjectSelection" xml:space="preserve">
+    <value>Roghnú áitribh</value>
+  </data>
+  <data name="MainPage_Reload" xml:space="preserve">
+    <value>Athlódáil</value>
+  </data>
+  <data name="MainPage_StartNow_Upper" xml:space="preserve">
+    <value>TOSAIGH ANOIS</value>
+  </data>
+  <data name="MainPage_CraftsmanListForObjects" xml:space="preserve">
+    <value>Liosta ceardaithe d'áitribh</value>
+  </data>
+  <data name="MainPage_Object" xml:space="preserve">
+    <value>Áitreabh</value>
+  </data>
+  <data name="MainPage_ToSelectedObject" xml:space="preserve">
+    <value>ar an áitreabh roghnaithe</value>
+  </data>
+  <data name="MainPage_SelectDay" xml:space="preserve">
+    <value>Roghnaigh lá</value>
+  </data>
+  <data name="MainPage_SelectWorks" xml:space="preserve">
+    <value>Roghnaigh obair</value>
+  </data>
+  <data name="MainPage_FinishNow_Upper" xml:space="preserve">
+    <value>CRÍOCHNAIGH ANOIS</value>
+  </data>
+  <data name="MainPage_CorrectWastePosition" xml:space="preserve">
+    <value>Má tá suíomh an dramhaíola difriúil leis an gceann a bhí ag súil leis, is féidir leat é a cheartú anseo.</value>
+  </data>
+  <data name="MainPage_EditChecklistNowQuestion" xml:space="preserve">
+    <value>Ar mhaith leat an seicliosta a chur in eagar anois?</value>
+  </data>
+  <data name="MainPage_PrivacyImprint" xml:space="preserve">
+    <value>Ráiteas príobháideachta GDPR</value>
+  </data>
+  <data name="MainPage_AdditionalInformation" xml:space="preserve">
+    <value>Faisnéis bhreise</value>
+  </data>
+  <data name="MainPage_Description" xml:space="preserve">
+    <value>Cur síos</value>
+  </data>
+  <data name="MainPage_UploadBeforeCompanySwitch" xml:space="preserve">
+    <value>Uaslódáil sula n-athraíonn tú cuideachta!</value>
+  </data>
+  <data name="MainPage_DataSyncing" xml:space="preserve">
+    <value>Sonraí á sioncrónú</value>
+  </data>
+  <data name="MainPage_Done_Upper" xml:space="preserve">
+    <value>DÉANTA</value>
+  </data>
+  <data name="MainPage_DoNotCloseWaitForSync" xml:space="preserve">
+    <value>Ná dún, fan go gcríochnóidh an próiseas sioncrónaithe.</value>
+  </data>
+  <data name="MainPage_CounterColon" xml:space="preserve">
+    <value>Méadar:</value>
+  </data>
+  <data name="MainPage_RebookNow_Upper" xml:space="preserve">
+    <value>ÁIRITHINT ARÍS ANOIS</value>
+  </data>
+  <data name="MainPage_CompletedToday" xml:space="preserve">
+    <value>Críochnaithe inniu</value>
+  </data>
+  <data name="MainPage_InfoNote" xml:space="preserve">
+    <value>Ar eolas!</value>
+  </data>
+  <data name="MainPage_SyncFailed" xml:space="preserve">
+    <value>THEIP AR AN SIONCRÓNÚ!</value>
+  </data>
+  <data name="MainPage_ShowAll" xml:space="preserve">
+    <value>Taispeáin gach rud</value>
+  </data>
+  <data name="MainPage_DirectBookWithoutScan_Upper" xml:space="preserve">
+    <value>ÁIRITHINT DHÍREACH GAN SCANADH</value>
+  </data>
+  <data name="MainPage_CancelDeleteChecklistQuestion" xml:space="preserve">
+    <value>An bhfuil tú cinnte gur mhaith leat an seicliosta oscailte a chealú agus a scriosadh?</value>
+  </data>
+  <data name="MainPage_BookDirectServiceInfo" xml:space="preserve">
+    <value>Anseo cuireann tú in áirithe seirbhís is féidir a chur in áirithe go díreach, gan scanadh isteach agus amach as an áitreabh.</value>
+  </data>
+  <data name="MainPage_YourSelection_Upper" xml:space="preserve">
+    <value>DO ROGHNÚ</value>
+  </data>
+  <data name="MainPage_PhotoNote" xml:space="preserve">
+    <value>Pictiúr/Nóta</value>
+  </data>
+  <data name="MainPage_CurrentWorks" xml:space="preserve">
+    <value>Obair reatha</value>
+  </data>
+  <data name="MainPage_DoNotCloseAppDuringDownload" xml:space="preserve">
+    <value>Ná dún an aip nó ná cuir sa chúlra é! Ní mór don íoslódáil seo dul ar aghaidh gan bhriseadh!</value>
+  </data>
+  <data name="MainPage_SendNow_Upper" xml:space="preserve">
+    <value>SEOL ANOIS</value>
+  </data>
+  <data name="MainPage_CancelScan" xml:space="preserve">
+    <value>Cealaigh an scanadh</value>
+  </data>
+  <data name="MainPage_StartChecklistNowQuestion" xml:space="preserve">
+    <value>Tosaigh an seicliosta anois?</value>
+  </data>
+  <data name="MainPage_RestartNow_Upper" xml:space="preserve">
+    <value>ATOSAIGH ANOIS</value>
+  </data>
+  <data name="MainPage_SearchResultLimited30" xml:space="preserve">
+    <value>Tá torthaí an chuardaigh áitribh teoranta go huasmhéid 30 áitreabh</value>
+  </data>
+  <data name="MainPage_Cancel_Upper" xml:space="preserve">
+    <value>CEALAIGH</value>
+  </data>
+  <data name="MainPage_Next_Upper" xml:space="preserve">
+    <value>AR AGHAIDH</value>
+  </data>
+  <data name="MainPage_AndSave" xml:space="preserve">
+    <value>agus sábháil</value>
+  </data>
+  <data name="MainPage_Worker" xml:space="preserve">
+    <value>Oibrí</value>
+  </data>
+  <data name="MainPage_DueTasks" xml:space="preserve">
+    <value>Tascanna le spriocdháta</value>
+  </data>
+  <data name="MainPage_AddedToQuestion" xml:space="preserve">
+    <value>Cuirfear leis an gcéad cheist eile:</value>
+  </data>
+  <data name="MainPage_DataTranslating" xml:space="preserve">
+    <value>Sonraí á n-aistriú</value>
+  </data>
+  <data name="MainPage_CurrentTicket" xml:space="preserve">
+    <value>Ticéad reatha</value>
+  </data>
+  <data name="MainPage_ToCurrentExecutions" xml:space="preserve">
+    <value>ar na feidhmithe reatha</value>
+  </data>
+  <data name="MainPage_Total" xml:space="preserve">
+    <value>Iomlán</value>
+  </data>
+  <data name="MainPage_Counter" xml:space="preserve">
+    <value>Méadar</value>
+  </data>
+  <data name="MainPage_Menu_Upper" xml:space="preserve">
+    <value>ROGHCHLÁR</value>
+  </data>
+  <data name="MainPage_ScanObject" xml:space="preserve">
+    <value>Scan an t-áitreabh</value>
+  </data>
+  <data name="MainPage_SendToSupportFailed" xml:space="preserve">
+    <value>Theip ar sheoladh chuig tacaíocht iPM-Cloud!</value>
+  </data>
+  <data name="MainPage_ScanningAutomatic" xml:space="preserve">
+    <value>Tarlaíonn an scanadh go huathoibríoch</value>
+  </data>
+  <data name="MainPage_TranslationColon" xml:space="preserve">
+    <value>AISTRIÚCHÁN:</value>
+  </data>
+  <data name="MainPage_SearchObject" xml:space="preserve">
+    <value>Cuardaigh áitreabh:</value>
+  </data>
+  <data name="MainPage_OriginalObjectNotScanned" xml:space="preserve">
+    <value>Níor scanadh an t-áitreabh bunaidh chun na feidhmithe deiridh a chríochnú!</value>
+  </data>
+  <data name="MainPage_Signature" xml:space="preserve">
+    <value>Síniú</value>
+  </data>
+  <data name="MainPage_OpenUploadsExist" xml:space="preserve">
+    <value>Tá uaslódálacha neamhchríochnaithe ann!</value>
+  </data>
+  <data name="MainPage_StartManualSync" xml:space="preserve">
+    <value>Tosaigh sioncrónú láimhe</value>
+  </data>
+  <data name="MainPage_NoneAvailable" xml:space="preserve">
+    <value>Níl ar fáil!</value>
+  </data>
+  <data name="MainPage_MyPlanListNotLoaded" xml:space="preserve">
+    <value>Liosta mo phlean: - Níor lódáladh!</value>
+  </data>
+  <data name="MainPage_RebookQuestion" xml:space="preserve">
+    <value>Áirithint arís?</value>
+  </data>
+  <data name="MainPage_Document" xml:space="preserve">
+    <value>Doiciméad</value>
+  </data>
+  <data name="Common_Back_Upper" xml:space="preserve">
+    <value>AR AIS</value>
+  </data>
+  <data name="MainPage_GenericError_Title" xml:space="preserve">
+    <value>Earráid!</value>
+  </data>
+  <data name="MainPage_GenericError_Message" xml:space="preserve">
+    <value>Tharla earráid! Seol an logchomhad soghluaiste chugainn trí na socruithe le do thoil ionas gur féidir linn an fhadhb a anailísiú.</value>
+  </data>
+  <data name="MainPage_OpenWork_Title" xml:space="preserve">
+    <value>OBAIR OSCAILTE</value>
+  </data>
+  <data name="MainPage_ChecklistCannotBeEdited_Message" xml:space="preserve">
+    <value>Ní féidir an seicliosta a chur in eagar! Tá obair oscailte ghníomhach fós ann. Ní mór í sin a chríochnú ar dtús.</value>
+  </data>
+  <data name="MainPage_Checklist_Title" xml:space="preserve">
+    <value>SEICLIOSTA</value>
+  </data>
+  <data name="MainPage_ChecklistInProgress_Message" xml:space="preserve">
+    <value>Ní féidir an seicliosta seo a thosú mar tá tú ag obair faoi láthair ar sheicliosta eile agus ní mór í sin a chríochnú ar dtús.</value>
+  </data>
+  <data name="MainPage_NotOnline_Title" xml:space="preserve">
+    <value>Níl tú ar líne!</value>
+  </data>
+  <data name="MainPage_NotOnline_ChecklistMessage" xml:space="preserve">
+    <value>Chun seicliosta a thosú, ní mór duit a bheith ar líne chun sonraí an tseicliosta a lódáil!</value>
+  </data>
+  <data name="MainPage_ChecklistStartError_Title" xml:space="preserve">
+    <value>Earráid agus seicliosta á thosú!</value>
+  </data>
+  <data name="MainPage_ChecklistStartError_Message" xml:space="preserve">
+    <value>Theip ar lódáil sonraí an tseicliosta! Téigh go dtí na socruithe le do thoil agus seol an logchomhad soghluaiste chugainn. Déanfaimid iarracht an fhadhb a anailísiú.</value>
+  </data>
+  <data name="MainPage_LimitReached_Title" xml:space="preserve">
+    <value>Sroicheadh an teorainn</value>
+  </data>
+  <data name="MainPage_MaxThreePhotos_Message" xml:space="preserve">
+    <value>Ceadaítear uasmhéid 3 phictiúr</value>
+  </data>
+  <data name="MainPage_Error_Title" xml:space="preserve">
+    <value>Earráid</value>
+  </data>
+  <data name="MainPage_PhotoNotCaptured_Message" xml:space="preserve">
+    <value>Theip ar ghlacadh an phictiúir.</value>
+  </data>
+  <data name="MainPage_CameraNotAvailable_Message" xml:space="preserve">
+    <value>Níl an ceamara ar fáil</value>
+  </data>
+  <data name="MainPage_BackgroundDataUsage_Title" xml:space="preserve">
+    <value>Úsáid sonraí cúlra</value>
+  </data>
+  <data name="MainPage_BackgroundDataUsage_Message" xml:space="preserve">
+    <value>Tá úsáid sonraí cúlra do iPM-Cloud díchumasaithe. Chun feidhmiú iontaofa an tsioncrónaithe agus na bhfógraí a chinntiú, cuir "Ceadaigh úsáid sonraí cúlra" i bhfeidhm i socruithe na haipe.</value>
+  </data>
+  <data name="MainPage_OpenSettings" xml:space="preserve">
+    <value>Oscail socruithe</value>
+  </data>
+  <data name="MainPage_Later" xml:space="preserve">
+    <value>Níos déanaí</value>
+  </data>
+  <data name="MainPage_Hint_Title" xml:space="preserve">
+    <value>Leid</value>
+  </data>
+  <data name="MainPage_DontAskAgainQuestion_Message" xml:space="preserve">
+    <value>Ar mhaith leat gan fógra a fháil faoin socrú seo an chéad uair eile a sheoltar an aip?</value>
+  </data>
+  <data name="MainPage_DontAskAgain" xml:space="preserve">
+    <value>Ná fiafraigh arís</value>
+  </data>
+  <data name="MainPage_AskAgain" xml:space="preserve">
+    <value>Fiafraigh arís</value>
+  </data>
+  <data name="MainPage_CameraPermissionDenied_Title" xml:space="preserve">
+    <value>Diúltaíodh rochtain ar an gceamara</value>
+  </data>
+  <data name="MainPage_CameraPermissionDenied_Message" xml:space="preserve">
+    <value>Ceadaigh rochtain ar an gceamara i socruithe le do thoil.</value>
+  </data>
+  <data name="MainPage_ScanError_Title" xml:space="preserve">
+    <value>Earráid scanaidh!</value>
+  </data>
+  <data name="MainPage_ScanError_Message" xml:space="preserve">
+    <value>Theip ar léamh an chóid QR.</value>
+  </data>
+  <data name="MainPage_SettingsNotLoaded_Message" xml:space="preserve">
+    <value>Theip ar lódáil na socruithe.</value>
+  </data>
+  <data name="MainPage_QrNotRecognized_Title" xml:space="preserve">
+    <value>Níor aithníodh an cód QR!</value>
+  </data>
+  <data name="MainPage_QrWrongCompany_Message" xml:space="preserve">
+    <value>Is cód iPM-Cloud é an cód QR seo go deimhin, ach ní bhaineann sé le cuideachta chláraithe! Bain triail eile as le do thoil nó téigh i dteagmháil le d'oifig lárnach.</value>
+  </data>
+  <data name="MainPage_QrNotUsable_Message" xml:space="preserve">
+    <value>Ní féidir an cód QR seo a úsáid. Bain triail eile as le do thoil.</value>
+  </data>
+  <data name="MainPage_UnexpectedError_Message" xml:space="preserve">
+    <value>Tharla earráid gan choinne.</value>
+  </data>
+  <data name="MainPage_TicketCloseError_Title" xml:space="preserve">
+    <value>Earráid agus ticéad á dhúnadh!</value>
+  </data>
+  <data name="MainPage_OpenWorkTicketStart_Message" xml:space="preserve">
+    <value>Tá obair ar siúl faoi láthair. Ní féidir an ticéad a thosú. Críochnaigh d'obair reatha ar dtús le do thoil!</value>
+  </data>
+  <data name="MainPage_TicketUpdateFailed_Title" xml:space="preserve">
+    <value>THEIP AR NUASHONRÚ AN TICÉID!</value>
+  </data>
+  <data name="MainPage_TicketUpdateFailed_Message" xml:space="preserve">
+    <value>Theip ar nuashonrú an ticéid. Is dócha nach bhfuil comhartha/líonra agat. Téigh go dtí áit a bhfuil comhartha agus bain triail eile as an ticéad seo a nuashonrú.</value>
+  </data>
+  <data name="MainPage_NoTicketSelected_Message" xml:space="preserve">
+    <value>Gan ticéad roghnaithe</value>
+  </data>
+  <data name="MainPage_MessageNotSent_Message" xml:space="preserve">
+    <value>Theip ar sheoladh na teachtaireachta</value>
+  </data>
+  <data name="MainPage_PermissionRequired_Title" xml:space="preserve">
+    <value>Teastaíonn cead</value>
+  </data>
+  <data name="MainPage_CameraPermissionDeniedSettings_Message" xml:space="preserve">
+    <value>Diúltaíodh rochtain ar an gceamara. Cuir cead ceamara i bhfeidhm i socruithe na haipe le do thoil.</value>
+  </data>
+  <data name="MainPage_NotAvailable_Title" xml:space="preserve">
+    <value>Níl ar fáil</value>
+  </data>
+  <data name="MainPage_CameraNotAvailableOnDevice_Message" xml:space="preserve">
+    <value>Níl an ceamara ar fáil ar an bhfeiste seo</value>
+  </data>
+  <data name="MainPage_NotSupported_Title" xml:space="preserve">
+    <value>Ní thacaítear leis</value>
+  </data>
+  <data name="MainPage_CameraNotSupported_Message" xml:space="preserve">
+    <value>Ní thacaítear leis an gceamara ar an bhfeiste seo</value>
+  </data>
+  <data name="MainPage_CameraPermissionNeeded_Message" xml:space="preserve">
+    <value>Teastaíonn cead ceamara</value>
+  </data>
+  <data name="MainPage_PhotoCaptureFailed_Message" xml:space="preserve">
+    <value>Theip ar ghlacadh an phictiúir: {0}</value>
+  </data>
+  <data name="MainPage_PhotoPermissionDeniedSettings_Message" xml:space="preserve">
+    <value>Diúltaíodh rochtain ar phictiúir. Cuir cead pictiúr i bhfeidhm i socruithe na haipe le do thoil.</value>
+  </data>
+  <data name="MainPage_GalleryNotSupported_Message" xml:space="preserve">
+    <value>Ní thacaítear leis an ngailearaí ar an bhfeiste seo</value>
+  </data>
+  <data name="MainPage_PhotoPermissionNeeded_Message" xml:space="preserve">
+    <value>Teastaíonn cead pictiúr</value>
+  </data>
+  <data name="MainPage_PhotoPickFailed_Message" xml:space="preserve">
+    <value>Theip ar roghnú an phictiúir: {0}</value>
+  </data>
+  <data name="MainPage_ImageProcessingFailed_Message" xml:space="preserve">
+    <value>Theip ar phróiseáil an phictiúir: {0}</value>
+  </data>
+  <data name="MainPage_NotAllowed_Title" xml:space="preserve">
+    <value>Ní cheadaítear</value>
+  </data>
+  <data name="MainPage_OwnMessagesOnly_Message" xml:space="preserve">
+    <value>Ní féidir leat ach do chuid teachtaireachtaí féin a scriosadh</value>
+  </data>
+  <data name="MainPage_ConfirmDelete_Title" xml:space="preserve">
+    <value>Deimhnigh scriosadh</value>
+  </data>
+  <data name="MainPage_ConfirmDeleteMessage_Message" xml:space="preserve">
+    <value>An bhfuil tú cinnte gur mhaith leat an teachtaireacht seo a scriosadh?</value>
+  </data>
+  <data name="MainPage_Yes" xml:space="preserve">
+    <value>Tá</value>
+  </data>
+  <data name="MainPage_No" xml:space="preserve">
+    <value>Níl</value>
+  </data>
+  <data name="MainPage_MessageDeleteFailedRetry_Message" xml:space="preserve">
+    <value>Theip ar scriosadh na teachtaireachta. Bain triail eile as níos déanaí le do thoil.</value>
+  </data>
+  <data name="MainPage_MessageDeleteFailed_Message" xml:space="preserve">
+    <value>Theip ar scriosadh na teachtaireachta</value>
+  </data>
+  <data name="MainPage_ImagePreviewFailed_Message" xml:space="preserve">
+    <value>Níorbh fhéidir réamhamharc an phictiúir a thaispeáint</value>
+  </data>
+  <data name="MainPage_TranslationError_Message" xml:space="preserve">
+    <value>Earráid aistriúcháin: {0}</value>
+  </data>
+  <data name="MainPage_FetchNotPossible_Title" xml:space="preserve">
+    <value>Ní féidir fáil orthu!</value>
+  </data>
+  <data name="MainPage_SelectObjectFirst_Message" xml:space="preserve">
+    <value>Roghnaigh áitreabh ar dtús le do thoil sula gcuireann tú na poist in áirithe arís.</value>
+  </data>
+  <data name="MainPage_ObjectHasNoOrders_Message" xml:space="preserve">
+    <value>Níl aon orduithe ag an áitreabh roghnaithe.</value>
+  </data>
+  <data name="MainPage_RebookOpenFailed_Message" xml:space="preserve">
+    <value>Earráid agus áirithintí arís á n-oscailt: {0}</value>
+  </data>
+  <data name="MainPage_NoObjectData_Message" xml:space="preserve">
+    <value>Níl aon sonraí áitribh ann. Roghnaigh áitreabh le do thoil.</value>
+  </data>
+  <data name="MainPage_NoOrdersAvailable_Message" xml:space="preserve">
+    <value>Níl aon orduithe ar fáil.</value>
+  </data>
+  <data name="MainPage_RebookListLoadFailed_Message" xml:space="preserve">
+    <value>Earráid agus liosta áirithintí arís á lódáil: {0}</value>
+  </data>
+  <data name="MainPage_NoOrderSelected_Message" xml:space="preserve">
+    <value>Níl aon ordú roghnaithe. Athlódáil na sonraí le do thoil.</value>
+  </data>
+  <data name="MainPage_CategoriesLoadFailed_Message" xml:space="preserve">
+    <value>Earráid agus catagóirí á lódáil: {0}</value>
+  </data>
+  <data name="MainPage_InvalidCategorySelected_Message" xml:space="preserve">
+    <value>Tá an chatagóir roghnaithe neamhbhailí.</value>
+  </data>
+  <data name="MainPage_CategorySelectFailed_Message" xml:space="preserve">
+    <value>Earráid agus catagóir á roghnú: {0}</value>
+  </data>
+  <data name="MainPage_NoCategorySelected_Message" xml:space="preserve">
+    <value>Níl aon chatagóir roghnaithe.</value>
+  </data>
+  <data name="MainPage_PositionsLoadFailed_Message" xml:space="preserve">
+    <value>Earráid agus poist á lódáil: {0}</value>
+  </data>
+  <data name="MainPage_ObjectCheckNotPossible_Title" xml:space="preserve">
+    <value>Ní féidir an t-áitreabh a sheiceáil!</value>
+  </data>
+  <data name="MainPage_MustGoOnlineError_Message" xml:space="preserve">
+    <value>EARRÁID: Ní mór duit a bheith ar líne, ach ní féidir leat!</value>
+  </data>
+  <data name="MainPage_OnlineConnectionNotPossible_Message" xml:space="preserve">
+    <value>EARRÁID: Ní féidir ceangal ar líne!</value>
+  </data>
+  <data name="MainPage_TicketOrder_Title" xml:space="preserve">
+    <value>ORDÚ TICÉID!</value>
+  </data>
+  <data name="MainPage_TicketOrderLoadFailed_Message" xml:space="preserve">
+    <value>EARRÁID: Ní féidir ceangal ar líne!
+
+Bain triail as ceangal leis an líonra trí mhóibíleach chun an t-ordú ticéid seo a lódáil.
+
+Ansin brúigh 'Athlódáil' arís.</value>
+  </data>
+  <data name="MainPage_Attention_Title" xml:space="preserve">
+    <value>AIRE!</value>
+  </data>
+  <data name="MainPage_WorkStillActive_SelectObject_Message" xml:space="preserve">
+    <value>Tá obair ghníomhach neamhchríochnaithe agat fós. Críochnaigh í ar dtús sula roghnaíonn tú áitreabh eile go díreach.</value>
+  </data>
+  <data name="MainPage_WorkStillActive_SelectObjectOrChecklist_Message" xml:space="preserve">
+    <value>Tá obair ghníomhach neamhchríochnaithe agat fós. Críochnaigh í ar dtús sula roghnaíonn tú áitreabh eile go díreach nó sula gcuireann tú seicliosta in eagar.</value>
+  </data>
+  <data name="MainPage_TotalQuestions_Format" xml:space="preserve">
+    <value>Iomlán {0} ceist</value>
+  </data>
+  <data name="MainPage_OnlyOptionalPositionsActive_Message" xml:space="preserve">
+    <value>Níl ach poist agus táirgí roghnacha gníomhach!</value>
+  </data>
+  <data name="MainPage_OnlyPlannedPositionsActive_Message" xml:space="preserve">
+    <value>Níl ach poist agus táirgí pleanáilte gníomhach!</value>
+  </data>
+  <data name="MainPage_OnlyProductsSelectedSoFar_Message" xml:space="preserve">
+    <value>Níor roghnaíodh ach táirgí go dtí seo!</value>
+  </data>
+  <data name="MainPage_MyPlan" xml:space="preserve">
+    <value>Mo phlean</value>
+  </data>
+  <data name="MainPage_OtherPlanListNotLoaded_Message" xml:space="preserve">
+    <value>Liosta plean eile: - Theip ar lódáil!</value>
+  </data>
+  <data name="MainPage_Reload" xml:space="preserve">
+    <value>Athlódáil</value>
+  </data>
+  <data name="MainPage_Worker" xml:space="preserve">
+    <value>Oibrí</value>
+  </data>
+  <data name="MainPage_MyPlanListNotLoadedYet_Message" xml:space="preserve">
+    <value>Liosta mo phlean: - Níor athlódáladh fós!</value>
+  </data>
+  <data name="MainPage_MyPlanListFromCache_Format" xml:space="preserve">
+    <value>Liosta mo phlean: ({0}) - faighte ón taisce!</value>
+  </data>
+  <data name="MainPage_MyPlanListNoData_Message" xml:space="preserve">
+    <value>Liosta mo phlean: GAN SONRAÍ!</value>
+  </data>
+  <data name="MainPage_PastOpen_Text" xml:space="preserve">
+    <value>Roimhe seo
+Oscailte</value>
+  </data>
+  <data name="MainPage_TodayDone_Text" xml:space="preserve">
+    <value>Inniu
+Déanta</value>
+  </data>
+  <data name="MainPage_Open_Text" xml:space="preserve">
+    <value>Oscailte</value>
+  </data>
+  <data name="MainPage_TodayOpen_Text" xml:space="preserve">
+    <value>Inniu
+Oscailte</value>
+  </data>
+  <data name="MainPage_OnDemand_Text" xml:space="preserve">
+    <value>Ar éileamh</value>
+  </data>
+  <data name="MainPage_TodayDone2_Text" xml:space="preserve">
+    <value>Críochnaithe inniu</value>
+  </data>
+  <data name="MainPage_Open2_Text" xml:space="preserve">
+    <value>Oscailte</value>
+  </data>
+  <data name="MainPage_InProgress_Text" xml:space="preserve">
+    <value>Ar siúl</value>
+  </data>
+  <data name="MainPage_Paused_Text" xml:space="preserve">
+    <value>Ar sos</value>
+  </data>
+  <data name="MainPage_ServiceCommentCombined_Format" xml:space="preserve">
+    <value>SEIRBHÍS: {0} 
+NÓTA: {1}</value>
+  </data>
+  <data name="MainPage_ShowAll_Text" xml:space="preserve">
+    <value>Taispeáin gach rud</value>
+  </data>
+  <data name="MainPage_ConfirmRebookSelection_Message" xml:space="preserve">
+    <value>An bhfuil tú cinnte gur mhaith leat do roghnú a chur in áirithe arís ar an bhfeidhmiú reatha?</value>
+  </data>
+  <data name="MainPage_EndWork_Title" xml:space="preserve">
+    <value>Críochnaigh obair</value>
+  </data>
+  <data name="MainPage_ConfirmEndWork_Message" xml:space="preserve">
+    <value>An bhfuil tú cinnte gur mhaith leat an obair reatha a chríochnú?</value>
+  </data>
+  <data name="MainPage_EndNow_Upper" xml:space="preserve">
+    <value>CRÍOCHNAIGH ANOIS</value>
+  </data>
+  <data name="MainPage_PauseWork_Title" xml:space="preserve">
+    <value>Cuir obair ar sos</value>
+  </data>
+  <data name="MainPage_ConfirmPauseWork_Message" xml:space="preserve">
+    <value>An bhfuil tú cinnte gur mhaith leat an obair reatha a chur ar sos?</value>
+  </data>
+  <data name="MainPage_PauseNow_Upper" xml:space="preserve">
+    <value>CUIR AR SOS ANOIS</value>
+  </data>
+  <data name="MainPage_SearchCraftsman_Label" xml:space="preserve">
+    <value>Cuardaigh ceardaí:</value>
+  </data>
+  <data name="MainPage_SearchObject_Label" xml:space="preserve">
+    <value>Cuardaigh áitreabh:</value>
+  </data>
+  <data name="MainPage_SyncProgress_Format" xml:space="preserve">
+    <value>SIONCRÓNÚ ({0}%)</value>
+  </data>
+  <data name="MainPage_Comment_Title" xml:space="preserve">
+    <value>Nóta</value>
+  </data>
+  <data name="MainPage_AddImages_Title" xml:space="preserve">
+    <value>Cuir pictiúir leis</value>
+  </data>
+  <data name="MainPage_ShowMine_Text" xml:space="preserve">
+    <value>Taispeáin mo chuid</value>
+  </data>
+  <data name="MainPage_NoTickets_Text" xml:space="preserve">
+    <value>Gan ticéid</value>
+  </data>
+  <data name="MainPage_ImportantInfo_Text" xml:space="preserve">
+    <value>Faisnéis thábhachtach</value>
+  </data>
+  <data name="MainPage_NoTitle_Text" xml:space="preserve">
+    <value>Gan teideal</value>
+  </data>
+  <data name="MainPage_NoInformation_Text" xml:space="preserve">
+    <value>Gan faisnéis</value>
+  </data>
+  <data name="MainPage_Immediately_Text" xml:space="preserve">
+    <value>LÁITHREACH</value>
+  </data>
+  <data name="MainPage_NoData_Text" xml:space="preserve">
+    <value>GAN SONRAÍ</value>
+  </data>
+  <data name="MainPage_OrderNotFound_Format" xml:space="preserve">
+    <value>Níor aimsíodh ordú uimh. {0}. Sioncrónaigh le do thoil.</value>
+  </data>
+  <data name="MainPage_Order_Title" xml:space="preserve">
+    <value>ORDÚ</value>
+  </data>
+  <data name="MainPage_NoWork_Text" xml:space="preserve">
+    <value>GAN OBAIR</value>
+  </data>
+  <data name="MainPage_NoCategoriesForOrder_Message" xml:space="preserve">
+    <value>Níl aon chatagóirí/obair don ordú seo.</value>
+  </data>
+  <data name="MainPage_Start_Label" xml:space="preserve">
+    <value>TOSACH: </value>
+  </data>
+  <data name="MainPage_End_Label" xml:space="preserve">
+    <value>DEIREADH: </value>
+  </data>
+  <data name="MainPage_CountdownDays_Format" xml:space="preserve">
+    <value>(i gceann {0} lá{1})</value>
+  </data>
+  <data name="MainPage_CountdownDaysPlural_Suffix" xml:space="preserve">
+    <value></value>
+  </data>
+  <data name="MainPage_CountdownHours_Format" xml:space="preserve">
+    <value>(i gceann {0} uair)</value>
+  </data>
+  <data name="MainPage_CountdownMinutes_Format" xml:space="preserve">
+    <value>(i gceann {0} nóiméad)</value>
+  </data>
+  <data name="MainPage_MyPlanList_Format" xml:space="preserve">
+    <value>Liosta mo phlean: {0}</value>
+  </data>
+  <data name="MainPage_OtherPlanList_Format" xml:space="preserve">
+    <value>Liosta plean eile: {0}</value>
+  </data>
+  <data name="BuildingWSO_Select_Button" xml:space="preserve">
+    <value>Roghnaigh</value>
+  </data>
+  <data name="BuildingWSO_Objects_Label" xml:space="preserve">
+    <value>Áitribh: </value>
+  </data>
+  <data name="BuildingWSO_AsOf_Label" xml:space="preserve">
+    <value> - Staid ar an: </value>
+  </data>
+  <data name="BuildingWSO_PermissionProblem_Title" xml:space="preserve">
+    <value>Fadhb cheada!</value>
+  </data>
+  <data name="BuildingWSO_GPS_Title" xml:space="preserve">
+    <value>GPS</value>
+  </data>
+  <data name="BuildingWSO_CurrentPositionNotDetermined_Message" xml:space="preserve">
+    <value>Níorbh fhéidir an suíomh reatha a chinneadh.</value>
+  </data>
+  <data name="SignatureModalPage_Clear_Label" xml:space="preserve">
+    <value>Clear</value>
+  </data>
+  <data name="SignatureModalPage_Done_Upper" xml:space="preserve">
+    <value>DONE</value>
+  </data>
+  <data name="MainPage_Delete_Label" xml:space="preserve">
+    <value>Delete</value>
+  </data>
+  <data name="StartPage_ReadAndUnderstood_Upper" xml:space="preserve">
+    <value>READ AND UNDERSTOOD</value>
+  </data>
+  <data name="MainPage_Edit_Label" xml:space="preserve">
+    <value>Edit</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_NoImage_Message" xml:space="preserve">
+    <value>No image available!</value>
+  </data>
+  <data name="NoticeModalPage_BemerkungColon_Label" xml:space="preserve">
+    <value>Comment:</value>
+  </data>
+  <data name="DayOverPage_Title" xml:space="preserve">
+    <value>Break / end of shift</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_Title" xml:space="preserve">
+    <value>Photo of the meter</value>
+  </data>
+  <data name="MainPage_OK_Label" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="MainPage_SampleDate_Label" xml:space="preserve">
+    <value>Date: 04/28/2023</value>
+  </data>
+  <data name="DayOverPage_LastConfirmations_Message" xml:space="preserve">
+    <value>Your last 20 end-of-shift confirmations:</value>
+  </data>
+  <data name="MainPage_Accept_Label" xml:space="preserve">
+    <value>Accept</value>
+  </data>
+  <data name="DayOverPage_LastEntry_Prefix" xml:space="preserve">
+    <value>Last:</value>
+  </data>
+  <data name="ScanModalPage_Title" xml:space="preserve">
+    <value>Scan QR code</value>
+  </data>
+  <data name="SignatureModalPage_Clear_Upper" xml:space="preserve">
+    <value>CLEAR</value>
+  </data>
+  <data name="NoticeModalPage_Stoermeldung_Title" xml:space="preserve">
+    <value>Fault report</value>
+  </data>
+  <data name="MainPage_PriorityHigh_Label" xml:space="preserve">
+    <value>Priority: HIGH</value>
+  </data>
+  <data name="DayOverPage_FeierabendForToday_Label" xml:space="preserve">
+    <value>End shift for today</value>
+  </data>
+  <data name="NoticeModalPage_AddCommentForArea_Message" xml:space="preserve">
+    <value>Add comment for selected area</value>
+  </data>
+  <data name="MainPage_NewMessages_Title" xml:space="preserve">
+    <value>New messages</value>
+  </data>
+  <data name="MainPage_Instruction_Label" xml:space="preserve">
+    <value>Instruction</value>
+  </data>
+  <data name="NoticeModalPage_InternalComment_Label" xml:space="preserve">
+    <value>Internal comment</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_Cancel_Label" xml:space="preserve">
+    <value>Cancel</value>
+  </data>
+  <data name="NoticeModalPage_AddNow_Upper" xml:space="preserve">
+    <value>ADD NOW</value>
+  </data>
+  <data name="NoticeModalPage_MaxPhotosAllowed_Format" xml:space="preserve">
+    <value>Maximum {0} photos allowed</value>
+  </data>
+  <data name="MainPage_Reject_Label" xml:space="preserve">
+    <value>Reject</value>
+  </data>
+  <data name="SignatureModalPage_Title" xml:space="preserve">
+    <value>Signature</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_TakePhoto_Title" xml:space="preserve">
+    <value>Take photo of the meter</value>
+  </data>
+  <data name="MainPage_Reply_Label" xml:space="preserve">
+    <value>Reply</value>
+  </data>
+  <data name="MainPage_LoadCompletedServiceError_Message" xml:space="preserve">
+    <value>Error loading completed service:</value>
+  </data>
+  <data name="NoticeModalPage_Intro_Message" xml:space="preserve">
+    <value>Create a report for the object. Add photos from the gallery or your camera.</value>
+  </data>
+  <data name="DayOverPage_Back_Upper" xml:space="preserve">
+    <value>BACK</value>
+  </data>
+  <data name="ScanModalPage_CancelScan_Label" xml:space="preserve">
+    <value>Cancel scan</value>
+  </data>
+  <data name="NoticeModalPage_ForPosition_Message" xml:space="preserve">
+    <value>Comment will be added to the following position:</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_SendNow_Label" xml:space="preserve">
+    <value>Send now</value>
+  </data>
+  <data name="SignatureModalPage_Back_Upper" xml:space="preserve">
+    <value>BACK</value>
+  </data>
+  <data name="NoticeModalPage_MaxFiveImages_Message" xml:space="preserve">
+    <value>Maximum 5 images</value>
+  </data>
+  <data name="DayOverPage_ConfirmInfo_Message" xml:space="preserve">
+    <value>This confirms that you are stopping your working time now. This creates an end point on your timeline. If you start working again later today, a gap will appear on your timeline.</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_Comment_Label" xml:space="preserve">
+    <value>Comment on the meter:</value>
+  </data>
+  <data name="ScanModalPage_Info_Message" xml:space="preserve">
+    <value>Scan the company's QR code to add it to your app.</value>
+  </data>
+  <data name="TicketPage_Title" xml:space="preserve">
+    <value>Tickets</value>
+  </data>
+  <data name="SignatureModalPage_PleaseSign_Label" xml:space="preserve">
+    <value>Please sign</value>
+  </data>
+  <data name="ObjektDataWSO_Standort_Prefix" xml:space="preserve">
+    <value>Location: </value>
+  </data>
+  <data name="ObjektDataWSO_Eichjahr_Prefix" xml:space="preserve">
+    <value>Calibration year: </value>
+  </data>
+  <data name="ObjektDataWSO_Zuletzt_Prefix" xml:space="preserve">
+    <value>Last:  </value>
+  </data>
+  <data name="ObjektDataWSO_Jahresendablesung_Label" xml:space="preserve">
+    <value>Year-end reading</value>
+  </data>
+  <data name="ObjektDataWSO_Ablesung_Label" xml:space="preserve">
+    <value>Reading</value>
+  </data>
+  <data name="ObjektDataWSO_Erstablesung_Label" xml:space="preserve">
+    <value>Initial reading</value>
+  </data>
+  <data name="ObjektDataWSO_Zwischenstand_Label" xml:space="preserve">
+    <value>Intermediate reading</value>
+  </data>
+  <data name="ObjektDataWSO_Zaehlerwechsel_Label" xml:space="preserve">
+    <value>Meter change</value>
+  </data>
+  <data name="ObjektDataWSO_Auffuellung_Label" xml:space="preserve">
+    <value>Refill</value>
+  </data>
+  <data name="ObjektDataWSO_MieterNutzerwechsel_Label" xml:space="preserve">
+    <value>Tenant/user change</value>
+  </data>
+  <data name="ObjektDataWSO_Kontrolle_Label" xml:space="preserve">
+    <value>Check</value>
+  </data>
+  <data name="ObjektDataWSO_JetztUebernehmen_Upper" xml:space="preserve">
+    <value>APPLY NOW</value>
+  </data>
+  <data name="LeistungWSO_Direkterfassung_Prefix" xml:space="preserve">
+	<value>Direct recording: </value>
+  </data>
+  <data name="LeistungWSO_NotKnown_Text" xml:space="preserve">
+	<value>Not known!</value>
+  </data>
+  <data name="LeistungWSO_Zuletzt_Prefix" xml:space="preserve">
+	<value> --- Last: </value>
+  </data>
+  <data name="LeistungWSO_Remove_Text" xml:space="preserve">
+	<value>Remove</value>
+  </data>
+  <data name="LeistungWSO_Count_Prefix" xml:space="preserve">
+	<value>Count (</value>
+  </data>
+  <data name="LeistungWSO_Count_Suffix" xml:space="preserve">
+	<value>):</value>
+  </data>
+  <data name="LeistungWSO_CountInputHint_Text" xml:space="preserve">
+	<value>Enter the quantity when finishing!</value>
+  </data>
+  <data name="LeistungWSO_OnDemand_Text" xml:space="preserve">
+	<value>On demand!</value>
+  </data>
+  <data name="LeistungWSO_Change_Upper" xml:space="preserve">
+	<value>CHANGE</value>
+  </data>
+  <data name="LeistungWSO_NoPositionsInProgress_Text" xml:space="preserve">
+	<value>No positions in progress.</value>
+  </data>
+  <data name="LeistungWSO_NoOrder_Text" xml:space="preserve">
+	<value>Order: No order</value>
+  </data>
+  <data name="LeistungWSO_Order_Prefix" xml:space="preserve">
+	<value>Order: </value>
+  </data>
+  <data name="LeistungWSO_Category_Prefix" xml:space="preserve">
+	<value>Category: </value>
+  </data>
+  <data name="LeistungWSO_CountSimple_Prefix" xml:space="preserve">
+	<value>Count: </value>
+  </data>
+  <data name="LeistungWSO_CurrentlyInProgress_Text" xml:space="preserve">
+	<value>Currently in progress!</value>
+  </data>
+  <data name="LeistungWSO_Execution_Prefix" xml:space="preserve">
+	<value>Execution </value>
+  </data>
+  <data name="LeistungWSO_Optional_Suffix" xml:space="preserve">
+	<value> (Optional)</value>
+  </data>
+  <data name="LeistungWSO_NotExecutedYet_Text" xml:space="preserve">
+	<value>Has not been executed yet!</value>
+  </data>
+  <data name="LeistungWSO_Overdue_Prefix" xml:space="preserve">
+	<value>Overdue since (days): </value>
+  </data>
+  <data name="LeistungWSO_DueToday_Text" xml:space="preserve">
+	<value>Due today! </value>
+  </data>
+  <data name="LeistungWSO_DueInDays_Prefix" xml:space="preserve">
+	<value>Due in (days) </value>
+  </data>
+  <data name="KategorieWSO_NoCategorySync_Text" xml:space="preserve">
+	<value>No category - please synchronize manually!</value>
+  </data>
+  <data name="KategorieWSO_Direkterfassung_Text" xml:space="preserve">
+	<value>Direct recording</value>
+  </data>
+  <data name="KategorieWSO_Type_Prefix" xml:space="preserve">
+	<value>Type: </value>
+  </data>
+  <data name="KategorieWSO_Season_Summer_Text" xml:space="preserve">
+	<value>Season: Summer</value>
+  </data>
+  <data name="KategorieWSO_Season_Winter_Text" xml:space="preserve">
+	<value>Season: Winter</value>
+  </data>
+  <data name="KategorieWSO_Season_Custom_Text" xml:space="preserve">
+	<value>Season: Custom</value>
+  </data>
+  <data name="WSO_OrderNumber_Prefix" xml:space="preserve">
+	<value>No.: </value>
+  </data>
+  <data name="AuftragWSO_Type_Prefix" xml:space="preserve">
+	<value>Type: </value>
+  </data>
+  <data name="AuftragWSO_UpTo_Text" xml:space="preserve">
+	<value>to</value>
+  </data>
+  <data name="AuftragWSO_NoOrdersAvailable_Suffix" xml:space="preserve">
+	<value> :: No orders available. Please synchronize the data.</value>
+  </data>
+  <data name="AuftragWSO_NoOrdersNoBuilding_Text" xml:space="preserve">
+	<value>No object/orders available. Please synchronize the data.</value>
+  </data>
+  <data name="PersonWSO_Day_Label" xml:space="preserve">
+	<value>Day</value>
+  </data>
+  <data name="PersonWSO_Times_Label" xml:space="preserve">
+	<value>Times</value>
+  </data>
+  <data name="PersonWSO_Pause_Label" xml:space="preserve">
+	<value>Break</value>
+  </data>
+  <data name="Ticket_Priority_Low" xml:space="preserve">
+	<value>Low</value>
+  </data>
+  <data name="Ticket_Priority_Normal" xml:space="preserve">
+	<value>Normal</value>
+  </data>
+  <data name="Ticket_Priority_High" xml:space="preserve">
+	<value>High</value>
+  </data>
+  <data name="Ticket_Priority_Emergency" xml:space="preserve">
+	<value>EMERGENCY</value>
+  </data>
+  <data name="Ticket_Start_Prefix" xml:space="preserve">
+	<value>START: </value>
+  </data>
+  <data name="Ticket_End_Prefix" xml:space="preserve">
+	<value>END: </value>
+  </data>
+  <data name="PersonWSO_NoTimesRetrieved_Text" xml:space="preserve">
+	<value>No times could be retrieved!</value>
+  </data>
+  <data name="MainPage_Pause" xml:space="preserve">
+	<value>SOS</value>
+  </data>
+  <data name="MainPage_FinishNow" xml:space="preserve">
+	<value>CR?OCHNAIGH ANOIS</value>
+  </data>
+</root>

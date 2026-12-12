@@ -1,0 +1,1462 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>ANNULEREN</value>
+  </data>
+  <data name="Login" xml:space="preserve">
+    <value>Aanmelden</value>
+  </data>
+  <data name="LoginButton" xml:space="preserve">
+    <value>AANMELDEN</value>
+  </data>
+  <data name="Username" xml:space="preserve">
+    <value>Gebruikersnaam:</value>
+  </data>
+  <data name="Password" xml:space="preserve">
+    <value>Wachtwoord:</value>
+  </data>
+  <data name="RememberLogin" xml:space="preserve">
+    <value>Aanmelding onthouden</value>
+  </data>
+  <data name="StartPage_Title1" xml:space="preserve">
+    <value>Een oplossing</value>
+  </data>
+  <data name="StartPage_Title2" xml:space="preserve">
+    <value>voor uw bedrijf</value>
+  </data>
+  <data name="RegisteredAt" xml:space="preserve">
+    <value>Geregistreerd bij:</value>
+  </data>
+  <data name="AddCompany" xml:space="preserve">
+    <value>Bedrijf toevoegen</value>
+  </data>
+  <data name="AddAnotherCompany" xml:space="preserve">
+    <value>Nog een bedrijf toevoegen</value>
+  </data>
+  <data name="SwitchCompany" xml:space="preserve">
+    <value>Bedrijf wisselen</value>
+  </data>
+  <data name="Settings_Language" xml:space="preserve">
+    <value>Taal</value>
+  </data>
+  <data name="Settings_Back" xml:space="preserve">
+    <value>TERUG</value>
+  </data>
+  <data name="Settings_Title" xml:space="preserve">
+    <value>Instellingen</value>
+  </data>
+  <data name="Settings_OpenUploads_Title" xml:space="preserve">
+    <value>Nog niet overgedragen gegevens</value>
+  </data>
+  <data name="Settings_Positionen" xml:space="preserve">
+    <value>Posities: </value>
+  </data>
+  <data name="Settings_OpenUploads_Description" xml:space="preserve">
+    <value>Gegevens die wegens onvoldoende netwerkdekking nog niet zijn overgedragen, kunnen hier handmatig worden geüpload.</value>
+  </data>
+  <data name="Settings_UploadNow" xml:space="preserve">
+    <value>NU UPLOADEN</value>
+  </data>
+  <data name="Settings_NoOpenUploads" xml:space="preserve">
+    <value>Geen gegevens beschikbaar</value>
+  </data>
+  <data name="Settings_SyncInterval_Title" xml:space="preserve">
+    <value>Tijdsinterval voor synchronisatie</value>
+  </data>
+  <data name="Settings_SyncInterval_Description" xml:space="preserve">
+    <value>Stel zelf het tijdsinterval in voor het synchroniseren van de centrale gegevens.</value>
+  </data>
+  <data name="Settings_Hours" xml:space="preserve">
+    <value>Uren</value>
+  </data>
+  <data name="Settings_Translation_Title" xml:space="preserve">
+    <value>Vertaling</value>
+  </data>
+  <data name="Settings_Translation_Description" xml:space="preserve">
+    <value>Categorietitels en diensttexten in de volgende taal vertalen:</value>
+  </data>
+  <data name="Settings_Translation_ControlledByBackend" xml:space="preserve">
+    <value>De taalkeuze is vastgesteld door uw hoofdkantoor!</value>
+  </data>
+  <data name="Settings_SendLog_Title" xml:space="preserve">
+    <value>Loggegevens naar support sturen</value>
+  </data>
+  <data name="Settings_SendLog_Description" xml:space="preserve">
+    <value>Bij een probleem kunt u ons hiermee de app-logboekgegevens sturen. Met deze gegevens kunnen we de problemen analyseren en evalueren. Dit helpt ons ook om de mobiele app nog stabieler voor u te maken.</value>
+  </data>
+  <data name="Settings_SendLog_Now" xml:space="preserve">
+    <value>NU VERZENDEN</value>
+  </data>
+  <data name="Settings_SendLog_IncludeCache" xml:space="preserve">
+    <value>Inclusief cachegegevens verzenden</value>
+  </data>
+  <data name="Settings_SendLog_ConfirmTitle" xml:space="preserve">
+    <value>Supportlog verzenden</value>
+  </data>
+  <data name="Settings_SendLog_ConfirmMessage" xml:space="preserve">
+    <value>Wilt u de loggegevens nu naar support verzenden?</value>
+  </data>
+  <data name="Settings_SendLog_ConfirmAccept" xml:space="preserve">
+    <value>Verzenden</value>
+  </data>
+  <data name="Settings_SendLog_ConfirmCancel" xml:space="preserve">
+    <value>Annuleren</value>
+  </data>
+  <data name="Settings_SendLog_Error" xml:space="preserve">
+    <value>Fout</value>
+  </data>
+  <data name="Settings_SendLog_ErrorMessage" xml:space="preserve">
+    <value>Loggegevens konden niet worden verzonden.</value>
+  </data>
+  <data name="StartPage_LeftBlock" xml:space="preserve">
+    <value>Alles rondom het object voor de
+conciërgeservice
+vastgoedonderhoudsdienst
+gebouwreiniging
+land- en tuinbouw
+facility management
+dienstverleners
+en nog veel meer...</value>
+  </data>
+  <data name="StartPage_RightBlock" xml:space="preserve">
+    <value>Meer CONTROLE
+snel HANDELEN
+weinig INSPANNING
+grote IMPACT
+betere AANWEZIGHEID
+alles uit één hand
+en er kan nog
+veel MEER...</value>
+  </data>
+  <data name="StartPage_ThankYouForInterest" xml:space="preserve">
+    <value>Bedankt voor uw interesse</value>
+  </data>
+  <data name="StartPage_AppUsageInfo" xml:space="preserve">
+    <value>Deze app kan alleen worden gebruikt in combinatie met onze hoofdapplicatie. Om deze app te kunnen gebruiken, heeft u van ons een bedrijfs-QR-code nodig. Deze QR-code ontvangt u alleen als lid van iPM-Cloud.</value>
+  </data>
+  <data name="StartPage_LearnMore" xml:space="preserve">
+    <value>Meer informatie op www.iPM-Cloud.de</value>
+  </data>
+  <data name="StartPage_ScanQrCode" xml:space="preserve">
+    <value>Scan nu uw QR-code</value>
+  </data>
+  <data name="StartPage_MultipleCompanies" xml:space="preserve">
+    <value>U werkt voor meerdere bedrijven</value>
+  </data>
+  <data name="StartPage_OpenUploadsWarning_Title" xml:space="preserve">
+    <value>Er zijn openstaande uploads!</value>
+  </data>
+  <data name="StartPage_OpenUploadsWarning_Description" xml:space="preserve">
+    <value>Upload voor het wisselen!</value>
+  </data>
+  <data name="StartPage_SwitchCompany_Description1" xml:space="preserve">
+    <value>Selecteer een geregistreerd bedrijf waarvoor u momenteel wilt werken of voeg nog een bedrijf toe.</value>
+  </data>
+  <data name="StartPage_SwitchCompany_Description2" xml:space="preserve">
+    <value>Voor het wisselen moeten alle werkzaamheden zijn afgerond en geüpload!</value>
+  </data>
+  <data name="StartPage_RegisteredCompaniesInApp" xml:space="preserve">
+    <value>Reeds geregistreerde bedrijven in uw app</value>
+  </data>
+  <data name="StartPage_DataImport_Title" xml:space="preserve">
+    <value>Gegevensimport (eenmalig)</value>
+  </data>
+  <data name="StartPage_DataImport_Description1" xml:space="preserve">
+    <value>Gegevens uit de vorige versie worden overgenomen in de nieuwe versie 3.x.x.</value>
+  </data>
+  <data name="StartPage_DataImport_Description2" xml:space="preserve">
+    <value>Wacht totdat de gegevens zijn gemigreerd.</value>
+  </data>
+  <data name="StartPage_PleaseWaitDoNotClose" xml:space="preserve">
+    <value>WACHT A.U.B. - NIET SLUITEN</value>
+  </data>
+  <data name="StartPage_MigrationWillUnlock" xml:space="preserve">
+    <value>We geven het venster vrij zodra de migratie is voltooid</value>
+  </data>
+  <data name="StartPage_GpsLocation_Title" xml:space="preserve">
+    <value>GPS-locatie</value>
+  </data>
+  <data name="StartPage_GpsLocation_Description" xml:space="preserve">
+    <value>Wij willen u erop wijzen dat deze app GPS-locatiegegevens ophaalt en deze aan uw bedrijf beschikbaar stelt.
+
+De GPS-locatiegegevens worden opgehaald wanneer deze app altijd in gebruik is, op de achtergrond wanneer de app is gesloten of wanneer de app niet wordt gebruikt.
+
+Uw bedrijf heeft deze gegevens nodig voor uw inzetbaarheid in spontane inzetgebieden in de buurt.
+
+De GPS-gegevens dienen ook voor navigatie naar de inzetlocatie vanuit de TODO-lijst.
+
+Deze locatiegegevens worden NIET gebruikt voor advertenties of support-reclame.</value>
+  </data>
+  <data name="StartPage_QrInvalid_Title" xml:space="preserve">
+    <value>QR-code niet geldig!</value>
+  </data>
+  <data name="StartPage_QrInvalid_RegisterCompany" xml:space="preserve">
+    <value>Deze QR-code kan niet worden gebruikt voor het registreren van het bedrijf met de iPM-Cloud-app.</value>
+  </data>
+  <data name="StartPage_QrInvalid_AddCompany" xml:space="preserve">
+    <value>Deze QR-code kan niet worden gebruikt voor het registreren van nog een bedrijf met de iPM-Cloud-app.</value>
+  </data>
+  <data name="StartPage_QrNotRecognized_Title" xml:space="preserve">
+    <value>QR-code niet herkend!</value>
+  </data>
+  <data name="StartPage_QrNotRecognizedOrExists_Title" xml:space="preserve">
+    <value>QR-code niet herkend of bestaat al!</value>
+  </data>
+  <data name="Common_OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="Common_Cancel" xml:space="preserve">
+    <value>ANNULEREN</value>
+  </data>
+  <data name="StartPage_RemoveCompany_Title" xml:space="preserve">
+    <value>Bedrijf verwijderen?</value>
+  </data>
+  <data name="StartPage_RemoveCompany_Message" xml:space="preserve">
+    <value>Wilt u echt het geselecteerde bedrijf uit uw app verwijderen?</value>
+  </data>
+  <data name="StartPage_RemoveCompany_Accept" xml:space="preserve">
+    <value>NU VERWIJDEREN</value>
+  </data>
+  <data name="StartPage_NoInternet_Title" xml:space="preserve">
+    <value>GEEN INTERNET!</value>
+  </data>
+  <data name="StartPage_NoInternet_Message" xml:space="preserve">
+    <value>Voor deze actie heeft u een internetverbinding nodig!</value>
+  </data>
+  <data name="StartPage_LoginError_Title" xml:space="preserve">
+    <value>FOUT!</value>
+  </data>
+  <data name="StartPage_LoginError_Message" xml:space="preserve">
+    <value>Bij het aanmelden is een fout opgetreden. Probeer het opnieuw!</value>
+  </data>
+  <data name="StartPage_AddCompany_Title" xml:space="preserve">
+    <value>Bedrijf toevoegen?</value>
+  </data>
+  <data name="StartPage_AddCompany_Message" xml:space="preserve">
+    <value>Wilt u echt nog een bedrijf registreren?
+
+Bij meerdere geregistreerde bedrijven kunt u kiezen voor welk bedrijf u momenteel werkt.
+
+U moet er echter op letten dat werkzaamheden/diensten in een bedrijf moeten zijn afgerond voordat u in een ander geregistreerd bedrijf actief kunt zijn.</value>
+  </data>
+  <data name="StartPage_DeleteRegistration_Title" xml:space="preserve">
+    <value>Registratie verwijderen?</value>
+  </data>
+  <data name="StartPage_DeleteRegistration_Message" xml:space="preserve">
+    <value>Weet u zeker dat u deze registratie wilt verwijderen?</value>
+  </data>
+  <data name="StartPage_DeleteRegistration_Accept" xml:space="preserve">
+    <value>NU VERWIJDEREN</value>
+  </data>
+  <data name="StartPage_LoginFailed_Title" xml:space="preserve">
+    <value>Aanmelden niet mogelijk!</value>
+  </data>
+  <data name="StartPage_LoginFailed_MustGoOnline" xml:space="preserve">
+    <value>FOUT: Moet online gaan, maar dat is niet mogelijk!</value>
+  </data>
+  <data name="Common_Back" xml:space="preserve">
+    <value>Terug</value>
+  </data>
+  <data name="MainPage_TextColon" xml:space="preserve">
+    <value>Tekst:</value>
+  </data>
+  <data name="MainPage_Orders" xml:space="preserve">
+    <value>Opdrachten</value>
+  </data>
+  <data name="MainPage_LogFileSendFailedDetail" xml:space="preserve">
+    <value>Er is geprobeerd een logbestand naar de support van iPM-Cloud te sturen. Helaas kon dit niet worden uitgevoerd. Controleer of u online bent of internet kunt bereiken.</value>
+  </data>
+  <data name="MainPage_MyTimes" xml:space="preserve">
+    <value>Mijn tijden</value>
+  </data>
+  <data name="MainPage_Max3Images" xml:space="preserve">
+    <value>Maximaal 3 afbeeldingen</value>
+  </data>
+  <data name="MainPage_Todos" xml:space="preserve">
+    <value>Taken</value>
+  </data>
+  <data name="MainPage_FinishOpenExecutionsQuestion" xml:space="preserve">
+    <value>Wilt u de openstaande uitvoeringen nu beëindigen?</value>
+  </data>
+  <data name="MainPage_Checklists" xml:space="preserve">
+    <value>Checklists</value>
+  </data>
+  <data name="MainPage_Synchronize" xml:space="preserve">
+    <value>Synchroniseren</value>
+  </data>
+  <data name="MainPage_ChoosePositions" xml:space="preserve">
+    <value>Posities kiezen</value>
+  </data>
+  <data name="MainPage_Select" xml:space="preserve">
+    <value>Selecteren</value>
+  </data>
+  <data name="MainPage_ViewSelection" xml:space="preserve">
+    <value>Selectie bekijken</value>
+  </data>
+  <data name="MainPage_StayInNetworkRange" xml:space="preserve">
+    <value>Blijf a.u.b. binnen het bereik van een netwerk of WiFi!</value>
+  </data>
+  <data name="MainPage_Since" xml:space="preserve">
+    <value>Sinds</value>
+  </data>
+  <data name="MainPage_SelectPersonForPlannedWorks" xml:space="preserve">
+    <value>Kies de persoon van wie u de geplande werkzaamheden wilt bekijken:</value>
+  </data>
+  <data name="MainPage_PleaseMakeSelection" xml:space="preserve">
+    <value>Maak a.u.b. een keuze!</value>
+  </data>
+  <data name="MainPage_EndOfWork" xml:space="preserve">
+    <value>Einde werkdag</value>
+  </data>
+  <data name="MainPage_Ticket_Upper" xml:space="preserve">
+    <value>TICKET</value>
+  </data>
+  <data name="MainPage_All" xml:space="preserve">
+    <value>Alle</value>
+  </data>
+  <data name="MainPage_Paused" xml:space="preserve">
+    <value>Gepauzeerd</value>
+  </data>
+  <data name="MainPage_Apply_Upper" xml:space="preserve">
+    <value>TOEPASSEN</value>
+  </data>
+  <data name="MainPage_SettingsAndMore" xml:space="preserve">
+    <value>Instellingen en meer</value>
+  </data>
+  <data name="MainPage_BookNow_Upper" xml:space="preserve">
+    <value>NU BOEKEN</value>
+  </data>
+  <data name="MainPage_AboutIpmCloud" xml:space="preserve">
+    <value>Over iPM-Cloud(c)</value>
+  </data>
+  <data name="MainPage_DecideWhatToDo" xml:space="preserve">
+    <value>Beslis hier wat u daadwerkelijk gaat doen.</value>
+  </data>
+  <data name="MainPage_Finish_Upper" xml:space="preserve">
+    <value>AFSLUITEN</value>
+  </data>
+  <data name="MainPage_SubmitChecklist" xml:space="preserve">
+    <value>Checklist indienen</value>
+  </data>
+  <data name="MainPage_Login" xml:space="preserve">
+    <value>Aanmelding</value>
+  </data>
+  <data name="MainPage_Rebook" xml:space="preserve">
+    <value>Nabestellen</value>
+  </data>
+  <data name="MainPage_Done" xml:space="preserve">
+    <value>Gereed</value>
+  </data>
+  <data name="MainPage_Complete" xml:space="preserve">
+    <value>Voltooien</value>
+  </data>
+  <data name="MainPage_ChooseCategory" xml:space="preserve">
+    <value>Categorie kiezen</value>
+  </data>
+  <data name="MainPage_AllMandatoryQuestionsRequired" xml:space="preserve">
+    <value>Alle verplichte vragen moeten worden beantwoord!</value>
+  </data>
+  <data name="MainPage_MyBookedTimes" xml:space="preserve">
+    <value>Mijn geboekte tijden</value>
+  </data>
+  <data name="MainPage_More" xml:space="preserve">
+    <value>Meer</value>
+  </data>
+  <data name="MainPage_DeleteChecklistQuestion" xml:space="preserve">
+    <value>Checklist verwijderen?</value>
+  </data>
+  <data name="MainPage_AddPhotosFromGalleryOrCamera" xml:space="preserve">
+    <value>Voeg hier foto's toe uit de galerij of direct via de camera.</value>
+  </data>
+  <data name="MainPage_FinishExecutionsQuestion" xml:space="preserve">
+    <value>Wilt u uw uitvoeringen nu echt beëindigen?</value>
+  </data>
+  <data name="MainPage_Craftsman" xml:space="preserve">
+    <value>Vakman</value>
+  </data>
+  <data name="MainPage_SyncColon" xml:space="preserve">
+    <value>SYNCHRONISATIE:</value>
+  </data>
+  <data name="MainPage_MayTakeMinutesDoNotTurnOff" xml:space="preserve">
+    <value>Dit kan enkele minuten duren! A.u.b. niet uitschakelen!</value>
+  </data>
+  <data name="MainPage_Document_Upper" xml:space="preserve">
+    <value>DOCUMENTEREN</value>
+  </data>
+  <data name="MainPage_StartExecutionQuestion" xml:space="preserve">
+    <value>Wilt u echt beginnen met de uitvoering van uw selectie?</value>
+  </data>
+  <data name="MainPage_FinishTicket_Upper" xml:space="preserve">
+    <value>TICKET AFSLUITEN</value>
+  </data>
+  <data name="MainPage_Optional" xml:space="preserve">
+    <value>Optioneel</value>
+  </data>
+  <data name="MainPage_CurrentlyWorkingOn" xml:space="preserve">
+    <value>Hier bent u momenteel mee bezig</value>
+  </data>
+  <data name="MainPage_ScanQrCode" xml:space="preserve">
+    <value>QR-code scannen</value>
+  </data>
+  <data name="MainPage_Last" xml:space="preserve">
+    <value>Laatst</value>
+  </data>
+  <data name="MainPage_Settings" xml:space="preserve">
+    <value>Instellingen</value>
+  </data>
+  <data name="MainPage_Current" xml:space="preserve">
+    <value>Huidig</value>
+  </data>
+  <data name="MainPage_PointCameraAtQrCode" xml:space="preserve">
+    <value>Richt de camera op de QR-code.</value>
+  </data>
+  <data name="MainPage_OpenPlural" xml:space="preserve">
+    <value>Open</value>
+  </data>
+  <data name="MainPage_Monday" xml:space="preserve">
+    <value>Maandag</value>
+  </data>
+  <data name="MainPage_DeleteNow_Upper" xml:space="preserve">
+    <value>NU VERWIJDEREN</value>
+  </data>
+  <data name="MainPage_OnDemand" xml:space="preserve">
+    <value>Op aanvraag</value>
+  </data>
+  <data name="MainPage_Positions" xml:space="preserve">
+    <value>Posities</value>
+  </data>
+  <data name="MainPage_InProgress" xml:space="preserve">
+    <value>In bewerking</value>
+  </data>
+  <data name="MainPage_BackToLogin" xml:space="preserve">
+    <value>Terug naar aanmelding</value>
+  </data>
+  <data name="MainPage_OpenDue" xml:space="preserve">
+    <value>Open/Vervallen</value>
+  </data>
+  <data name="MainPage_Open" xml:space="preserve">
+    <value>Open</value>
+  </data>
+  <data name="MainPage_SelectPerson" xml:space="preserve">
+    <value>Persoon selecteren</value>
+  </data>
+  <data name="MainPage_WorksServices" xml:space="preserve">
+    <value>Werkzaamheden/Diensten</value>
+  </data>
+  <data name="MainPage_OpenExecutionsWarning" xml:space="preserve">
+    <value>U heeft nog uitvoeringen die niet zijn beëindigd. Het is belangrijk om de openstaande posities bij het betreffende object te beëindigen voordat u het object verlaat!</value>
+  </data>
+  <data name="MainPage_MyTour" xml:space="preserve">
+    <value>Mijn route</value>
+  </data>
+  <data name="MainPage_EditChecklist" xml:space="preserve">
+    <value>Checklist bewerken</value>
+  </data>
+  <data name="MainPage_LastObject" xml:space="preserve">
+    <value>Laatste object:</value>
+  </data>
+  <data name="MainPage_LeaveObject_Upper" xml:space="preserve">
+    <value>OBJECT VERLATEN</value>
+  </data>
+  <data name="MainPage_CounterReadings" xml:space="preserve">
+    <value>Meterstanden</value>
+  </data>
+  <data name="MainPage_ControlTasks" xml:space="preserve">
+    <value>Controletaken</value>
+  </data>
+  <data name="MainPage_Products" xml:space="preserve">
+    <value>Producten</value>
+  </data>
+  <data name="MainPage_SendLogDataQuestion" xml:space="preserve">
+    <value>Hiermee stuurt u uw LOG-gegevens voor analyse bij problemen naar de support van iPM-Cloud. Wilt u deze LOG-gegevens nu echt verzenden?</value>
+  </data>
+  <data name="MainPage_Order_Upper" xml:space="preserve">
+    <value>OPDRACHT</value>
+  </data>
+  <data name="MainPage_FinishNowQuestion" xml:space="preserve">
+    <value>Nu beëindigen?</value>
+  </data>
+  <data name="MainPage_OneMomentPlease" xml:space="preserve">
+    <value>Een moment alstublieft</value>
+  </data>
+  <data name="MainPage_AllAnswersLost" xml:space="preserve">
+    <value>Alle tot nu toe beantwoorde vragen gaan daardoor verloren!</value>
+  </data>
+  <data name="MainPage_ReadToday" xml:space="preserve">
+    <value>Vandaag afgelezen</value>
+  </data>
+  <data name="MainPage_FinishTicketQuestion" xml:space="preserve">
+    <value>Wilt u dit ticket nu echt afsluiten?</value>
+  </data>
+  <data name="MainPage_PlannedTasks" xml:space="preserve">
+    <value>Geplande taken</value>
+  </data>
+  <data name="MainPage_Status0Of0" xml:space="preserve">
+    <value>STATUS: 0 van 0</value>
+  </data>
+  <data name="MainPage_PutOut_Upper" xml:space="preserve">
+    <value>BUITENZETTEN</value>
+  </data>
+  <data name="MainPage_TicketsTrailingSpace" xml:space="preserve">
+    <value>Tickets </value>
+  </data>
+  <data name="MainPage_ChecklistTimeTrackedInfo" xml:space="preserve">
+    <value>Wanneer u de checklist heeft gestart, wordt ook de werktijd hiervoor gemeten. Daarom moet deze in één werksessie worden uitgevoerd.</value>
+  </data>
+  <data name="MainPage_SendToSupport" xml:space="preserve">
+    <value>Versturen naar support (iPM-Cloud)</value>
+  </data>
+  <data name="MainPage_Categories" xml:space="preserve">
+    <value>Categorieën</value>
+  </data>
+  <data name="MainPage_Close_Upper" xml:space="preserve">
+    <value>SLUITEN</value>
+  </data>
+  <data name="MainPage_ChangeWastePosition_Upper" xml:space="preserve">
+    <value>AFVALPOSITIE WIJZIGEN</value>
+  </data>
+  <data name="MainPage_DueWithin7Days" xml:space="preserve">
+    <value>Vervalt binnen 7 dagen</value>
+  </data>
+  <data name="MainPage_PutIn_Upper" xml:space="preserve">
+    <value>NAAR BINNEN ZETTEN</value>
+  </data>
+  <data name="MainPage_EgWinterService" xml:space="preserve">
+    <value>bijv. winterdienst</value>
+  </data>
+  <data name="MainPage_ChecklistColon" xml:space="preserve">
+    <value>Checklist:</value>
+  </data>
+  <data name="MainPage_PastOpen" xml:space="preserve">
+    <value>Voorbije open</value>
+  </data>
+  <data name="MainPage_ObjectSelection" xml:space="preserve">
+    <value>Objectselectie</value>
+  </data>
+  <data name="MainPage_Reload" xml:space="preserve">
+    <value>Opnieuw laden</value>
+  </data>
+  <data name="MainPage_StartNow_Upper" xml:space="preserve">
+    <value>NU STARTEN</value>
+  </data>
+  <data name="MainPage_CraftsmanListForObjects" xml:space="preserve">
+    <value>Vakmannenlijst bij de objecten</value>
+  </data>
+  <data name="MainPage_Object" xml:space="preserve">
+    <value>Object</value>
+  </data>
+  <data name="MainPage_ToSelectedObject" xml:space="preserve">
+    <value>naar het geselecteerde object</value>
+  </data>
+  <data name="MainPage_SelectDay" xml:space="preserve">
+    <value>Dag selecteren</value>
+  </data>
+  <data name="MainPage_SelectWorks" xml:space="preserve">
+    <value>Werkzaamheden selecteren</value>
+  </data>
+  <data name="MainPage_FinishNow_Upper" xml:space="preserve">
+    <value>NU AFSLUITEN</value>
+  </data>
+  <data name="MainPage_CorrectWastePosition" xml:space="preserve">
+    <value>Als de afvalpositie anders is dan verwacht, kunt u de positie hier corrigeren.</value>
+  </data>
+  <data name="MainPage_EditChecklistNowQuestion" xml:space="preserve">
+    <value>Wilt u de checklist nu bewerken?</value>
+  </data>
+  <data name="MainPage_PrivacyImprint" xml:space="preserve">
+    <value>AVG-colofon</value>
+  </data>
+  <data name="MainPage_AdditionalInformation" xml:space="preserve">
+    <value>Aanvullende informatie</value>
+  </data>
+  <data name="MainPage_Description" xml:space="preserve">
+    <value>Beschrijving</value>
+  </data>
+  <data name="MainPage_UploadBeforeCompanySwitch" xml:space="preserve">
+    <value>Upload voor het wisselen van bedrijf!</value>
+  </data>
+  <data name="MainPage_DataSyncing" xml:space="preserve">
+    <value>Gegevens worden gesynchroniseerd</value>
+  </data>
+  <data name="MainPage_Done_Upper" xml:space="preserve">
+    <value>KLAAR</value>
+  </data>
+  <data name="MainPage_DoNotCloseWaitForSync" xml:space="preserve">
+    <value>Niet sluiten, wacht totdat het synchronisatieproces is voltooid.</value>
+  </data>
+  <data name="MainPage_CounterColon" xml:space="preserve">
+    <value>Teller:</value>
+  </data>
+  <data name="MainPage_RebookNow_Upper" xml:space="preserve">
+    <value>NU NABESTELLEN</value>
+  </data>
+  <data name="MainPage_CompletedToday" xml:space="preserve">
+    <value>Vandaag voltooid</value>
+  </data>
+  <data name="MainPage_InfoNote" xml:space="preserve">
+    <value>Ter info!</value>
+  </data>
+  <data name="MainPage_SyncFailed" xml:space="preserve">
+    <value>SYNCHRONISATIE MISLUKT!</value>
+  </data>
+  <data name="MainPage_ShowAll" xml:space="preserve">
+    <value>Alles tonen</value>
+  </data>
+  <data name="MainPage_DirectBookWithoutScan_Upper" xml:space="preserve">
+    <value>DIRECT BOEKEN ZONDER SCAN</value>
+  </data>
+  <data name="MainPage_CancelDeleteChecklistQuestion" xml:space="preserve">
+    <value>Wilt u de openstaande checklist echt annuleren en verwijderen?</value>
+  </data>
+  <data name="MainPage_BookDirectServiceInfo" xml:space="preserve">
+    <value>Hier boekt u een dienst waarvoor direct boeken mogelijk is, zonder in- en uitscannen bij het object.</value>
+  </data>
+  <data name="MainPage_YourSelection_Upper" xml:space="preserve">
+    <value>UW SELECTIE</value>
+  </data>
+  <data name="MainPage_PhotoNote" xml:space="preserve">
+    <value>Foto/Opmerking</value>
+  </data>
+  <data name="MainPage_CurrentWorks" xml:space="preserve">
+    <value>Huidige werkzaamheden</value>
+  </data>
+  <data name="MainPage_DoNotCloseAppDuringDownload" xml:space="preserve">
+    <value>Sluit de app niet en plaats deze niet op de achtergrond! Deze download moet probleemloos doorlopen!</value>
+  </data>
+  <data name="MainPage_SendNow_Upper" xml:space="preserve">
+    <value>NU VERZENDEN</value>
+  </data>
+  <data name="MainPage_CancelScan" xml:space="preserve">
+    <value>Scan annuleren</value>
+  </data>
+  <data name="MainPage_StartChecklistNowQuestion" xml:space="preserve">
+    <value>Checklist nu starten?</value>
+  </data>
+  <data name="MainPage_RestartNow_Upper" xml:space="preserve">
+    <value>NU OPNIEUW STARTEN</value>
+  </data>
+  <data name="MainPage_SearchResultLimited30" xml:space="preserve">
+    <value>Resultaat van objectzoekopdracht beperkt tot max. 30 objecten</value>
+  </data>
+  <data name="MainPage_Cancel_Upper" xml:space="preserve">
+    <value>ANNULEREN</value>
+  </data>
+  <data name="MainPage_Next_Upper" xml:space="preserve">
+    <value>VOLGENDE</value>
+  </data>
+  <data name="MainPage_AndSave" xml:space="preserve">
+    <value>en Opslaan</value>
+  </data>
+  <data name="MainPage_Worker" xml:space="preserve">
+    <value>Werker</value>
+  </data>
+  <data name="MainPage_DueTasks" xml:space="preserve">
+    <value>Vervallen taken</value>
+  </data>
+  <data name="MainPage_AddedToQuestion" xml:space="preserve">
+    <value>Wordt toegevoegd aan de volgende vraag:</value>
+  </data>
+  <data name="MainPage_DataTranslating" xml:space="preserve">
+    <value>Gegevens worden vertaald</value>
+  </data>
+  <data name="MainPage_CurrentTicket" xml:space="preserve">
+    <value>Huidig ticket</value>
+  </data>
+  <data name="MainPage_ToCurrentExecutions" xml:space="preserve">
+    <value>naar huidige uitvoeringen</value>
+  </data>
+  <data name="MainPage_Total" xml:space="preserve">
+    <value>Totaal</value>
+  </data>
+  <data name="MainPage_Counter" xml:space="preserve">
+    <value>Teller</value>
+  </data>
+  <data name="MainPage_Menu_Upper" xml:space="preserve">
+    <value>MENU</value>
+  </data>
+  <data name="MainPage_ScanObject" xml:space="preserve">
+    <value>Object scannen</value>
+  </data>
+  <data name="MainPage_SendToSupportFailed" xml:space="preserve">
+    <value>Het verzenden naar de support van iPM-Cloud is niet gelukt!</value>
+  </data>
+  <data name="MainPage_ScanningAutomatic" xml:space="preserve">
+    <value>Het scannen gebeurt automatisch</value>
+  </data>
+  <data name="MainPage_TranslationColon" xml:space="preserve">
+    <value>VERTALING:</value>
+  </data>
+  <data name="MainPage_SearchObject" xml:space="preserve">
+    <value>Object zoeken:</value>
+  </data>
+  <data name="MainPage_OriginalObjectNotScanned" xml:space="preserve">
+    <value>Voor het beëindigen van de laatste uitvoeringen is niet het oorspronkelijke object gescand!</value>
+  </data>
+  <data name="MainPage_Signature" xml:space="preserve">
+    <value>Handtekening</value>
+  </data>
+  <data name="MainPage_OpenUploadsExist" xml:space="preserve">
+    <value>Er zijn openstaande uploads!</value>
+  </data>
+  <data name="MainPage_StartManualSync" xml:space="preserve">
+    <value>Handmatige synchronisatie starten</value>
+  </data>
+  <data name="MainPage_NoneAvailable" xml:space="preserve">
+    <value>Geen beschikbaar!</value>
+  </data>
+  <data name="MainPage_MyPlanListNotLoaded" xml:space="preserve">
+    <value>Mijn planlijst: - Niet geladen!</value>
+  </data>
+  <data name="MainPage_RebookQuestion" xml:space="preserve">
+    <value>Nabestellen?</value>
+  </data>
+  <data name="MainPage_Document" xml:space="preserve">
+    <value>Documenteren</value>
+  </data>
+  <data name="Common_Back_Upper" xml:space="preserve">
+    <value>TERUG</value>
+  </data>
+  <data name="MainPage_GenericError_Title" xml:space="preserve">
+    <value>Fout!</value>
+  </data>
+  <data name="MainPage_GenericError_Message" xml:space="preserve">
+    <value>Er is een fout opgetreden! Stuur ons a.u.b. het mobiele LOG via de instellingen, zodat we het probleem kunnen analyseren.</value>
+  </data>
+  <data name="MainPage_OpenWork_Title" xml:space="preserve">
+    <value>OPENSTAANDE WERKZAAMHEDEN</value>
+  </data>
+  <data name="MainPage_ChecklistCannotBeEdited_Message" xml:space="preserve">
+    <value>De checklist kan niet worden bewerkt! Er zijn nog openstaande werkzaamheden actief. Deze moet u eerst beëindigen.</value>
+  </data>
+  <data name="MainPage_Checklist_Title" xml:space="preserve">
+    <value>CHECKLIST</value>
+  </data>
+  <data name="MainPage_ChecklistInProgress_Message" xml:space="preserve">
+    <value>Deze checklist kan niet worden gestart omdat u momenteel een andere checklist in bewerking heeft die u eerst moet afronden.</value>
+  </data>
+  <data name="MainPage_NotOnline_Title" xml:space="preserve">
+    <value>U bent niet online!</value>
+  </data>
+  <data name="MainPage_NotOnline_ChecklistMessage" xml:space="preserve">
+    <value>Voor het starten van een checklist moet u online zijn om de checklistgegevens te downloaden!</value>
+  </data>
+  <data name="MainPage_ChecklistStartError_Title" xml:space="preserve">
+    <value>Fout bij het starten van de checklist!</value>
+  </data>
+  <data name="MainPage_ChecklistStartError_Message" xml:space="preserve">
+    <value>Checklistgegevens konden niet worden gedownload! Ga naar instellingen en stuur ons het mobiele LOG. We zullen proberen het probleem te analyseren.</value>
+  </data>
+  <data name="MainPage_LimitReached_Title" xml:space="preserve">
+    <value>Limiet bereikt</value>
+  </data>
+  <data name="MainPage_MaxThreePhotos_Message" xml:space="preserve">
+    <value>Maximaal 3 foto's toegestaan</value>
+  </data>
+  <data name="MainPage_Error_Title" xml:space="preserve">
+    <value>Fout</value>
+  </data>
+  <data name="MainPage_PhotoNotCaptured_Message" xml:space="preserve">
+    <value>Foto kon niet worden gemaakt.</value>
+  </data>
+  <data name="MainPage_CameraNotAvailable_Message" xml:space="preserve">
+    <value>Camera niet beschikbaar</value>
+  </data>
+  <data name="MainPage_BackgroundDataUsage_Title" xml:space="preserve">
+    <value>Achtergrondgegevensgebruik</value>
+  </data>
+  <data name="MainPage_BackgroundDataUsage_Message" xml:space="preserve">
+    <value>Achtergrondgegevensgebruik is uitgeschakeld voor iPM-Cloud. Om synchronisatie en meldingen betrouwbaar te laten werken, schakelt u a.u.b. "Achtergrondgegevensgebruik toestaan" in bij de app-instellingen.</value>
+  </data>
+  <data name="MainPage_OpenSettings" xml:space="preserve">
+    <value>Instellingen openen</value>
+  </data>
+  <data name="MainPage_Later" xml:space="preserve">
+    <value>Later</value>
+  </data>
+  <data name="MainPage_Hint_Title" xml:space="preserve">
+    <value>Opmerking</value>
+  </data>
+  <data name="MainPage_DontAskAgainQuestion_Message" xml:space="preserve">
+    <value>Wilt u bij toekomstige app-starts niet meer op deze instelling worden gewezen?</value>
+  </data>
+  <data name="MainPage_DontAskAgain" xml:space="preserve">
+    <value>Niet meer vragen</value>
+  </data>
+  <data name="MainPage_AskAgain" xml:space="preserve">
+    <value>Blijven vragen</value>
+  </data>
+  <data name="MainPage_CameraPermissionDenied_Title" xml:space="preserve">
+    <value>Cameratoegang geweigerd</value>
+  </data>
+  <data name="MainPage_CameraPermissionDenied_Message" xml:space="preserve">
+    <value>Sta a.u.b. cameratoegang toe in de instellingen.</value>
+  </data>
+  <data name="MainPage_ScanError_Title" xml:space="preserve">
+    <value>Fout bij scannen!</value>
+  </data>
+  <data name="MainPage_ScanError_Message" xml:space="preserve">
+    <value>QR-code kon niet worden gelezen.</value>
+  </data>
+  <data name="MainPage_SettingsNotLoaded_Message" xml:space="preserve">
+    <value>Instellingen konden niet worden geladen.</value>
+  </data>
+  <data name="MainPage_QrNotRecognized_Title" xml:space="preserve">
+    <value>QR-code niet herkend!</value>
+  </data>
+  <data name="MainPage_QrWrongCompany_Message" xml:space="preserve">
+    <value>Deze QR-code is wel een iPM-Cloud-code, maar behoort niet tot het geregistreerde bedrijf! Probeer het a.u.b. opnieuw of meld u bij uw hoofdkantoor.</value>
+  </data>
+  <data name="MainPage_QrNotUsable_Message" xml:space="preserve">
+    <value>Deze QR-code kan niet worden gebruikt. Probeer het a.u.b. opnieuw.</value>
+  </data>
+  <data name="MainPage_UnexpectedError_Message" xml:space="preserve">
+    <value>Er is een onverwachte fout opgetreden.</value>
+  </data>
+  <data name="MainPage_TicketCloseError_Title" xml:space="preserve">
+    <value>Fout bij het afsluiten van het ticket!</value>
+  </data>
+  <data name="MainPage_OpenWorkTicketStart_Message" xml:space="preserve">
+    <value>Er zijn momenteel nog lopende werkzaamheden niet beëindigd. Het ticket kan daardoor niet worden gestart. Beëindig eerst uw lopende werkzaamheden!</value>
+  </data>
+  <data name="MainPage_TicketUpdateFailed_Title" xml:space="preserve">
+    <value>TICKET BIJWERKEN MISLUKT!</value>
+  </data>
+  <data name="MainPage_TicketUpdateFailed_Message" xml:space="preserve">
+    <value>Het ticket kon niet worden bijgewerkt. Waarschijnlijk heeft u geen bereik/netwerk. Ga naar een gebied met bereik en probeer dit ticket opnieuw bij te werken.</value>
+  </data>
+  <data name="MainPage_NoTicketSelected_Message" xml:space="preserve">
+    <value>Geen ticket geselecteerd</value>
+  </data>
+  <data name="MainPage_MessageNotSent_Message" xml:space="preserve">
+    <value>Bericht kon niet worden verzonden</value>
+  </data>
+  <data name="MainPage_PermissionRequired_Title" xml:space="preserve">
+    <value>Toestemming vereist</value>
+  </data>
+  <data name="MainPage_CameraPermissionDeniedSettings_Message" xml:space="preserve">
+    <value>Cameratoegang is geweigerd. Schakel a.u.b. camerarechten in bij de app-instellingen.</value>
+  </data>
+  <data name="MainPage_NotAvailable_Title" xml:space="preserve">
+    <value>Niet beschikbaar</value>
+  </data>
+  <data name="MainPage_CameraNotAvailableOnDevice_Message" xml:space="preserve">
+    <value>Camera is niet beschikbaar op dit apparaat</value>
+  </data>
+  <data name="MainPage_NotSupported_Title" xml:space="preserve">
+    <value>Niet ondersteund</value>
+  </data>
+  <data name="MainPage_CameraNotSupported_Message" xml:space="preserve">
+    <value>Camera wordt niet ondersteund op dit apparaat</value>
+  </data>
+  <data name="MainPage_CameraPermissionNeeded_Message" xml:space="preserve">
+    <value>Camerarechten zijn vereist</value>
+  </data>
+  <data name="MainPage_PhotoCaptureFailed_Message" xml:space="preserve">
+    <value>Foto kon niet worden gemaakt: {0}</value>
+  </data>
+  <data name="MainPage_PhotoPermissionDeniedSettings_Message" xml:space="preserve">
+    <value>Fotorechten zijn geweigerd. Schakel a.u.b. fotorechten in bij de app-instellingen.</value>
+  </data>
+  <data name="MainPage_GalleryNotSupported_Message" xml:space="preserve">
+    <value>Galerij wordt niet ondersteund op dit apparaat</value>
+  </data>
+  <data name="MainPage_PhotoPermissionNeeded_Message" xml:space="preserve">
+    <value>Fotorechten zijn vereist</value>
+  </data>
+  <data name="MainPage_PhotoPickFailed_Message" xml:space="preserve">
+    <value>Foto kon niet worden geselecteerd: {0}</value>
+  </data>
+  <data name="MainPage_ImageProcessingFailed_Message" xml:space="preserve">
+    <value>Afbeelding kon niet worden verwerkt: {0}</value>
+  </data>
+  <data name="MainPage_NotAllowed_Title" xml:space="preserve">
+    <value>Niet toegestaan</value>
+  </data>
+  <data name="MainPage_OwnMessagesOnly_Message" xml:space="preserve">
+    <value>U kunt alleen eigen berichten verwijderen</value>
+  </data>
+  <data name="MainPage_ConfirmDelete_Title" xml:space="preserve">
+    <value>Verwijderen bevestigen</value>
+  </data>
+  <data name="MainPage_ConfirmDeleteMessage_Message" xml:space="preserve">
+    <value>Wilt u dit bericht echt verwijderen?</value>
+  </data>
+  <data name="MainPage_Yes" xml:space="preserve">
+    <value>Ja</value>
+  </data>
+  <data name="MainPage_No" xml:space="preserve">
+    <value>Nee</value>
+  </data>
+  <data name="MainPage_MessageDeleteFailedRetry_Message" xml:space="preserve">
+    <value>Bericht kon niet worden verwijderd. Probeer het later opnieuw.</value>
+  </data>
+  <data name="MainPage_MessageDeleteFailed_Message" xml:space="preserve">
+    <value>Bericht kon niet worden verwijderd</value>
+  </data>
+  <data name="MainPage_ImagePreviewFailed_Message" xml:space="preserve">
+    <value>Fotovoorbeeld kon niet worden weergegeven</value>
+  </data>
+  <data name="MainPage_TranslationError_Message" xml:space="preserve">
+    <value>Fout bij vertalen: {0}</value>
+  </data>
+  <data name="MainPage_FetchNotPossible_Title" xml:space="preserve">
+    <value>Ophalen niet mogelijk!</value>
+  </data>
+  <data name="MainPage_SelectObjectFirst_Message" xml:space="preserve">
+    <value>Selecteer a.u.b. eerst een object voordat u aanvullende posities kunt nabestellen.</value>
+  </data>
+  <data name="MainPage_ObjectHasNoOrders_Message" xml:space="preserve">
+    <value>Het geselecteerde object heeft geen opdrachten.</value>
+  </data>
+  <data name="MainPage_RebookOpenFailed_Message" xml:space="preserve">
+    <value>Fout bij het openen van de nabestelling: {0}</value>
+  </data>
+  <data name="MainPage_NoObjectData_Message" xml:space="preserve">
+    <value>Geen objectgegevens beschikbaar. Selecteer a.u.b. een object.</value>
+  </data>
+  <data name="MainPage_NoOrdersAvailable_Message" xml:space="preserve">
+    <value>Geen opdrachten beschikbaar.</value>
+  </data>
+  <data name="MainPage_RebookListLoadFailed_Message" xml:space="preserve">
+    <value>Fout bij het laden van de nabestellingslijst: {0}</value>
+  </data>
+  <data name="MainPage_NoOrderSelected_Message" xml:space="preserve">
+    <value>Geen opdracht geselecteerd. Laad de gegevens opnieuw.</value>
+  </data>
+  <data name="MainPage_CategoriesLoadFailed_Message" xml:space="preserve">
+    <value>Fout bij het laden van de categorieën: {0}</value>
+  </data>
+  <data name="MainPage_InvalidCategorySelected_Message" xml:space="preserve">
+    <value>Ongeldige categorie geselecteerd.</value>
+  </data>
+  <data name="MainPage_CategorySelectFailed_Message" xml:space="preserve">
+    <value>Fout bij het selecteren van de categorie: {0}</value>
+  </data>
+  <data name="MainPage_NoCategorySelected_Message" xml:space="preserve">
+    <value>Geen categorie geselecteerd.</value>
+  </data>
+  <data name="MainPage_PositionsLoadFailed_Message" xml:space="preserve">
+    <value>Fout bij het laden van de posities: {0}</value>
+  </data>
+  <data name="MainPage_ObjectCheckNotPossible_Title" xml:space="preserve">
+    <value>Objectcontrole niet mogelijk!</value>
+  </data>
+  <data name="MainPage_MustGoOnlineError_Message" xml:space="preserve">
+    <value>FOUT: Moet online gaan, maar dat is niet mogelijk!</value>
+  </data>
+  <data name="MainPage_OnlineConnectionNotPossible_Message" xml:space="preserve">
+    <value>FOUT: Online verbinding niet mogelijk!</value>
+  </data>
+  <data name="MainPage_TicketOrder_Title" xml:space="preserve">
+    <value>TICKETOPDRACHT!</value>
+  </data>
+  <data name="MainPage_TicketOrderLoadFailed_Message" xml:space="preserve">
+    <value>FOUT: Online verbinding niet mogelijk!
+
+Probeer met uw mobiel online te komen om de opdracht voor dit ticket te laden.
+
+Druk dan nogmaals op 'Opnieuw laden'.</value>
+  </data>
+  <data name="MainPage_Attention_Title" xml:space="preserve">
+    <value>LET OP!</value>
+  </data>
+  <data name="MainPage_WorkStillActive_SelectObject_Message" xml:space="preserve">
+    <value>Er zijn nog niet-afgeronde werkzaamheden actief. Beëindig deze eerst voordat u direct een ander object selecteert.</value>
+  </data>
+  <data name="MainPage_WorkStillActive_SelectObjectOrChecklist_Message" xml:space="preserve">
+    <value>Er zijn nog niet-afgeronde werkzaamheden actief. Beëindig deze eerst voordat u direct een ander object selecteert of een checklist wilt bewerken.</value>
+  </data>
+  <data name="MainPage_TotalQuestions_Format" xml:space="preserve">
+    <value>Totaal {0} vragen</value>
+  </data>
+  <data name="MainPage_OnlyOptionalPositionsActive_Message" xml:space="preserve">
+    <value>Alleen optionele posities en producten actief!</value>
+  </data>
+  <data name="MainPage_OnlyPlannedPositionsActive_Message" xml:space="preserve">
+    <value>Alleen geplande posities en producten actief!</value>
+  </data>
+  <data name="MainPage_OnlyProductsSelectedSoFar_Message" xml:space="preserve">
+    <value>Tot nu toe alleen producten gekozen!</value>
+  </data>
+  <data name="MainPage_MyPlan" xml:space="preserve">
+    <value>Mijn plan</value>
+  </data>
+  <data name="MainPage_OtherPlanListNotLoaded_Message" xml:space="preserve">
+    <value>Andere planlijst: - Kon niet worden geladen!</value>
+  </data>
+  <data name="MainPage_Reload" xml:space="preserve">
+    <value>Opnieuw laden</value>
+  </data>
+  <data name="MainPage_Worker" xml:space="preserve">
+    <value>Werker</value>
+  </data>
+  <data name="MainPage_MyPlanListNotLoadedYet_Message" xml:space="preserve">
+    <value>Mijn planlijst: - Kon nog niet opnieuw worden geladen!</value>
+  </data>
+  <data name="MainPage_MyPlanListFromCache_Format" xml:space="preserve">
+    <value>Mijn planlijst: ({0}) - opgehaald uit cache!</value>
+  </data>
+  <data name="MainPage_MyPlanListNoData_Message" xml:space="preserve">
+    <value>Mijn planlijst: GEEN GEGEVENS!</value>
+  </data>
+  <data name="MainPage_PastOpen_Text" xml:space="preserve">
+    <value>Voorbije
+Open</value>
+  </data>
+  <data name="MainPage_TodayDone_Text" xml:space="preserve">
+    <value>Vandaag
+Voltooid</value>
+  </data>
+  <data name="MainPage_Open_Text" xml:space="preserve">
+    <value>Open</value>
+  </data>
+  <data name="MainPage_TodayOpen_Text" xml:space="preserve">
+    <value>Vandaag
+Open</value>
+  </data>
+  <data name="MainPage_OnDemand_Text" xml:space="preserve">
+    <value>Op aanvraag</value>
+  </data>
+  <data name="MainPage_TodayDone2_Text" xml:space="preserve">
+    <value>Vandaag voltooid</value>
+  </data>
+  <data name="MainPage_Open2_Text" xml:space="preserve">
+    <value>Open</value>
+  </data>
+  <data name="MainPage_InProgress_Text" xml:space="preserve">
+    <value>In bewerking</value>
+  </data>
+  <data name="MainPage_Paused_Text" xml:space="preserve">
+    <value>Gepauzeerd</value>
+  </data>
+  <data name="MainPage_ServiceCommentCombined_Format" xml:space="preserve">
+    <value>DIENST: {0} 
+OPMERKING: {1}</value>
+  </data>
+  <data name="MainPage_ShowAll_Text" xml:space="preserve">
+    <value>Alles tonen</value>
+  </data>
+  <data name="MainPage_ConfirmRebookSelection_Message" xml:space="preserve">
+    <value>Wilt u uw aanvullende selectie nu echt nabestellen op de lopende uitvoering?</value>
+  </data>
+  <data name="MainPage_EndWork_Title" xml:space="preserve">
+    <value>Werk </value>
+  </data>
+  <data name="MainPage_ConfirmEndWork_Message" xml:space="preserve">
+    <value>Wilt u het lopende werk echt beëindigen?</value>
+  </data>
+  <data name="MainPage_EndNow_Upper" xml:space="preserve">
+    <value>NU </value>
+  </data>
+  <data name="MainPage_PauseWork_Title" xml:space="preserve">
+    <value>Werk pauzeren</value>
+  </data>
+  <data name="MainPage_ConfirmPauseWork_Message" xml:space="preserve">
+    <value>Wilt u het lopende werk echt pauzeren?</value>
+  </data>
+  <data name="MainPage_PauseNow_Upper" xml:space="preserve">
+    <value>NU PAUZEREN</value>
+  </data>
+  <data name="MainPage_SearchCraftsman_Label" xml:space="preserve">
+    <value>Vakman zoeken:</value>
+  </data>
+  <data name="MainPage_SearchObject_Label" xml:space="preserve">
+    <value>Object zoeken:</value>
+  </data>
+  <data name="MainPage_SyncProgress_Format" xml:space="preserve">
+    <value>SYNCHRONISATIE ({0}%)</value>
+  </data>
+  <data name="MainPage_Comment_Title" xml:space="preserve">
+    <value>Opmerking</value>
+  </data>
+  <data name="MainPage_AddImages_Title" xml:space="preserve">
+    <value>Afbeeldingen toevoegen</value>
+  </data>
+  <data name="MainPage_ShowMine_Text" xml:space="preserve">
+    <value>Mijn eigen tonen</value>
+  </data>
+  <data name="MainPage_NoTickets_Text" xml:space="preserve">
+    <value>Geen tickets</value>
+  </data>
+  <data name="MainPage_ImportantInfo_Text" xml:space="preserve">
+    <value>Belangrijke informatie</value>
+  </data>
+  <data name="MainPage_NoTitle_Text" xml:space="preserve">
+    <value>Zonder titel</value>
+  </data>
+  <data name="MainPage_NoInformation_Text" xml:space="preserve">
+    <value>Zonder informatie</value>
+  </data>
+  <data name="MainPage_Immediately_Text" xml:space="preserve">
+    <value>ONMIDDELLIJK</value>
+  </data>
+  <data name="MainPage_NoData_Text" xml:space="preserve">
+    <value>GEEN GEGEVENS</value>
+  </data>
+  <data name="MainPage_OrderNotFound_Format" xml:space="preserve">
+    <value>Opdracht #{0} kon niet worden gevonden. Synchroniseer a.u.b.</value>
+  </data>
+  <data name="MainPage_Order_Title" xml:space="preserve">
+    <value>OPDRACHT</value>
+  </data>
+  <data name="MainPage_NoWork_Text" xml:space="preserve">
+    <value>GEEN WERKZAAMHEDEN</value>
+  </data>
+  <data name="MainPage_NoCategoriesForOrder_Message" xml:space="preserve">
+    <value>Geen categorieën/werkzaamheden beschikbaar voor deze opdracht.</value>
+  </data>
+  <data name="MainPage_Start_Label" xml:space="preserve">
+    <value>START: </value>
+  </data>
+  <data name="MainPage_End_Label" xml:space="preserve">
+    <value>EINDE: </value>
+  </data>
+  <data name="MainPage_CountdownDays_Format" xml:space="preserve">
+    <value>(over {0} dag{1})</value>
+  </data>
+  <data name="MainPage_CountdownDaysPlural_Suffix" xml:space="preserve">
+    <value>en</value>
+  </data>
+  <data name="MainPage_CountdownHours_Format" xml:space="preserve">
+    <value>(over {0} uur)</value>
+  </data>
+  <data name="MainPage_CountdownMinutes_Format" xml:space="preserve">
+    <value>(over {0} min.)</value>
+  </data>
+  <data name="MainPage_MyPlanList_Format" xml:space="preserve">
+    <value>Mijn planlijst: {0}</value>
+  </data>
+  <data name="MainPage_OtherPlanList_Format" xml:space="preserve">
+    <value>Andere planlijst: {0}</value>
+  </data>
+  <data name="BuildingWSO_Select_Button" xml:space="preserve">
+    <value>Selecteren</value>
+  </data>
+  <data name="BuildingWSO_Objects_Label" xml:space="preserve">
+    <value>Objecten: </value>
+  </data>
+  <data name="BuildingWSO_AsOf_Label" xml:space="preserve">
+    <value> - per: </value>
+  </data>
+  <data name="BuildingWSO_PermissionProblem_Title" xml:space="preserve">
+    <value>Toestemmingsprobleem!</value>
+  </data>
+  <data name="BuildingWSO_GPS_Title" xml:space="preserve">
+    <value>GPS</value>
+  </data>
+  <data name="BuildingWSO_CurrentPositionNotDetermined_Message" xml:space="preserve">
+    <value>Huidige positie kon niet worden bepaald.</value>
+  </data>
+  <data name="SignatureModalPage_Clear_Label" xml:space="preserve">
+    <value>Wissen</value>
+  </data>
+  <data name="SignatureModalPage_Done_Upper" xml:space="preserve">
+    <value>KLAAR</value>
+  </data>
+  <data name="MainPage_Delete_Label" xml:space="preserve">
+    <value>Verwijderen</value>
+  </data>
+  <data name="StartPage_ReadAndUnderstood_Upper" xml:space="preserve">
+    <value>GELEZEN EN BEGREPEN</value>
+  </data>
+  <data name="MainPage_Edit_Label" xml:space="preserve">
+    <value>Bewerken</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_NoImage_Message" xml:space="preserve">
+    <value>Geen afbeelding beschikbaar!</value>
+  </data>
+  <data name="NoticeModalPage_BemerkungColon_Label" xml:space="preserve">
+    <value>Opmerking:</value>
+  </data>
+  <data name="DayOverPage_Title" xml:space="preserve">
+    <value>Pauze / einde dienst</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_Title" xml:space="preserve">
+    <value>Foto van de meter</value>
+  </data>
+  <data name="MainPage_OK_Label" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="MainPage_SampleDate_Label" xml:space="preserve">
+    <value>Datum: 28-04-2023</value>
+  </data>
+  <data name="DayOverPage_LastConfirmations_Message" xml:space="preserve">
+    <value>Uw laatste 20 einde-dienst-bevestigingen:</value>
+  </data>
+  <data name="MainPage_Accept_Label" xml:space="preserve">
+    <value>Accepteren</value>
+  </data>
+  <data name="DayOverPage_LastEntry_Prefix" xml:space="preserve">
+    <value>Laatste:</value>
+  </data>
+  <data name="ScanModalPage_Title" xml:space="preserve">
+    <value>QR-code scannen</value>
+  </data>
+  <data name="SignatureModalPage_Clear_Upper" xml:space="preserve">
+    <value>WISSEN</value>
+  </data>
+  <data name="NoticeModalPage_Stoermeldung_Title" xml:space="preserve">
+    <value>Storingsmelding</value>
+  </data>
+  <data name="MainPage_PriorityHigh_Label" xml:space="preserve">
+    <value>Prioriteit: HOOG</value>
+  </data>
+  <data name="DayOverPage_FeierabendForToday_Label" xml:space="preserve">
+    <value>Dienst  voor vandaag</value>
+  </data>
+  <data name="NoticeModalPage_AddCommentForArea_Message" xml:space="preserve">
+    <value>Opmerking toevoegen voor geselecteerd gebied</value>
+  </data>
+  <data name="MainPage_NewMessages_Title" xml:space="preserve">
+    <value>Nieuwe berichten</value>
+  </data>
+  <data name="MainPage_Instruction_Label" xml:space="preserve">
+    <value>Instructie</value>
+  </data>
+  <data name="NoticeModalPage_InternalComment_Label" xml:space="preserve">
+    <value>Interne opmerking</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_Cancel_Label" xml:space="preserve">
+    <value>Annuleren</value>
+  </data>
+  <data name="NoticeModalPage_AddNow_Upper" xml:space="preserve">
+    <value>NU TOEVOEGEN</value>
+  </data>
+  <data name="NoticeModalPage_MaxPhotosAllowed_Format" xml:space="preserve">
+    <value>Maximaal {0} foto's toegestaan</value>
+  </data>
+  <data name="MainPage_Reject_Label" xml:space="preserve">
+    <value>Afwijzen</value>
+  </data>
+  <data name="SignatureModalPage_Title" xml:space="preserve">
+    <value>Handtekening</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_TakePhoto_Title" xml:space="preserve">
+    <value>Foto van de meter maken</value>
+  </data>
+  <data name="MainPage_Reply_Label" xml:space="preserve">
+    <value>Beantwoorden</value>
+  </data>
+  <data name="MainPage_LoadCompletedServiceError_Message" xml:space="preserve">
+    <value>Fout bij laden van voltooide service:</value>
+  </data>
+  <data name="NoticeModalPage_Intro_Message" xml:space="preserve">
+    <value>Maak een melding voor het object. Voeg foto's toe uit de galerij of met uw camera.</value>
+  </data>
+  <data name="DayOverPage_Back_Upper" xml:space="preserve">
+    <value>TERUG</value>
+  </data>
+  <data name="ScanModalPage_CancelScan_Label" xml:space="preserve">
+    <value>Scannen annuleren</value>
+  </data>
+  <data name="NoticeModalPage_ForPosition_Message" xml:space="preserve">
+    <value>Opmerking wordt toegevoegd aan de volgende positie:</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_SendNow_Label" xml:space="preserve">
+    <value>Nu verzenden</value>
+  </data>
+  <data name="SignatureModalPage_Back_Upper" xml:space="preserve">
+    <value>TERUG</value>
+  </data>
+  <data name="NoticeModalPage_MaxFiveImages_Message" xml:space="preserve">
+    <value>Maximaal 5 afbeeldingen</value>
+  </data>
+  <data name="DayOverPage_ConfirmInfo_Message" xml:space="preserve">
+    <value>Hiermee bevestigt u dat u uw werktijd nu stopt. Dit  een einde op uw tijdlijn. Als u later vandaag weer begint te werken, ontstaat er een leemte in uw tijdlijn.</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_Comment_Label" xml:space="preserve">
+    <value>Opmerking over de meter:</value>
+  </data>
+  <data name="ScanModalPage_Info_Message" xml:space="preserve">
+    <value>Scan de QR-code van het bedrijf om het aan uw app toe te voegen.</value>
+  </data>
+  <data name="TicketPage_Title" xml:space="preserve">
+    <value>Tickets</value>
+  </data>
+  <data name="SignatureModalPage_PleaseSign_Label" xml:space="preserve">
+    <value>Gelieve te ondertekenen</value>
+  </data>
+  <data name="ObjektDataWSO_Standort_Prefix" xml:space="preserve">
+    <value>Locatie: </value>
+  </data>
+  <data name="ObjektDataWSO_Eichjahr_Prefix" xml:space="preserve">
+    <value>Kalibratiejaar: </value>
+  </data>
+  <data name="ObjektDataWSO_Zuletzt_Prefix" xml:space="preserve">
+    <value>Laatst:  </value>
+  </data>
+  <data name="ObjektDataWSO_Jahresendablesung_Label" xml:space="preserve">
+    <value>Jaareindstand</value>
+  </data>
+  <data name="ObjektDataWSO_Ablesung_Label" xml:space="preserve">
+    <value>Aflezing</value>
+  </data>
+  <data name="ObjektDataWSO_Erstablesung_Label" xml:space="preserve">
+    <value>Eerste aflezing</value>
+  </data>
+  <data name="ObjektDataWSO_Zwischenstand_Label" xml:space="preserve">
+    <value>Tussenstand</value>
+  </data>
+  <data name="ObjektDataWSO_Zaehlerwechsel_Label" xml:space="preserve">
+    <value>Meterwissel</value>
+  </data>
+  <data name="ObjektDataWSO_Auffuellung_Label" xml:space="preserve">
+    <value>Bijvulling</value>
+  </data>
+  <data name="ObjektDataWSO_MieterNutzerwechsel_Label" xml:space="preserve">
+    <value>Huurder-/gebruikerswissel</value>
+  </data>
+  <data name="ObjektDataWSO_Kontrolle_Label" xml:space="preserve">
+    <value>Controle</value>
+  </data>
+  <data name="ObjektDataWSO_JetztUebernehmen_Upper" xml:space="preserve">
+    <value>NU TOEPASSEN</value>
+  </data>
+  <data name="LeistungWSO_Direkterfassung_Prefix" xml:space="preserve">
+	<value>Directe registratie: </value>
+  </data>
+  <data name="LeistungWSO_NotKnown_Text" xml:space="preserve">
+	<value>Niet bekend!</value>
+  </data>
+  <data name="LeistungWSO_Zuletzt_Prefix" xml:space="preserve">
+	<value> --- Laatst: </value>
+  </data>
+  <data name="LeistungWSO_Remove_Text" xml:space="preserve">
+	<value>Verwijderen</value>
+  </data>
+  <data name="LeistungWSO_Count_Prefix" xml:space="preserve">
+	<value>Aantal (</value>
+  </data>
+  <data name="LeistungWSO_Count_Suffix" xml:space="preserve">
+	<value>):</value>
+  </data>
+  <data name="LeistungWSO_CountInputHint_Text" xml:space="preserve">
+	<value>Geef het aantal op bij het afronden!</value>
+  </data>
+  <data name="LeistungWSO_OnDemand_Text" xml:space="preserve">
+	<value>Op aanvraag!</value>
+  </data>
+  <data name="LeistungWSO_Change_Upper" xml:space="preserve">
+	<value>WIJZIGEN</value>
+  </data>
+  <data name="LeistungWSO_NoPositionsInProgress_Text" xml:space="preserve">
+	<value>Geen posities in uitvoering.</value>
+  </data>
+  <data name="LeistungWSO_NoOrder_Text" xml:space="preserve">
+	<value>Opdracht: Geen opdracht</value>
+  </data>
+  <data name="LeistungWSO_Order_Prefix" xml:space="preserve">
+	<value>Opdracht: </value>
+  </data>
+  <data name="LeistungWSO_Category_Prefix" xml:space="preserve">
+	<value>Categorie: </value>
+  </data>
+  <data name="LeistungWSO_CountSimple_Prefix" xml:space="preserve">
+	<value>Aantal: </value>
+  </data>
+  <data name="LeistungWSO_CurrentlyInProgress_Text" xml:space="preserve">
+	<value>Momenteel in uitvoering!</value>
+  </data>
+  <data name="LeistungWSO_Execution_Prefix" xml:space="preserve">
+	<value>Uitvoering </value>
+  </data>
+  <data name="LeistungWSO_Optional_Suffix" xml:space="preserve">
+	<value> (Optioneel)</value>
+  </data>
+  <data name="LeistungWSO_NotExecutedYet_Text" xml:space="preserve">
+	<value>Is nog niet uitgevoerd!</value>
+  </data>
+  <data name="LeistungWSO_Overdue_Prefix" xml:space="preserve">
+	<value>Achterstallig sinds (dagen): </value>
+  </data>
+  <data name="LeistungWSO_DueToday_Text" xml:space="preserve">
+	<value>Vandaag verschuldigd! </value>
+  </data>
+  <data name="LeistungWSO_DueInDays_Prefix" xml:space="preserve">
+	<value>Verschuldigd over (dagen) </value>
+  </data>
+  <data name="KategorieWSO_NoCategorySync_Text" xml:space="preserve">
+	<value>Geen categorie - handmatig synchroniseren!</value>
+  </data>
+  <data name="KategorieWSO_Direkterfassung_Text" xml:space="preserve">
+	<value>Directe registratie</value>
+  </data>
+  <data name="KategorieWSO_Type_Prefix" xml:space="preserve">
+	<value>Type: </value>
+  </data>
+  <data name="KategorieWSO_Season_Summer_Text" xml:space="preserve">
+	<value>Seizoen: Zomer</value>
+  </data>
+  <data name="KategorieWSO_Season_Winter_Text" xml:space="preserve">
+	<value>Seizoen: Winter</value>
+  </data>
+  <data name="KategorieWSO_Season_Custom_Text" xml:space="preserve">
+	<value>Seizoen: Aangepast</value>
+  </data>
+  <data name="WSO_OrderNumber_Prefix" xml:space="preserve">
+	<value>Nr.: </value>
+  </data>
+  <data name="AuftragWSO_Type_Prefix" xml:space="preserve">
+	<value>Type: </value>
+  </data>
+  <data name="AuftragWSO_UpTo_Text" xml:space="preserve">
+	<value>tot</value>
+  </data>
+  <data name="AuftragWSO_NoOrdersAvailable_Suffix" xml:space="preserve">
+	<value> :: Geen opdrachten beschikbaar. Synchroniseer de gegevens.</value>
+  </data>
+  <data name="AuftragWSO_NoOrdersNoBuilding_Text" xml:space="preserve">
+	<value>Geen object/opdrachten beschikbaar. Synchroniseer de gegevens.</value>
+  </data>
+  <data name="PersonWSO_Day_Label" xml:space="preserve">
+	<value>Dag</value>
+  </data>
+  <data name="PersonWSO_Times_Label" xml:space="preserve">
+	<value>Tijden</value>
+  </data>
+  <data name="PersonWSO_Pause_Label" xml:space="preserve">
+	<value>Pauze</value>
+  </data>
+  <data name="Ticket_Priority_Low" xml:space="preserve">
+	<value>Laag</value>
+  </data>
+  <data name="Ticket_Priority_Normal" xml:space="preserve">
+	<value>Normaal</value>
+  </data>
+  <data name="Ticket_Priority_High" xml:space="preserve">
+	<value>Hoog</value>
+  </data>
+  <data name="Ticket_Priority_Emergency" xml:space="preserve">
+	<value>NOODGEVAL</value>
+  </data>
+  <data name="Ticket_Start_Prefix" xml:space="preserve">
+	<value>START: </value>
+  </data>
+  <data name="Ticket_End_Prefix" xml:space="preserve">
+	<value>EINDE: </value>
+  </data>
+  <data name="PersonWSO_NoTimesRetrieved_Text" xml:space="preserve">
+	<value>Er konden geen tijden worden opgehaald!</value>
+  </data>
+  <data name="MainPage_Pause" xml:space="preserve">
+	<value>PAUZE</value>
+  </data>
+  <data name="MainPage_FinishNow" xml:space="preserve">
+	<value>NU AFRONDEN</value>
+  </data>
+</root>

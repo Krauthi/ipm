@@ -61,6 +61,7 @@ namespace iPMCloud.Mobile.vo
         internal static HttpClient httpClientInstanceSingleNotice;
         //internal static HttpClient httpClientInstanceNoticeBild;
         internal static HttpClient httpClientInstanceSync;
+        internal static HttpClient httpClientInstanceObjektValueSync;
         internal static HttpClient httpClientInstancePNSync;
         //internal static HttpClient httpClientInstancePlan;
 
@@ -138,6 +139,8 @@ namespace iPMCloud.Mobile.vo
                 CookieContainer cookieContainerSync = new CookieContainer();
                 httpClientInstanceSync = HttpClientManager.CreateClient(cookieContainerSync, HttpClientManager.TimeoutProfile.Long);
 
+                CookieContainer cookieContainerObjektValueSync = new CookieContainer();
+                httpClientInstanceObjektValueSync = HttpClientManager.CreateClient(cookieContainerObjektValueSync, HttpClientManager.TimeoutProfile.Short);
 
 
                 CookieContainer cookieContainerChecks = new CookieContainer();
@@ -911,7 +914,7 @@ namespace iPMCloud.Mobile.vo
 
             if (!AppModel.Instance.IsInternet)
             {
-                return new TicketStatusResponse { success = false, message = "Kein internet verbunden" };
+                return new TicketStatusResponse { success = false, message = "Kein Internet verbunden" };
             }
 
             string args = JsonConvert.SerializeObject(new TicketStatusRequest
@@ -958,6 +961,11 @@ namespace iPMCloud.Mobile.vo
         {
             if (uri_GuidCheck == null) { InitConnections(); }
             HttpResponseMessage resMsg = null;
+            
+            if (!AppModel.Instance.IsInternet)
+            {
+                return Array.Empty<string>();
+            }
 
             // Früh-Prüfung: Wenn keine GUIDs, dann leeres Array zurückgeben
             if (guidsList == null || guidsList.Length == 0)
@@ -1028,6 +1036,11 @@ namespace iPMCloud.Mobile.vo
             if (uri_SingleNotice == null) { InitConnections(); }
             HttpResponseMessage resMsg = null;
 
+            if (!AppModel.Instance.IsInternet)
+            {
+                return new SingleNoticeResponse { success = false, message = "Kein Internet verbunden" };
+            }
+
             string args = JsonConvert.SerializeObject(
                 new SingleNoticeRequest(AppModel.Instance.SettingModel.SettingDTO.LoginToken, bem));
 
@@ -1060,89 +1073,16 @@ namespace iPMCloud.Mobile.vo
             }
         }
 
-        /*
-        public async Task<NoticeBildResponse> _kannweg_NoticeBildSync(BildWSO bild)
-        {
-            if (uri_NoticeBild == null) { InitConnections(); }
-            HttpResponseMessage resMsg = null;
-
-            string args = JsonConvert.SerializeObject(new NoticeBildRequest
-            {
-                token = AppModel.Instance.SettingModel.SettingDTO.LoginToken,
-                bild = bild,
-                gruppeid = AppModel.Instance.Person.gruppeid
-            });
-
-            HttpRequestMessage msg = new HttpRequestMessage(HttpMethod.Post, uri_NoticeBild);
-            msg.Content = new StringContent(args, Encoding.UTF8, "application/json");
-
-            try
-            {
-                resMsg = await httpClientInstanceSingleNotice.SendAsync(msg);
-                if (resMsg != null && resMsg.StatusCode == HttpStatusCode.OK)
-                {
-                    var json = resMsg.Content.ReadAsStringAsync().Result;
-                    resMsg.Dispose();
-                    return JsonConvert.DeserializeObject<NoticeBildResponse>(json);
-                }
-                else
-                {
-                    resMsg?.Dispose();
-                    return new NoticeBildResponse { success = false, message = "Method(NoticeBildSync): resMsg is Null oder Status ist nicht OK!" };
-                }
-            }
-            catch (Exception ex)
-            {
-                resMsg?.Dispose();
-                if (ex.Message.ToLower().IndexOf("canceled") > -1)
-                {
-                    return new NoticeBildResponse { success = false, message = "Method(NoticeBildSync(canceled)): Der Server ist nicht erreichbar oder die Verbindung wurde unterbrochen!\n\nBitte versuchen Sie es später noch einmal.\n\nSollte das Problem weiter bestehen, melden Sie sich bei Ihren Sachbearbeitern.\n\n" + ex.Message };
-                }
-                return new NoticeBildResponse { success = false, message = "Method(NoticeBildSync(catch)): " + ex.Message };
-            }
-        }
-        */
-      
-        //public async Task<AllTransSignResponse> AllTransSignSync(AllTransSignRequest signs)
-        //{
-        //    if (uri_AllTransSigns == null) { InitConnections(); }
-        //    HttpResponseMessage resMsg = null;
-
-        //    string args = JsonConvert.SerializeObject(signs);
-
-        //    HttpRequestMessage msg = new HttpRequestMessage(HttpMethod.Post, uri_AllTransSigns);
-        //    msg.Content = new StringContent(args, Encoding.UTF8, "application/json");
-
-        //    try
-        //    {
-        //        resMsg = await httpClientInstance.SendAsync(msg);
-        //        if (resMsg != null && resMsg.StatusCode == System.Net.HttpStatusCode.OK)
-        //        {
-        //            var json = resMsg.Content.ReadAsStringAsync().Result;
-        //            resMsg.Dispose();
-        //            return JsonConvert.DeserializeObject<AllTransSignResponse>(json);
-        //        }
-        //        else
-        //        {
-        //            resMsg?.Dispose();
-        //            return new AllTransSignResponse { success = false, message = "Method(AllTransSignSync): resMsg is Null oder Status ist nicht OK!" };
-        //        }
-        //    }
-        //    catch (Exception ex)
-        //    {
-        //        resMsg?.Dispose();
-        //        if (ex.Message.ToLower().IndexOf("canceled") > -1)
-        //        {
-        //            return new AllTransSignResponse { success = false, message = "Method(AllTransSignSync(canceled)): Der Server ist nicht erreichbar oder die Verbindung wurde unterbrochen!\n\nBitte versuchen Sie es später noch einmal.\n\nSollte das Problem weiter bestehen, melden Sie sich bei Ihren Sachbearbeitern.\n\n" + ex.Message };
-        //        }
-        //        return new AllTransSignResponse { success = false, message = "Method(AllTransSignSync(catch)): " + ex.Message };
-        //    }
-        //}
 
         public async Task<DayOverResponse> DayOverSync(List<DayOverWSO> dayOvers)
         {
             if (uri_DayOver == null) { InitConnections(); }
             HttpResponseMessage resMsg = null;
+
+            if (!AppModel.Instance.IsInternet)
+            {
+                return new DayOverResponse { success = false, message = "Kein Internet verbunden" };
+            }
 
             string args = JsonConvert.SerializeObject(new DayOverRequest
             {
@@ -1183,6 +1123,13 @@ namespace iPMCloud.Mobile.vo
         {
             if (uri_TicketPosition == null) { InitConnections(); }
             HttpResponseMessage resMsg = null;
+
+
+            if (!AppModel.Instance.IsInternet)
+            {
+                return new PositionResponse { success = false, message = "Kein Internet verbunden" };
+            }
+
             if (pack.preview && pack.ticket != null) {
                 pack.ticket.chats = null;// is a clonable Ticket !
             }
@@ -1227,6 +1174,11 @@ namespace iPMCloud.Mobile.vo
             if (uri_Position == null) { InitConnections(); }
             HttpResponseMessage resMsg = null;
 
+
+            if (!AppModel.Instance.IsInternet)
+            {
+                return new PositionResponse { success = false, message = "Kein Internet verbunden" };
+            }
             // incl. Bilder
             try
             {
@@ -1308,6 +1260,13 @@ namespace iPMCloud.Mobile.vo
         {
             if (uri_ObjectValues == null) { InitConnections(); }
             HttpResponseMessage resMsg = null;
+
+
+            if (!AppModel.Instance.IsInternet)
+            {
+                return new ObjectValuesResponse { success = false, message = "Kein Internet verbunden" };
+            }
+
             string args = JsonConvert.SerializeObject(new ObjectValuesRequest
             {
                 token = AppModel.Instance.SettingModel.SettingDTO.LoginToken,
@@ -1320,7 +1279,7 @@ namespace iPMCloud.Mobile.vo
 
             try
             {
-                resMsg = await httpClientInstanceSync.SendAsync(msg);
+                resMsg = await httpClientInstanceObjektValueSync.SendAsync(msg);
                 if (resMsg != null && resMsg.StatusCode == System.Net.HttpStatusCode.OK)
                 {
                     var json = resMsg.Content.ReadAsStringAsync().Result;
@@ -1349,6 +1308,11 @@ namespace iPMCloud.Mobile.vo
             if (uri_ObjectValueBild == null) { InitConnections(); }
             HttpResponseMessage resMsg = null;
 
+            if (!AppModel.Instance.IsInternet)
+            {
+                return new ObjectValueBildResponse { success = false, message = "Kein Internet verbunden" };
+            }
+
             string args = JsonConvert.SerializeObject(new ObjectValueBildRequest
             {
                 token = AppModel.Instance.SettingModel.SettingDTO.LoginToken,
@@ -1361,7 +1325,7 @@ namespace iPMCloud.Mobile.vo
 
             try
             {
-                resMsg = await httpClientInstanceSync.SendAsync(msg);
+                resMsg = await httpClientInstanceObjektValueSync.SendAsync(msg);
                 if (resMsg != null && resMsg.StatusCode == HttpStatusCode.OK)
                 {
                     var json = resMsg.Content.ReadAsStringAsync().Result;
@@ -1721,6 +1685,11 @@ namespace iPMCloud.Mobile.vo
             if (uri_StartCheck == null) { InitConnections(); }
             HttpResponseMessage resMsg = null;
 
+            if (!AppModel.Instance.IsInternet)
+            {
+                return null;
+            }
+
             string args = JsonConvert.SerializeObject(new CheckRequest
             {
                 token = AppModel.Instance.SettingModel.SettingDTO.LoginToken,
@@ -1778,7 +1747,7 @@ namespace iPMCloud.Mobile.vo
             if (!AppModel.Instance.IsInternet) { return false; }
             if (uri_DelCheckA == null) { InitConnections(); }
             HttpResponseMessage resMsg = null;
-
+            
             string args = JsonConvert.SerializeObject(new CheckRequest
             {
                 token = AppModel.Instance.SettingModel.SettingDTO.LoginToken,
@@ -1905,6 +1874,7 @@ namespace iPMCloud.Mobile.vo
         {
             if (!AppModel.Instance.IsInternet) { return null; }
             if (uri_SetCheckABemImg == null) { InitConnections(); }
+
             HttpResponseMessage resMsg = null;
 
             string args = JsonConvert.SerializeObject(new CheckABemImgRequest
@@ -1952,6 +1922,12 @@ namespace iPMCloud.Mobile.vo
             if (uri_UpdatePushToken == null) { InitPNConnections(); }
             HttpResponseMessage resMsg = null;
             HttpRequestMessage msg = null;
+
+            if (!AppModel.Instance.IsInternet)
+            {
+                return new UpdatePushTokenResponse { success = false, message = "Kein Internet verbunden" };
+            }
+
             try
             {
                 pn.personid = AppModel.Instance.Person.id;

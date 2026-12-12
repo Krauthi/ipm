@@ -4,6 +4,7 @@
     xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
     xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
     xmlns:views="clr-namespace:CommunityToolkit.Maui.Views;assembly=CommunityToolkit.Maui"
+    xmlns:loc="clr-namespace:iPMCloud.Mobile.Services"
     BackgroundColor="#000000">
 
     <!--  Halbtransparentes Overlay + zentrierte "Dialog"-Karte  -->
@@ -60,7 +61,7 @@
                         HorizontalOptions="Start"
                         HorizontalTextAlignment="Start"
                         LineBreakMode="TailTruncation"
-                        Text="ZURÜCK"
+                        Text="{loc:Translate Key=SignatureModalPage_Back_Upper}"
                         TextColor="#3f94cd"
                         VerticalOptions="Center" />
                 </Grid>
@@ -72,7 +73,7 @@
                 HorizontalOptions="End"
                 HorizontalTextAlignment="End"
                 LineBreakMode="TailTruncation"
-                Text="Unterschrift"
+                Text="{loc:Translate Key=SignatureModalPage_Title}"
                 TextColor="#ffffff"
                 VerticalOptions="Center" />
         </Grid>
@@ -100,7 +101,7 @@
                     Margin="0,0,0,10"
                     FontSize="22"
                     HorizontalOptions="Center"
-                    Text="Bitte unterschreiben"
+                    Text="{loc:Translate Key=SignatureModalPage_PleaseSign_Label}"
                     TextColor="White" />
 
                 <Border Grid.Row="1" BackgroundColor="White">
@@ -130,14 +131,14 @@
                             Padding="0"
                             FontSize="16"
                             HorizontalOptions="Center"
-                            Text="LÖSCHEN"
+                            Text="{loc:Translate Key=SignatureModalPage_Clear_Upper}"
                             TextColor="#ffffff" />
                     </Border>
                     <Button
                         Grid.Column="0"
                         Clicked="OnClearClicked"
                         Opacity="0.2"
-                        Text="Löschen" />
+                        Text="{loc:Translate Key=SignatureModalPage_Clear_Label}" />
 
                     <Border
                         Grid.Column="2"
@@ -150,7 +151,7 @@
                             Padding="0"
                             FontSize="16"
                             HorizontalOptions="Center"
-                            Text="FERTIG"
+                            Text="{loc:Translate Key=SignatureModalPage_Done_Upper}"
                             TextColor="#ffffff" />
                     </Border>
                     <Button

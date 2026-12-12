@@ -1,5 +1,9 @@
+using iPMCloud.Mobile.Services;
 using iPMCloud.Mobile.vo;
 using Microsoft.Maui.ApplicationModel;
+using System;
+using System.Globalization;
+using System.Linq;
 
 namespace iPMCloud.Mobile.Views
 {
@@ -16,6 +20,7 @@ namespace iPMCloud.Mobile.Views
 
             lb_settings_sel_trans.Text = AppModel.Instance.Lang.text.Replace("(Standard)", "");
 
+            UpdateEffectiveLanguageDisplay();
 
             btn_settings_count_positionen.GestureRecognizers.Clear();
             var tgr_btn_settings_count_positionen = new TapGestureRecognizer();
@@ -53,6 +58,16 @@ namespace iPMCloud.Mobile.Views
             btn_settings_sendlogB.GestureRecognizers.Add(tgr_namestacksendB);
         }
 
+        /// <summary>
+        /// Zeigt die aktuell vom Backend vorgegebene (effektive) Sprache nur lesend an.
+        /// Die Sprache wird zentral vom Backend gesteuert (AppControll.translation/lang) und kann
+        /// in dieser Ansicht nicht manuell geändert werden.
+        /// </summary>
+        private void UpdateEffectiveLanguageDisplay()
+        {
+            lb_settings_effective_lang.Text = LocalizationResourceManager.Instance.CurrentCulture.NativeName;
+        }
+
         public static async Task ShowAsync(Page callerPage)
         {
             if (Interlocked.Exchange(ref _isModalOpen, 1) == 1)
@@ -86,13 +101,15 @@ namespace iPMCloud.Mobile.Views
             lb_settings_synctimehours.Text = "" + (AppModel.Instance.SettingModel?.SettingDTO?.SyncTimeHours ?? 1);
 
             int countAll = AppModel.Instance.GetOpenUploadsCount();
-            settings_count_positionen.Text = (countAll > 0 ? "" + countAll : "Keine Daten vorhanden");
+            settings_count_positionen.Text = (countAll > 0 ? "" + countAll : LocalizationResourceManager.Instance["Settings_NoOpenUploads"]);
             btn_settings_count_positionen.IsVisible = countAll > 0;
             btn_settings_count_positionen_list2.IsVisible = countAll > 0;
 
             string currentLang = AppModel.Instance.AppControll?.lang;
             string lang = AppModel.Instance.Langs?.Find(l => l != null && l.lang == currentLang)?.text;
-            lb_settings_sel_trans.Text = lang != null ? lang : "Deutsch";
+            lb_settings_sel_trans.Text = lang != null ? lang : LocalizationResourceManager.DefaultCulture.NativeName;
+
+            UpdateEffectiveLanguageDisplay();
         }
 
         protected override void OnDisappearing()
@@ -125,17 +142,17 @@ namespace iPMCloud.Mobile.Views
         {
             __logKli = 0;
             var confirm = await DisplayAlertAsync(
-                "Support-Log senden",
-                "Möchten Sie die Log-Daten jetzt an den Support senden?",
-                "Senden",
-                "Abbrechen");
+                LocalizationResourceManager.Instance["Settings_SendLog_ConfirmTitle"],
+                LocalizationResourceManager.Instance["Settings_SendLog_ConfirmMessage"],
+                LocalizationResourceManager.Instance["Settings_SendLog_ConfirmAccept"],
+                LocalizationResourceManager.Instance["Settings_SendLog_ConfirmCancel"]);
             if (!confirm) return;
 
             SetSendLog();
             var ok = AppModel.Instance.SendLogZipFile();
             if (!ok)
             {
-                await DisplayAlertAsync("Fehler", "Log-Daten konnten nicht gesendet werden.", "OK");
+                await DisplayAlertAsync(LocalizationResourceManager.Instance["Settings_SendLog_Error"], LocalizationResourceManager.Instance["Settings_SendLog_ErrorMessage"], "OK");
             }
         }
 

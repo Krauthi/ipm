@@ -3,6 +3,7 @@
     x:Class="iPMCloud.Mobile.Views.DayOverPageView"
     xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
     xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:loc="clr-namespace:iPMCloud.Mobile.Services"
     BackgroundColor="#000000">
 
     <Grid
@@ -67,7 +68,7 @@
                         HorizontalOptions="Start"
                         HorizontalTextAlignment="Start"
                         LineBreakMode="TailTruncation"
-                        Text="ZURÜCK"
+                        Text="{loc:Translate Key=DayOverPage_Back_Upper}"
                         TextColor="#3f94cd"
                         VerticalOptions="Center" />
                 </Grid>
@@ -79,7 +80,7 @@
                 HorizontalOptions="End"
                 HorizontalTextAlignment="End"
                 LineBreakMode="TailTruncation"
-                Text="Zwischenstop/Feierabend"
+                Text="{loc:Translate Key=DayOverPage_Title}"
                 TextColor="#ffffff"
                 VerticalOptions="Center" />
         </Grid>
@@ -105,7 +106,7 @@
                 FontSize="16"
                 HorizontalOptions="Start"
                 LineBreakMode="WordWrap"
-                Text="Hier mit bestätigen Sie, dass Sie jetzt Ihre Arbeitszeit stoppen. So Entseht ein Ende des Arbeitszeitstrahl. Sollten Sie später am heutigen Tag nochmal die Arbeit beginnen, so ensteht eine Lücke in Ihrem Arbeitszeitstrahl."
+                Text="{loc:Translate Key=DayOverPage_ConfirmInfo_Message}"
                 TextColor="#cccccc" />
 
             <HorizontalStackLayout
@@ -123,7 +124,7 @@
                         Margin="0"
                         Padding="0"
                         FontSize="16"
-                        Text="Feierabend für Heute"
+                        Text="{loc:Translate Key=DayOverPage_FeierabendForToday_Label}"
                         TextColor="#ffffff" />
                 </Border>
             </HorizontalStackLayout>
@@ -134,7 +135,7 @@
                 FontSize="16"
                 HorizontalOptions="Fill"
                 HorizontalTextAlignment="Start"
-                Text="Ihre letzten 20 Feierabendbestätigungen:"
+                Text="{loc:Translate Key=DayOverPage_LastConfirmations_Message}"
                 TextColor="#ffffff" />
             <Border
                 Margin="0,0,0,0"

@@ -4,6 +4,7 @@
     xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
     xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
     xmlns:vo="clr-namespace:iPMCloud.Mobile.vo"
+    xmlns:loc="clr-namespace:iPMCloud.Mobile.Services"
     BackgroundColor="#000000">
 
     <Grid
@@ -97,7 +98,7 @@
                                 HorizontalOptions="Start"
                                 HorizontalTextAlignment="Start"
                                 LineBreakMode="TailTruncation"
-                                Text="ABBRECHEN"
+                                Text="{loc:Translate Key=Common_Cancel}"
                                 TextColor="#3f94cd"
                                 VerticalOptions="Center" />
                         </Grid>
@@ -110,7 +111,7 @@
                         HorizontalOptions="End"
                         HorizontalTextAlignment="End"
                         LineBreakMode="TailTruncation"
-                        Text="Bemerkung"
+                        Text="{loc:Translate Key=MainPage_Comment_Title}"
                         TextColor="#ffffff"
                         VerticalOptions="Center" />
                     <Image
@@ -156,7 +157,7 @@
                         FontSize="15"
                         HorizontalOptions="Start"
                         LineBreakMode="WordWrap"
-                        Text="Erstellen Sie eine Meldung zum Objekt. Fügen Sie Fotos aus der Galerie oder über Ihre Kamera hinzu."
+                        Text="{loc:Translate Key=NoticeModalPage_Intro_Message}"
                         TextColor="#cccccc"
                         VerticalOptions="Center" />
                 </VerticalStackLayout>
@@ -175,7 +176,7 @@
                         FontSize="14"
                         HorizontalOptions="Start"
                         LineBreakMode="WordWrap"
-                        Text="Bemerkung wird zur folgender Position hinzugefügt:"
+                        Text="{loc:Translate Key=NoticeModalPage_ForPosition_Message}"
                         TextColor="#cccccc"
                         VerticalOptions="Center" />
                     <VerticalStackLayout
@@ -207,7 +208,7 @@
                         FontSize="12"
                         HorizontalOptions="Fill"
                         HorizontalTextAlignment="Start"
-                        Text="Bemerkung:"
+                        Text="{loc:Translate Key=NoticeModalPage_BemerkungColon_Label}"
                         TextColor="#aaaaaa" />
                     <vo:CustomEditor
                         x:Name="entry_notice"
@@ -264,7 +265,7 @@
                                 FontSize="16"
                                 HorizontalOptions="Start"
                                 HorizontalTextAlignment="Start"
-                                Text="Interne Bemerkung"
+                                Text="{loc:Translate Key=NoticeModalPage_InternalComment_Label}"
                                 TextColor="#ffffff"
                                 VerticalOptions="Center" />
                             <Switch
@@ -287,7 +288,7 @@
                             FontSize="12"
                             HorizontalOptions="Fill"
                             HorizontalTextAlignment="Start"
-                            Text="Maximal 5 Bilder"
+                            Text="{loc:Translate Key=NoticeModalPage_MaxFiveImages_Message}"
                             TextColor="#ffcc00"
                             VerticalOptions="Center" />
                     </VerticalStackLayout>
@@ -420,13 +421,13 @@
                                     Margin="0"
                                     Padding="0"
                                     FontSize="18"
-                                    Text="JETZT HINZUFÜGEN"
+                                    Text="{loc:Translate Key=NoticeModalPage_AddNow_Upper}"
                                     TextColor="#ffffff" />
                                 <Label
                                     Margin="0,-2,0,0"
                                     Padding="0"
                                     FontSize="11"
-                                    Text="Bemerkung zum gewählten Bereich hinzufügen"
+                                    Text="{loc:Translate Key=NoticeModalPage_AddCommentForArea_Message}"
                                     TextColor="#ffffff" />
                             </VerticalStackLayout>
                         </HorizontalStackLayout>

@@ -21,7 +21,7 @@ namespace iPMCloud.Mobile
             _SelectedPosForNotice = pos;
             _BackToFromNotice = backTo;
 
-            btn_alertmessage_tit.Text = isPrio ? "Störmeldung" : "Bemerkung";
+            btn_alertmessage_tit.Text = isPrio ? Services.LocalizationResourceManager.Instance["NoticeModalPage_Stoermeldung_Title"] : Services.LocalizationResourceManager.Instance["MainPage_Comment_Title"];
             sw_alertmessage.IsToggled = isPrio;
             btn_alertmessage_img2.IsVisible = isPrio;
             sw_internmessage.IsToggled = false;
@@ -169,7 +169,10 @@ namespace iPMCloud.Mobile
             int max = bildRestCount < 0 || bildRestCount > 5 ? 5 : bildRestCount;
             if (_SelectedBemerkungForNotice.photos.Count >= max)
             {
-                await DisplayAlertAsync("Limit erreicht", $"Maximal {max} Fotos erlaubt", "OK");
+                await DisplayAlertAsync(
+                    Services.LocalizationResourceManager.Instance["MainPage_LimitReached_Title"],
+                    string.Format(Services.LocalizationResourceManager.Instance["NoticeModalPage_MaxPhotosAllowed_Format"], max),
+                    "OK");
                 return;
             }
             notizSave_stack.IsVisible = false;
@@ -239,12 +242,18 @@ namespace iPMCloud.Mobile
             }
             catch (FeatureNotSupportedException)
             {
-                await DisplayAlertAsync("Fehler!", "Kamera wird nicht unterstützt", "OK");
+                await DisplayAlertAsync(
+                    Services.LocalizationResourceManager.Instance["MainPage_Error_Title"],
+                    Services.LocalizationResourceManager.Instance["MainPage_CameraNotSupported_Message"],
+                    "OK");
             }
             catch (PermissionException exp)
             {
                 AppModel.Logger.Error("Keine Kamera-Berechtigung (4): " + exp.Message + " :: " + exp.StackTrace);
-                await DisplayAlertAsync("Fehler", "Keine Kamera-Berechtigung", "OK");
+                await DisplayAlertAsync(
+                    Services.LocalizationResourceManager.Instance["MainPage_Error_Title"],
+                    Services.LocalizationResourceManager.Instance["MainPage_CameraPermissionNeeded_Message"],
+                    "OK");
             }
             catch (OperationCanceledException)
             {
@@ -253,7 +262,10 @@ namespace iPMCloud.Mobile
             catch (Exception ex)
             {
                 AppModel.Logger.Error("Fehler beim Foto aufnehmen: " + ex.Message + " :: " + ex.StackTrace );
-                await DisplayAlertAsync("Fehler", "Fehler beim Foto aufnehmen: " + ex.Message, "OK");
+                await DisplayAlertAsync(
+                    Services.LocalizationResourceManager.Instance["MainPage_Error_Title"],
+                    string.Format(Services.LocalizationResourceManager.Instance["MainPage_PhotoCaptureFailed_Message"], ex.Message),
+                    "OK");
             }
             finally
             {
@@ -270,7 +282,10 @@ namespace iPMCloud.Mobile
 
             if (_SelectedBemerkungForNotice.photos.Count >= max)
             {
-                await DisplayAlertAsync("Limit erreicht", $"Maximal {max} Fotos erlaubt", "OK");
+                await DisplayAlertAsync(
+                    Services.LocalizationResourceManager.Instance["MainPage_LimitReached_Title"],
+                    string.Format(Services.LocalizationResourceManager.Instance["NoticeModalPage_MaxPhotosAllowed_Format"], max),
+                    "OK");
                 return;
             }
 
@@ -305,7 +320,10 @@ namespace iPMCloud.Mobile
                 }
                 catch (Exception es)
                 {
-                    await DisplayAlertAsync("INFO", $"{es.Message} :: {es.StackTrace} ", "OK");
+                    await DisplayAlertAsync(
+                        Services.LocalizationResourceManager.Instance["MainPage_InfoNote"],
+                        $"{es.Message} :: {es.StackTrace} ",
+                        "OK");
                 }
                 //finally
                 //{

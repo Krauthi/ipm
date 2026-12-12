@@ -269,7 +269,7 @@ namespace iPMCloud.Mobile.Services
             if (result == null || !result.success)
             {
                 AppModel.Logger.Error("ERROR ?? siehe WARN:");
-                AppModel.Logger.Warn($"UploadCoordinator: ObjectValuesSync failed for object values {string.Join(", ", objectValues.Select(v => v.guid))} - {result?.message}");
+                AppModel.Logger.Warn($"UploadCoordinator: Zählerstand ObjectValuesSync failed for object values {string.Join(", ", objectValues.Select(v => v.guid))} - {result?.message}");
                 return false;
             }
 
@@ -304,7 +304,7 @@ namespace iPMCloud.Mobile.Services
                 if (response == null || !response.success)
                 {
                     AppModel.Logger.Error("ERROR ?? siehe WARN:");
-                    AppModel.Logger.Warn($"UploadCoordinator: ObjectValueBildSync failed for pic {value.guid} - {response?.message}");
+                    AppModel.Logger.Warn($"UploadCoordinator: Zähler-Bild ObjectValueBildSync failed for pic {value.guid} - {response?.message}");
                     return false;
                 }
 

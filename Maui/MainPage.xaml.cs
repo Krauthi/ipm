@@ -289,7 +289,7 @@ namespace iPMCloud.Mobile
                 ShowMainPage();
 
 
-                frame_plantabA.Margin = new Thickness(0, -8, 2, 0);
+                frame_plantabA.Margin = new Thickness(0, -3, 2, 0);
                 frame_plantabB.Margin = new Thickness(0, 0, 2, 0);
                 frame_plantabCe.Margin = new Thickness(0, 0, 2, 0);
                 frame_plantabC.Margin = new Thickness(0, 0, 2, 0);
@@ -306,7 +306,7 @@ namespace iPMCloud.Mobile
             catch (Exception ex)
             {
                 AppModel.Logger.Error("Fehler in MainPageAgain: " + ex.Message + " | StackTrace: " + ex.StackTrace);
-                await DisplayAlertAsync("Fehler!", "Es ist ein Fehler aufgetreten! Bitte senden Sie uns die Mobile LOG über die Einstellungen, damit wir das Problem analysieren können.", "OK");
+                await DisplayAlertAsync(Services.LocalizationResourceManager.Instance["MainPage_GenericError_Title"], Services.LocalizationResourceManager.Instance["MainPage_GenericError_Message"], Services.LocalizationResourceManager.Instance["Common_OK"]);
             }
         }
 
@@ -413,8 +413,8 @@ namespace iPMCloud.Mobile
         {
             if (AppModel.Instance.allPositionInWork != null)
             {
-                popupContainer_info_notscan_titel.Text = "ACHTUNG!";
-                popupContainer_info_notscan_text.Text = "Es sind noch nicht abgeschlossene Arbeiten aktiv. Bitte erst beenden, bevor Sie ein anderes Objekt direkt auswählen.";
+                popupContainer_info_notscan_titel.Text = Services.LocalizationResourceManager.Instance["MainPage_Attention_Title"];
+                popupContainer_info_notscan_text.Text = Services.LocalizationResourceManager.Instance["MainPage_WorkStillActive_SelectObject_Message"];
                 popupContainer_info_notscan_okbtn.GestureRecognizers.Clear();
                 var tgr_over_ns = new TapGestureRecognizer();
                 tgr_over_ns.Tapped += (object o, TappedEventArgs ev) => { popupContainer_info_notscan.IsVisible = false; };
@@ -473,8 +473,8 @@ namespace iPMCloud.Mobile
             {
                 if (AppModel.Instance.allPositionInWork != null)
                 {
-                    popupContainer_info_notscan_titel.Text = "ACHTUNG!";
-                    popupContainer_info_notscan_text.Text = "Es sind noch nicht abgeschlossene Arbeiten aktiv. Bitte erst beenden, bevor Sie ein anderes Objekt direkt auswählen oder eine Checkliste bearbeiten möchten.";
+                    popupContainer_info_notscan_titel.Text = Services.LocalizationResourceManager.Instance["MainPage_Attention_Title"];
+                    popupContainer_info_notscan_text.Text = Services.LocalizationResourceManager.Instance["MainPage_WorkStillActive_SelectObjectOrChecklist_Message"];
                     popupContainer_info_notscan_okbtn.GestureRecognizers.Clear();
                     var tgr_over_ns = new TapGestureRecognizer();
                     tgr_over_ns.Tapped += (object o, TappedEventArgs ev) => { popupContainer_info_notscan.IsVisible = false; };
@@ -527,9 +527,9 @@ namespace iPMCloud.Mobile
                     if (AppModel.Instance.allPositionInWork != null 
                         && (AppModel.Instance.allPositionInWork.ticket != null))
                     {
-                        await DisplayAlertAsync("OFFENE ARBEITEN",
-                            "Die Checkliste kann nicht bearbeitet werden! Es sind noch offene Arbeiten aktiv. Diese müssen Sie zuerst beenden.",
-                            "OK");
+                        await DisplayAlertAsync(Services.LocalizationResourceManager.Instance["MainPage_OpenWork_Title"],
+                            Services.LocalizationResourceManager.Instance["MainPage_ChecklistCannotBeEdited_Message"],
+                            Services.LocalizationResourceManager.Instance["Common_OK"]);
                     }
                     else
                     {
@@ -579,7 +579,7 @@ namespace iPMCloud.Mobile
                 overlay.IsVisible = false;
                 await Task.Delay(1);
                 // Es wird noch eine bearbeitet "Offen"
-                await DisplayAlertAsync("CHECKLISTE", "Diese Checkliste kann nicht gestartet werden, da Sie aktuell noch eine andere Checkliste in Bearbeitung haben und zuerst fertig stellen müssen.", "OK");
+                await DisplayAlertAsync(Services.LocalizationResourceManager.Instance["MainPage_Checklist_Title"], Services.LocalizationResourceManager.Instance["MainPage_ChecklistInProgress_Message"], Services.LocalizationResourceManager.Instance["Common_OK"]);
                 //popupContainer_dialog_titel.Text = "CHECKLISTE";
                 //popupContainer_dialog_text.Text = "Diese Checkliste kann nicht gestartet werden, da Sie aktuell noch eine andere Checkliste in bearbeitung haben und zuerst fertig stellen müssen.";
                 //popupContainer_dialog.IsVisible = true;
@@ -636,17 +636,17 @@ namespace iPMCloud.Mobile
                     {
                         overlay.IsVisible = false;
                         await Task.Delay(1);
-                        await DisplayAlertAsync("Sie sind nicht Online!",
-                            "Für das Starten einer Checkliste müssen Sie zum herunterladen der Checklistendaten Online sein!",
-                            "OK");
+                        await DisplayAlertAsync(Services.LocalizationResourceManager.Instance["MainPage_NotOnline_Title"],
+                            Services.LocalizationResourceManager.Instance["MainPage_NotOnline_ChecklistMessage"],
+                            Services.LocalizationResourceManager.Instance["Common_OK"]);
                     }
                     else
                     {
                         overlay.IsVisible = false;
                         await Task.Delay(1);
-                        await DisplayAlertAsync("Fehler bei Checkliste starten!",
-                            "Es konnten keine Checklistendaten heruntergeladen werden! Bitte gehen Sie unter Einstellungen und senden Sie uns die Mobile LOG. Wir werden versuchen das Problem zu analysieren.",
-                            "OK");
+                        await DisplayAlertAsync(Services.LocalizationResourceManager.Instance["MainPage_ChecklistStartError_Title"],
+                            Services.LocalizationResourceManager.Instance["MainPage_ChecklistStartError_Message"],
+                            Services.LocalizationResourceManager.Instance["Common_OK"]);
                     }
                     return;
                 }
@@ -678,17 +678,17 @@ namespace iPMCloud.Mobile
                         {
                             overlay.IsVisible = false;
                             await Task.Delay(1);
-                            await DisplayAlertAsync("Sie sind nicht Online!",
-                                "Für das Starten einer Checkliste müssen Sie zum herunterladen der Checklistendaten Online sein!",
-                                "OK");
+                            await DisplayAlertAsync(Services.LocalizationResourceManager.Instance["MainPage_NotOnline_Title"],
+                                Services.LocalizationResourceManager.Instance["MainPage_NotOnline_ChecklistMessage"],
+                                Services.LocalizationResourceManager.Instance["Common_OK"]);
                         }
                         else
                         {
                             overlay.IsVisible = false;
                             await Task.Delay(1);
-                            await DisplayAlertAsync("Fehler bei Checkliste starten!",
-                                "Es konnten keine Checklistendaten heruntergeladen werden! Bitte gehen Sie unter Einstellungen und senden Sie uns die Mobile LOG. Wir werden versuchen das Problem zu analysieren.",
-                                "OK");
+                            await DisplayAlertAsync(Services.LocalizationResourceManager.Instance["MainPage_ChecklistStartError_Title"],
+                                Services.LocalizationResourceManager.Instance["MainPage_ChecklistStartError_Message"],
+                                Services.LocalizationResourceManager.Instance["Common_OK"]);
                         }
                         return;
                     }
@@ -865,7 +865,7 @@ namespace iPMCloud.Mobile
 
             info_check_text2a.IsVisible = antMax != antVon;
             btn_notice_save_check_ready.IsVisible = antMax == antVon;
-            info_check_text1a.Text = "Gesamt " + AppModel.Instance.selectedCheckA.antworten.Where(_ => _.type != "10").Count() + " Fragen";
+            info_check_text1a.Text = string.Format(Services.LocalizationResourceManager.Instance["MainPage_TotalQuestions_Format"], AppModel.Instance.selectedCheckA.antworten.Where(_ => _.type != "10").Count());
             info_check_text2a.Text = "(Pflicht) " + AppModel.Instance.selectedCheckA.antworten.Where(_ => _.required == 1 && _.isReady && _.type != "10").Count()
                 + " von " + AppModel.Instance.selectedCheckA.antworten.Where(_ => _.required == 1 && _.type != "10").Count() + " beantwortet";
         }
@@ -1024,7 +1024,7 @@ namespace iPMCloud.Mobile
 
             entry_notice_container_check_bem.IsVisible = !isQuest || isSign;
             photobar_check_bem.IsVisible = !isSign;
-            CheckPage_Bem_Title.Text = !isQuest ? "Bemerkung" : "Bilder hinzufügen";
+            CheckPage_Bem_Title.Text = !isQuest ? Services.LocalizationResourceManager.Instance["MainPage_Comment_Title"] : Services.LocalizationResourceManager.Instance["MainPage_AddImages_Title"];
 
             overlay.IsVisible = true;
             await Task.Delay(1);
@@ -1140,7 +1140,7 @@ namespace iPMCloud.Mobile
         {
             if (_SelectedPosForNotice_check_bem.bemWSO?.photos?.Count >= 3)
             {
-                await DisplayAlertAsync("Limit erreicht", "Maximal 3 Fotos erlaubt", "OK");
+                await DisplayAlertAsync(Services.LocalizationResourceManager.Instance["MainPage_LimitReached_Title"], Services.LocalizationResourceManager.Instance["MainPage_MaxThreePhotos_Message"], Services.LocalizationResourceManager.Instance["Common_OK"]);
                 return;
             }
 
@@ -1160,7 +1160,7 @@ namespace iPMCloud.Mobile
                     MaximumWidth = 1024,
                     RotateImage = true,
                     SelectionLimit = 1,
-                    PreserveMetaData = true,
+                    PreserveMetaData = true
                 });
 
                 if (photo != null)
@@ -1201,13 +1201,13 @@ namespace iPMCloud.Mobile
                     }
                 }
             }
-            catch (PhotoPickerException photoEx)
-            {
-                AppModel.Logger.Error(
-                    photoEx,
-                    $"(btn_takePhoto_check_bem) Kamera-Fehler in Schritt '{photoEx.Stage}' ({photoEx.FailureKind}).");
-                await DisplayAlertAsync("Fehler", photoEx.UserMessage, "OK");
-            }
+            //catch (PhotoPickerException photoEx)
+            //{
+            //    AppModel.Logger.Error(
+            //        photoEx,
+            //        $"(btn_takePhoto_check_bem) Kamera-Fehler in Schritt '{photoEx.Stage}' ({photoEx.FailureKind}).");
+            //    await DisplayAlertAsync(Services.LocalizationResourceManager.Instance["MainPage_Error_Title"], photoEx.UserMessage, Services.LocalizationResourceManager.Instance["Common_OK"]);
+            //}
             catch (OperationCanceledException)
             {
                 // Benutzer hat abgebrochen
@@ -1216,7 +1216,7 @@ namespace iPMCloud.Mobile
             {
                 // Andere Fehler
                 AppModel.Logger.Error(ex, "(btn_takePhoto_check_bem) Unerwarteter Fehler beim Foto aufnehmen.");
-                await DisplayAlertAsync("Fehler", "Foto konnte nicht aufgenommen werden.", "OK");
+                await DisplayAlertAsync(Services.LocalizationResourceManager.Instance["MainPage_Error_Title"], Services.LocalizationResourceManager.Instance["MainPage_PhotoNotCaptured_Message"], Services.LocalizationResourceManager.Instance["Common_OK"]);
             }
             finally
             {
@@ -1240,7 +1240,7 @@ namespace iPMCloud.Mobile
             int zp = 0;
             if (_SelectedPosForNotice_check_bem.bemWSO?.photos?.Count >= 3)
             {
-                await DisplayAlertAsync("Limit erreicht", "Maximal 3 Fotos erlaubt", "OK");
+                await DisplayAlertAsync(Services.LocalizationResourceManager.Instance["MainPage_LimitReached_Title"], Services.LocalizationResourceManager.Instance["MainPage_MaxThreePhotos_Message"], Services.LocalizationResourceManager.Instance["Common_OK"]);
                 return;
             }
             if (_SelectedPosForNotice_check_bem.bemWSO?.photos != null)
@@ -1254,7 +1254,7 @@ namespace iPMCloud.Mobile
             {
                 if (!MediaPicker.IsCaptureSupported)
                 {
-                    await DisplayAlertAsync("Fehler", "Kamera nicht verfügbar", "OK");
+                    await DisplayAlertAsync(Services.LocalizationResourceManager.Instance["MainPage_Error_Title"], Services.LocalizationResourceManager.Instance["MainPage_CameraNotAvailable_Message"], Services.LocalizationResourceManager.Instance["Common_OK"]);
                     return;
                 }
 
@@ -1457,10 +1457,10 @@ namespace iPMCloud.Mobile
                 _backgroundDataPromptShown = true;
 
                 bool openSettings = await DisplayAlertAsync(
-                    "Hintergrunddatennutzung",
-                    "Die Hintergrunddatennutzung ist für iPM-Cloud deaktiviert. Damit Synchronisation und Benachrichtigungen zuverlässig funktionieren, aktivieren Sie bitte \"Hintergrunddatennutzung zulassen\" in den App-Einstellungen.",
-                    "Einstellungen öffnen",
-                    "Später");
+                    Services.LocalizationResourceManager.Instance["MainPage_BackgroundDataUsage_Title"],
+                    Services.LocalizationResourceManager.Instance["MainPage_BackgroundDataUsage_Message"],
+                    Services.LocalizationResourceManager.Instance["MainPage_OpenSettings"],
+                    Services.LocalizationResourceManager.Instance["MainPage_Later"]);
 
                 if (openSettings)
                 {
@@ -1469,10 +1469,10 @@ namespace iPMCloud.Mobile
                 else
                 {
                     bool dontAskAgain = await DisplayAlertAsync(
-                        "Hinweis",
-                        "Möchten Sie bei zukünftigen App-Starts nicht mehr auf diese Einstellung hingewiesen werden?",
-                        "Nicht mehr fragen",
-                        "Weiterhin fragen");
+                        Services.LocalizationResourceManager.Instance["MainPage_Hint_Title"],
+                        Services.LocalizationResourceManager.Instance["MainPage_DontAskAgainQuestion_Message"],
+                        Services.LocalizationResourceManager.Instance["MainPage_DontAskAgain"],
+                        Services.LocalizationResourceManager.Instance["MainPage_AskAgain"]);
 
                     if (dontAskAgain)
                     {
@@ -1808,8 +1808,8 @@ namespace iPMCloud.Mobile
         {
             if (AppModel.Instance.allPositionInWork != null)
             {
-                popupContainer_info_notscan_titel.Text = "ACHTUNG!";
-                popupContainer_info_notscan_text.Text = "Es sind noch nicht abgeschlossene Arbeiten aktiv. Bitte erst beenden, bevor Sie ein anderes Objekt direkt auswählen.";
+                popupContainer_info_notscan_titel.Text = Services.LocalizationResourceManager.Instance["MainPage_Attention_Title"];
+                popupContainer_info_notscan_text.Text = Services.LocalizationResourceManager.Instance["MainPage_WorkStillActive_SelectObject_Message"];
                 popupContainer_info_notscan_okbtn.GestureRecognizers.Clear();
                 var tgr_over_ns = new TapGestureRecognizer();
                 tgr_over_ns.Tapped += (object o, TappedEventArgs ev) => { popupContainer_info_notscan.IsVisible = false; };
@@ -1969,9 +1969,9 @@ namespace iPMCloud.Mobile
                 var hasCameraPermission = await PermissionHelper.EnsureCameraPermissionAsync(
                     "ScanObjModalPage.ScanAsync",
                     async () => await DisplayAlertAsync(
-                        "Kamerazugriff verweigert",
-                        "Bitte erlauben Sie den Kamerazugriff in den Einstellungen.",
-                        "OK"));
+                        Services.LocalizationResourceManager.Instance["MainPage_CameraPermissionDenied_Title"],
+                        Services.LocalizationResourceManager.Instance["MainPage_CameraPermissionDenied_Message"],
+                        Services.LocalizationResourceManager.Instance["Common_OK"]));
                 if (!hasCameraPermission)
                 {
                     AppModel.Logger.Error("ShowBuildingScanPageIOS: Kamerazugriff verweigert");
@@ -2107,7 +2107,7 @@ namespace iPMCloud.Mobile
                 System.Diagnostics.Debug.WriteLine($"[MainPage] ERROR in ShowBuildingScanPageALL: {ex.Message}");
                 AppModel.Logger?.Error($"ShowBuildingScanPageALL error: {ex}");
                 OnCancelScanObjClicked(null, null);
-                await DisplayAlertAsync("Fehler beim Scannen!", "QR-Code konnte nicht gelesen werden.", "OK");
+                await DisplayAlertAsync(Services.LocalizationResourceManager.Instance["MainPage_ScanError_Title"], Services.LocalizationResourceManager.Instance["MainPage_ScanError_Message"], Services.LocalizationResourceManager.Instance["Common_OK"]);
             }
         }
         private async void ReaderView_BarcodesDetected(object sender, BarcodeDetectionEventArgs e)
@@ -2154,7 +2154,7 @@ namespace iPMCloud.Mobile
                             {
                                 AppModel.Logger?.Error("ERROR: SettingModel or SettingDTO is null in ReaderView_BarcodesDetected");
                                 OnCancelScanObjClicked(null, null);
-                                await DisplayAlertAsync("Fehler!", "Einstellungen konnten nicht geladen werden.", "OK");
+                                await DisplayAlertAsync(Services.LocalizationResourceManager.Instance["MainPage_Error_Title"], Services.LocalizationResourceManager.Instance["MainPage_SettingsNotLoaded_Message"], Services.LocalizationResourceManager.Instance["Common_OK"]);
                                 return;
                             }
 
@@ -2201,9 +2201,9 @@ namespace iPMCloud.Mobile
                                 {
 
                                     OnCancelScanObjClicked(null, null);
-                                    await DisplayAlertAsync("QR-Code nicht erkannt!",
-                                        "Dieser QR-Code ist zwar ein iPM-Cloud Code jedoch gehört er nicht zum Registrieten Unternehmen! Bitte Probieren Sie es noch einmal oder melden Sie sich in Ihrer Zentrale.",
-                                        "OK");
+                                    await DisplayAlertAsync(Services.LocalizationResourceManager.Instance["MainPage_QrNotRecognized_Title"],
+                                        Services.LocalizationResourceManager.Instance["MainPage_QrWrongCompany_Message"],
+                                        Services.LocalizationResourceManager.Instance["Common_OK"]);
                                 }
                             }
                             else
@@ -2233,9 +2233,9 @@ namespace iPMCloud.Mobile
                                 else
                                 {
                                     OnCancelScanObjClicked(null, null);
-                                    await DisplayAlertAsync("QR-Code nicht erkannt!",
-                                        "Dieser QR-Code ist zwar ein iPM-Cloud Code jedoch gehört er nicht zum Registrieten Unternehmen! Bitte Probieren Sie es noch einmal oder melden Sie sich in Ihrer Zentrale.",
-                                        "OK");
+                                    await DisplayAlertAsync(Services.LocalizationResourceManager.Instance["MainPage_QrNotRecognized_Title"],
+                                        Services.LocalizationResourceManager.Instance["MainPage_QrWrongCompany_Message"],
+                                        Services.LocalizationResourceManager.Instance["Common_OK"]);
                                 }
                             }
 
@@ -2244,23 +2244,23 @@ namespace iPMCloud.Mobile
                         else
                         {
                             OnCancelScanObjClicked(null, null);
-                            await DisplayAlertAsync("QR-Code nicht erkannt!",
-                                "Dieser QR-Code kann nicht verwendet werden. Bitte Probieren Sie es noch einmal.",
-                                "OK");
+                            await DisplayAlertAsync(Services.LocalizationResourceManager.Instance["MainPage_QrNotRecognized_Title"],
+                                Services.LocalizationResourceManager.Instance["MainPage_QrNotUsable_Message"],
+                                Services.LocalizationResourceManager.Instance["Common_OK"]);
                         }
 
                     }
                     else
                     {
                         OnCancelScanObjClicked(null, null);
-                        await DisplayAlertAsync("Fehler beim Scannen!", "QR-Code konnte nicht gelesen werden.", "OK");
+                        await DisplayAlertAsync(Services.LocalizationResourceManager.Instance["MainPage_ScanError_Title"], Services.LocalizationResourceManager.Instance["MainPage_ScanError_Message"], Services.LocalizationResourceManager.Instance["Common_OK"]);
                     }
                 }
                 catch (Exception ex)
                 {
                     AppModel.Logger?.Error($"ERROR in ReaderView_BarcodesDetected: {ex.Message}\n{ex.StackTrace}");
                     OnCancelScanObjClicked(null, null);
-                    await DisplayAlertAsync("Fehler!", "Ein unerwarteter Fehler ist aufgetreten.", "OK");
+                    await DisplayAlertAsync(Services.LocalizationResourceManager.Instance["MainPage_Error_Title"], Services.LocalizationResourceManager.Instance["MainPage_UnexpectedError_Message"], Services.LocalizationResourceManager.Instance["Common_OK"]);
                 }
             });
         }
@@ -2342,7 +2342,7 @@ namespace iPMCloud.Mobile
                 await Task.Delay(1);
                 overlay.IsVisible = false;
                 AppModel.Logger?.Error($"ShowBuildingOutScanPageTicket error: {ex}");
-                await DisplayAlertAsync("Fehler beim beenden des Tickets!", ex.Message, "OK");
+                await DisplayAlertAsync(Services.LocalizationResourceManager.Instance["MainPage_TicketCloseError_Title"], ex.Message, Services.LocalizationResourceManager.Instance["Common_OK"]);
             }
 
         }
@@ -2452,7 +2452,7 @@ namespace iPMCloud.Mobile
             {
                 AppModel.Logger?.Error($"ShowBuildingOutScanPageAndroid error: {ex}");
                 OnCancelScanObjClicked(null, null);
-                await DisplayAlertAsync("Fehler beim Scannen!", "QR-Code konnte nicht gelesen werden.", "OK");
+                await DisplayAlertAsync(Services.LocalizationResourceManager.Instance["MainPage_ScanError_Title"], Services.LocalizationResourceManager.Instance["MainPage_ScanError_Message"], Services.LocalizationResourceManager.Instance["Common_OK"]);
             }
 
         }
@@ -2488,7 +2488,7 @@ namespace iPMCloud.Mobile
             {
                 AppModel.Logger?.Error($"[MainPage:OutScan] ERROR: {ex.Message}", ex);
                 OnCancelScanObjClicked(null, null);
-                await DisplayAlertAsync("Fehler beim Scannen!", "QR-Code konnte nicht gelesen werden.", "OK");
+                await DisplayAlertAsync(Services.LocalizationResourceManager.Instance["MainPage_ScanError_Title"], Services.LocalizationResourceManager.Instance["MainPage_ScanError_Message"], Services.LocalizationResourceManager.Instance["Common_OK"]);
             }
 
         }
@@ -2607,7 +2607,7 @@ namespace iPMCloud.Mobile
         public void btn_showall_OrderCategoryTapped(object sender, EventArgs e)
         {
             AppModel.Instance._showall_OrderCategory = !AppModel.Instance._showall_OrderCategory;
-            btn_back_inBuildingOrder_category_showall_txt.Text = AppModel.Instance._showall_OrderCategory ? "Meine zeigen" : "Alle zeigen";
+            btn_back_inBuildingOrder_category_showall_txt.Text = AppModel.Instance._showall_OrderCategory ? Services.LocalizationResourceManager.Instance["MainPage_ShowMine_Text"] : Services.LocalizationResourceManager.Instance["MainPage_ShowAll_Text"];
 
             buildingorderlist_category_container.Children.Clear();
             buildingorderlist_category_container.Children.Add(KategorieWSO.GetCategoryListView(AppModel.Instance, new Command<KategorieWSO>(SelectCategory)));
@@ -2762,15 +2762,15 @@ namespace iPMCloud.Mobile
                 {
                     // OP Leistung gefunden dann keine Regulären leistungen zulassen
                     AppModel.Instance.IsOptionalToWork = true;
-                    lb_PosSelectionType_text.Text = "Nur optionale Positionen und Produkte aktiv!";
-                    lb_PosSelectionType_text2.Text = "Nur optionale Positionen und Produkte aktiv!";
+                    lb_PosSelectionType_text.Text = Services.LocalizationResourceManager.Instance["MainPage_OnlyOptionalPositionsActive_Message"];
+                    lb_PosSelectionType_text2.Text = Services.LocalizationResourceManager.Instance["MainPage_OnlyOptionalPositionsActive_Message"];
                 }
                 else if (foundRegPos != null)
                 {
                     // Reguläre Leistung gefunden dann keine OP's Leistunge/Produkte/etc. zulassen
                     AppModel.Instance.IsOptionalToWork = false;
-                    lb_PosSelectionType_text.Text = "Nur geplante Positionen und Produkte aktiv!";
-                    lb_PosSelectionType_text2.Text = "Nur geplante Positionen und Produkte aktiv!";
+                    lb_PosSelectionType_text.Text = Services.LocalizationResourceManager.Instance["MainPage_OnlyPlannedPositionsActive_Message"];
+                    lb_PosSelectionType_text2.Text = Services.LocalizationResourceManager.Instance["MainPage_OnlyPlannedPositionsActive_Message"];
                 }
                 if (foundOPPos != null || foundRegPos != null)
                 {
@@ -2879,8 +2879,8 @@ namespace iPMCloud.Mobile
                             });
                         });
                     });
-                    lb_PosSelectionType_text.Text = "Bisher nur Produkte gewählt!";
-                    lb_PosSelectionType_text2.Text = "Bisher nur Produkte gewählt!";
+                    lb_PosSelectionType_text.Text = Services.LocalizationResourceManager.Instance["MainPage_OnlyProductsSelectedSoFar_Message"];
+                    lb_PosSelectionType_text2.Text = Services.LocalizationResourceManager.Instance["MainPage_OnlyProductsSelectedSoFar_Message"];
                 }
             }
 
@@ -3439,7 +3439,7 @@ namespace iPMCloud.Mobile
             var sent = await ObjectValuesBildModalPage.ShowAsync(this);
             if (sent)
             {
-                CheckAllSyncFromUpload(); //SyncObjectValueBild();
+               //CheckAllSyncFromUpload(); 
             }
         }
 
@@ -3483,8 +3483,8 @@ namespace iPMCloud.Mobile
             newod.lastStand = Utils.formatDEStr3(decimal.Parse(newod.stand, CultureInfo.GetCultureInfo("de-DE")));
             newod.stand = Utils.formatDEStr3(decimal.Parse(newod.firstStand, CultureInfo.GetCultureInfo("de-DE")));
             ObjektDataWSO.ToUploadStack(AppModel.Instance, newod);
-            await Task.Delay(1);
-            CheckAllSyncFromUpload(); //SyncObjectValues();
+            //await Task.Delay(1);
+            //CheckAllSyncFromUpload(); //SyncObjectValues();
 
             await Task.Delay(1);
             ShowObjectValuesView();
@@ -3831,7 +3831,7 @@ namespace iPMCloud.Mobile
                 var result = await Task.Run(() => { return AppModel.Instance.Connections.GetPlanPersons(p.id, true); });
                 if (result)
                 {
-                    frame_plantabA.Margin = new Thickness(0, -8, 2, 0);
+                    frame_plantabA.Margin = new Thickness(0, -3, 2, 0);
                     frame_plantabB.Margin = new Thickness(0, 0, 2, 0);
                     frame_plantabCe.Margin = new Thickness(0, 0, 2, 0);
                     frame_plantabC.Margin = new Thickness(0, 0, 2, 0);
@@ -3842,8 +3842,8 @@ namespace iPMCloud.Mobile
                     //frame_planConA_img_reload.Source = AppModel.Instance.imagesBase.DropLeftImage;
                     //frame_planConA_img_reload2.Source = AppModel.Instance.imagesBase.DropLeftImage;
 
-                    frame_planConA_reload_text.Text = "Mein Plan";
-                    frame_planConA_reload2_text.Text = "Mein Plan";
+                    frame_planConA_reload_text.Text = Services.LocalizationResourceManager.Instance["MainPage_MyPlan"];
+                    frame_planConA_reload2_text.Text = Services.LocalizationResourceManager.Instance["MainPage_MyPlan"];
                     frame_planConA_reload_text.TextColor = Colors.Yellow;
                     frame_planConA_reload2_text.TextColor = Colors.Yellow;
                     frame_planConA_otherperson_name2.TextColor = Colors.Yellow;
@@ -3860,12 +3860,12 @@ namespace iPMCloud.Mobile
                 {
                     ObjektPlanWeekMobil_Stack_ABC_text.TextColor = Color.FromArgb("#aaaaaa");
                     ObjektPlanWeekMobil_Stack_ABC_text.Text =
-                        "Andere Planliste: " + AppModel.Instance.PlanOthePersonResponse.lastCall.Value.ToString("dd.MM.yyyy - HH:mm");
+                        string.Format(Services.LocalizationResourceManager.Instance["MainPage_OtherPlanList_Format"], AppModel.Instance.PlanOthePersonResponse.lastCall.Value.ToString("dd.MM.yyyy - HH:mm"));
                 }
                 else
                 {
                     ObjektPlanWeekMobil_Stack_ABC_text.TextColor = Colors.Yellow;
-                    ObjektPlanWeekMobil_Stack_ABC_text.Text = "Andere Planliste: - Konnte nicht geladen werden!";
+                    ObjektPlanWeekMobil_Stack_ABC_text.Text = Services.LocalizationResourceManager.Instance["MainPage_OtherPlanListNotLoaded_Message"];
                 }
             }
             Update_PlanTabs((int)DateTime.Now.DayOfWeek);
@@ -3929,7 +3929,7 @@ namespace iPMCloud.Mobile
         {
             ClearPlanDataView();
 
-            bool reloadOr = frame_planConA_reload_text.Text == "Mein Plan";
+            bool reloadOr = frame_planConA_reload_text.Text == Services.LocalizationResourceManager.Instance["MainPage_MyPlan"];
             if (reloadOr)
             {
                 Update_PlanTabs((int)DateTime.Now.DayOfWeek);
@@ -3950,10 +3950,10 @@ namespace iPMCloud.Mobile
 
             if (!AppModel.Instance.AppControll.showObjektPlans) { return; }
             frame_planConA_img_reloadx.Source = GetMuellInOutXImageName(AppModel.Instance.AppSetModel.ViewOnlyMuell);
-            frame_planConA_reload_text.Text = "Neu laden";
-            frame_planConA_reload2_text.Text = "Neu laden";
-            frame_planConA_otherperson_name.Text = "Arbeiter";
-            frame_planConA_otherperson_name2.Text = "Arbeiter";
+            frame_planConA_reload_text.Text = Services.LocalizationResourceManager.Instance["MainPage_Reload"];
+            frame_planConA_reload2_text.Text = Services.LocalizationResourceManager.Instance["MainPage_Reload"];
+            frame_planConA_otherperson_name.Text = Services.LocalizationResourceManager.Instance["MainPage_Worker"];
+            frame_planConA_otherperson_name2.Text = Services.LocalizationResourceManager.Instance["MainPage_Worker"];
             frame_planConA_reload_text.TextColor = Colors.White;
             frame_planConA_reload2_text.TextColor = Colors.White;
             frame_planConA_otherperson_name2.TextColor = Colors.White;
@@ -3991,12 +3991,12 @@ namespace iPMCloud.Mobile
                     {
                         ObjektPlanWeekMobil_Stack_ABC_text.TextColor = Color.FromArgb("#aaaaaa");
                         ObjektPlanWeekMobil_Stack_ABC_text.Text =
-                            "Meine Planliste: " + AppModel.Instance.PlanResponse.lastCall.Value.ToString("dd.MM.yyyy - HH:mm");
+                            string.Format(Services.LocalizationResourceManager.Instance["MainPage_MyPlanList_Format"], AppModel.Instance.PlanResponse.lastCall.Value.ToString("dd.MM.yyyy - HH:mm"));
                     }
                     else
                     {
                         ObjektPlanWeekMobil_Stack_ABC_text.TextColor = Colors.Yellow;
-                        ObjektPlanWeekMobil_Stack_ABC_text.Text = "Meine Planliste: - Konnte noch nicht neu geladen werden!";
+                        ObjektPlanWeekMobil_Stack_ABC_text.Text = Services.LocalizationResourceManager.Instance["MainPage_MyPlanListNotLoadedYet_Message"];
                     }
                     //ObjektPlanWeekMobile.Save(AppModel.Instance, AppModel.Instance.PlanResponse);
                     buildFilterFromPlanKategories();
@@ -4015,11 +4015,11 @@ namespace iPMCloud.Mobile
                     ObjektPlanWeekMobil_Stack_ABC_text.TextColor = Colors.Yellow;
                     if (AppModel.Instance.PlanResponse.lastCall != null)
                     {
-                        ObjektPlanWeekMobil_Stack_ABC_text.Text = "Meine Planliste: (" + AppModel.Instance.PlanResponse.lastCall.Value.ToString("dd.MM. - HH:mm") + ") - vom Cache geholt!";
+                        ObjektPlanWeekMobil_Stack_ABC_text.Text = string.Format(Services.LocalizationResourceManager.Instance["MainPage_MyPlanListFromCache_Format"], AppModel.Instance.PlanResponse.lastCall.Value.ToString("dd.MM. - HH:mm"));
                     }
                     else
                     {
-                        ObjektPlanWeekMobil_Stack_ABC_text.Text = "Meine Planliste: KEINE DATEN!";
+                        ObjektPlanWeekMobil_Stack_ABC_text.Text = Services.LocalizationResourceManager.Instance["MainPage_MyPlanListNoData_Message"];
                     }
                     buildFilterFromPlanKategories();
                 }
@@ -4076,36 +4076,36 @@ namespace iPMCloud.Mobile
         {
             //var w = screenWidthDp;
             frame_planConA_veroffen.Text = "";//Badge Counter
-            frame_planConA_veroffentxt.Text = "Vergangene\r\nOffene";
+            frame_planConA_veroffentxt.Text = Services.LocalizationResourceManager.Instance["MainPage_PastOpen_Text"];
             frame_planConA_veroffen_count_con.IsVisible = false;
             frame_planConA_erl.Text = "";//Badge Counter
-            frame_planConA_erltxt.Text = "Heute\r\nErledigt";
+            frame_planConA_erltxt.Text = Services.LocalizationResourceManager.Instance["MainPage_TodayDone_Text"];
             frame_planConA_erl_count_con.IsVisible = false;
             frame_planConA_offen.Text = ""; //Badge Counter
             frame_planConA_typeoffen.Text = "";
-            frame_planConA_offentxt.Text = "Offen";
+            frame_planConA_offentxt.Text = Services.LocalizationResourceManager.Instance["MainPage_Open_Text"];
             frame_planConA_offen_count_con.IsVisible = false;
             frame_planConA_offen_typecount_con.IsVisible = false;
 
             frame_planConB_offen.Text = "";//Badge Counter
-            frame_planConB_offentxt.Text = "Nach Bedarf";
+            frame_planConB_offentxt.Text = Services.LocalizationResourceManager.Instance["MainPage_OnDemand_Text"];
             frame_planConB_offen_count_con.IsVisible = false;
             frame_planConB_erl.Text = "";//Badge Counter
-            frame_planConB_erltxt.Text = "Heute Erledigte";
+            frame_planConB_erltxt.Text = Services.LocalizationResourceManager.Instance["MainPage_TodayDone2_Text"];
             frame_planConB_erl_count_con.IsVisible = false;
 
 
             frame_planConC_offen.Text = "";//Badge Counter
-            frame_planConC_offentxt.Text = "Offene";
+            frame_planConC_offentxt.Text = Services.LocalizationResourceManager.Instance["MainPage_Open2_Text"];
             frame_planConC_offen_count_con.IsVisible = false;
             //frame_planConC_erl.Text = "";//Badge Counter
             //frame_planConC_erltxt.Text = "Erledigte";
             //frame_planConC_erl_count_con.IsVisible = false;
             frame_planConC_work.Text = "";//Badge Counter
-            frame_planConC_worktxt.Text = "In Arbeit";
+            frame_planConC_worktxt.Text = Services.LocalizationResourceManager.Instance["MainPage_InProgress_Text"];
             frame_planConC_work_count_con.IsVisible = false;
             frame_planConC_work2.Text = "";//Badge Counter
-            frame_planConC_worktxt2.Text = "Pausiert";
+            frame_planConC_worktxt2.Text = Services.LocalizationResourceManager.Instance["MainPage_Paused_Text"];
             frame_planConC_work_count_con2.IsVisible = false;
 
 
@@ -4184,10 +4184,10 @@ namespace iPMCloud.Mobile
 
 
                         frame_planConA_veroffen.Text = plansLast.Count + "";
-                        frame_planConA_veroffentxt.Text = "Vergangene\r\nOffene";
+                        frame_planConA_veroffentxt.Text = Services.LocalizationResourceManager.Instance["MainPage_PastOpen_Text"];
 
                         frame_planConA_erl.Text = plansReady.Count + "";
-                        frame_planConA_erltxt.Text = "Heute\r\nErledigt";
+                        frame_planConA_erltxt.Text = Services.LocalizationResourceManager.Instance["MainPage_TodayDone_Text"];
 
                         frame_planConA_offen.Text = plansToday.Count + "";
                         frame_planConA_typeoffen.Text = plansToday.Count + "";
@@ -4195,7 +4195,7 @@ namespace iPMCloud.Mobile
 
                         if (isToday)
                         {
-                            frame_planConA_offentxt.Text = "Heute\r\nOffen";
+                            frame_planConA_offentxt.Text = Services.LocalizationResourceManager.Instance["MainPage_TodayOpen_Text"];
                         }
                         else
                         {
@@ -4259,7 +4259,6 @@ namespace iPMCloud.Mobile
                         });
                         frame_planListA.IsVisible = true;
 
-
                         frame_planConA_erl_count_con.IsVisible = plansReady.Count > 0;
                         plansReady.ForEach(p =>
                         {
@@ -4270,7 +4269,7 @@ namespace iPMCloud.Mobile
                             }
                             catch (Exception ex)
                             {
-                                containerReady.Children.Add(new Label() { Text = "Fehler beim Laden der erledigten Leistung: ", TextColor = Colors.Red });
+                                containerReady.Children.Add(new Label() { Text = Services.LocalizationResourceManager.Instance["MainPage_LoadCompletedServiceError_Message"], TextColor = Colors.Red });
                                 AppModel.Logger.Warn("ERROR: Fehler beim Laden der erledigten Leistung: " + (p == null ? "(p = null) :: " : " ")
                                         + ex.Message + "-- - " + ex.StackTrace != null ? ex.StackTrace : "");
                             }
@@ -5129,7 +5128,7 @@ namespace iPMCloud.Mobile
                                 /* Nur Bemerkung zum Objekt erstellen*/
                                 item.bem.auftragid = 0;
                                 item.bem.leistungid = 0;
-                                item.bem.text = "LEISTUNG: " + item.lei.beschreibung + " \r\nBEMERKUNG: " + item.bem.text;
+                                item.bem.text = string.Format(Services.LocalizationResourceManager.Instance["MainPage_ServiceCommentCombined_Format"], item.lei.beschreibung, item.bem.text);
                                 BemerkungWSO.ToUploadStack(AppModel.Instance, item.bem);
                                 //await SyncSingleNotice();
                                 //btn_NoticeSaveForOnlyObjektOnlyMuellPosThatNotSelected(ppm, item);
@@ -5388,7 +5387,7 @@ namespace iPMCloud.Mobile
         }
         public void btn_PlanTabBTapped(object sender, EventArgs e)
         {
-            frame_plantabB.Margin = new Thickness(0, -8, 2, 0);
+            frame_plantabB.Margin = new Thickness(0, -3, 2, 0);
             frame_plantabA.Margin = new Thickness(0, 0, 2, 0);
             frame_plantabCe.Margin = new Thickness(0, 0, 2, 0);
             frame_plantabC.Margin = new Thickness(0, 0, 2, 0);
@@ -5418,7 +5417,7 @@ namespace iPMCloud.Mobile
                 if (AppModel.Instance.allPositionInWork != null &&
                    AppModel.Instance.allPositionInWork.ticket != null)
                 {
-                    frame_plantabC.Margin = new Thickness(0, -8, 2, 0);
+                    frame_plantabC.Margin = new Thickness(0, -3, 2, 0);
                     frame_plantabA.Margin = new Thickness(0, 0, 2, 0);
                     frame_plantabB.Margin = new Thickness(0, 0, 2, 0);
                     frame_plantabCe.Margin = new Thickness(0, 0, 2, 0);
@@ -5451,7 +5450,7 @@ namespace iPMCloud.Mobile
 
                     return;
                 }
-                frame_plantabC.Margin = new Thickness(0, -8, 2, 0);
+                frame_plantabC.Margin = new Thickness(0, -3, 2, 0);
                 frame_plantabA.Margin = new Thickness(0, 0, 2, 0);
                 frame_plantabB.Margin = new Thickness(0, 0, 2, 0);
                 frame_plantabCe.Margin = new Thickness(0, 0, 2, 0);
@@ -5501,7 +5500,7 @@ namespace iPMCloud.Mobile
             if (AppModel.Instance.allPositionInWork != null &&
                AppModel.Instance.allPositionInWork.ticket != null)
             {
-                frame_plantabC.Margin = new Thickness(0, -8, 2, 0);
+                frame_plantabC.Margin = new Thickness(0, -3, 2, 0);
                 frame_plantabA.Margin = new Thickness(0, 0, 2, 0);
                 frame_plantabB.Margin = new Thickness(0, 0, 2, 0);
                 frame_plantabCe.Margin = new Thickness(0, 0, 2, 0);
@@ -5517,7 +5516,7 @@ namespace iPMCloud.Mobile
                 }
                 return;
             }
-            frame_plantabC.Margin = new Thickness(0, -8, 2, 0);
+            frame_plantabC.Margin = new Thickness(0, -3, 2, 0);
             frame_plantabA.Margin = new Thickness(0, 0, 2, 0);
             frame_plantabB.Margin = new Thickness(0, 0, 2, 0);
             frame_plantabCe.Margin = new Thickness(0, 0, 2, 0);
@@ -5533,7 +5532,7 @@ namespace iPMCloud.Mobile
 
         public void btn_PlanTabCeTapped(object sender, EventArgs e)
         {
-            frame_plantabCe.Margin = new Thickness(0, -8, 2, 0);
+            frame_plantabCe.Margin = new Thickness(0, -3, 2, 0);
             frame_plantabA.Margin = new Thickness(0, 0, 2, 0);
             frame_plantabB.Margin = new Thickness(0, 0, 2, 0);
             frame_plantabC.Margin = new Thickness(0, 0, 2, 0);
@@ -5736,7 +5735,7 @@ namespace iPMCloud.Mobile
             {
                 container.Children.Add(new Label
                 {
-                    Text = "Keine Tickets",
+                    Text = Services.LocalizationResourceManager.Instance["MainPage_NoTickets_Text"],
                     FontSize = 12,
                     TextColor = Color.FromArgb("#999999"),
                     Margin = new Thickness(3, 5, 0, 1),
@@ -5893,8 +5892,8 @@ namespace iPMCloud.Mobile
         private async void OnStartTicket_Clicked(object sender, EventArgs e)
         {
             if (AppModel.Instance.allPositionInWork != null) {
-                await DisplayAlertAsync("INFO", 
-                    "Aktuell sind noch laufende Arbeiten. Ticket kann dadurch nicht gestartet werden. Beenden Sie erst Ihre laufende arbeiten!","OK");
+                await DisplayAlertAsync(Services.LocalizationResourceManager.Instance["MainPage_Hint_Title"], 
+                    Services.LocalizationResourceManager.Instance["MainPage_OpenWorkTicketStart_Message"],Services.LocalizationResourceManager.Instance["Common_OK"]);
                 return;
             }
 
@@ -6292,9 +6291,9 @@ namespace iPMCloud.Mobile
                 }
                 else
                 {
-                    await DisplayAlertAsync("TICKET AKTUALISIEREN FEHLGESCHLAGEN!",
-                        "Das Ticket konnte nicht aktualisiert werden. Vermutlich haben Sie kein Empfang/Netz. Begeben Sie sich ein einem Bereich wo Sie empfang haben und versuchen dieses Ticket nochmal zu aktualisieren.",
-                        "OK");
+                    await DisplayAlertAsync(Services.LocalizationResourceManager.Instance["MainPage_TicketUpdateFailed_Title"],
+                        Services.LocalizationResourceManager.Instance["MainPage_TicketUpdateFailed_Message"],
+                        Services.LocalizationResourceManager.Instance["Common_OK"]);
                 }
                 SelectedTicket = AppModel.Instance.allPositionInWork.ticket;
                 SetLastBuilding();
@@ -6313,9 +6312,9 @@ namespace iPMCloud.Mobile
                     }
                     else
                     {
-                        await DisplayAlertAsync("TICKET AKTUALISIEREN FEHLGESCHLAGEN!",
-                            "Das Ticket konnte nicht aktualisiert werden. Vermutlich haben Sie kein Empfang/Netz. Begeben Sie sich ein einem Bereich wo Sie empfang haben und versuchen dieses Ticket nochmal zu aktualisieren.",
-                            "OK");
+                        await DisplayAlertAsync(Services.LocalizationResourceManager.Instance["MainPage_TicketUpdateFailed_Title"],
+                            Services.LocalizationResourceManager.Instance["MainPage_TicketUpdateFailed_Message"],
+                            Services.LocalizationResourceManager.Instance["Common_OK"]);
                     }
                     //SelectedTicket = t.ticket;
                     OnTicketCardTapped(SelectedTicket);
@@ -7447,7 +7446,7 @@ namespace iPMCloud.Mobile
 
                 var headerLabel = new Label
                 {
-                    Text = "Wichtige Info",
+                    Text = Services.LocalizationResourceManager.Instance["MainPage_ImportantInfo_Text"],
                     FontSize = 13,
                     FontAttributes = FontAttributes.Bold,
                     TextColor = Color.FromArgb("#7a6400"),
@@ -7604,7 +7603,7 @@ namespace iPMCloud.Mobile
                 // Titel
                 var titleLabel = new Label
                 {
-                    Text = ticket.GetMobileTitel() ?? "Ohne Titel",
+                    Text = ticket.GetMobileTitel() ?? Services.LocalizationResourceManager.Instance["MainPage_NoTitle_Text"],
                     FontSize = 14,
                     FontAttributes = FontAttributes.Bold,
                     TextColor = Color.FromArgb("#ffffff"),
@@ -7733,11 +7732,11 @@ namespace iPMCloud.Mobile
 
                     if (ticket.startab == "0")
                     {
-                        startValueText = "Ohne Angaben";
+                        startValueText = Services.LocalizationResourceManager.Instance["MainPage_NoInformation_Text"];
                     }
                     else if (ticket.startab == "-1")
                     {
-                        startValueText = "SOFORT";
+                        startValueText = Services.LocalizationResourceManager.Instance["MainPage_Immediately_Text"];
                     }
                     else
                     {
@@ -7763,7 +7762,7 @@ namespace iPMCloud.Mobile
                             {
                                 Spans =
                                 {
-                                    new Span { Text = "START: ", TextColor = Color.FromArgb("#ffffff"), FontAttributes = FontAttributes.Bold },
+                                    new Span { Text = Services.LocalizationResourceManager.Instance["MainPage_Start_Label"], TextColor = Color.FromArgb("#ffffff"), FontAttributes = FontAttributes.Bold },
                                     new Span { Text = startValueText, TextColor = Color.FromArgb("#ffcc00"), FontAttributes = FontAttributes.Bold }
                                 }
                             }
@@ -7778,15 +7777,15 @@ namespace iPMCloud.Mobile
 
                             if (timeSpan.TotalDays >= 1)
                             {
-                                countdownText = $"(in {(int)timeSpan.TotalDays} Tag{(timeSpan.TotalDays >= 2 ? "en" : "")})";
+                                countdownText = string.Format(Services.LocalizationResourceManager.Instance["MainPage_CountdownDays_Format"], (int)timeSpan.TotalDays, timeSpan.TotalDays >= 2 ? Services.LocalizationResourceManager.Instance["MainPage_CountdownDaysPlural_Suffix"] : "");
                             }
                             else if (timeSpan.TotalHours >= 1)
                             {
-                                countdownText = $"(in {(int)timeSpan.TotalHours} Std.)";
+                                countdownText = string.Format(Services.LocalizationResourceManager.Instance["MainPage_CountdownHours_Format"], (int)timeSpan.TotalHours);
                             }
                             else if (timeSpan.TotalMinutes >= 1)
                             {
-                                countdownText = $"(in {(int)timeSpan.TotalMinutes} Min.)";
+                                countdownText = string.Format(Services.LocalizationResourceManager.Instance["MainPage_CountdownMinutes_Format"], (int)timeSpan.TotalMinutes);
                             }
 
                             if (!string.IsNullOrEmpty(countdownText))
@@ -7814,11 +7813,11 @@ namespace iPMCloud.Mobile
 
                     if (ticket.endbis == "0")
                     {
-                        endValueText = "Ohne Angaben";
+                        endValueText = Services.LocalizationResourceManager.Instance["MainPage_NoInformation_Text"];
                     }
                     else if (ticket.endbis == "-1")
                     {
-                        endValueText = "SOFORT";
+                        endValueText = Services.LocalizationResourceManager.Instance["MainPage_Immediately_Text"];
                     }
                     else 
                     {
@@ -7839,7 +7838,7 @@ namespace iPMCloud.Mobile
                             {
                                 Spans =
                                 {
-                                    new Span { Text = "ENDE: ", TextColor = Color.FromArgb("#ffffff"), FontAttributes = FontAttributes.Bold },
+                                    new Span { Text = Services.LocalizationResourceManager.Instance["MainPage_End_Label"], TextColor = Color.FromArgb("#ffffff"), FontAttributes = FontAttributes.Bold },
                                     new Span { Text = endValueText, TextColor = Color.FromArgb("#ffcc00"), FontAttributes = FontAttributes.Bold }
                                 }
                             }
@@ -7920,8 +7919,8 @@ namespace iPMCloud.Mobile
                 
                 if (auftrag == null)
                 {
-                    var noDataSection = CreateDetailSection("KEINE DATEN", "#999999");
-                    noDataSection.Children.Add(CreateDetailLabel($"Auftrag #{ticket.auftragid} konnte nicht gefunden werden. Bitte synchronisieren."));
+                    var noDataSection = CreateDetailSection(Services.LocalizationResourceManager.Instance["MainPage_NoData_Text"], "#999999");
+                    noDataSection.Children.Add(CreateDetailLabel(string.Format(Services.LocalizationResourceManager.Instance["MainPage_OrderNotFound_Format"], ticket.auftragid)));
                     auftragsarbeiten_content.Children.Add(noDataSection);
                     ticket_noorderinfo_container.Children.Clear();
                     //Button btnRefreshTicket = new Button
@@ -7954,8 +7953,8 @@ namespace iPMCloud.Mobile
 
                 if (auftrag.kategorien == null || auftrag.kategorien.Count == 0)
                 {
-                    var noDataSection = CreateDetailSection("KEINE ARBEITEN", "#999999");
-                    noDataSection.Children.Add(CreateDetailLabel("Keine Kategorien/Arbeiten f\u00fcr diesen Auftrag vorhanden."));
+                    var noDataSection = CreateDetailSection(Services.LocalizationResourceManager.Instance["MainPage_NoWork_Text"], "#999999");
+                    noDataSection.Children.Add(CreateDetailLabel(Services.LocalizationResourceManager.Instance["MainPage_NoCategoriesForOrder_Message"]));
                     auftragsarbeiten_content.Children.Add(noDataSection);
                     return;
                 }
@@ -8383,7 +8382,7 @@ namespace iPMCloud.Mobile
             {
                 if (currentTicket == null)
                 {
-                    await DisplayAlertAsync("Fehler", "Kein Ticket ausgewählt", "OK");
+                    await DisplayAlertAsync(Services.LocalizationResourceManager.Instance["MainPage_Error_Title"], Services.LocalizationResourceManager.Instance["MainPage_NoTicketSelected_Message"], Services.LocalizationResourceManager.Instance["Common_OK"]);
                     return;
                 }
 
@@ -8435,7 +8434,7 @@ namespace iPMCloud.Mobile
             catch (Exception ex)
             {
                 AppModel.Logger?.Error(ex, "ERROR: OnSendTicketMessage_Clicked");
-                await DisplayAlertAsync("Fehler", "Nachricht konnte nicht gesendet werden", "OK");
+                await DisplayAlertAsync(Services.LocalizationResourceManager.Instance["MainPage_Error_Title"], Services.LocalizationResourceManager.Instance["MainPage_MessageNotSent_Message"], Services.LocalizationResourceManager.Instance["Common_OK"]);
             }
         }
 
@@ -8445,7 +8444,7 @@ namespace iPMCloud.Mobile
             {
                 if (currentTicket == null)
                 {
-                    await DisplayAlertAsync("Fehler", "Kein Ticket ausgewählt", "OK");
+                    await DisplayAlertAsync(Services.LocalizationResourceManager.Instance["MainPage_Error_Title"], Services.LocalizationResourceManager.Instance["MainPage_NoTicketSelected_Message"], Services.LocalizationResourceManager.Instance["Common_OK"]);
                     return;
                 }
 
@@ -8456,7 +8455,7 @@ namespace iPMCloud.Mobile
                     status = await Permissions.RequestAsync<Permissions.Camera>();
                     if (status != PermissionStatus.Granted)
                     {
-                        await DisplayAlertAsync("Berechtigung erforderlich", "Kamera-Zugriff wurde verweigert. Bitte aktivieren Sie die Kamera-Berechtigung in den App-Einstellungen.", "OK");
+                        await DisplayAlertAsync(Services.LocalizationResourceManager.Instance["MainPage_PermissionRequired_Title"], Services.LocalizationResourceManager.Instance["MainPage_CameraPermissionDeniedSettings_Message"], Services.LocalizationResourceManager.Instance["Common_OK"]);
                         return;
                     }
                 }
@@ -8464,7 +8463,7 @@ namespace iPMCloud.Mobile
                 // Prüfe ob Kamera verfügbar ist
                 if (!MediaPicker.IsCaptureSupported)
                 {
-                    await DisplayAlertAsync("Nicht verfügbar", "Kamera ist auf diesem Gerät nicht verfügbar", "OK");
+                    await DisplayAlertAsync(Services.LocalizationResourceManager.Instance["MainPage_NotAvailable_Title"], Services.LocalizationResourceManager.Instance["MainPage_CameraNotAvailableOnDevice_Message"], Services.LocalizationResourceManager.Instance["Common_OK"]);
                     return;
                 }
 
@@ -8492,17 +8491,17 @@ namespace iPMCloud.Mobile
             catch (FeatureNotSupportedException fnsEx)
             {
                 AppModel.Logger?.Error(fnsEx, "ERROR: OnCameraButton_Tapped - Feature not supported");
-                await DisplayAlertAsync("Nicht unterstützt", "Kamera wird auf diesem Gerät nicht unterstützt", "OK");
+                await DisplayAlertAsync(Services.LocalizationResourceManager.Instance["MainPage_NotSupported_Title"], Services.LocalizationResourceManager.Instance["MainPage_CameraNotSupported_Message"], Services.LocalizationResourceManager.Instance["Common_OK"]);
             }
             catch (PermissionException pEx)
             {
                 AppModel.Logger?.Error(pEx, "ERROR: OnCameraButton_Tapped - Permission error");
-                await DisplayAlertAsync("Berechtigung erforderlich", "Kamera-Berechtigung wird benötigt", "OK");
+                await DisplayAlertAsync(Services.LocalizationResourceManager.Instance["MainPage_PermissionRequired_Title"], Services.LocalizationResourceManager.Instance["MainPage_CameraPermissionNeeded_Message"], Services.LocalizationResourceManager.Instance["Common_OK"]);
             }
             catch (Exception ex)
             {
                 AppModel.Logger?.Error(ex, "ERROR: OnCameraButton_Tapped");
-                await DisplayAlertAsync("Fehler", $"Foto konnte nicht aufgenommen werden: {ex.Message}", "OK");
+                await DisplayAlertAsync(Services.LocalizationResourceManager.Instance["MainPage_Error_Title"], string.Format(Services.LocalizationResourceManager.Instance["MainPage_PhotoCaptureFailed_Message"], ex.Message), Services.LocalizationResourceManager.Instance["Common_OK"]);
             }
         }
 
@@ -8512,7 +8511,7 @@ namespace iPMCloud.Mobile
             {
                 if (currentTicket == null)
                 {
-                    await DisplayAlertAsync("Fehler", "Kein Ticket ausgewählt", "OK");
+                    await DisplayAlertAsync(Services.LocalizationResourceManager.Instance["MainPage_Error_Title"], Services.LocalizationResourceManager.Instance["MainPage_NoTicketSelected_Message"], Services.LocalizationResourceManager.Instance["Common_OK"]);
                     return;
                 }
 
@@ -8523,7 +8522,7 @@ namespace iPMCloud.Mobile
                     status = await Permissions.RequestAsync<Permissions.Photos>();
                     if (status != PermissionStatus.Granted)
                     {
-                        await DisplayAlertAsync("Berechtigung erforderlich", "Foto-Zugriff wurde verweigert. Bitte aktivieren Sie die Foto-Berechtigung in den App-Einstellungen.", "OK");
+                        await DisplayAlertAsync(Services.LocalizationResourceManager.Instance["MainPage_PermissionRequired_Title"], Services.LocalizationResourceManager.Instance["MainPage_PhotoPermissionDeniedSettings_Message"], Services.LocalizationResourceManager.Instance["Common_OK"]);
                         return;
                     }
                 }
@@ -8552,17 +8551,17 @@ namespace iPMCloud.Mobile
             catch (FeatureNotSupportedException fnsEx)
             {
                 AppModel.Logger?.Error(fnsEx, "ERROR: OnGalleryButton_Tapped - Feature not supported");
-                await DisplayAlertAsync("Nicht unterstützt", "Galerie wird auf diesem Gerät nicht unterstützt", "OK");
+                await DisplayAlertAsync(Services.LocalizationResourceManager.Instance["MainPage_NotSupported_Title"], Services.LocalizationResourceManager.Instance["MainPage_GalleryNotSupported_Message"], Services.LocalizationResourceManager.Instance["Common_OK"]);
             }
             catch (PermissionException pEx)
             {
                 AppModel.Logger?.Error(pEx, "ERROR: OnGalleryButton_Tapped - Permission error");
-                await DisplayAlertAsync("Berechtigung erforderlich", "Foto-Berechtigung wird benötigt", "OK");
+                await DisplayAlertAsync(Services.LocalizationResourceManager.Instance["MainPage_PermissionRequired_Title"], Services.LocalizationResourceManager.Instance["MainPage_PhotoPermissionNeeded_Message"], Services.LocalizationResourceManager.Instance["Common_OK"]);
             }
             catch (Exception ex)
             {
                 AppModel.Logger?.Error(ex, "ERROR: OnGalleryButton_Tapped");
-                await DisplayAlertAsync("Fehler", $"Foto konnte nicht ausgewählt werden: {ex.Message}", "OK");
+                await DisplayAlertAsync(Services.LocalizationResourceManager.Instance["MainPage_Error_Title"], string.Format(Services.LocalizationResourceManager.Instance["MainPage_PhotoPickFailed_Message"], ex.Message), Services.LocalizationResourceManager.Instance["Common_OK"]);
             }
         }
 
@@ -8625,7 +8624,7 @@ namespace iPMCloud.Mobile
             catch (Exception ex)
             {
                 AppModel.Logger?.Error(ex, "ERROR: ProcessAndAddImageToChat");
-                await DisplayAlertAsync("Fehler", $"Bild konnte nicht verarbeitet werden: {ex.Message}", "OK");
+                await DisplayAlertAsync(Services.LocalizationResourceManager.Instance["MainPage_Error_Title"], string.Format(Services.LocalizationResourceManager.Instance["MainPage_ImageProcessingFailed_Message"], ex.Message), Services.LocalizationResourceManager.Instance["Common_OK"]);
             }
             finally
             {
@@ -8745,11 +8744,11 @@ namespace iPMCloud.Mobile
                 int currentUserId = AppModel.Instance?.Person?.id ?? 0;
                 if (message.personid != currentUserId)
                 {
-                    await DisplayAlertAsync("Nicht erlaubt", "Sie können nur eigene Nachrichten löschen", "OK");
+                    await DisplayAlertAsync(Services.LocalizationResourceManager.Instance["MainPage_NotAllowed_Title"], Services.LocalizationResourceManager.Instance["MainPage_OwnMessagesOnly_Message"], Services.LocalizationResourceManager.Instance["Common_OK"]);
                     return;
                 }
 
-                bool confirm = await DisplayAlertAsync("Löschen bestätigen", "Möchten Sie diese Nachricht wirklich löschen?", "Ja", "Nein");
+                bool confirm = await DisplayAlertAsync(Services.LocalizationResourceManager.Instance["MainPage_ConfirmDelete_Title"], Services.LocalizationResourceManager.Instance["MainPage_ConfirmDeleteMessage_Message"], Services.LocalizationResourceManager.Instance["MainPage_Yes"], Services.LocalizationResourceManager.Instance["MainPage_No"]);
                 if (!confirm)
                 {
                     return;
@@ -8770,7 +8769,7 @@ namespace iPMCloud.Mobile
 
                 if (!deletedOnServer)
                 {
-                    await DisplayAlertAsync("Fehler", "Nachricht konnte nicht gelöscht werden. Bitte versuchen Sie es später noch einmal.", "OK");
+                    await DisplayAlertAsync(Services.LocalizationResourceManager.Instance["MainPage_Error_Title"], Services.LocalizationResourceManager.Instance["MainPage_MessageDeleteFailedRetry_Message"], Services.LocalizationResourceManager.Instance["Common_OK"]);
                     return;
                 }
 
@@ -8789,7 +8788,7 @@ namespace iPMCloud.Mobile
             catch (Exception ex)
             {
                 AppModel.Logger?.Error(ex, "ERROR: OnDeleteChatMessage");
-                await DisplayAlertAsync("Fehler", "Nachricht konnte nicht gelöscht werden", "OK");
+                await DisplayAlertAsync(Services.LocalizationResourceManager.Instance["MainPage_Error_Title"], Services.LocalizationResourceManager.Instance["MainPage_MessageDeleteFailed_Message"], Services.LocalizationResourceManager.Instance["Common_OK"]);
             }
         }
 
@@ -8941,7 +8940,7 @@ namespace iPMCloud.Mobile
             catch (Exception ex)
             {
                 AppModel.Logger?.Error(ex, "ERROR: ShowImagePreview");
-                await DisplayAlertAsync("Fehler", "Bildvorschau konnte nicht angezeigt werden", "OK");
+                await DisplayAlertAsync(Services.LocalizationResourceManager.Instance["MainPage_Error_Title"], Services.LocalizationResourceManager.Instance["MainPage_ImagePreviewFailed_Message"], Services.LocalizationResourceManager.Instance["Common_OK"]);
             }
         }
 
@@ -9017,7 +9016,7 @@ namespace iPMCloud.Mobile
         }
         public void btn_back_OrderCategoryTapped(object sender, EventArgs e)
         {
-            btn_back_inBuildingOrder_category_showall_txt.Text = "Alle zeigen";
+            btn_back_inBuildingOrder_category_showall_txt.Text = Services.LocalizationResourceManager.Instance["MainPage_ShowAll_Text"];
             AppModel.Instance._showall_OrderCategory = false;
             AppModel.Instance.LastSelectedCategory = null;
             ShowOrderPage();
@@ -9157,7 +9156,7 @@ namespace iPMCloud.Mobile
                     var tgr_btn_startselectedcancel = new TapGestureRecognizer();
                     tgr_btn_startselectedcancel.Tapped += (object o, TappedEventArgs ev) => { popupContainer_quest_startwork.IsVisible = false; };
                     btn_startselectedcancel.GestureRecognizers.Add(tgr_btn_startselectedcancel);
-                    btn_startselectedwork_text.Text = "Möchten Sie wirklich Ihre Auswahl jetzt zur laufenden Ausführung nachbuchen?";
+                    btn_startselectedwork_text.Text = Services.LocalizationResourceManager.Instance["MainPage_ConfirmRebookSelection_Message"];
                     popupContainer_quest_startwork.IsVisible = true;
                     //StartSelectedPosAgainTapped_Done();
                 }
@@ -9182,13 +9181,13 @@ namespace iPMCloud.Mobile
                     var tgr_btn_startselectedcancel = new TapGestureRecognizer();
                     tgr_btn_startselectedcancel.Tapped += (object o, TappedEventArgs ev) => { popupContainer_quest_startwork.IsVisible = false; };
                     btn_startselectedcancel.GestureRecognizers.Add(tgr_btn_startselectedcancel);
-                    btn_startselectedwork_text.Text = "Möchten Sie wirklich Ihre Auswahl jetzt zur laufenden Ausführung nachbuchen?";
+                    btn_startselectedwork_text.Text = Services.LocalizationResourceManager.Instance["MainPage_ConfirmRebookSelection_Message"];
                     popupContainer_quest_startwork.IsVisible = true;
                     //StartSelectedPosAgainTapped_Done();
                 }
             }
         }
-        
+
         public async void StartSelectedPosTapped_Done(object sender = null, EventArgs e = null)
         {
             AuswahlAnzeigenTapped_Done(false);
@@ -9526,7 +9525,8 @@ namespace iPMCloud.Mobile
         // ClearLastBuilding
         public void btn_ClearLastBuildingTapped(object sender, EventArgs e)
         {
-            if (AppModel.Instance.allPositionInWork != null && AppModel.Instance.allPositionInWork.leistungen.Count > 0)
+            if (AppModel.Instance.allPositionInWork != null && AppModel.Instance.allPositionInWork.leistungen != null 
+                && AppModel.Instance.allPositionInWork.leistungen.Count > 0)
             {
                 btn_quest_removeLastBuildingSave.GestureRecognizers.Clear();
                 var tgr_save = new TapGestureRecognizer();
@@ -9567,24 +9567,24 @@ namespace iPMCloud.Mobile
         public void btn_RunningWorksOverTapped(object sender, EventArgs e)
         {
             // Dialog öffnen
-            popupContainer_quest_endwork_titel.Text = "Arbeit beenden";
-            popupContainer_quest_endwork_quest.Text = "Möchten Sie die laufende Arbeit wirklich beenden?";
-            popupContainer_quest_endwork_btn_endselectedwork.Text = "JETZT BEENDEN";
+            popupContainer_quest_endwork_titel.Text = Services.LocalizationResourceManager.Instance["MainPage_EndWork_Title"];
+            popupContainer_quest_endwork_quest.Text = Services.LocalizationResourceManager.Instance["MainPage_ConfirmEndWork_Message"];
+            popupContainer_quest_endwork_btn_endselectedwork.Text = Services.LocalizationResourceManager.Instance["MainPage_EndNow_Upper"];
             popupContainer_quest_endwork.IsVisible = true;
         }
         public void btn_RunningWorksOverPTapped(object sender, EventArgs e)
         {
             // Dialog öffnen PAUSIEREN
-            popupContainer_quest_endwork_titel.Text = "Arbeit pausieren";
-            popupContainer_quest_endwork_quest.Text = "Möchten Sie die laufende Arbeit wirklich pausieren?";
-            popupContainer_quest_endwork_btn_endselectedwork.Text = "JETZT PAUSIEREN";
+            popupContainer_quest_endwork_titel.Text = Services.LocalizationResourceManager.Instance["MainPage_PauseWork_Title"];
+            popupContainer_quest_endwork_quest.Text = Services.LocalizationResourceManager.Instance["MainPage_ConfirmPauseWork_Message"];
+            popupContainer_quest_endwork_btn_endselectedwork.Text = Services.LocalizationResourceManager.Instance["MainPage_PauseNow_Upper"];
             popupContainer_quest_endwork.IsVisible = true;
         }
 
         public bool isBreakWorks = false;
         public async void ScanRunningWorksOver(object sender, EventArgs e)
         {
-            isBreakWorks = popupContainer_quest_endwork_titel.Text == "Arbeit pausieren";
+            isBreakWorks = popupContainer_quest_endwork_titel.Text == Services.LocalizationResourceManager.Instance["MainPage_PauseWork_Title"];
             
             if (AppModel.Instance.AppControll.direktBuchenPos)
             {
@@ -10054,6 +10054,7 @@ namespace iPMCloud.Mobile
         public void btn_CloseObjectValuesTapped(object sender, EventArgs e)
         {
             ShowMainPage();
+            CheckAllSyncFromUpload(); 
         }
         public void btn_CloseObjectValuesEditTapped(object sender, EventArgs e)
         {
@@ -10461,7 +10462,7 @@ namespace iPMCloud.Mobile
                 AppModel.Logger.Error("Error: (translateBuildings) - " + ex.Message + "");
                 await Task.Delay(1);
                 overlay.IsVisible = false;
-                await DisplayAlertAsync("Fehler", "Fehler beim Übersetzen: " + ex.Message, "OK");
+                await DisplayAlertAsync(Services.LocalizationResourceManager.Instance["MainPage_Error_Title"], string.Format(Services.LocalizationResourceManager.Instance["MainPage_TranslationError_Message"], ex.Message), Services.LocalizationResourceManager.Instance["Common_OK"]);
                 //ShowTranslate_fail();
                 return false;
             }
@@ -10666,7 +10667,7 @@ namespace iPMCloud.Mobile
             btn_workercategorysearch.BackgroundColor = Color.FromArgb("#042d53");
             btn_workernamesearch.BackgroundColor = Color.FromArgb("#999999");
             btn_workerbuildingsearch.BackgroundColor = Color.FromArgb("#042d53");
-            lb_workerbuildingsearche.Text = "Handwerker suchen:";
+            lb_workerbuildingsearche.Text = Services.LocalizationResourceManager.Instance["MainPage_SearchCraftsman_Label"];
             entry_workersearch.Text = "";
             await Task.Delay(1);
             list_worker.Children.Clear();
@@ -10769,7 +10770,7 @@ namespace iPMCloud.Mobile
             overlay.IsVisible = true;
             list_worker.IsVisible = false;
             workerSelectedViewIndex = 3;
-            lb_workerbuildingsearche.Text = "Objekt suchen:";
+            lb_workerbuildingsearche.Text = Services.LocalizationResourceManager.Instance["MainPage_SearchObject_Label"];
             btn_workercategorysearch.BackgroundColor = Color.FromArgb("#042d53");
             btn_workernamesearch.BackgroundColor = Color.FromArgb("#042d53");
             btn_workerbuildingsearch.BackgroundColor = Color.FromArgb("#999999");
@@ -10964,7 +10965,7 @@ namespace iPMCloud.Mobile
 
             if (!pts.success)
             {
-                await DisplayAlertAsync("Abruf nicht möglich!", pts.message, "OK");
+                await DisplayAlertAsync(Services.LocalizationResourceManager.Instance["MainPage_FetchNotPossible_Title"], pts.message, Services.LocalizationResourceManager.Instance["Common_OK"]);
             }
             else
             {
@@ -11097,7 +11098,7 @@ namespace iPMCloud.Mobile
         public void btn_showall_again_OrderCategoryTapped(object sender, EventArgs e)
         {
             AppModel.Instance._showall_again_OrderCategory = !AppModel.Instance._showall_again_OrderCategory;
-            btn_back_inBuildingOrder_category_showall_again_txt.Text = AppModel.Instance._showall_again_OrderCategory ? "Meine zeigen" : "Alle zeigen";
+            btn_back_inBuildingOrder_category_showall_again_txt.Text = AppModel.Instance._showall_again_OrderCategory ? Services.LocalizationResourceManager.Instance["MainPage_ShowMine_Text"] : Services.LocalizationResourceManager.Instance["MainPage_ShowAll_Text"];
 
             buildingorderlist_category_container_Again.Children.Clear();
             buildingorderlist_category_container_Again.Children.Add(KategorieWSO.GetCategoryAgainListView(AppModel.Instance, new Command<KategorieWSO>(SelectCategoryAgain)));
@@ -11112,14 +11113,14 @@ namespace iPMCloud.Mobile
                 if (AppModel.Instance?.LastBuilding == null)
                 {
                     AppModel.Logger?.Warn("btn_nachbuchen_Tapped: Kein Gebäude ausgewählt");
-                    await DisplayAlertAsync("Hinweis", "Bitte wählen Sie zuerst ein Objekt aus, bevor Sie Positionen nachbuchen können.", "OK");
+                    await DisplayAlertAsync(Services.LocalizationResourceManager.Instance["MainPage_Hint_Title"], Services.LocalizationResourceManager.Instance["MainPage_SelectObjectFirst_Message"], Services.LocalizationResourceManager.Instance["Common_OK"]);
                     return;
                 }
 
                 if (AppModel.Instance.LastBuilding.ArrayOfAuftrag == null || AppModel.Instance.LastBuilding.ArrayOfAuftrag.Count == 0)
                 {
                     AppModel.Logger?.Warn("btn_nachbuchen_Tapped: Keine Aufträge im ausgewählten Gebäude");
-                    await DisplayAlertAsync("Hinweis", "Das ausgewählte Objekt hat keine Aufträge.", "OK");
+                    await DisplayAlertAsync(Services.LocalizationResourceManager.Instance["MainPage_Hint_Title"], Services.LocalizationResourceManager.Instance["MainPage_ObjectHasNoOrders_Message"], Services.LocalizationResourceManager.Instance["Common_OK"]);
                     return;
                 }
 
@@ -11136,7 +11137,7 @@ namespace iPMCloud.Mobile
             catch (Exception ex)
             {
                 AppModel.Logger?.Error($"btn_nachbuchen_Tapped: {ex.Message}");
-                await DisplayAlertAsync("Fehler", $"Fehler beim Öffnen der Nachbuchung: {ex.Message}", "OK");
+                await DisplayAlertAsync(Services.LocalizationResourceManager.Instance["MainPage_Error_Title"], string.Format(Services.LocalizationResourceManager.Instance["MainPage_RebookOpenFailed_Message"], ex.Message), Services.LocalizationResourceManager.Instance["Common_OK"]);
                 overlay.IsVisible = false;
             }
         }
@@ -11153,7 +11154,7 @@ namespace iPMCloud.Mobile
                 if (AppModel.Instance?.LastBuilding == null)
                 {
                     AppModel.Logger?.Error("BuildNachbuchenList: LastBuilding is null (möglicherweise nach Customer-Wechsel)");
-                    await DisplayAlertAsync("Fehler", "Keine Objektdaten verfügbar. Bitte wählen Sie ein Objekt aus.", "OK");
+                    await DisplayAlertAsync(Services.LocalizationResourceManager.Instance["MainPage_Error_Title"], Services.LocalizationResourceManager.Instance["MainPage_NoObjectData_Message"], Services.LocalizationResourceManager.Instance["Common_OK"]);
                     overlay.IsVisible = false;
                     return;
                 }
@@ -11161,7 +11162,7 @@ namespace iPMCloud.Mobile
                 if (AppModel.Instance.LastBuilding.ArrayOfAuftrag == null)
                 {
                     AppModel.Logger?.Error("BuildNachbuchenList: ArrayOfAuftrag is null");
-                    await DisplayAlertAsync("Fehler", "Keine Aufträge verfügbar.", "OK");
+                    await DisplayAlertAsync(Services.LocalizationResourceManager.Instance["MainPage_Error_Title"], Services.LocalizationResourceManager.Instance["MainPage_NoOrdersAvailable_Message"], Services.LocalizationResourceManager.Instance["Common_OK"]);
                     overlay.IsVisible = false;
                     return;
                 }
@@ -11211,7 +11212,7 @@ namespace iPMCloud.Mobile
             catch (Exception ex)
             {
                 AppModel.Logger?.Error($"BuildNachbuchenList: {ex.Message}");
-                await DisplayAlertAsync("Fehler", $"Fehler beim Laden der Nachbuchungsliste: {ex.Message}", "OK");
+                await DisplayAlertAsync(Services.LocalizationResourceManager.Instance["MainPage_Error_Title"], string.Format(Services.LocalizationResourceManager.Instance["MainPage_RebookListLoadFailed_Message"], ex.Message), Services.LocalizationResourceManager.Instance["Common_OK"]);
                 overlay.IsVisible = false;
             }
         }
@@ -11228,7 +11229,7 @@ namespace iPMCloud.Mobile
                 if (order == null)
                 {
                     AppModel.Logger?.Error("ShowOrderCategoryAgainPage: order is null (möglicherweise nach Customer-Wechsel)");
-                    await DisplayAlertAsync("Fehler", "Kein Auftrag ausgewählt. Bitte laden Sie die Daten neu.", "OK");
+                    await DisplayAlertAsync(Services.LocalizationResourceManager.Instance["MainPage_Error_Title"], Services.LocalizationResourceManager.Instance["MainPage_NoOrderSelected_Message"], Services.LocalizationResourceManager.Instance["Common_OK"]);
                     overlay.IsVisible = false;
                     isInitialize = false;
                     return;
@@ -11252,7 +11253,7 @@ namespace iPMCloud.Mobile
             catch (Exception ex)
             {
                 AppModel.Logger?.Error($"ShowOrderCategoryAgainPage: {ex.Message}");
-                await DisplayAlertAsync("Fehler", $"Fehler beim Laden der Kategorien: {ex.Message}", "OK");
+                await DisplayAlertAsync(Services.LocalizationResourceManager.Instance["MainPage_Error_Title"], string.Format(Services.LocalizationResourceManager.Instance["MainPage_CategoriesLoadFailed_Message"], ex.Message), Services.LocalizationResourceManager.Instance["Common_OK"]);
                 overlay.IsVisible = false;
                 isInitialize = false;
             }
@@ -11265,7 +11266,7 @@ namespace iPMCloud.Mobile
                 if (category == null)
                 {
                     AppModel.Logger?.Error("SelectCategoryAgain: category parameter is null");
-                    await DisplayAlertAsync("Fehler", "Ungültige Kategorie ausgewählt.", "OK");
+                    await DisplayAlertAsync(Services.LocalizationResourceManager.Instance["MainPage_Error_Title"], Services.LocalizationResourceManager.Instance["MainPage_InvalidCategorySelected_Message"], Services.LocalizationResourceManager.Instance["Common_OK"]);
                     return;
                 }
 
@@ -11286,7 +11287,7 @@ namespace iPMCloud.Mobile
             catch (Exception ex)
             {
                 AppModel.Logger?.Error($"SelectCategoryAgain: {ex.Message}", ex);
-                await DisplayAlertAsync("Fehler", $"Fehler beim Auswählen der Kategorie: {ex.Message}", "OK");
+                await DisplayAlertAsync(Services.LocalizationResourceManager.Instance["MainPage_Error_Title"], string.Format(Services.LocalizationResourceManager.Instance["MainPage_CategorySelectFailed_Message"], ex.Message), Services.LocalizationResourceManager.Instance["Common_OK"]);
             }
         }
         private async void ShowOrderPositionPageAgain()
@@ -11301,7 +11302,7 @@ namespace iPMCloud.Mobile
                 if (AppModel.Instance?.LastSelectedCategoryAgain == null)
                 {
                     AppModel.Logger?.Error("ShowOrderPositionPageAgain: LastSelectedCategoryAgain is null");
-                    await DisplayAlertAsync("Fehler", "Keine Kategorie ausgewählt.", "OK");
+                    await DisplayAlertAsync(Services.LocalizationResourceManager.Instance["MainPage_Error_Title"], Services.LocalizationResourceManager.Instance["MainPage_NoCategorySelected_Message"], Services.LocalizationResourceManager.Instance["Common_OK"]);
                     overlay.IsVisible = false;
                     isInitialize = false;
                     return;
@@ -11320,7 +11321,7 @@ namespace iPMCloud.Mobile
             catch (Exception ex)
             {
                 AppModel.Logger?.Error($"ShowOrderPositionPageAgain: {ex.Message}", ex);
-                await DisplayAlertAsync("Fehler", $"Fehler beim Laden der Positionen: {ex.Message}", "OK");
+                await DisplayAlertAsync(Services.LocalizationResourceManager.Instance["MainPage_Error_Title"], string.Format(Services.LocalizationResourceManager.Instance["MainPage_PositionsLoadFailed_Message"], ex.Message), Services.LocalizationResourceManager.Instance["Common_OK"]);
                 overlay.IsVisible = false;
                 isInitialize = false;
             }   
@@ -11413,11 +11414,11 @@ namespace iPMCloud.Mobile
         {
             if (AppModel.Instance.IsOptionalPosAgain)
             {
-                lb_PosSelectionType_text_Again.Text = "Nur optionale Positionen und Produkte aktiv!";
+                lb_PosSelectionType_text_Again.Text = Services.LocalizationResourceManager.Instance["MainPage_OnlyOptionalPositionsActive_Message"];
             }
             else
             {
-                lb_PosSelectionType_text_Again.Text = "Nur geplante Positionen und Produkte aktiv!";
+                lb_PosSelectionType_text_Again.Text = Services.LocalizationResourceManager.Instance["MainPage_OnlyPlannedPositionsActive_Message"];
             }
         }
 
@@ -11938,7 +11939,7 @@ namespace iPMCloud.Mobile
                 {
                     if (AppModel.Instance.LastSelectedCategoryAgain == null)
                     {
-                        btn_back_inBuildingOrder_category_showall_again_txt.Text = "Alle zeigen";
+                        btn_back_inBuildingOrder_category_showall_again_txt.Text = Services.LocalizationResourceManager.Instance["MainPage_ShowAll_Text"];
                         AppModel.Instance._showall_again_OrderCategory = false;
                         this.Focus(); ShowMainPage();
                     }
@@ -12283,8 +12284,8 @@ namespace iPMCloud.Mobile
         {
             if (AppModel.Instance.AllBuildings == null || AppModel.Instance.AllBuildings.Count == 0)
             {
-                await DisplayAlertAsync("Objektprüfung nicht möglich!",
-                    ipmBuildingResponse != null ? ipmBuildingResponse.message : "FEHLER: Muss Online gehen, kann aber nicht!", "Zurück");
+                await DisplayAlertAsync(Services.LocalizationResourceManager.Instance["MainPage_ObjectCheckNotPossible_Title"],
+                    ipmBuildingResponse != null ? ipmBuildingResponse.message : Services.LocalizationResourceManager.Instance["MainPage_MustGoOnlineError_Message"], Services.LocalizationResourceManager.Instance["Common_Back_Upper"]);
             }
         }
         private void SyncBuildingDone(IpmBuildingResponse ipmBuildingResponse)
@@ -12306,7 +12307,7 @@ namespace iPMCloud.Mobile
             try
             {
                 popupContainer.IsVisible = true;
-                popupContainer_count.Text = "SYNCHRONISATION (0%)";
+                popupContainer_count.Text = string.Format(Services.LocalizationResourceManager.Instance["MainPage_SyncProgress_Format"], 0);
                 await Task.Delay(1);
 
                 // Get or initialize the background sync service
@@ -12457,7 +12458,7 @@ namespace iPMCloud.Mobile
         }
         private async void UpdateSyncCounter(double pr)
         {
-            popupContainer_count.Text = "SYNCHRONISATION (" + pr.ToString("###,##") + "%)";
+            popupContainer_count.Text = string.Format(Services.LocalizationResourceManager.Instance["MainPage_SyncProgress_Format"], pr.ToString("###,##"));
             await Task.Delay(1);
         }
 
@@ -12497,6 +12498,8 @@ namespace iPMCloud.Mobile
                     Lang.Save(AppModel.Instance.Lang);
                 }
 
+                AppModel.Instance.ApplyBackendLanguage();
+
 
                 popupContainer.IsVisible = false;
                 await Task.Delay(1000);
@@ -12517,8 +12520,8 @@ namespace iPMCloud.Mobile
         {
             if (AppModel.Instance.AllBuildings == null || AppModel.Instance.AllBuildings.Count == 0)
             {
-                await DisplayAlertAsync("Objektprüfung nicht möglich!",
-                    ipmNewBuildingResponse != null ? ipmNewBuildingResponse.message : "FEHLER: Verbindung Online nicht möglich!", "Zurück");
+                await DisplayAlertAsync(Services.LocalizationResourceManager.Instance["MainPage_ObjectCheckNotPossible_Title"],
+                    ipmNewBuildingResponse != null ? ipmNewBuildingResponse.message : Services.LocalizationResourceManager.Instance["MainPage_OnlineConnectionNotPossible_Message"], Services.LocalizationResourceManager.Instance["Common_Back_Upper"]);
             }
         }
         private void NewSyncBuildingDone(IpmNewSyncResponse ipmNewBuildingResponse)
@@ -12710,10 +12713,8 @@ namespace iPMCloud.Mobile
                 popupContainer.IsVisible = false;
                 await Task.Delay(1);
 
-                await DisplayAlertAsync("TICKET-AUFTRAG!",
-                    "FEHLER: Verbindung Online nicht möglich!\r\n\r\n" + 
-                    "Versuchen Sie mit Ihrem Mobile ins Netz zu kommen um den Auftrag für dieses Ticket zu laden.\r\n\r\n" + 
-                    "Dürcken Sie dann nochmal 'Neu laden'.", "OK");
+                await DisplayAlertAsync(Services.LocalizationResourceManager.Instance["MainPage_TicketOrder_Title"],
+                    Services.LocalizationResourceManager.Instance["MainPage_TicketOrderLoadFailed_Message"], Services.LocalizationResourceManager.Instance["Common_OK"]);
             }
             else
             {
@@ -13528,7 +13529,7 @@ namespace iPMCloud.Mobile
             }*/
             if (!AppModel.Instance.IsInternet)
             {
-                AppModel.Logger.Warn("WARN: Internet/Online -OFF- ... " + (preview ? "VORSCHAU-" : "") + "Ticket Leistungspakete(" + packs.Count + ") => SyncTicketPosition");
+                //AppModel.Logger.Warn("WARN: Internet/Online -OFF- ... " + (preview ? "VORSCHAU-" : "") + "Ticket Leistungspakete(" + packs.Count + ") => SyncTicketPosition");
             }
             /*if (!preview)
             {
@@ -13855,7 +13856,7 @@ namespace iPMCloud.Mobile
                     frame_planConB.IsVisible = false;
                     frame_planConCe.IsVisible = false;
                     frame_planConC.IsVisible = true;
-                    frame_plantabC.Margin = new Thickness(0, -8, 2, 0);// Tab hochstellen
+                    frame_plantabC.Margin = new Thickness(0, -3, 2, 0);// Tab hochstellen
                 }
                 // beide zeigen (Plans und Ticktes)
                 if (AppModel.Instance.AppControll.showObjektPlans && AppModel.Instance.AppControll.showTickets)

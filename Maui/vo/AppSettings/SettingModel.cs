@@ -140,9 +140,22 @@ namespace iPMCloud.Mobile.vo
                 SettingDTO.CustomerName = "iPD TEST Dev";
                 SettingDTO.CustomerNumber = "1"; // "10074";
                 SettingDTO.ServerUrl = "https://test-hensel.ipmcloud.de";
-                SettingDTO.ServerUrl = "http://nbkrauthausen:52222";///mservice";
+                //SettingDTO.ServerUrl = "http://nbkrauthausen:52222";///mservice";
                 SettingDTO.Autologin = true;
                 SettingDTO.LoginToken = "0123456789JoBaum123[#]16101968";
+
+                //SettingDTO.LoginName = "KaiMueller";
+                //SettingDTO.LoginPassword = "MuellerKai";
+                //SettingDTO.CustomerName = "Rehbein Test";
+                //SettingDTO.CustomerNumber = "11013"; // 
+                //SettingDTO.LoginToken = "0123456789KaiMueller[#]MuellerKai";//Rehbein
+
+                //SettingDTO.LoginName = "MikeWinterberg";
+                //SettingDTO.LoginPassword = "kanvok-zyskuv-tugWo2";
+                //SettingDTO.CustomerName = "Herrmans Test";
+                //SettingDTO.CustomerNumber = "11016"; // "10074";
+                //SettingDTO.LoginToken = "0123456789MikeWinterberg[#]kanvok-zyskuv-tugWo2";//Hermanns
+
                 //SettingDTO.ServerUrl = "http://192.168.178.23:52222";
                 ////SettingDTO.ServerUrl = "http://localhost:52222";
 

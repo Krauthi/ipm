@@ -149,7 +149,7 @@ namespace iPMCloud.Mobile
 
             var day = new Label()
             {
-                Text = "Tag",
+                Text = Services.LocalizationResourceManager.Instance["PersonWSO_Day_Label"],
                 TextColor = Color.FromArgb("#cccccc"),
                 Margin = new Thickness(2, 0, 0, 0),
                 FontSize = 12,
@@ -160,7 +160,7 @@ namespace iPMCloud.Mobile
 
             var times = new Label
             {
-                Text = "Zeiten",
+                Text = Services.LocalizationResourceManager.Instance["PersonWSO_Times_Label"],
                 TextColor = Color.FromArgb("#cccccc"),
                 Margin = new Thickness(2, 0, 0, 0),
                 FontSize = 12,
@@ -170,7 +170,7 @@ namespace iPMCloud.Mobile
 
             var pause = new Label
             {
-                Text = "Pause",
+                Text = Services.LocalizationResourceManager.Instance["PersonWSO_Pause_Label"],
                 TextColor = Color.FromArgb("#cccccc"),
                 Margin = new Thickness(2, 0, 0, 0),
                 FontSize = 12,
@@ -190,7 +190,7 @@ namespace iPMCloud.Mobile
 
             var summe = new Label
             {
-                Text = "Gesamt",
+                Text = Services.LocalizationResourceManager.Instance["MainPage_Total"],
                 TextColor = Color.FromArgb("#cccccc"),
                 Margin = new Thickness(2, 0, 0, 0),
                 FontSize = 12,
@@ -261,7 +261,7 @@ namespace iPMCloud.Mobile
         {
             var day = new Label()
             {
-                Text = "Es konnten keine Zeiten abgerufen werden!",
+                Text = Services.LocalizationResourceManager.Instance["PersonWSO_NoTimesRetrieved_Text"],
                 TextColor = Color.FromArgb("#cccccc"),
                 Margin = new Thickness(5, 0, 5, 1),
                 FontSize = 14,

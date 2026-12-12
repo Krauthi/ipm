@@ -1,0 +1,1512 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="OK" xml:space="preserve">
+	<value>OK</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+	<value>CANCEL</value>
+  </data>
+  <data name="Login" xml:space="preserve">
+	<value>Login</value>
+  </data>
+  <data name="LoginButton" xml:space="preserve">
+	<value>LOGIN</value>
+  </data>
+  <data name="Username" xml:space="preserve">
+	<value>Username:</value>
+  </data>
+  <data name="Password" xml:space="preserve">
+	<value>Password:</value>
+  </data>
+  <data name="RememberLogin" xml:space="preserve">
+	<value>Remember login</value>
+  </data>
+  <data name="StartPage_Title1" xml:space="preserve">
+	<value>One solution</value>
+  </data>
+  <data name="StartPage_Title2" xml:space="preserve">
+	<value>for your company</value>
+  </data>
+  <data name="RegisteredAt" xml:space="preserve">
+	<value>Registered at:</value>
+  </data>
+  <data name="AddCompany" xml:space="preserve">
+	<value>Add company</value>
+  </data>
+  <data name="AddAnotherCompany" xml:space="preserve">
+	<value>Add another company</value>
+  </data>
+  <data name="SwitchCompany" xml:space="preserve">
+	<value>Switch company</value>
+  </data>
+  <data name="Settings_Language" xml:space="preserve">
+	<value>Language</value>
+  </data>
+  <data name="Settings_Back" xml:space="preserve">
+	<value>BACK</value>
+  </data>
+  <data name="Settings_Title" xml:space="preserve">
+	<value>Settings</value>
+  </data>
+  <data name="Settings_OpenUploads_Title" xml:space="preserve">
+	<value>Not yet transferred data</value>
+  </data>
+  <data name="Settings_Positionen" xml:space="preserve">
+	<value>Items: </value>
+  </data>
+  <data name="Settings_OpenUploads_Description" xml:space="preserve">
+	<value>Data that could not yet be transferred due to insufficient network coverage can be uploaded manually here.</value>
+  </data>
+  <data name="Settings_UploadNow" xml:space="preserve">
+	<value>UPLOAD NOW</value>
+  </data>
+  <data name="Settings_NoOpenUploads" xml:space="preserve">
+	<value>No data available</value>
+  </data>
+  <data name="Settings_SyncInterval_Title" xml:space="preserve">
+	<value>Synchronization interval</value>
+  </data>
+  <data name="Settings_SyncInterval_Description" xml:space="preserve">
+	<value>Set the interval for synchronizing the central data yourself.</value>
+  </data>
+  <data name="Settings_Hours" xml:space="preserve">
+	<value>Hours</value>
+  </data>
+  <data name="Settings_Translation_Title" xml:space="preserve">
+	<value>Translation</value>
+  </data>
+  <data name="Settings_Translation_Description" xml:space="preserve">
+	<value>Translate category titles and service texts into the following language:</value>
+  </data>
+  <data name="Settings_Translation_ControlledByBackend" xml:space="preserve">
+	<value>The language selection was set by your headquarters!</value>
+  </data>
+  <data name="Settings_SendLog_Title" xml:space="preserve">
+	<value>Send log data to support</value>
+  </data>
+  <data name="Settings_SendLog_Description" xml:space="preserve">
+	<value>In case of a problem, you can use this to send us the app log data. This data allows us to analyze and evaluate issues. It also helps us make the mobile app even more stable for you.</value>
+  </data>
+  <data name="Settings_SendLog_Now" xml:space="preserve">
+	<value>SEND NOW</value>
+  </data>
+  <data name="Settings_SendLog_IncludeCache" xml:space="preserve">
+	<value>Include cache data</value>
+  </data>
+  <data name="Settings_SendLog_ConfirmTitle" xml:space="preserve">
+	<value>Send support log</value>
+  </data>
+  <data name="Settings_SendLog_ConfirmMessage" xml:space="preserve">
+	<value>Do you want to send the log data to support now?</value>
+  </data>
+  <data name="Settings_SendLog_ConfirmAccept" xml:space="preserve">
+	<value>Send</value>
+  </data>
+  <data name="Settings_SendLog_ConfirmCancel" xml:space="preserve">
+	<value>Cancel</value>
+  </data>
+  <data name="Settings_SendLog_Error" xml:space="preserve">
+	<value>Error</value>
+  </data>
+  <data name="Settings_SendLog_ErrorMessage" xml:space="preserve">
+	<value>Log data could not be sent.</value>
+  </data>
+  <data name="StartPage_LeftBlock" xml:space="preserve">
+	<value>For the object-related
+caretaker services
+property care services
+building cleaners
+landscaping and gardening
+facility management
+service providers
+and many more...</value>
+  </data>
+  <data name="StartPage_RightBlock" xml:space="preserve">
+	<value>More CONTROL
+fast ACTION
+less EFFORT
+greater IMPACT
+better PRESENCE
+all from one HAND
+and it can do
+even MORE...</value>
+  </data>
+  <data name="StartPage_ThankYouForInterest" xml:space="preserve">
+	<value>Thank you for your interest</value>
+  </data>
+  <data name="StartPage_AppUsageInfo" xml:space="preserve">
+	<value>This app can only be used in conjunction with our main application. To use this app you need a company QR code from us. This QR code is only available to iPM-Cloud members.</value>
+  </data>
+  <data name="StartPage_LearnMore" xml:space="preserve">
+	<value>Learn more at www.iPM-Cloud.de</value>
+  </data>
+  <data name="StartPage_ScanQrCode" xml:space="preserve">
+	<value>Scan your QR code now</value>
+  </data>
+  <data name="StartPage_MultipleCompanies" xml:space="preserve">
+	<value>You work for multiple companies</value>
+  </data>
+  <data name="StartPage_OpenUploadsWarning_Title" xml:space="preserve">
+	<value>There are open uploads!</value>
+  </data>
+  <data name="StartPage_OpenUploadsWarning_Description" xml:space="preserve">
+	<value>Upload before switching!</value>
+  </data>
+  <data name="StartPage_SwitchCompany_Description1" xml:space="preserve">
+	<value>Select a registered company you currently want to work for, or add another company.</value>
+  </data>
+  <data name="StartPage_SwitchCompany_Description2" xml:space="preserve">
+	<value>Before switching, all work must be completed and uploaded!</value>
+  </data>
+  <data name="StartPage_RegisteredCompaniesInApp" xml:space="preserve">
+	<value>Companies already registered in your app</value>
+  </data>
+  <data name="StartPage_DataImport_Title" xml:space="preserve">
+	<value>Data import (one-time)</value>
+  </data>
+  <data name="StartPage_DataImport_Description1" xml:space="preserve">
+	<value>Data from the previous version will be transferred to the new version 3.x.x.</value>
+  </data>
+  <data name="StartPage_DataImport_Description2" xml:space="preserve">
+	<value>Please wait until the data has been migrated.</value>
+  </data>
+  <data name="StartPage_PleaseWaitDoNotClose" xml:space="preserve">
+	<value>PLEASE WAIT - DO NOT CLOSE</value>
+  </data>
+  <data name="StartPage_MigrationWillUnlock" xml:space="preserve">
+	<value>We will unlock the window as soon as the migration is complete</value>
+  </data>
+  <data name="StartPage_GpsLocation_Title" xml:space="preserve">
+	<value>GPS location</value>
+  </data>
+  <data name="StartPage_GpsLocation_Description" xml:space="preserve">
+	<value>We would like to point out that this app retrieves GPS location data and provides it to your company.
+
+The GPS location data is retrieved whenever this app is in use, in the background when the app is closed, or when the app is not being used.
+
+Your company needs this data to ensure your availability in spontaneous deployment areas nearby.
+
+The GPS data is also used for navigation to the deployment location from the TODO list.
+
+This location data is NOT used for advertising or support ads/promotions.</value>
+  </data>
+  <data name="StartPage_QrInvalid_Title" xml:space="preserve">
+	<value>QR code not valid!</value>
+  </data>
+  <data name="StartPage_QrInvalid_RegisterCompany" xml:space="preserve">
+	<value>This QR code cannot be used to register the company with the iPM-Cloud app.</value>
+  </data>
+  <data name="StartPage_QrInvalid_AddCompany" xml:space="preserve">
+	<value>This QR code cannot be used to register another company with the iPM-Cloud app.</value>
+  </data>
+  <data name="StartPage_QrNotRecognized_Title" xml:space="preserve">
+	<value>QR code not recognized!</value>
+  </data>
+  <data name="StartPage_QrNotRecognizedOrExists_Title" xml:space="preserve">
+	<value>QR code not recognized or already exists!</value>
+  </data>
+  <data name="Common_OK" xml:space="preserve">
+	<value>OK</value>
+  </data>
+  <data name="Common_Cancel" xml:space="preserve">
+	<value>CANCEL</value>
+  </data>
+  <data name="StartPage_RemoveCompany_Title" xml:space="preserve">
+	<value>Remove company?</value>
+  </data>
+  <data name="StartPage_RemoveCompany_Message" xml:space="preserve">
+	<value>
+
+Do you really want to remove the selected company from your app?</value>
+  </data>
+  <data name="StartPage_RemoveCompany_Accept" xml:space="preserve">
+	<value>REMOVE NOW</value>
+  </data>
+  <data name="StartPage_NoInternet_Title" xml:space="preserve">
+	<value>NO INTERNET!</value>
+  </data>
+  <data name="StartPage_NoInternet_Message" xml:space="preserve">
+	<value>You need an internet connection for this action!</value>
+  </data>
+  <data name="StartPage_LoginError_Title" xml:space="preserve">
+	<value>ERROR!</value>
+  </data>
+  <data name="StartPage_LoginError_Message" xml:space="preserve">
+	<value>An error occurred while logging in. Please try again!</value>
+  </data>
+  <data name="StartPage_AddCompany_Title" xml:space="preserve">
+	<value>Add company?</value>
+  </data>
+  <data name="StartPage_AddCompany_Message" xml:space="preserve">
+	<value>Do you really want to register another company? 
+
+With several registered companies you can choose which one you are currently working for. 
+
+However, you must make sure that work/services in one company are completed before working in another registered company.</value>
+  </data>
+  <data name="StartPage_DeleteRegistration_Title" xml:space="preserve">
+	<value>Delete registration?</value>
+  </data>
+  <data name="StartPage_DeleteRegistration_Message" xml:space="preserve">
+	<value>Are you sure you want to delete this registration?
+
+</value>
+  </data>
+  <data name="StartPage_DeleteRegistration_Accept" xml:space="preserve">
+	<value>DELETE NOW</value>
+  </data>
+  <data name="StartPage_LoginFailed_Title" xml:space="preserve">
+	<value>Login not possible!</value>
+  </data>
+  <data name="StartPage_LoginFailed_MustGoOnline" xml:space="preserve">
+	<value>ERROR: Must go online, but cannot!</value>
+  </data>
+  <data name="Common_Back" xml:space="preserve">
+	<value>Back</value>
+  </data>
+  <data name="MainPage_BookNow_Upper" xml:space="preserve">
+	<value>BOOK NOW</value>
+  </data>
+  <data name="MainPage_DataTranslating" xml:space="preserve">
+	<value>Data is being translated</value>
+  </data>
+  <data name="MainPage_SendToSupportFailed" xml:space="preserve">
+	<value>Sending to iPM-Cloud support was not successful!</value>
+  </data>
+  <data name="MainPage_SearchObject" xml:space="preserve">
+	<value>Search object:</value>
+  </data>
+  <data name="MainPage_DueWithin7Days" xml:space="preserve">
+	<value>Due within 7 days</value>
+  </data>
+  <data name="MainPage_EditChecklist" xml:space="preserve">
+	<value>Edit checklist</value>
+  </data>
+  <data name="MainPage_CorrectWastePosition" xml:space="preserve">
+	<value>If the waste position is different than expected, you can correct the position here.</value>
+  </data>
+  <data name="MainPage_OpenDue" xml:space="preserve">
+	<value>Open/Due</value>
+  </data>
+  <data name="MainPage_OpenExecutionsWarning" xml:space="preserve">
+	<value>You still have executions that have not been finished. It is important to finish the open positions at the related object before leaving it!</value>
+  </data>
+  <data name="MainPage_FinishNow_Upper" xml:space="preserve">
+	<value>FINISH NOW</value>
+  </data>
+  <data name="MainPage_RebookNow_Upper" xml:space="preserve">
+	<value>REBOOK NOW</value>
+  </data>
+  <data name="MainPage_Since" xml:space="preserve">
+	<value>Since</value>
+  </data>
+  <data name="MainPage_OriginalObjectNotScanned" xml:space="preserve">
+	<value>The original object was not scanned when finishing the last executions!</value>
+  </data>
+  <data name="MainPage_StartChecklistNowQuestion" xml:space="preserve">
+	<value>Start checklist now?</value>
+  </data>
+  <data name="MainPage_Status0Of0" xml:space="preserve">
+	<value>STATUS: 0 of 0</value>
+  </data>
+  <data name="MainPage_FinishTicketQuestion" xml:space="preserve">
+	<value>Do you really want to close this ticket now?</value>
+  </data>
+  <data name="MainPage_MyPlanListNotLoaded" xml:space="preserve">
+	<value>My plan list: - Not loaded!</value>
+  </data>
+  <data name="MainPage_DataSyncing" xml:space="preserve">
+	<value>Data is being synchronized</value>
+  </data>
+  <data name="MainPage_ObjectSelection" xml:space="preserve">
+	<value>Object selection</value>
+  </data>
+  <data name="MainPage_Done" xml:space="preserve">
+	<value>Done</value>
+  </data>
+  <data name="MainPage_ChecklistColon" xml:space="preserve">
+	<value>Checklist:</value>
+  </data>
+  <data name="MainPage_MyBookedTimes" xml:space="preserve">
+	<value>My booked times</value>
+  </data>
+  <data name="MainPage_ScanObject" xml:space="preserve">
+	<value>Scan object</value>
+  </data>
+  <data name="MainPage_ScanQrCode" xml:space="preserve">
+	<value>Scan QR code</value>
+  </data>
+  <data name="MainPage_InProgress" xml:space="preserve">
+	<value>In progress</value>
+  </data>
+  <data name="MainPage_Ticket_Upper" xml:space="preserve">
+	<value>TICKET</value>
+  </data>
+  <data name="MainPage_TextColon" xml:space="preserve">
+	<value>Text:</value>
+  </data>
+  <data name="MainPage_Done_Upper" xml:space="preserve">
+	<value>DONE</value>
+  </data>
+  <data name="MainPage_StartExecutionQuestion" xml:space="preserve">
+	<value>Do you really want to start the execution of your selection?</value>
+  </data>
+  <data name="MainPage_EndOfWork" xml:space="preserve">
+	<value>End of work</value>
+  </data>
+  <data name="MainPage_Rebook" xml:space="preserve">
+	<value>Rebook</value>
+  </data>
+  <data name="MainPage_SendToSupport" xml:space="preserve">
+	<value>Send to support (iPM-Cloud)</value>
+  </data>
+  <data name="MainPage_ShowAll" xml:space="preserve">
+	<value>Show all</value>
+  </data>
+  <data name="MainPage_TicketsTrailingSpace" xml:space="preserve">
+	<value>Tickets </value>
+  </data>
+  <data name="MainPage_Products" xml:space="preserve">
+	<value>Products</value>
+  </data>
+  <data name="MainPage_DueTasks" xml:space="preserve">
+	<value>Due tasks</value>
+  </data>
+  <data name="MainPage_FinishOpenExecutionsQuestion" xml:space="preserve">
+	<value>Do you want to finish the open executions now? </value>
+  </data>
+  <data name="MainPage_SyncFailed" xml:space="preserve">
+	<value>SYNC failed!</value>
+  </data>
+  <data name="MainPage_AddPhotosFromGalleryOrCamera" xml:space="preserve">
+	<value>Add photos from the gallery or directly via the camera here.</value>
+  </data>
+  <data name="MainPage_NoneAvailable" xml:space="preserve">
+	<value>None available!</value>
+  </data>
+  <data name="MainPage_Description" xml:space="preserve">
+	<value>Description</value>
+  </data>
+  <data name="MainPage_SyncColon" xml:space="preserve">
+	<value>SYNCHRONIZATION:</value>
+  </data>
+  <data name="MainPage_TranslationColon" xml:space="preserve">
+	<value>TRANSLATION:</value>
+  </data>
+  <data name="MainPage_PutIn_Upper" xml:space="preserve">
+	<value>PUT IN</value>
+  </data>
+  <data name="MainPage_ChoosePositions" xml:space="preserve">
+	<value>Choose positions</value>
+  </data>
+  <data name="MainPage_Max3Images" xml:space="preserve">
+	<value>Max. 3 images</value>
+  </data>
+  <data name="MainPage_Close_Upper" xml:space="preserve">
+	<value>CLOSE</value>
+  </data>
+  <data name="MainPage_OpenPlural" xml:space="preserve">
+	<value>Open</value>
+  </data>
+  <data name="MainPage_CancelDeleteChecklistQuestion" xml:space="preserve">
+	<value>Do you really want to cancel and delete the open checklist now?</value>
+  </data>
+  <data name="MainPage_SelectPerson" xml:space="preserve">
+	<value>Select person</value>
+  </data>
+  <data name="MainPage_Current" xml:space="preserve">
+	<value>Current</value>
+  </data>
+  <data name="MainPage_SelectWorks" xml:space="preserve">
+	<value>Select works</value>
+  </data>
+  <data name="MainPage_Total" xml:space="preserve">
+	<value>Total</value>
+  </data>
+  <data name="MainPage_DeleteChecklistQuestion" xml:space="preserve">
+	<value>Delete checklist?</value>
+  </data>
+  <data name="MainPage_PhotoNote" xml:space="preserve">
+	<value>Photo/Note</value>
+  </data>
+  <data name="MainPage_Categories" xml:space="preserve">
+	<value>Categories</value>
+  </data>
+  <data name="MainPage_ChecklistTimeTrackedInfo" xml:space="preserve">
+	<value>Once you have started the checklist, the working time for it is also measured. Therefore it should be completed in a single working session.</value>
+  </data>
+  <data name="MainPage_PutOut_Upper" xml:space="preserve">
+	<value>PUT OUT</value>
+  </data>
+  <data name="MainPage_EditChecklistNowQuestion" xml:space="preserve">
+	<value>Do you want to edit the checklist now?</value>
+  </data>
+  <data name="MainPage_CounterReadings" xml:space="preserve">
+	<value>Meter readings</value>
+  </data>
+  <data name="MainPage_MayTakeMinutesDoNotTurnOff" xml:space="preserve">
+	<value>This may take a few minutes! Please do not turn off!</value>
+  </data>
+  <data name="MainPage_Counter" xml:space="preserve">
+	<value>Meter</value>
+  </data>
+  <data name="MainPage_ChangeWastePosition_Upper" xml:space="preserve">
+	<value>CHANGE WASTE POSITION</value>
+  </data>
+  <data name="MainPage_Last" xml:space="preserve">
+	<value>Last</value>
+  </data>
+  <data name="MainPage_BackToLogin" xml:space="preserve">
+	<value>Back to login</value>
+  </data>
+  <data name="MainPage_More" xml:space="preserve">
+	<value>More</value>
+  </data>
+  <data name="MainPage_SubmitChecklist" xml:space="preserve">
+	<value>Submit checklist</value>
+  </data>
+  <data name="MainPage_SendLogDataQuestion" xml:space="preserve">
+	<value>This sends your LOG data to iPM-Cloud support for analysis in case of problems. Do you really want to send this LOG data now?</value>
+  </data>
+  <data name="MainPage_DecideWhatToDo" xml:space="preserve">
+	<value>Decide here what you really want to do.</value>
+  </data>
+  <data name="MainPage_Settings" xml:space="preserve">
+	<value>Settings</value>
+  </data>
+  <data name="MainPage_All" xml:space="preserve">
+	<value>All</value>
+  </data>
+  <data name="MainPage_PrivacyImprint" xml:space="preserve">
+	<value>Privacy Imprint</value>
+  </data>
+  <data name="MainPage_LeaveObject_Upper" xml:space="preserve">
+	<value>LEAVE OBJECT</value>
+  </data>
+  <data name="MainPage_DoNotCloseAppDuringDownload" xml:space="preserve">
+	<value>Do not close the app or move it to the background! This download must complete without interruption!</value>
+  </data>
+  <data name="MainPage_Finish_Upper" xml:space="preserve">
+	<value>FINISH</value>
+  </data>
+  <data name="MainPage_CurrentTicket" xml:space="preserve">
+	<value>Current Ticket</value>
+  </data>
+  <data name="MainPage_Document_Upper" xml:space="preserve">
+	<value>DOCUMENT</value>
+  </data>
+  <data name="MainPage_OneMomentPlease" xml:space="preserve">
+	<value>One moment please</value>
+  </data>
+  <data name="MainPage_Order_Upper" xml:space="preserve">
+	<value>ORDER</value>
+  </data>
+  <data name="MainPage_CompletedToday" xml:space="preserve">
+	<value>Completed today</value>
+  </data>
+  <data name="MainPage_ScanningAutomatic" xml:space="preserve">
+	<value>Scanning happens automatically</value>
+  </data>
+  <data name="MainPage_FinishNowQuestion" xml:space="preserve">
+	<value>Finish now?</value>
+  </data>
+  <data name="MainPage_AllAnswersLost" xml:space="preserve">
+	<value>All previously answered questions will be lost!</value>
+  </data>
+  <data name="MainPage_AddedToQuestion" xml:space="preserve">
+	<value>Will be added to the following question:</value>
+  </data>
+  <data name="MainPage_ViewSelection" xml:space="preserve">
+	<value>View selection</value>
+  </data>
+  <data name="MainPage_Monday" xml:space="preserve">
+	<value>Monday</value>
+  </data>
+  <data name="MainPage_StayInNetworkRange" xml:space="preserve">
+	<value>Please stay within mobile network or Wi-Fi coverage!</value>
+  </data>
+  <data name="MainPage_FinishTicket_Upper" xml:space="preserve">
+	<value>FINISH TICKET</value>
+  </data>
+  <data name="MainPage_AboutIpmCloud" xml:space="preserve">
+	<value>About iPM-Cloud(c)</value>
+  </data>
+  <data name="MainPage_CurrentlyWorkingOn" xml:space="preserve">
+	<value>You are currently working on</value>
+  </data>
+  <data name="MainPage_Cancel_Upper" xml:space="preserve">
+	<value>CANCEL</value>
+  </data>
+  <data name="MainPage_Synchronize" xml:space="preserve">
+	<value>Synchronize</value>
+  </data>
+  <data name="MainPage_Menu_Upper" xml:space="preserve">
+	<value>MENU</value>
+  </data>
+  <data name="MainPage_UploadBeforeCompanySwitch" xml:space="preserve">
+	<value>Upload before switching companies!</value>
+  </data>
+  <data name="MainPage_Signature" xml:space="preserve">
+	<value>Signature</value>
+  </data>
+  <data name="MainPage_ToSelectedObject" xml:space="preserve">
+	<value>to the selected object</value>
+  </data>
+  <data name="MainPage_SearchResultLimited30" xml:space="preserve">
+	<value>Object search result limited to max. 30 objects</value>
+  </data>
+  <data name="MainPage_Reload" xml:space="preserve">
+	<value>Reload</value>
+  </data>
+  <data name="MainPage_WorksServices" xml:space="preserve">
+	<value>Works/Services</value>
+  </data>
+  <data name="MainPage_Optional" xml:space="preserve">
+	<value>Optional</value>
+  </data>
+  <data name="MainPage_CurrentWorks" xml:space="preserve">
+	<value>Current Works</value>
+  </data>
+  <data name="MainPage_SelectDay" xml:space="preserve">
+	<value>Select day</value>
+  </data>
+  <data name="MainPage_DirectBookWithoutScan_Upper" xml:space="preserve">
+	<value>DIRECT BOOKING WITHOUT SCAN</value>
+  </data>
+  <data name="MainPage_Document" xml:space="preserve">
+	<value>Document</value>
+  </data>
+  <data name="MainPage_OnDemand" xml:space="preserve">
+	<value>On demand</value>
+  </data>
+  <data name="MainPage_PleaseMakeSelection" xml:space="preserve">
+	<value>Please make a selection!</value>
+  </data>
+  <data name="MainPage_ReadToday" xml:space="preserve">
+	<value>Read today</value>
+  </data>
+  <data name="MainPage_Checklists" xml:space="preserve">
+	<value>Checklists</value>
+  </data>
+  <data name="MainPage_CraftsmanListForObjects" xml:space="preserve">
+	<value>Craftsman list for the objects</value>
+  </data>
+  <data name="MainPage_LastObject" xml:space="preserve">
+	<value>Last object:</value>
+  </data>
+  <data name="MainPage_Open" xml:space="preserve">
+	<value>Open</value>
+  </data>
+  <data name="MainPage_CounterColon" xml:space="preserve">
+	<value>Meter:</value>
+  </data>
+  <data name="MainPage_StartNow_Upper" xml:space="preserve">
+	<value>START NOW</value>
+  </data>
+  <data name="MainPage_YourSelection_Upper" xml:space="preserve">
+	<value>YOUR SELECTION</value>
+  </data>
+  <data name="MainPage_OpenUploadsExist" xml:space="preserve">
+	<value>There are open uploads!</value>
+  </data>
+  <data name="MainPage_Next_Upper" xml:space="preserve">
+	<value>NEXT</value>
+  </data>
+  <data name="MainPage_RebookQuestion" xml:space="preserve">
+	<value>Rebook?</value>
+  </data>
+  <data name="MainPage_Apply_Upper" xml:space="preserve">
+	<value>APPLY</value>
+  </data>
+  <data name="MainPage_StartManualSync" xml:space="preserve">
+	<value>Start manual synchronization</value>
+  </data>
+  <data name="MainPage_ControlTasks" xml:space="preserve">
+	<value>Control tasks</value>
+  </data>
+  <data name="MainPage_Paused" xml:space="preserve">
+	<value>Paused</value>
+  </data>
+  <data name="MainPage_Complete" xml:space="preserve">
+	<value>Complete</value>
+  </data>
+  <data name="MainPage_Positions" xml:space="preserve">
+	<value>Positions</value>
+  </data>
+  <data name="MainPage_AllMandatoryQuestionsRequired" xml:space="preserve">
+	<value>All mandatory questions must be answered!</value>
+  </data>
+  <data name="MainPage_FinishExecutionsQuestion" xml:space="preserve">
+	<value>Do you really want to finish your executions now?</value>
+  </data>
+  <data name="MainPage_Select" xml:space="preserve">
+	<value>Select</value>
+  </data>
+  <data name="MainPage_ChooseCategory" xml:space="preserve">
+	<value>Choose category</value>
+  </data>
+  <data name="MainPage_EgWinterService" xml:space="preserve">
+	<value>e.g. winter service</value>
+  </data>
+  <data name="MainPage_AndSave" xml:space="preserve">
+	<value>and save</value>
+  </data>
+  <data name="MainPage_BookDirectServiceInfo" xml:space="preserve">
+	<value>Here you book a service for which direct booking is possible, without scanning in and out at the object.</value>
+  </data>
+  <data name="MainPage_AdditionalInformation" xml:space="preserve">
+	<value>Additional information</value>
+  </data>
+  <data name="MainPage_Todos" xml:space="preserve">
+	<value>To-do's</value>
+  </data>
+  <data name="MainPage_SelectPersonForPlannedWorks" xml:space="preserve">
+	<value>Select the person whose planned works you want to view:</value>
+  </data>
+  <data name="MainPage_RestartNow_Upper" xml:space="preserve">
+	<value>RESTART NOW</value>
+  </data>
+  <data name="MainPage_Orders" xml:space="preserve">
+	<value>Orders</value>
+  </data>
+  <data name="MainPage_Craftsman" xml:space="preserve">
+	<value>Craftsman</value>
+  </data>
+  <data name="MainPage_DoNotCloseWaitForSync" xml:space="preserve">
+	<value>Do not close, wait until the synchronization process is complete.</value>
+  </data>
+  <data name="MainPage_SettingsAndMore" xml:space="preserve">
+	<value>Settings and more</value>
+  </data>
+  <data name="MainPage_CancelScan" xml:space="preserve">
+	<value>Cancel scan</value>
+  </data>
+  <data name="MainPage_Login" xml:space="preserve">
+	<value>Login</value>
+  </data>
+  <data name="MainPage_PlannedTasks" xml:space="preserve">
+	<value>Planned tasks</value>
+  </data>
+  <data name="MainPage_PastOpen" xml:space="preserve">
+	<value>Past open</value>
+  </data>
+  <data name="MainPage_InfoNote" xml:space="preserve">
+	<value>Info note!</value>
+  </data>
+  <data name="MainPage_ToCurrentExecutions" xml:space="preserve">
+	<value>to current executions</value>
+  </data>
+  <data name="MainPage_SendNow_Upper" xml:space="preserve">
+	<value>SEND NOW</value>
+  </data>
+  <data name="MainPage_MyTimes" xml:space="preserve">
+	<value>My times</value>
+  </data>
+  <data name="MainPage_MyTour" xml:space="preserve">
+	<value>My tour</value>
+  </data>
+  <data name="MainPage_Worker" xml:space="preserve">
+	<value>Worker</value>
+  </data>
+  <data name="MainPage_DeleteNow_Upper" xml:space="preserve">
+	<value>DELETE NOW</value>
+  </data>
+  <data name="MainPage_LogFileSendFailedDetail" xml:space="preserve">
+	<value>An attempt was made to send a log file to iPM-Cloud support. Unfortunately this could not be completed. Please check if you are online or can reach the internet.</value>
+  </data>
+  <data name="MainPage_Object" xml:space="preserve">
+	<value>Object</value>
+  </data>
+  <data name="MainPage_PointCameraAtQrCode" xml:space="preserve">
+	<value>Point the camera at the QR code.</value>
+  </data>
+  <data name="Common_Back_Upper" xml:space="preserve">
+	<value>BACK</value>
+  </data>
+  <data name="MainPage_GenericError_Title" xml:space="preserve">
+	<value>Error!</value>
+  </data>
+  <data name="MainPage_GenericError_Message" xml:space="preserve">
+	<value>An error has occurred! Please send us the mobile log via the settings so that we can analyze the problem.</value>
+  </data>
+  <data name="MainPage_OpenWork_Title" xml:space="preserve">
+	<value>OPEN TASKS</value>
+  </data>
+  <data name="MainPage_ChecklistCannotBeEdited_Message" xml:space="preserve">
+	<value>The checklist cannot be edited! There are still open tasks active. You must finish these first.</value>
+  </data>
+  <data name="MainPage_Checklist_Title" xml:space="preserve">
+	<value>CHECKLIST</value>
+  </data>
+  <data name="MainPage_ChecklistInProgress_Message" xml:space="preserve">
+	<value>This checklist cannot be started because you currently have another checklist in progress that must be completed first.</value>
+  </data>
+  <data name="MainPage_NotOnline_Title" xml:space="preserve">
+	<value>You are not online!</value>
+  </data>
+  <data name="MainPage_NotOnline_ChecklistMessage" xml:space="preserve">
+	<value>You must be online to download the checklist data in order to start a checklist!</value>
+  </data>
+  <data name="MainPage_ChecklistStartError_Title" xml:space="preserve">
+	<value>Error starting checklist!</value>
+  </data>
+  <data name="MainPage_ChecklistStartError_Message" xml:space="preserve">
+	<value>The checklist data could not be downloaded! Please go to settings and send us the mobile log. We will try to analyze the problem.</value>
+  </data>
+  <data name="MainPage_LimitReached_Title" xml:space="preserve">
+	<value>Limit reached</value>
+  </data>
+  <data name="MainPage_MaxThreePhotos_Message" xml:space="preserve">
+	<value>Maximum 3 photos allowed</value>
+  </data>
+  <data name="MainPage_Error_Title" xml:space="preserve">
+	<value>Error</value>
+  </data>
+  <data name="MainPage_PhotoNotCaptured_Message" xml:space="preserve">
+	<value>Photo could not be taken.</value>
+  </data>
+  <data name="MainPage_CameraNotAvailable_Message" xml:space="preserve">
+	<value>Camera not available</value>
+  </data>
+  <data name="MainPage_BackgroundDataUsage_Title" xml:space="preserve">
+	<value>Background data usage</value>
+  </data>
+  <data name="MainPage_BackgroundDataUsage_Message" xml:space="preserve">
+	<value>Background data usage is disabled for iPM-Cloud. To ensure synchronization and notifications work reliably, please enable "Allow background data usage" in the app settings.</value>
+  </data>
+  <data name="MainPage_OpenSettings" xml:space="preserve">
+	<value>Open settings</value>
+  </data>
+  <data name="MainPage_Later" xml:space="preserve">
+	<value>Later</value>
+  </data>
+  <data name="MainPage_Hint_Title" xml:space="preserve">
+	<value>Note</value>
+  </data>
+  <data name="MainPage_DontAskAgainQuestion_Message" xml:space="preserve">
+	<value>Would you like to no longer be reminded of this setting on future app starts?</value>
+  </data>
+  <data name="MainPage_DontAskAgain" xml:space="preserve">
+	<value>Don't ask again</value>
+  </data>
+  <data name="MainPage_AskAgain" xml:space="preserve">
+	<value>Keep asking</value>
+  </data>
+  <data name="MainPage_CameraPermissionDenied_Title" xml:space="preserve">
+	<value>Camera access denied</value>
+  </data>
+  <data name="MainPage_CameraPermissionDenied_Message" xml:space="preserve">
+	<value>Please allow camera access in settings.</value>
+  </data>
+  <data name="MainPage_ScanError_Title" xml:space="preserve">
+	<value>Scanning error!</value>
+  </data>
+  <data name="MainPage_ScanError_Message" xml:space="preserve">
+	<value>QR code could not be read.</value>
+  </data>
+  <data name="MainPage_SettingsNotLoaded_Message" xml:space="preserve">
+	<value>Settings could not be loaded.</value>
+  </data>
+  <data name="MainPage_QrNotRecognized_Title" xml:space="preserve">
+	<value>QR code not recognized!</value>
+  </data>
+  <data name="MainPage_QrWrongCompany_Message" xml:space="preserve">
+	<value>This QR code is indeed an iPM-Cloud code, but it does not belong to the registered company! Please try again or contact your headquarters.</value>
+  </data>
+  <data name="MainPage_QrNotUsable_Message" xml:space="preserve">
+	<value>This QR code cannot be used. Please try again.</value>
+  </data>
+  <data name="MainPage_UnexpectedError_Message" xml:space="preserve">
+	<value>An unexpected error has occurred.</value>
+  </data>
+  <data name="MainPage_TicketCloseError_Title" xml:space="preserve">
+	<value>Error closing the ticket!</value>
+  </data>
+  <data name="MainPage_OpenWorkTicketStart_Message" xml:space="preserve">
+	<value>There are currently ongoing tasks. The ticket cannot be started because of this. Finish your ongoing tasks first!</value>
+  </data>
+  <data name="MainPage_TicketUpdateFailed_Title" xml:space="preserve">
+	<value>TICKET UPDATE FAILED!</value>
+  </data>
+  <data name="MainPage_TicketUpdateFailed_Message" xml:space="preserve">
+	<value>The ticket could not be updated. You probably have no reception/signal. Go to an area where you have reception and try to update this ticket again.</value>
+  </data>
+  <data name="MainPage_NoTicketSelected_Message" xml:space="preserve">
+	<value>No ticket selected</value>
+  </data>
+  <data name="MainPage_MessageNotSent_Message" xml:space="preserve">
+	<value>Message could not be sent</value>
+  </data>
+  <data name="MainPage_PermissionRequired_Title" xml:space="preserve">
+	<value>Permission required</value>
+  </data>
+  <data name="MainPage_CameraPermissionDeniedSettings_Message" xml:space="preserve">
+	<value>Camera access was denied. Please enable camera permission in the app settings.</value>
+  </data>
+  <data name="MainPage_NotAvailable_Title" xml:space="preserve">
+	<value>Not available</value>
+  </data>
+  <data name="MainPage_CameraNotAvailableOnDevice_Message" xml:space="preserve">
+	<value>Camera is not available on this device</value>
+  </data>
+  <data name="MainPage_NotSupported_Title" xml:space="preserve">
+	<value>Not supported</value>
+  </data>
+  <data name="MainPage_CameraNotSupported_Message" xml:space="preserve">
+	<value>Camera is not supported on this device</value>
+  </data>
+  <data name="MainPage_CameraPermissionNeeded_Message" xml:space="preserve">
+	<value>Camera permission is required</value>
+  </data>
+  <data name="MainPage_PhotoCaptureFailed_Message" xml:space="preserve">
+	<value>Photo could not be taken: {0}</value>
+  </data>
+  <data name="MainPage_PhotoPermissionDeniedSettings_Message" xml:space="preserve">
+	<value>Photo access was denied. Please enable photo permission in the app settings.</value>
+  </data>
+  <data name="MainPage_GalleryNotSupported_Message" xml:space="preserve">
+	<value>Gallery is not supported on this device</value>
+  </data>
+  <data name="MainPage_PhotoPermissionNeeded_Message" xml:space="preserve">
+	<value>Photo permission is required</value>
+  </data>
+  <data name="MainPage_PhotoPickFailed_Message" xml:space="preserve">
+	<value>Photo could not be selected: {0}</value>
+  </data>
+  <data name="MainPage_ImageProcessingFailed_Message" xml:space="preserve">
+	<value>Image could not be processed: {0}</value>
+  </data>
+  <data name="MainPage_NotAllowed_Title" xml:space="preserve">
+	<value>Not allowed</value>
+  </data>
+  <data name="MainPage_OwnMessagesOnly_Message" xml:space="preserve">
+	<value>You can only delete your own messages</value>
+  </data>
+  <data name="MainPage_ConfirmDelete_Title" xml:space="preserve">
+	<value>Confirm deletion</value>
+  </data>
+  <data name="MainPage_ConfirmDeleteMessage_Message" xml:space="preserve">
+	<value>Do you really want to delete this message?</value>
+  </data>
+  <data name="MainPage_Yes" xml:space="preserve">
+	<value>Yes</value>
+  </data>
+  <data name="MainPage_No" xml:space="preserve">
+	<value>No</value>
+  </data>
+  <data name="MainPage_MessageDeleteFailedRetry_Message" xml:space="preserve">
+	<value>Message could not be deleted. Please try again later.</value>
+  </data>
+  <data name="MainPage_MessageDeleteFailed_Message" xml:space="preserve">
+	<value>Message could not be deleted</value>
+  </data>
+  <data name="MainPage_ImagePreviewFailed_Message" xml:space="preserve">
+	<value>Image preview could not be displayed</value>
+  </data>
+  <data name="MainPage_TranslationError_Message" xml:space="preserve">
+	<value>Translation error: {0}</value>
+  </data>
+  <data name="MainPage_FetchNotPossible_Title" xml:space="preserve">
+	<value>Retrieval not possible!</value>
+  </data>
+  <data name="MainPage_SelectObjectFirst_Message" xml:space="preserve">
+	<value>Please select an object first before you can rebook items.</value>
+  </data>
+  <data name="MainPage_ObjectHasNoOrders_Message" xml:space="preserve">
+	<value>The selected object has no orders.</value>
+  </data>
+  <data name="MainPage_RebookOpenFailed_Message" xml:space="preserve">
+	<value>Error opening the rebooking: {0}</value>
+  </data>
+  <data name="MainPage_NoObjectData_Message" xml:space="preserve">
+	<value>No object data available. Please select an object.</value>
+  </data>
+  <data name="MainPage_NoOrdersAvailable_Message" xml:space="preserve">
+	<value>No orders available.</value>
+  </data>
+  <data name="MainPage_RebookListLoadFailed_Message" xml:space="preserve">
+	<value>Error loading the rebooking list: {0}</value>
+  </data>
+  <data name="MainPage_NoOrderSelected_Message" xml:space="preserve">
+	<value>No order selected. Please reload the data.</value>
+  </data>
+  <data name="MainPage_CategoriesLoadFailed_Message" xml:space="preserve">
+	<value>Error loading categories: {0}</value>
+  </data>
+  <data name="MainPage_InvalidCategorySelected_Message" xml:space="preserve">
+	<value>Invalid category selected.</value>
+  </data>
+  <data name="MainPage_CategorySelectFailed_Message" xml:space="preserve">
+	<value>Error selecting the category: {0}</value>
+  </data>
+  <data name="MainPage_NoCategorySelected_Message" xml:space="preserve">
+	<value>No category selected.</value>
+  </data>
+  <data name="MainPage_PositionsLoadFailed_Message" xml:space="preserve">
+	<value>Error loading items: {0}</value>
+  </data>
+  <data name="MainPage_ObjectCheckNotPossible_Title" xml:space="preserve">
+	<value>Object check not possible!</value>
+  </data>
+  <data name="MainPage_MustGoOnlineError_Message" xml:space="preserve">
+	<value>ERROR: Must go online, but cannot!</value>
+  </data>
+  <data name="MainPage_OnlineConnectionNotPossible_Message" xml:space="preserve">
+	<value>ERROR: Online connection not possible!</value>
+  </data>
+  <data name="MainPage_TicketOrder_Title" xml:space="preserve">
+	<value>TICKET ORDER!</value>
+  </data>
+  <data name="MainPage_TicketOrderLoadFailed_Message" xml:space="preserve">
+	<value>ERROR: Online connection not possible!
+
+Try to get your mobile online to load the order for this ticket.
+
+Then press 'Reload' again.</value>
+  </data>
+  <data name="MainPage_Attention_Title" xml:space="preserve">
+	<value>ATTENTION!</value>
+  </data>
+  <data name="MainPage_WorkStillActive_SelectObject_Message" xml:space="preserve">
+	<value>There is still unfinished work active. Please finish it first before selecting another object directly.</value>
+  </data>
+  <data name="MainPage_WorkStillActive_SelectObjectOrChecklist_Message" xml:space="preserve">
+	<value>There is still unfinished work active. Please finish it first before selecting another object directly or editing a checklist.</value>
+  </data>
+  <data name="MainPage_TotalQuestions_Format" xml:space="preserve">
+	<value>Total {0} questions</value>
+  </data>
+  <data name="MainPage_OnlyOptionalPositionsActive_Message" xml:space="preserve">
+	<value>Only optional positions and products active!</value>
+  </data>
+  <data name="MainPage_OnlyPlannedPositionsActive_Message" xml:space="preserve">
+	<value>Only planned positions and products active!</value>
+  </data>
+  <data name="MainPage_OnlyProductsSelectedSoFar_Message" xml:space="preserve">
+	<value>Only products selected so far!</value>
+  </data>
+  <data name="MainPage_MyPlan" xml:space="preserve">
+	<value>My plan</value>
+  </data>
+  <data name="MainPage_OtherPlanListNotLoaded_Message" xml:space="preserve">
+	<value>Other plan list: - Could not be loaded!</value>
+  </data>
+  <data name="MainPage_Reload" xml:space="preserve">
+	<value>Reload</value>
+  </data>
+  <data name="MainPage_Worker" xml:space="preserve">
+	<value>Worker</value>
+  </data>
+  <data name="MainPage_MyPlanListNotLoadedYet_Message" xml:space="preserve">
+	<value>My plan list: - Could not be reloaded yet!</value>
+  </data>
+  <data name="MainPage_MyPlanListFromCache_Format" xml:space="preserve">
+	<value>My plan list: ({0}) - fetched from cache!</value>
+  </data>
+  <data name="MainPage_MyPlanListNoData_Message" xml:space="preserve">
+	<value>My plan list: NO DATA!</value>
+  </data>
+  <data name="MainPage_PastOpen_Text" xml:space="preserve">
+	<value>Past
+Open</value>
+  </data>
+  <data name="MainPage_TodayDone_Text" xml:space="preserve">
+	<value>Today
+Done</value>
+  </data>
+  <data name="MainPage_Open_Text" xml:space="preserve">
+	<value>Open</value>
+  </data>
+  <data name="MainPage_TodayOpen_Text" xml:space="preserve">
+	<value>Today
+Open</value>
+  </data>
+  <data name="MainPage_OnDemand_Text" xml:space="preserve">
+	<value>On demand</value>
+  </data>
+  <data name="MainPage_TodayDone2_Text" xml:space="preserve">
+	<value>Done today</value>
+  </data>
+  <data name="MainPage_Open2_Text" xml:space="preserve">
+	<value>Open</value>
+  </data>
+  <data name="MainPage_InProgress_Text" xml:space="preserve">
+	<value>In progress</value>
+  </data>
+  <data name="MainPage_Paused_Text" xml:space="preserve">
+	<value>Paused</value>
+  </data>
+  <data name="MainPage_ServiceCommentCombined_Format" xml:space="preserve">
+	<value>SERVICE: {0} 
+COMMENT: {1}</value>
+  </data>
+  <data name="MainPage_ShowAll_Text" xml:space="preserve">
+	<value>Show all</value>
+  </data>
+  <data name="MainPage_ConfirmRebookSelection_Message" xml:space="preserve">
+	<value>Do you really want to rebook your selection now to the ongoing execution?</value>
+  </data>
+  <data name="MainPage_EndWork_Title" xml:space="preserve">
+	<value>Finish work</value>
+  </data>
+  <data name="MainPage_ConfirmEndWork_Message" xml:space="preserve">
+	<value>Do you really want to finish the current work?</value>
+  </data>
+  <data name="MainPage_EndNow_Upper" xml:space="preserve">
+	<value>FINISH NOW</value>
+  </data>
+  <data name="MainPage_PauseWork_Title" xml:space="preserve">
+	<value>Pause work</value>
+  </data>
+  <data name="MainPage_ConfirmPauseWork_Message" xml:space="preserve">
+	<value>Do you really want to pause the current work?</value>
+  </data>
+  <data name="MainPage_PauseNow_Upper" xml:space="preserve">
+	<value>PAUSE NOW</value>
+  </data>
+  <data name="MainPage_SearchCraftsman_Label" xml:space="preserve">
+	<value>Search craftsman:</value>
+  </data>
+  <data name="MainPage_SearchObject_Label" xml:space="preserve">
+	<value>Search object:</value>
+  </data>
+  <data name="MainPage_SyncProgress_Format" xml:space="preserve">
+	<value>SYNCHRONIZATION ({0}%)</value>
+  </data>
+  <data name="MainPage_Comment_Title" xml:space="preserve">
+	<value>Comment</value>
+  </data>
+  <data name="MainPage_AddImages_Title" xml:space="preserve">
+	<value>Add images</value>
+  </data>
+  <data name="MainPage_ShowMine_Text" xml:space="preserve">
+	<value>Show mine</value>
+  </data>
+  <data name="MainPage_NoTickets_Text" xml:space="preserve">
+	<value>No tickets</value>
+  </data>
+  <data name="MainPage_ImportantInfo_Text" xml:space="preserve">
+	<value>Important info</value>
+  </data>
+  <data name="MainPage_NoTitle_Text" xml:space="preserve">
+	<value>No title</value>
+  </data>
+  <data name="MainPage_NoInformation_Text" xml:space="preserve">
+	<value>No information</value>
+  </data>
+  <data name="MainPage_Immediately_Text" xml:space="preserve">
+	<value>IMMEDIATELY</value>
+  </data>
+  <data name="MainPage_NoData_Text" xml:space="preserve">
+	<value>NO DATA</value>
+  </data>
+  <data name="MainPage_OrderNotFound_Format" xml:space="preserve">
+	<value>Order #{0} could not be found. Please synchronize.</value>
+  </data>
+  <data name="MainPage_Order_Title" xml:space="preserve">
+	<value>ORDER</value>
+  </data>
+  <data name="MainPage_NoWork_Text" xml:space="preserve">
+	<value>NO WORK</value>
+  </data>
+  <data name="MainPage_NoCategoriesForOrder_Message" xml:space="preserve">
+	<value>No categories/work available for this order.</value>
+  </data>
+  <data name="MainPage_Start_Label" xml:space="preserve">
+	<value>START: </value>
+  </data>
+  <data name="MainPage_End_Label" xml:space="preserve">
+	<value>END: </value>
+  </data>
+  <data name="MainPage_CountdownDays_Format" xml:space="preserve">
+	<value>(in {0} day{1})</value>
+  </data>
+  <data name="MainPage_CountdownDaysPlural_Suffix" xml:space="preserve">
+	<value>s</value>
+  </data>
+  <data name="MainPage_CountdownHours_Format" xml:space="preserve">
+	<value>(in {0} hrs.)</value>
+  </data>
+  <data name="MainPage_CountdownMinutes_Format" xml:space="preserve">
+	<value>(in {0} min.)</value>
+  </data>
+  <data name="MainPage_MyPlanList_Format" xml:space="preserve">
+	<value>My plan list: {0}</value>
+  </data>
+  <data name="MainPage_OtherPlanList_Format" xml:space="preserve">
+	<value>Other plan list: {0}</value>
+  </data>
+  <data name="BuildingWSO_Select_Button" xml:space="preserve">
+	<value>Select</value>
+  </data>
+  <data name="BuildingWSO_Objects_Label" xml:space="preserve">
+	<value>Objects: </value>
+  </data>
+  <data name="BuildingWSO_AsOf_Label" xml:space="preserve">
+	<value> - as of: </value>
+  </data>
+  <data name="BuildingWSO_PermissionProblem_Title" xml:space="preserve">
+	<value>Permission problem!</value>
+  </data>
+  <data name="BuildingWSO_GPS_Title" xml:space="preserve">
+	<value>GPS</value>
+  </data>
+  <data name="BuildingWSO_CurrentPositionNotDetermined_Message" xml:space="preserve">
+	<value>Current position could not be determined.</value>
+  </data>
+  <data name="SignatureModalPage_Clear_Label" xml:space="preserve">
+    <value>Clear</value>
+  </data>
+  <data name="SignatureModalPage_Done_Upper" xml:space="preserve">
+    <value>DONE</value>
+  </data>
+  <data name="MainPage_Delete_Label" xml:space="preserve">
+    <value>Delete</value>
+  </data>
+  <data name="StartPage_ReadAndUnderstood_Upper" xml:space="preserve">
+    <value>READ AND UNDERSTOOD</value>
+  </data>
+  <data name="MainPage_Edit_Label" xml:space="preserve">
+    <value>Edit</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_NoImage_Message" xml:space="preserve">
+    <value>No image available!</value>
+  </data>
+  <data name="NoticeModalPage_BemerkungColon_Label" xml:space="preserve">
+    <value>Comment:</value>
+  </data>
+  <data name="DayOverPage_Title" xml:space="preserve">
+    <value>Break / end of shift</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_Title" xml:space="preserve">
+    <value>Photo of the meter</value>
+  </data>
+  <data name="MainPage_OK_Label" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="MainPage_SampleDate_Label" xml:space="preserve">
+    <value>Date: 04/28/2023</value>
+  </data>
+  <data name="DayOverPage_LastConfirmations_Message" xml:space="preserve">
+    <value>Your last 20 end-of-shift confirmations:</value>
+  </data>
+  <data name="MainPage_Accept_Label" xml:space="preserve">
+    <value>Accept</value>
+  </data>
+  <data name="DayOverPage_LastEntry_Prefix" xml:space="preserve">
+    <value>Last:</value>
+  </data>
+  <data name="ScanModalPage_Title" xml:space="preserve">
+    <value>Scan QR code</value>
+  </data>
+  <data name="SignatureModalPage_Clear_Upper" xml:space="preserve">
+    <value>CLEAR</value>
+  </data>
+  <data name="NoticeModalPage_Stoermeldung_Title" xml:space="preserve">
+    <value>Fault report</value>
+  </data>
+  <data name="MainPage_PriorityHigh_Label" xml:space="preserve">
+    <value>Priority: HIGH</value>
+  </data>
+  <data name="DayOverPage_FeierabendForToday_Label" xml:space="preserve">
+    <value>End shift for today</value>
+  </data>
+  <data name="NoticeModalPage_AddCommentForArea_Message" xml:space="preserve">
+    <value>Add comment for selected area</value>
+  </data>
+  <data name="MainPage_NewMessages_Title" xml:space="preserve">
+    <value>New messages</value>
+  </data>
+  <data name="MainPage_Instruction_Label" xml:space="preserve">
+    <value>Instruction</value>
+  </data>
+  <data name="NoticeModalPage_InternalComment_Label" xml:space="preserve">
+    <value>Internal comment</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_Cancel_Label" xml:space="preserve">
+    <value>Cancel</value>
+  </data>
+  <data name="NoticeModalPage_AddNow_Upper" xml:space="preserve">
+    <value>ADD NOW</value>
+  </data>
+  <data name="NoticeModalPage_MaxPhotosAllowed_Format" xml:space="preserve">
+    <value>Maximum {0} photos allowed</value>
+  </data>
+  <data name="MainPage_Reject_Label" xml:space="preserve">
+    <value>Reject</value>
+  </data>
+  <data name="SignatureModalPage_Title" xml:space="preserve">
+    <value>Signature</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_TakePhoto_Title" xml:space="preserve">
+    <value>Take photo of the meter</value>
+  </data>
+  <data name="MainPage_Reply_Label" xml:space="preserve">
+    <value>Reply</value>
+  </data>
+  <data name="MainPage_LoadCompletedServiceError_Message" xml:space="preserve">
+    <value>Error loading completed service:</value>
+  </data>
+  <data name="NoticeModalPage_Intro_Message" xml:space="preserve">
+    <value>Create a report for the object. Add photos from the gallery or your camera.</value>
+  </data>
+  <data name="DayOverPage_Back_Upper" xml:space="preserve">
+    <value>BACK</value>
+  </data>
+  <data name="ScanModalPage_CancelScan_Label" xml:space="preserve">
+    <value>Cancel scan</value>
+  </data>
+  <data name="NoticeModalPage_ForPosition_Message" xml:space="preserve">
+    <value>Comment will be added to the following position:</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_SendNow_Label" xml:space="preserve">
+    <value>Send now</value>
+  </data>
+  <data name="SignatureModalPage_Back_Upper" xml:space="preserve">
+    <value>BACK</value>
+  </data>
+  <data name="NoticeModalPage_MaxFiveImages_Message" xml:space="preserve">
+    <value>Maximum 5 images</value>
+  </data>
+  <data name="DayOverPage_ConfirmInfo_Message" xml:space="preserve">
+    <value>This confirms that you are stopping your working time now. This creates an end point on your timeline. If you start working again later today, a gap will appear on your timeline.</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_Comment_Label" xml:space="preserve">
+    <value>Comment on the meter:</value>
+  </data>
+  <data name="ScanModalPage_Info_Message" xml:space="preserve">
+    <value>Scan the company's QR code to add it to your app.</value>
+  </data>
+  <data name="TicketPage_Title" xml:space="preserve">
+    <value>Tickets</value>
+  </data>
+  <data name="SignatureModalPage_PleaseSign_Label" xml:space="preserve">
+    <value>Please sign</value>
+  </data>
+  <data name="ObjektDataWSO_Standort_Prefix" xml:space="preserve">
+    <value>Location: </value>
+  </data>
+  <data name="ObjektDataWSO_Eichjahr_Prefix" xml:space="preserve">
+    <value>Calibration year: </value>
+  </data>
+  <data name="ObjektDataWSO_Zuletzt_Prefix" xml:space="preserve">
+    <value>Last:  </value>
+  </data>
+  <data name="ObjektDataWSO_Jahresendablesung_Label" xml:space="preserve">
+    <value>Year-end reading</value>
+  </data>
+  <data name="ObjektDataWSO_Ablesung_Label" xml:space="preserve">
+    <value>Reading</value>
+  </data>
+  <data name="ObjektDataWSO_Erstablesung_Label" xml:space="preserve">
+    <value>Initial reading</value>
+  </data>
+  <data name="ObjektDataWSO_Zwischenstand_Label" xml:space="preserve">
+    <value>Intermediate reading</value>
+  </data>
+  <data name="ObjektDataWSO_Zaehlerwechsel_Label" xml:space="preserve">
+    <value>Meter change</value>
+  </data>
+  <data name="ObjektDataWSO_Auffuellung_Label" xml:space="preserve">
+    <value>Refill</value>
+  </data>
+  <data name="ObjektDataWSO_MieterNutzerwechsel_Label" xml:space="preserve">
+    <value>Tenant/user change</value>
+  </data>
+  <data name="ObjektDataWSO_Kontrolle_Label" xml:space="preserve">
+    <value>Check</value>
+  </data>
+  <data name="ObjektDataWSO_JetztUebernehmen_Upper" xml:space="preserve">
+    <value>APPLY NOW</value>
+  </data>
+  <data name="LeistungWSO_Direkterfassung_Prefix" xml:space="preserve">
+	<value>Direct recording: </value>
+  </data>
+  <data name="LeistungWSO_NotKnown_Text" xml:space="preserve">
+	<value>Not known!</value>
+  </data>
+  <data name="LeistungWSO_Zuletzt_Prefix" xml:space="preserve">
+	<value> --- Last: </value>
+  </data>
+  <data name="LeistungWSO_Remove_Text" xml:space="preserve">
+	<value>Remove</value>
+  </data>
+  <data name="LeistungWSO_Count_Prefix" xml:space="preserve">
+	<value>Count (</value>
+  </data>
+  <data name="LeistungWSO_Count_Suffix" xml:space="preserve">
+	<value>):</value>
+  </data>
+  <data name="LeistungWSO_CountInputHint_Text" xml:space="preserve">
+	<value>Enter the quantity when finishing!</value>
+  </data>
+  <data name="LeistungWSO_OnDemand_Text" xml:space="preserve">
+	<value>On demand!</value>
+  </data>
+  <data name="LeistungWSO_Change_Upper" xml:space="preserve">
+	<value>CHANGE</value>
+  </data>
+  <data name="LeistungWSO_NoPositionsInProgress_Text" xml:space="preserve">
+	<value>No positions in progress.</value>
+  </data>
+  <data name="LeistungWSO_NoOrder_Text" xml:space="preserve">
+	<value>Order: No order</value>
+  </data>
+  <data name="LeistungWSO_Order_Prefix" xml:space="preserve">
+	<value>Order: </value>
+  </data>
+  <data name="LeistungWSO_Category_Prefix" xml:space="preserve">
+	<value>Category: </value>
+  </data>
+  <data name="LeistungWSO_CountSimple_Prefix" xml:space="preserve">
+	<value>Count: </value>
+  </data>
+  <data name="LeistungWSO_CurrentlyInProgress_Text" xml:space="preserve">
+	<value>Currently in progress!</value>
+  </data>
+  <data name="LeistungWSO_Execution_Prefix" xml:space="preserve">
+	<value>Execution </value>
+  </data>
+  <data name="LeistungWSO_Optional_Suffix" xml:space="preserve">
+	<value> (Optional)</value>
+  </data>
+  <data name="LeistungWSO_NotExecutedYet_Text" xml:space="preserve">
+	<value>Has not been executed yet!</value>
+  </data>
+  <data name="LeistungWSO_Overdue_Prefix" xml:space="preserve">
+	<value>Overdue since (days): </value>
+  </data>
+  <data name="LeistungWSO_DueToday_Text" xml:space="preserve">
+	<value>Due today! </value>
+  </data>
+  <data name="LeistungWSO_DueInDays_Prefix" xml:space="preserve">
+	<value>Due in (days) </value>
+  </data>
+  <data name="KategorieWSO_NoCategorySync_Text" xml:space="preserve">
+	<value>No category - please synchronize manually!</value>
+  </data>
+  <data name="KategorieWSO_Direkterfassung_Text" xml:space="preserve">
+	<value>Direct recording</value>
+  </data>
+  <data name="KategorieWSO_Type_Prefix" xml:space="preserve">
+	<value>Type: </value>
+  </data>
+  <data name="KategorieWSO_Season_Summer_Text" xml:space="preserve">
+	<value>Season: Summer</value>
+  </data>
+  <data name="KategorieWSO_Season_Winter_Text" xml:space="preserve">
+	<value>Season: Winter</value>
+  </data>
+  <data name="KategorieWSO_Season_Custom_Text" xml:space="preserve">
+	<value>Season: Custom</value>
+  </data>
+  <data name="WSO_OrderNumber_Prefix" xml:space="preserve">
+	<value>No.: </value>
+  </data>
+  <data name="AuftragWSO_Type_Prefix" xml:space="preserve">
+	<value>Type: </value>
+  </data>
+  <data name="AuftragWSO_UpTo_Text" xml:space="preserve">
+	<value>to</value>
+  </data>
+  <data name="AuftragWSO_NoOrdersAvailable_Suffix" xml:space="preserve">
+	<value> :: No orders available. Please synchronize the data.</value>
+  </data>
+  <data name="AuftragWSO_NoOrdersNoBuilding_Text" xml:space="preserve">
+	<value>No object/orders available. Please synchronize the data.</value>
+  </data>
+  <data name="PersonWSO_Day_Label" xml:space="preserve">
+	<value>Day</value>
+  </data>
+  <data name="PersonWSO_Times_Label" xml:space="preserve">
+	<value>Times</value>
+  </data>
+  <data name="PersonWSO_Pause_Label" xml:space="preserve">
+	<value>Break</value>
+  </data>
+  <data name="Ticket_Priority_Low" xml:space="preserve">
+	<value>Low</value>
+  </data>
+  <data name="Ticket_Priority_Normal" xml:space="preserve">
+	<value>Normal</value>
+  </data>
+  <data name="Ticket_Priority_High" xml:space="preserve">
+	<value>High</value>
+  </data>
+  <data name="Ticket_Priority_Emergency" xml:space="preserve">
+	<value>EMERGENCY</value>
+  </data>
+  <data name="Ticket_Start_Prefix" xml:space="preserve">
+	<value>START: </value>
+  </data>
+  <data name="Ticket_End_Prefix" xml:space="preserve">
+	<value>END: </value>
+  </data>
+  <data name="PersonWSO_NoTimesRetrieved_Text" xml:space="preserve">
+	<value>No times could be retrieved!</value>
+  </data>
+  <data name="MainPage_Pause" xml:space="preserve">
+	<value>PAUSE</value>
+  </data>
+  <data name="MainPage_FinishNow" xml:space="preserve">
+	<value>FINISH NOW</value>
+  </data>
+</root>

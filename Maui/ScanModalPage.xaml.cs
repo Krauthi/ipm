@@ -99,8 +99,8 @@ namespace iPMCloud.Mobile
                 var hasCameraPermission = await PermissionHelper.EnsureCameraPermissionAsync(
                     "ScanModalPage.ScanAsync",
                     async () => await callerPage.DisplayAlertAsync(
-                        "Kamerazugriff verweigert",
-                        "Bitte erlauben Sie den Kamerazugriff in den Einstellungen.",
+                        Services.LocalizationResourceManager.Instance["MainPage_CameraPermissionDenied_Title"],
+                        Services.LocalizationResourceManager.Instance["MainPage_CameraPermissionDenied_Message"],
                         "OK"));
 
                 if (!hasCameraPermission)

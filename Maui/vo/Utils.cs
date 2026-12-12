@@ -11,11 +11,78 @@ namespace iPMCloud.Mobile
         public Utils() { }
 
 
-        public static List<string> DaysSmallInUtils = new List<string> { "So", "Mo", "Di", "Mi", "Do", "Fr", "Sa" };
-        public static List<string> DaysInUtils = new List<string> { "Sonntag", "Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag" };
-        public static List<string> DaysInUtilsDE = new List<string> { "Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag", "Sonntag" };
-        public static List<string> MonthsInUtils = new List<string> { "Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember" };
-        public static List<string> MonthsInUtilsSmall = new List<string> { "Jan", "Feb", "Mär", "Apr", "Mai", "Jun", "Jul", "Aug", "Sep", "Okt", "Nov", "Dez" };
+        /// <summary>
+        /// Liefert die aktuell für Übersetzungen verwendete Kultur (siehe <see cref="Services.LocalizationResourceManager"/>).
+        /// Wochentags-/Monatsnamen werden darüber automatisch in allen unterstützten Sprachen übersetzt
+        /// (inkl. automatischem Fallback auf Deutsch, falls keine Übersetzung aktiv/verfügbar ist).
+        /// </summary>
+        private static CultureInfo UtilsCulture => Services.LocalizationResourceManager.Instance.CurrentCulture;
+
+        /// <summary>Abgekürzte Wochentagsnamen, Index 0 = Sonntag ... Index 6 = Samstag.</summary>
+        public static List<string> DaysSmallInUtils
+        {
+            get
+            {
+                var dtf = UtilsCulture.DateTimeFormat;
+                var list = new List<string>();
+                for (var d = DayOfWeek.Sunday; d <= DayOfWeek.Saturday; d++)
+                    list.Add(dtf.GetAbbreviatedDayName(d));
+                return list;
+            }
+        }
+
+        /// <summary>Vollständige Wochentagsnamen, Index 0 = Sonntag ... Index 6 = Samstag.</summary>
+        public static List<string> DaysInUtils
+        {
+            get
+            {
+                var dtf = UtilsCulture.DateTimeFormat;
+                var list = new List<string>();
+                for (var d = DayOfWeek.Sunday; d <= DayOfWeek.Saturday; d++)
+                    list.Add(dtf.GetDayName(d));
+                return list;
+            }
+        }
+
+        /// <summary>Vollständige Wochentagsnamen, Index 0 = Montag ... Index 6 = Sonntag.</summary>
+        public static List<string> DaysInUtilsDE
+        {
+            get
+            {
+                var dtf = UtilsCulture.DateTimeFormat;
+                var list = new List<string>();
+                for (var d = DayOfWeek.Monday; d <= DayOfWeek.Saturday; d++)
+                    list.Add(dtf.GetDayName(d));
+                list.Add(dtf.GetDayName(DayOfWeek.Sunday));
+                return list;
+            }
+        }
+
+        /// <summary>Vollständige Monatsnamen, Index 0 = Januar ... Index 11 = Dezember.</summary>
+        public static List<string> MonthsInUtils
+        {
+            get
+            {
+                var dtf = UtilsCulture.DateTimeFormat;
+                var list = new List<string>();
+                for (var m = 1; m <= 12; m++)
+                    list.Add(dtf.GetMonthName(m));
+                return list;
+            }
+        }
+
+        /// <summary>Abgekürzte Monatsnamen, Index 0 = Jan ... Index 11 = Dez.</summary>
+        public static List<string> MonthsInUtilsSmall
+        {
+            get
+            {
+                var dtf = UtilsCulture.DateTimeFormat;
+                var list = new List<string>();
+                for (var m = 1; m <= 12; m++)
+                    list.Add(dtf.GetAbbreviatedMonthName(m));
+                return list;
+            }
+        }
 
         public static DateTime StringDateToDateTime(string d)
         {

@@ -1898,7 +1898,7 @@
                                             Margin="0"
                                             Padding="0"
                                             FontSize="20"
-                                            Text="DSGVO &amp; Impressum"
+                                            Text="DSGVO Impressum"
                                             TextColor="#ffffff" />
                                         <Label
                                             Margin="0,-3,0,0"

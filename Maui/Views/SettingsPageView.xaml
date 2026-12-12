@@ -3,6 +3,7 @@
     x:Class="iPMCloud.Mobile.Views.SettingsPageView"
     xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
     xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:loc="clr-namespace:iPMCloud.Mobile.Services"
     BackgroundColor="#000000">
 
     <Grid
@@ -66,7 +67,7 @@
                         HorizontalOptions="Start"
                         HorizontalTextAlignment="Start"
                         LineBreakMode="TailTruncation"
-                        Text="ZURÜCK"
+                        Text="{loc:Translate Key=Settings_Back}"
                         TextColor="#3f94cd"
                         VerticalOptions="Center" />
                 </Grid>
@@ -78,7 +79,7 @@
                 HorizontalOptions="End"
                 HorizontalTextAlignment="End"
                 LineBreakMode="TailTruncation"
-                Text="Einstellungen"
+                Text="{loc:Translate Key=Settings_Title}"
                 TextColor="#ffffff"
                 VerticalOptions="Center" />
         </Grid>
@@ -110,7 +111,7 @@
                     Padding="0"
                     FontSize="24"
                     HorizontalOptions="Start"
-                    Text="Noch nicht übetragene Daten"
+                    Text="{loc:Translate Key=Settings_OpenUploads_Title}"
                     TextColor="#ffffff"
                     VerticalOptions="Center" />
 
@@ -135,7 +136,7 @@
                             Padding="0"
                             FontSize="20"
                             HorizontalOptions="Start"
-                            Text="Positionen: "
+                            Text="{loc:Translate Key=Settings_Positionen}"
                             TextColor="#eeeeee"
                             VerticalOptions="Center" />
                         <Label
@@ -154,7 +155,7 @@
                         FontSize="14"
                         HorizontalOptions="Start"
                         LineBreakMode="WordWrap"
-                        Text="Daten die auf Grund unzureichender Netzabdeckung noch nicht übertragen wurden, können hier manuell hochgeladen werden."
+                        Text="{loc:Translate Key=Settings_OpenUploads_Description}"
                         TextColor="#cccccc"
                         VerticalOptions="Start" />
                     <Grid
@@ -176,7 +177,7 @@
                                 Margin="0"
                                 Padding="0"
                                 FontSize="16"
-                                Text="JETZT HOCHLADEN"
+                                Text="{loc:Translate Key=Settings_UploadNow}"
                                 TextColor="#ffffff" />
                         </Border>
 
@@ -216,7 +217,7 @@
                     Padding="0"
                     FontSize="24"
                     HorizontalOptions="Start"
-                    Text="Zeitintervall für Synchronisation"
+                    Text="{loc:Translate Key=Settings_SyncInterval_Title}"
                     TextColor="#ffffff"
                     VerticalOptions="Center" />
 
@@ -237,7 +238,7 @@
                         FontSize="14"
                         HorizontalOptions="Start"
                         LineBreakMode="WordWrap"
-                        Text="Legen Sie selbst den Zeitintevall für das synchronisieren der zentralen Daten fest."
+                        Text="{loc:Translate Key=Settings_SyncInterval_Description}"
                         TextColor="#cccccc"
                         VerticalOptions="Start" />
                     <HorizontalStackLayout
@@ -285,7 +286,7 @@
                             Padding="20,0"
                             FontSize="20"
                             HorizontalOptions="Center"
-                            Text="Stunden"
+                            Text="{loc:Translate Key=Settings_Hours}"
                             TextColor="#ffffff"
                             VerticalOptions="Center" />
                     </HorizontalStackLayout>
@@ -303,7 +304,7 @@
                     Padding="0"
                     FontSize="24"
                     HorizontalOptions="Start"
-                    Text="Übersetzung"
+                    Text="{loc:Translate Key=Settings_Translation_Title}"
                     TextColor="#ffffff"
                     VerticalOptions="Center" />
 
@@ -324,7 +325,7 @@
                         FontSize="14"
                         HorizontalOptions="Start"
                         LineBreakMode="WordWrap"
-                        Text="Kategorientitel und Leistungstexte in folgender Sprache übersetzen:"
+                        Text="{loc:Translate Key=Settings_Translation_Description}"
                         TextColor="#cccccc"
                         VerticalOptions="Start" />
                     <!--<Label
@@ -382,11 +383,35 @@
                             HorizontalOptions="End"
                             IsVisible="True"
                             LineBreakMode="WordWrap"
-                            Text="Die Auswahl der Sprache, wurde von Ihrer Zentrale festgelegt!"
+                            Text="{loc:Translate Key=Settings_Translation_ControlledByBackend}"
                             TextColor="#ffcc00"
                             VerticalOptions="Center"
                             WidthRequest="190" />
                     </Grid>
+
+
+                    <StackLayout
+                        Margin="0,0,0,10"
+                        Padding="0"
+                        HorizontalOptions="FillAndExpand"
+                        Orientation="Horizontal"
+                        Spacing="10">
+                        <Label
+                            FontSize="16"
+                            HorizontalOptions="Start"
+                            Text="{loc:Translate Key=Settings_Language}"
+                            TextColor="#c0c0c0"
+                            VerticalOptions="Center" />
+                        <Label
+                            x:Name="lb_settings_effective_lang"
+                            HorizontalOptions="FillAndExpand"
+                            TextColor="#ffffff"
+                            VerticalOptions="Center" />
+                    </StackLayout>
+
+
+
+
                     <VerticalStackLayout
                         x:Name="lb_settings_sel_translist"
                         Margin="0,0,0,15"
@@ -411,7 +436,7 @@
                     Padding="0"
                     FontSize="24"
                     HorizontalOptions="Start"
-                    Text="Log-Daten an Support senden"
+                    Text="{loc:Translate Key=Settings_SendLog_Title}"
                     TextColor="#ffffff"
                     VerticalOptions="Center" />
 
@@ -432,7 +457,7 @@
                         FontSize="14"
                         HorizontalOptions="Start"
                         LineBreakMode="WordWrap"
-                        Text="In einem Problemfall, können Sie uns hiermit die App-Protokolldaten senden. Mit diesen Daten können wir die Problemfälle analysieren und auswerten. Ebenfalls helfen Sie uns hiermit für Sie die Mobile App noch stabieler zu entwickeln."
+                        Text="{loc:Translate Key=Settings_SendLog_Description}"
                         TextColor="#cccccc"
                         VerticalOptions="Start" />
                     <Grid
@@ -456,7 +481,7 @@
                                 Margin="0"
                                 Padding="0"
                                 FontSize="16"
-                                Text="JETZT SENDEN"
+                                Text="{loc:Translate Key=Settings_SendLog_Now}"
                                 TextColor="#ffffff" />
                         </Border>
                     </Grid>
@@ -477,7 +502,7 @@
                             Padding="0"
                             FontSize="18"
                             HorizontalOptions="Start"
-                            Text="Inklusive Cache-Daten senden"
+                            Text="{loc:Translate Key=Settings_SendLog_IncludeCache}"
                             TextColor="#eeeeee"
                             VerticalOptions="Center" />
                         <Switch

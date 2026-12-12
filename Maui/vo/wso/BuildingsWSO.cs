@@ -222,7 +222,7 @@ namespace iPMCloud.Mobile
                 WidthRequest = 100,
                 Children = {
                     new Label {
-                        Text = "Auswählen",
+                        Text = Services.LocalizationResourceManager.Instance["BuildingWSO_Select_Button"],
                         VerticalOptions = LayoutOptions.FillAndExpand,
                         HorizontalOptions = LayoutOptions.FillAndExpand,
                         VerticalTextAlignment = TextAlignment.Center,
@@ -319,7 +319,7 @@ namespace iPMCloud.Mobile
                     new Label
                     {
                         FontSize = 14,
-                        Text = "Objekte: ",
+                        Text = Services.LocalizationResourceManager.Instance["BuildingWSO_Objects_Label"],
                         HorizontalOptions = LayoutOptions.Start, 
                         TextColor = Color.FromArgb("#999999"),
                         Margin = new Thickness(0, 0, 0, 0),
@@ -339,7 +339,7 @@ namespace iPMCloud.Mobile
                     new Label
                     {
                         FontSize = 14,
-                        Text = " - Stand vom: ",
+                        Text = Services.LocalizationResourceManager.Instance["BuildingWSO_AsOf_Label"],
                         HorizontalOptions = LayoutOptions.Start, 
                         TextColor = Color.FromArgb("#999999"),
                         Margin = new Thickness(0, 0, 0, 0),
@@ -427,7 +427,7 @@ namespace iPMCloud.Mobile
                 {
                     if (AppModel.Instance.MainPage != null)
                     {
-                        await AppModel.Instance.MainPage.DisplayAlertAsync("Berechtigungsproblem!", permissionMessage, "OK");
+                        await AppModel.Instance.MainPage.DisplayAlertAsync(Services.LocalizationResourceManager.Instance["BuildingWSO_PermissionProblem_Title"], permissionMessage, Services.LocalizationResourceManager.Instance["Common_OK"]);
                     }
                     return;
                 }
@@ -439,7 +439,7 @@ namespace iPMCloud.Mobile
                 {
                     if (AppModel.Instance.MainPage != null)
                     {
-                        await AppModel.Instance.MainPage.DisplayAlertAsync("GPS", "Aktuelle Position konnte nicht ermittelt werden.", "OK");
+                        await AppModel.Instance.MainPage.DisplayAlertAsync(Services.LocalizationResourceManager.Instance["BuildingWSO_GPS_Title"], Services.LocalizationResourceManager.Instance["BuildingWSO_CurrentPositionNotDetermined_Message"], Services.LocalizationResourceManager.Instance["Common_OK"]);
                     }
                     return;
                 }

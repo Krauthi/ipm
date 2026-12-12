@@ -1,0 +1,1464 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>PERUUTA</value>
+  </data>
+  <data name="Login" xml:space="preserve">
+    <value>Kirjaudu sisään</value>
+  </data>
+  <data name="LoginButton" xml:space="preserve">
+    <value>KIRJAUDU SISÄÄN</value>
+  </data>
+  <data name="Username" xml:space="preserve">
+    <value>Käyttäjätunnus:</value>
+  </data>
+  <data name="Password" xml:space="preserve">
+    <value>Salasana:</value>
+  </data>
+  <data name="RememberLogin" xml:space="preserve">
+    <value>Muista kirjautuminen</value>
+  </data>
+  <data name="StartPage_Title1" xml:space="preserve">
+    <value>Ratkaisu</value>
+  </data>
+  <data name="StartPage_Title2" xml:space="preserve">
+    <value>yrityksellesi</value>
+  </data>
+  <data name="RegisteredAt" xml:space="preserve">
+    <value>Rekisteröity:</value>
+  </data>
+  <data name="AddCompany" xml:space="preserve">
+    <value>Lisää yritys</value>
+  </data>
+  <data name="AddAnotherCompany" xml:space="preserve">
+    <value>Lisää toinen yritys</value>
+  </data>
+  <data name="SwitchCompany" xml:space="preserve">
+    <value>Vaihda yritystä</value>
+  </data>
+  <data name="Settings_Language" xml:space="preserve">
+    <value>Kieli</value>
+  </data>
+  <data name="Settings_Back" xml:space="preserve">
+    <value>TAKAISIN</value>
+  </data>
+  <data name="Settings_Title" xml:space="preserve">
+    <value>Asetukset</value>
+  </data>
+  <data name="Settings_OpenUploads_Title" xml:space="preserve">
+    <value>Vielä siirtämättömät tiedot</value>
+  </data>
+  <data name="Settings_Positionen" xml:space="preserve">
+    <value>Nimikkeet: </value>
+  </data>
+  <data name="Settings_OpenUploads_Description" xml:space="preserve">
+    <value>Riittämättömän verkkoyhteyden vuoksi vielä siirtämättömät tiedot voidaan ladata tänne manuaalisesti.</value>
+  </data>
+  <data name="Settings_UploadNow" xml:space="preserve">
+    <value>LATAA NYT</value>
+  </data>
+  <data name="Settings_NoOpenUploads" xml:space="preserve">
+    <value>Ei tietoja saatavilla</value>
+  </data>
+  <data name="Settings_SyncInterval_Title" xml:space="preserve">
+    <value>Synkronoinnin aikaväli</value>
+  </data>
+  <data name="Settings_SyncInterval_Description" xml:space="preserve">
+    <value>Aseta itse aikaväli keskitettyjen tietojen synkronoinnille.</value>
+  </data>
+  <data name="Settings_Hours" xml:space="preserve">
+    <value>Tuntia</value>
+  </data>
+  <data name="Settings_Translation_Title" xml:space="preserve">
+    <value>Käännös</value>
+  </data>
+  <data name="Settings_Translation_Description" xml:space="preserve">
+    <value>Käännä kategorioiden otsikot ja palveluteksit seuraavalle kielelle:</value>
+  </data>
+  <data name="Settings_Translation_ControlledByBackend" xml:space="preserve">
+    <value>Kielivalinnan on määrittänyt pääkonttorisi!</value>
+  </data>
+  <data name="Settings_SendLog_Title" xml:space="preserve">
+    <value>Lähetä lokitiedot tukeen</value>
+  </data>
+  <data name="Settings_SendLog_Description" xml:space="preserve">
+    <value>Ongelmatilanteissa voit lähettää meille sovelluksen lokitiedot. Näiden tietojen avulla voimme analysoida ja arvioida ongelmatapauksia. Autat meitä myös kehittämään mobiilisovellusta yhä vakaammaksi.</value>
+  </data>
+  <data name="Settings_SendLog_Now" xml:space="preserve">
+    <value>LÄHETÄ NYT</value>
+  </data>
+  <data name="Settings_SendLog_IncludeCache" xml:space="preserve">
+    <value>Lähetä välimuistin tiedot mukaan</value>
+  </data>
+  <data name="Settings_SendLog_ConfirmTitle" xml:space="preserve">
+    <value>Lähetä tukiloki</value>
+  </data>
+  <data name="Settings_SendLog_ConfirmMessage" xml:space="preserve">
+    <value>Haluatko lähettää lokitiedot tukeen nyt?</value>
+  </data>
+  <data name="Settings_SendLog_ConfirmAccept" xml:space="preserve">
+    <value>Lähetä</value>
+  </data>
+  <data name="Settings_SendLog_ConfirmCancel" xml:space="preserve">
+    <value>Peruuta</value>
+  </data>
+  <data name="Settings_SendLog_Error" xml:space="preserve">
+    <value>Virhe</value>
+  </data>
+  <data name="Settings_SendLog_ErrorMessage" xml:space="preserve">
+    <value>Lokitietoja ei voitu lähettää.</value>
+  </data>
+  <data name="StartPage_LeftBlock" xml:space="preserve">
+    <value>Kaikkea kiinteistön ympärillä
+Talonmiespalvelu
+Kiinteistönhuolto
+Rakennusten siivous
+Viher- ja puutarhanhoito
+Facility Management
+Palveluntarjoajat
+ja monia muita...</value>
+  </data>
+  <data name="StartPage_RightBlock" xml:space="preserve">
+    <value>Enemmän HALLINTAA
+nopeaa TOIMINTAA
+pienempää VAIVAA
+suuri VAIKUTUS
+parempi NÄKYVYYS
+kaikki yhdestä KÄDESTÄ
+ja vielä LISÄÄ
+tulossa...</value>
+  </data>
+  <data name="StartPage_ThankYouForInterest" xml:space="preserve">
+    <value>Kiitos kiinnostuksestasi</value>
+  </data>
+  <data name="StartPage_AppUsageInfo" xml:space="preserve">
+    <value>Tätä sovellusta voi käyttää vain yhdessä pääsovelluksemme kanssa. Tämän sovelluksen käyttämiseksi tarvitset yritys-QR-koodin meiltä. Saat tämän QR-koodin vain iPM-Cloudin jäsenenä.</value>
+  </data>
+  <data name="StartPage_LearnMore" xml:space="preserve">
+    <value>Lisätietoja osoitteessa www.iPM-Cloud.de</value>
+  </data>
+  <data name="StartPage_ScanQrCode" xml:space="preserve">
+    <value>Skannaa QR-koodisi nyt</value>
+  </data>
+  <data name="StartPage_MultipleCompanies" xml:space="preserve">
+    <value>Työskentelet useammalle yritykselle</value>
+  </data>
+  <data name="StartPage_OpenUploadsWarning_Title" xml:space="preserve">
+    <value>Avoimia latauksia on olemassa!</value>
+  </data>
+  <data name="StartPage_OpenUploadsWarning_Description" xml:space="preserve">
+    <value>Lataa ennen vaihtoa!</value>
+  </data>
+  <data name="StartPage_SwitchCompany_Description1" xml:space="preserve">
+    <value>Valitse rekisteröity yritys, jolle haluat nyt työskennellä, tai lisää toinen yritys.</value>
+  </data>
+  <data name="StartPage_SwitchCompany_Description2" xml:space="preserve">
+    <value>Ennen vaihtoa kaikki työt on saatettava loppuun ja ladattava!</value>
+  </data>
+  <data name="StartPage_RegisteredCompaniesInApp" xml:space="preserve">
+    <value>Sovellukseesi jo rekisteröidyt yritykset</value>
+  </data>
+  <data name="StartPage_DataImport_Title" xml:space="preserve">
+    <value>Tietojen tuonti (kertaluonteinen)</value>
+  </data>
+  <data name="StartPage_DataImport_Description1" xml:space="preserve">
+    <value>Edellisen version tiedot siirretään uuteen versioon 3.x.x.</value>
+  </data>
+  <data name="StartPage_DataImport_Description2" xml:space="preserve">
+    <value>Odota, kunnes tiedot on siirretty.</value>
+  </data>
+  <data name="StartPage_PleaseWaitDoNotClose" xml:space="preserve">
+    <value>ODOTA - ÄLÄ SULJE</value>
+  </data>
+  <data name="StartPage_MigrationWillUnlock" xml:space="preserve">
+    <value>Avaamme ikkunan heti kun siirto on valmis</value>
+  </data>
+  <data name="StartPage_GpsLocation_Title" xml:space="preserve">
+    <value>GPS-sijainti</value>
+  </data>
+  <data name="StartPage_GpsLocation_Description" xml:space="preserve">
+    <value>Haluamme huomauttaa, että tämä sovellus hakee GPS-sijaintitietoja ja asettaa ne yrityksesi saataville.
+
+GPS-sijaintitietoja haetaan, kun sovellus on aina käytössä, taustalla sovelluksen ollessa suljettu tai kun sovellusta ei käytetä.
+
+Yrityksesi tarvitsee näitä tietoja varmistaakseen toimintavalmiutesi spontaaneilla toiminta-alueilla lähistöllä.
+
+GPS-tietoja käytetään myös navigointiin toimintapaikalle TODO-listalta.
+
+Näitä sijaintitietoja EI käytetä mainoksiin tai tukimainontaan/-mainoksiin.</value>
+  </data>
+  <data name="StartPage_QrInvalid_Title" xml:space="preserve">
+    <value>QR-koodi ei kelpaa!</value>
+  </data>
+  <data name="StartPage_QrInvalid_RegisterCompany" xml:space="preserve">
+    <value>Tätä QR-koodia ei voi käyttää yrityksen rekisteröintiin iPM-Cloud-sovelluksella.</value>
+  </data>
+  <data name="StartPage_QrInvalid_AddCompany" xml:space="preserve">
+    <value>Tätä QR-koodia ei voi käyttää toisen yrityksen rekisteröintiin iPM-Cloud-sovelluksella.</value>
+  </data>
+  <data name="StartPage_QrNotRecognized_Title" xml:space="preserve">
+    <value>QR-koodia ei tunnistettu!</value>
+  </data>
+  <data name="StartPage_QrNotRecognizedOrExists_Title" xml:space="preserve">
+    <value>QR-koodia ei tunnistettu tai se on jo olemassa!</value>
+  </data>
+  <data name="Common_OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="Common_Cancel" xml:space="preserve">
+    <value>PERUUTA</value>
+  </data>
+  <data name="StartPage_RemoveCompany_Title" xml:space="preserve">
+    <value>Poista yritys?</value>
+  </data>
+  <data name="StartPage_RemoveCompany_Message" xml:space="preserve">
+    <value>
+
+Haluatko todella poistaa valitun yrityksen sovelluksestasi?</value>
+  </data>
+  <data name="StartPage_RemoveCompany_Accept" xml:space="preserve">
+    <value>POISTA NYT</value>
+  </data>
+  <data name="StartPage_NoInternet_Title" xml:space="preserve">
+    <value>EI INTERNETYHTEYTTÄ!</value>
+  </data>
+  <data name="StartPage_NoInternet_Message" xml:space="preserve">
+    <value>Tätä toimintoa varten tarvitset internetyhteyden!</value>
+  </data>
+  <data name="StartPage_LoginError_Title" xml:space="preserve">
+    <value>VIRHE!</value>
+  </data>
+  <data name="StartPage_LoginError_Message" xml:space="preserve">
+    <value>Kirjautumisessa tapahtui virhe. Yritä uudelleen!</value>
+  </data>
+  <data name="StartPage_AddCompany_Title" xml:space="preserve">
+    <value>Lisää yritys?</value>
+  </data>
+  <data name="StartPage_AddCompany_Message" xml:space="preserve">
+    <value>Haluatko todella rekisteröidä toisen yrityksen?
+
+Useamman rekisteröidyn yrityksen kanssa voit valita, kenelle työskentelet parhaillaan.
+
+Sinun on kuitenkin varmistettava, että työt/palvelut yhdessä yrityksessä on saatettava loppuun, jotta voit toimia toisessa rekisteröidyssä yrityksessä.</value>
+  </data>
+  <data name="StartPage_DeleteRegistration_Title" xml:space="preserve">
+    <value>Poista rekisteröinti?</value>
+  </data>
+  <data name="StartPage_DeleteRegistration_Message" xml:space="preserve">
+    <value>Haluatko varmasti poistaa tämän rekisteröinnin?</value>
+  </data>
+  <data name="StartPage_DeleteRegistration_Accept" xml:space="preserve">
+    <value>POISTA NYT</value>
+  </data>
+  <data name="StartPage_LoginFailed_Title" xml:space="preserve">
+    <value>Kirjautuminen ei onnistu!</value>
+  </data>
+  <data name="StartPage_LoginFailed_MustGoOnline" xml:space="preserve">
+    <value>VIRHE: Täytyy mennä verkkoon, mutta ei onnistu!</value>
+  </data>
+  <data name="Common_Back" xml:space="preserve">
+    <value>Takaisin</value>
+  </data>
+  <data name="MainPage_TextColon" xml:space="preserve">
+    <value>Teksti:</value>
+  </data>
+  <data name="MainPage_Orders" xml:space="preserve">
+    <value>Tilaukset</value>
+  </data>
+  <data name="MainPage_LogFileSendFailedDetail" xml:space="preserve">
+    <value>Yritettiin lähettää lokitiedosto iPM-Cloud-tukeen. Tätä ei valitettavasti voitu suorittaa. Tarkista, oletko verkossa tai pääsetkö internetiin.</value>
+  </data>
+  <data name="MainPage_MyTimes" xml:space="preserve">
+    <value>Omat ajat</value>
+  </data>
+  <data name="MainPage_Max3Images" xml:space="preserve">
+    <value>Enintään 3 kuvaa</value>
+  </data>
+  <data name="MainPage_Todos" xml:space="preserve">
+    <value>Tehtävät</value>
+  </data>
+  <data name="MainPage_FinishOpenExecutionsQuestion" xml:space="preserve">
+    <value>Haluatko lopettaa avoimet suoritukset nyt?</value>
+  </data>
+  <data name="MainPage_Checklists" xml:space="preserve">
+    <value>Tarkistuslistat</value>
+  </data>
+  <data name="MainPage_Synchronize" xml:space="preserve">
+    <value>Synkronoi</value>
+  </data>
+  <data name="MainPage_ChoosePositions" xml:space="preserve">
+    <value>Valitse nimikkeet</value>
+  </data>
+  <data name="MainPage_Select" xml:space="preserve">
+    <value>Valitse</value>
+  </data>
+  <data name="MainPage_ViewSelection" xml:space="preserve">
+    <value>Näytä valinta</value>
+  </data>
+  <data name="MainPage_StayInNetworkRange" xml:space="preserve">
+    <value>Pysy verkon tai WiFi-yhteyden kantaman sisällä!</value>
+  </data>
+  <data name="MainPage_Since" xml:space="preserve">
+    <value>Alkaen</value>
+  </data>
+  <data name="MainPage_SelectPersonForPlannedWorks" xml:space="preserve">
+    <value>Valitse henkilö, jonka suunnitellut työt haluat nähdä:</value>
+  </data>
+  <data name="MainPage_PleaseMakeSelection" xml:space="preserve">
+    <value>Tee valinta!</value>
+  </data>
+  <data name="MainPage_EndOfWork" xml:space="preserve">
+    <value>Työpäivän loppu</value>
+  </data>
+  <data name="MainPage_Ticket_Upper" xml:space="preserve">
+    <value>TICKET</value>
+  </data>
+  <data name="MainPage_All" xml:space="preserve">
+    <value>Kaikki</value>
+  </data>
+  <data name="MainPage_Paused" xml:space="preserve">
+    <value>Pysäytetty</value>
+  </data>
+  <data name="MainPage_Apply_Upper" xml:space="preserve">
+    <value>KÄYTÄ</value>
+  </data>
+  <data name="MainPage_SettingsAndMore" xml:space="preserve">
+    <value>Asetukset ja muuta</value>
+  </data>
+  <data name="MainPage_BookNow_Upper" xml:space="preserve">
+    <value>VARAA NYT</value>
+  </data>
+  <data name="MainPage_AboutIpmCloud" xml:space="preserve">
+    <value>Tietoa iPM-Cloud(c):stä</value>
+  </data>
+  <data name="MainPage_DecideWhatToDo" xml:space="preserve">
+    <value>Päätä tässä, mitä todella haluat tehdä.</value>
+  </data>
+  <data name="MainPage_Finish_Upper" xml:space="preserve">
+    <value>LOPETA</value>
+  </data>
+  <data name="MainPage_SubmitChecklist" xml:space="preserve">
+    <value>Lähetä tarkistuslista</value>
+  </data>
+  <data name="MainPage_Login" xml:space="preserve">
+    <value>Kirjautuminen</value>
+  </data>
+  <data name="MainPage_Rebook" xml:space="preserve">
+    <value>Jälkikirjaa</value>
+  </data>
+  <data name="MainPage_Done" xml:space="preserve">
+    <value>Valmis</value>
+  </data>
+  <data name="MainPage_Complete" xml:space="preserve">
+    <value>Valmiiksi</value>
+  </data>
+  <data name="MainPage_ChooseCategory" xml:space="preserve">
+    <value>Valitse kategoria</value>
+  </data>
+  <data name="MainPage_AllMandatoryQuestionsRequired" xml:space="preserve">
+    <value>Kaikkiin pakollisiin kysymyksiin on vastattava!</value>
+  </data>
+  <data name="MainPage_MyBookedTimes" xml:space="preserve">
+    <value>Omat varatut ajat</value>
+  </data>
+  <data name="MainPage_More" xml:space="preserve">
+    <value>Lisää</value>
+  </data>
+  <data name="MainPage_DeleteChecklistQuestion" xml:space="preserve">
+    <value>Poista tarkistuslista?</value>
+  </data>
+  <data name="MainPage_AddPhotosFromGalleryOrCamera" xml:space="preserve">
+    <value>Lisää kuvia galleriasta tai suoraan kameralla tähän.</value>
+  </data>
+  <data name="MainPage_FinishExecutionsQuestion" xml:space="preserve">
+    <value>Haluatko todella lopettaa suorituksesi nyt?</value>
+  </data>
+  <data name="MainPage_Craftsman" xml:space="preserve">
+    <value>Käsityöläinen</value>
+  </data>
+  <data name="MainPage_SyncColon" xml:space="preserve">
+    <value>SYNKRONOINTI:</value>
+  </data>
+  <data name="MainPage_MayTakeMinutesDoNotTurnOff" xml:space="preserve">
+    <value>Tämä voi kestää muutaman minuutin! Älä sammuta!</value>
+  </data>
+  <data name="MainPage_Document_Upper" xml:space="preserve">
+    <value>DOKUMENTOI</value>
+  </data>
+  <data name="MainPage_StartExecutionQuestion" xml:space="preserve">
+    <value>Haluatko todella aloittaa valintasi suorituksen?</value>
+  </data>
+  <data name="MainPage_FinishTicket_Upper" xml:space="preserve">
+    <value>LOPETA TICKET</value>
+  </data>
+  <data name="MainPage_Optional" xml:space="preserve">
+    <value>Valinnainen</value>
+  </data>
+  <data name="MainPage_CurrentlyWorkingOn" xml:space="preserve">
+    <value>Tässä olet parhaillaan</value>
+  </data>
+  <data name="MainPage_ScanQrCode" xml:space="preserve">
+    <value>Skannaa QR-koodi</value>
+  </data>
+  <data name="MainPage_Last" xml:space="preserve">
+    <value>Viimeksi</value>
+  </data>
+  <data name="MainPage_Settings" xml:space="preserve">
+    <value>Asetukset</value>
+  </data>
+  <data name="MainPage_Current" xml:space="preserve">
+    <value>Nykyinen</value>
+  </data>
+  <data name="MainPage_PointCameraAtQrCode" xml:space="preserve">
+    <value>Suuntaa kamera QR-koodiin.</value>
+  </data>
+  <data name="MainPage_OpenPlural" xml:space="preserve">
+    <value>Avoimet</value>
+  </data>
+  <data name="MainPage_Monday" xml:space="preserve">
+    <value>Maanantai</value>
+  </data>
+  <data name="MainPage_DeleteNow_Upper" xml:space="preserve">
+    <value>POISTA NYT</value>
+  </data>
+  <data name="MainPage_OnDemand" xml:space="preserve">
+    <value>Tarvittaessa</value>
+  </data>
+  <data name="MainPage_Positions" xml:space="preserve">
+    <value>Nimikkeet</value>
+  </data>
+  <data name="MainPage_InProgress" xml:space="preserve">
+    <value>Käynnissä</value>
+  </data>
+  <data name="MainPage_BackToLogin" xml:space="preserve">
+    <value>Takaisin kirjautumiseen</value>
+  </data>
+  <data name="MainPage_OpenDue" xml:space="preserve">
+    <value>Avoimet/erääntyneet</value>
+  </data>
+  <data name="MainPage_Open" xml:space="preserve">
+    <value>Avoin</value>
+  </data>
+  <data name="MainPage_SelectPerson" xml:space="preserve">
+    <value>Valitse henkilö</value>
+  </data>
+  <data name="MainPage_WorksServices" xml:space="preserve">
+    <value>Työt/palvelut</value>
+  </data>
+  <data name="MainPage_OpenExecutionsWarning" xml:space="preserve">
+    <value>Sinulla on vielä suorituksia, joita ei ole lopetettu. On tärkeää, että avoimet nimikkeet kyseisessä kiinteistössä lopetetaan ennen kuin poistut kiinteistöstä!</value>
+  </data>
+  <data name="MainPage_MyTour" xml:space="preserve">
+    <value>Oma kierto</value>
+  </data>
+  <data name="MainPage_EditChecklist" xml:space="preserve">
+    <value>Muokkaa tarkistuslistaa</value>
+  </data>
+  <data name="MainPage_LastObject" xml:space="preserve">
+    <value>Viimeinen kiinteistö:</value>
+  </data>
+  <data name="MainPage_LeaveObject_Upper" xml:space="preserve">
+    <value>POISTU KIINTEISTÖSTÄ</value>
+  </data>
+  <data name="MainPage_CounterReadings" xml:space="preserve">
+    <value>Mittarilukemat</value>
+  </data>
+  <data name="MainPage_ControlTasks" xml:space="preserve">
+    <value>Valvontatehtävät</value>
+  </data>
+  <data name="MainPage_Products" xml:space="preserve">
+    <value>Tuotteet</value>
+  </data>
+  <data name="MainPage_SendLogDataQuestion" xml:space="preserve">
+    <value>Tällä lähetät LOG-tietosi ongelmatapausten analysointia varten iPM-Cloud-tukeen. Haluatko todella lähettää nämä LOG-tiedot nyt?</value>
+  </data>
+  <data name="MainPage_Order_Upper" xml:space="preserve">
+    <value>TILAUS</value>
+  </data>
+  <data name="MainPage_FinishNowQuestion" xml:space="preserve">
+    <value>Lopeta nyt?</value>
+  </data>
+  <data name="MainPage_OneMomentPlease" xml:space="preserve">
+    <value>Hetki, kiitos</value>
+  </data>
+  <data name="MainPage_AllAnswersLost" xml:space="preserve">
+    <value>Kaikki tähän mennessä vastatut kysymykset menetetään!</value>
+  </data>
+  <data name="MainPage_ReadToday" xml:space="preserve">
+    <value>Luettu tänään</value>
+  </data>
+  <data name="MainPage_FinishTicketQuestion" xml:space="preserve">
+    <value>Haluatko todella lopettaa tämän ticketin nyt?</value>
+  </data>
+  <data name="MainPage_PlannedTasks" xml:space="preserve">
+    <value>Suunnitellut tehtävät</value>
+  </data>
+  <data name="MainPage_Status0Of0" xml:space="preserve">
+    <value>TILA: 0/0</value>
+  </data>
+  <data name="MainPage_PutOut_Upper" xml:space="preserve">
+    <value>ASETA ULOS</value>
+  </data>
+  <data name="MainPage_TicketsTrailingSpace" xml:space="preserve">
+    <value>Ticketit </value>
+  </data>
+  <data name="MainPage_ChecklistTimeTrackedInfo" xml:space="preserve">
+    <value>Kun olet aloittanut tarkistuslistan, siihen kuluva työaika mitataan myös. Siksi se tulisi suorittaa yhdellä kertaa.</value>
+  </data>
+  <data name="MainPage_SendToSupport" xml:space="preserve">
+    <value>Lähetä tukeen (iPM-Cloud)</value>
+  </data>
+  <data name="MainPage_Categories" xml:space="preserve">
+    <value>Kategoriat</value>
+  </data>
+  <data name="MainPage_Close_Upper" xml:space="preserve">
+    <value>SULJE</value>
+  </data>
+  <data name="MainPage_ChangeWastePosition_Upper" xml:space="preserve">
+    <value>MUUTA JÄTENIMIKETTÄ</value>
+  </data>
+  <data name="MainPage_DueWithin7Days" xml:space="preserve">
+    <value>Erääntyy 7 päivän kuluessa</value>
+  </data>
+  <data name="MainPage_PutIn_Upper" xml:space="preserve">
+    <value>ASETA SISÄÄN</value>
+  </data>
+  <data name="MainPage_EgWinterService" xml:space="preserve">
+    <value>esim. talvikunnossapito</value>
+  </data>
+  <data name="MainPage_ChecklistColon" xml:space="preserve">
+    <value>Tarkistuslista:</value>
+  </data>
+  <data name="MainPage_PastOpen" xml:space="preserve">
+    <value>Aiemmin avoimet</value>
+  </data>
+  <data name="MainPage_ObjectSelection" xml:space="preserve">
+    <value>Kiinteistön valinta</value>
+  </data>
+  <data name="MainPage_Reload" xml:space="preserve">
+    <value>Lataa uudelleen</value>
+  </data>
+  <data name="MainPage_StartNow_Upper" xml:space="preserve">
+    <value>ALOITA NYT</value>
+  </data>
+  <data name="MainPage_CraftsmanListForObjects" xml:space="preserve">
+    <value>Käsityöläisluettelo kiinteistöille</value>
+  </data>
+  <data name="MainPage_Object" xml:space="preserve">
+    <value>Kiinteistö</value>
+  </data>
+  <data name="MainPage_ToSelectedObject" xml:space="preserve">
+    <value>valittuun kiinteistöön</value>
+  </data>
+  <data name="MainPage_SelectDay" xml:space="preserve">
+    <value>Valitse päivä</value>
+  </data>
+  <data name="MainPage_SelectWorks" xml:space="preserve">
+    <value>Valitse työt</value>
+  </data>
+  <data name="MainPage_FinishNow_Upper" xml:space="preserve">
+    <value>LOPETA NYT</value>
+  </data>
+  <data name="MainPage_CorrectWastePosition" xml:space="preserve">
+    <value>Jos jätenimike on erilainen kuin odotettu, voit korjata nimikkeen tässä.</value>
+  </data>
+  <data name="MainPage_EditChecklistNowQuestion" xml:space="preserve">
+    <value>Haluatko muokata tarkistuslistaa nyt?</value>
+  </data>
+  <data name="MainPage_PrivacyImprint" xml:space="preserve">
+    <value>Tietosuojaseloste</value>
+  </data>
+  <data name="MainPage_AdditionalInformation" xml:space="preserve">
+    <value>Lisätietoja</value>
+  </data>
+  <data name="MainPage_Description" xml:space="preserve">
+    <value>Kuvaus</value>
+  </data>
+  <data name="MainPage_UploadBeforeCompanySwitch" xml:space="preserve">
+    <value>Lataa ennen yrityksen vaihtoa!</value>
+  </data>
+  <data name="MainPage_DataSyncing" xml:space="preserve">
+    <value>Tietoja synkronoidaan</value>
+  </data>
+  <data name="MainPage_Done_Upper" xml:space="preserve">
+    <value>VALMIS</value>
+  </data>
+  <data name="MainPage_DoNotCloseWaitForSync" xml:space="preserve">
+    <value>Älä sulje, odota kunnes synkronointi on valmis.</value>
+  </data>
+  <data name="MainPage_CounterColon" xml:space="preserve">
+    <value>Mittari:</value>
+  </data>
+  <data name="MainPage_RebookNow_Upper" xml:space="preserve">
+    <value>JÄLKIKIRJAA NYT</value>
+  </data>
+  <data name="MainPage_CompletedToday" xml:space="preserve">
+    <value>Tänään valmistuneet</value>
+  </data>
+  <data name="MainPage_InfoNote" xml:space="preserve">
+    <value>Tiedoksi!</value>
+  </data>
+  <data name="MainPage_SyncFailed" xml:space="preserve">
+    <value>SYNKRONOINTI EPÄONNISTUI!</value>
+  </data>
+  <data name="MainPage_ShowAll" xml:space="preserve">
+    <value>Näytä kaikki</value>
+  </data>
+  <data name="MainPage_DirectBookWithoutScan_Upper" xml:space="preserve">
+    <value>SUORAVARAUS ILMAN SKANNAUSTA</value>
+  </data>
+  <data name="MainPage_CancelDeleteChecklistQuestion" xml:space="preserve">
+    <value>Haluatko todella peruuttaa ja poistaa avoimen tarkistuslistan nyt?</value>
+  </data>
+  <data name="MainPage_BookDirectServiceInfo" xml:space="preserve">
+    <value>Tässä varaat palvelun, jolle suoravaraus on mahdollinen, ilman sisään- ja uloskirjautumista kiinteistössä.</value>
+  </data>
+  <data name="MainPage_YourSelection_Upper" xml:space="preserve">
+    <value>VALINTASI</value>
+  </data>
+  <data name="MainPage_PhotoNote" xml:space="preserve">
+    <value>Kuva/huomautus</value>
+  </data>
+  <data name="MainPage_CurrentWorks" xml:space="preserve">
+    <value>Nykyiset työt</value>
+  </data>
+  <data name="MainPage_DoNotCloseAppDuringDownload" xml:space="preserve">
+    <value>Älä sulje sovellusta tai siirrä sitä taustalle! Tämän latauksen on suoriuduttava moitteettomasti!</value>
+  </data>
+  <data name="MainPage_SendNow_Upper" xml:space="preserve">
+    <value>LÄHETÄ NYT</value>
+  </data>
+  <data name="MainPage_CancelScan" xml:space="preserve">
+    <value>Peruuta skannaus</value>
+  </data>
+  <data name="MainPage_StartChecklistNowQuestion" xml:space="preserve">
+    <value>Aloita tarkistuslista nyt?</value>
+  </data>
+  <data name="MainPage_RestartNow_Upper" xml:space="preserve">
+    <value>KÄYNNISTÄ UUDELLEEN NYT</value>
+  </data>
+  <data name="MainPage_SearchResultLimited30" xml:space="preserve">
+    <value>Kiinteistöhaun tulos rajoitettu enintään 30 kiinteistöön</value>
+  </data>
+  <data name="MainPage_Cancel_Upper" xml:space="preserve">
+    <value>PERUUTA</value>
+  </data>
+  <data name="MainPage_Next_Upper" xml:space="preserve">
+    <value>SEURAAVA</value>
+  </data>
+  <data name="MainPage_AndSave" xml:space="preserve">
+    <value>ja tallenna</value>
+  </data>
+  <data name="MainPage_Worker" xml:space="preserve">
+    <value>Työntekijä</value>
+  </data>
+  <data name="MainPage_DueTasks" xml:space="preserve">
+    <value>Erääntyneet tehtävät</value>
+  </data>
+  <data name="MainPage_AddedToQuestion" xml:space="preserve">
+    <value>Lisätään seuraavaan kysymykseen:</value>
+  </data>
+  <data name="MainPage_DataTranslating" xml:space="preserve">
+    <value>Tietoja käännetään</value>
+  </data>
+  <data name="MainPage_CurrentTicket" xml:space="preserve">
+    <value>Nykyinen ticket</value>
+  </data>
+  <data name="MainPage_ToCurrentExecutions" xml:space="preserve">
+    <value>nykyisiin suorituksiin</value>
+  </data>
+  <data name="MainPage_Total" xml:space="preserve">
+    <value>Yhteensä</value>
+  </data>
+  <data name="MainPage_Counter" xml:space="preserve">
+    <value>Mittari</value>
+  </data>
+  <data name="MainPage_Menu_Upper" xml:space="preserve">
+    <value>VALIKKO</value>
+  </data>
+  <data name="MainPage_ScanObject" xml:space="preserve">
+    <value>Skannaa kiinteistö</value>
+  </data>
+  <data name="MainPage_SendToSupportFailed" xml:space="preserve">
+    <value>Lähetys iPM-Cloud-tukeen ei onnistunut!</value>
+  </data>
+  <data name="MainPage_ScanningAutomatic" xml:space="preserve">
+    <value>Skannaus tapahtuu automaattisesti</value>
+  </data>
+  <data name="MainPage_TranslationColon" xml:space="preserve">
+    <value>KÄÄNNÖS:</value>
+  </data>
+  <data name="MainPage_SearchObject" xml:space="preserve">
+    <value>Hae kiinteistö:</value>
+  </data>
+  <data name="MainPage_OriginalObjectNotScanned" xml:space="preserve">
+    <value>Viimeisten suoritusten lopettamiseksi alkuperäistä kiinteistöä ei skannattu!</value>
+  </data>
+  <data name="MainPage_Signature" xml:space="preserve">
+    <value>Allekirjoitus</value>
+  </data>
+  <data name="MainPage_OpenUploadsExist" xml:space="preserve">
+    <value>Avoimia latauksia on olemassa!</value>
+  </data>
+  <data name="MainPage_StartManualSync" xml:space="preserve">
+    <value>Aloita manuaalinen synkronointi</value>
+  </data>
+  <data name="MainPage_NoneAvailable" xml:space="preserve">
+    <value>Ei saatavilla!</value>
+  </data>
+  <data name="MainPage_MyPlanListNotLoaded" xml:space="preserve">
+    <value>Oma suunnitelmalista: - Ei ladattu!</value>
+  </data>
+  <data name="MainPage_RebookQuestion" xml:space="preserve">
+    <value>Jälkikirjata?</value>
+  </data>
+  <data name="MainPage_Document" xml:space="preserve">
+    <value>Dokumentoi</value>
+  </data>
+  <data name="Common_Back_Upper" xml:space="preserve">
+    <value>TAKAISIN</value>
+  </data>
+  <data name="MainPage_GenericError_Title" xml:space="preserve">
+    <value>Virhe!</value>
+  </data>
+  <data name="MainPage_GenericError_Message" xml:space="preserve">
+    <value>Tapahtui virhe! Lähetä meille Mobile LOG asetusten kautta, jotta voimme analysoida ongelman.</value>
+  </data>
+  <data name="MainPage_OpenWork_Title" xml:space="preserve">
+    <value>AVOIMET TYÖT</value>
+  </data>
+  <data name="MainPage_ChecklistCannotBeEdited_Message" xml:space="preserve">
+    <value>Tarkistuslistaa ei voi muokata! Avoimia töitä on vielä aktiivisena. Nämä on ensin lopetettava.</value>
+  </data>
+  <data name="MainPage_Checklist_Title" xml:space="preserve">
+    <value>TARKISTUSLISTA</value>
+  </data>
+  <data name="MainPage_ChecklistInProgress_Message" xml:space="preserve">
+    <value>Tätä tarkistuslistaa ei voi aloittaa, koska sinulla on parhaillaan toinen tarkistuslista käsittelyssä, joka on ensin saatettava loppuun.</value>
+  </data>
+  <data name="MainPage_NotOnline_Title" xml:space="preserve">
+    <value>Et ole verkossa!</value>
+  </data>
+  <data name="MainPage_NotOnline_ChecklistMessage" xml:space="preserve">
+    <value>Tarkistuslistan käynnistämiseksi sinun on oltava verkossa ladataksesi tarkistuslistatiedot!</value>
+  </data>
+  <data name="MainPage_ChecklistStartError_Title" xml:space="preserve">
+    <value>Virhe tarkistuslistan käynnistyksessä!</value>
+  </data>
+  <data name="MainPage_ChecklistStartError_Message" xml:space="preserve">
+    <value>Tarkistuslistan tietoja ei voitu ladata! Siirry asetuksiin ja lähetä meille Mobile LOG. Yritämme analysoida ongelman.</value>
+  </data>
+  <data name="MainPage_LimitReached_Title" xml:space="preserve">
+    <value>Raja saavutettu</value>
+  </data>
+  <data name="MainPage_MaxThreePhotos_Message" xml:space="preserve">
+    <value>Enintään 3 kuvaa sallittu</value>
+  </data>
+  <data name="MainPage_Error_Title" xml:space="preserve">
+    <value>Virhe</value>
+  </data>
+  <data name="MainPage_PhotoNotCaptured_Message" xml:space="preserve">
+    <value>Kuvaa ei voitu ottaa.</value>
+  </data>
+  <data name="MainPage_CameraNotAvailable_Message" xml:space="preserve">
+    <value>Kamera ei ole käytettävissä</value>
+  </data>
+  <data name="MainPage_BackgroundDataUsage_Title" xml:space="preserve">
+    <value>Taustatietojen käyttö</value>
+  </data>
+  <data name="MainPage_BackgroundDataUsage_Message" xml:space="preserve">
+    <value>Taustatietojen käyttö on poistettu käytöstä iPM-Cloudille. Jotta synkronointi ja ilmoitukset toimivat luotettavasti, ota käyttöön "Salli taustatietojen käyttö" sovelluksen asetuksissa.</value>
+  </data>
+  <data name="MainPage_OpenSettings" xml:space="preserve">
+    <value>Avaa asetukset</value>
+  </data>
+  <data name="MainPage_Later" xml:space="preserve">
+    <value>Myöhemmin</value>
+  </data>
+  <data name="MainPage_Hint_Title" xml:space="preserve">
+    <value>Huomautus</value>
+  </data>
+  <data name="MainPage_DontAskAgainQuestion_Message" xml:space="preserve">
+    <value>Haluatko, ettei sinua enää muistuteta tästä asetuksesta tulevissa sovelluksen käynnistyksissä?</value>
+  </data>
+  <data name="MainPage_DontAskAgain" xml:space="preserve">
+    <value>Älä kysy uudelleen</value>
+  </data>
+  <data name="MainPage_AskAgain" xml:space="preserve">
+    <value>Kysy jatkossakin</value>
+  </data>
+  <data name="MainPage_CameraPermissionDenied_Title" xml:space="preserve">
+    <value>Kameran käyttöoikeus evätty</value>
+  </data>
+  <data name="MainPage_CameraPermissionDenied_Message" xml:space="preserve">
+    <value>Salli kameran käyttöoikeus asetuksissa.</value>
+  </data>
+  <data name="MainPage_ScanError_Title" xml:space="preserve">
+    <value>Virhe skannauksessa!</value>
+  </data>
+  <data name="MainPage_ScanError_Message" xml:space="preserve">
+    <value>QR-koodia ei voitu lukea.</value>
+  </data>
+  <data name="MainPage_SettingsNotLoaded_Message" xml:space="preserve">
+    <value>Asetuksia ei voitu ladata.</value>
+  </data>
+  <data name="MainPage_QrNotRecognized_Title" xml:space="preserve">
+    <value>QR-koodia ei tunnistettu!</value>
+  </data>
+  <data name="MainPage_QrWrongCompany_Message" xml:space="preserve">
+    <value>Tämä QR-koodi on kyllä iPM-Cloud-koodi, mutta se ei kuulu rekisteröidylle yritykselle! Yritä uudelleen tai ota yhteyttä pääkonttoriin.</value>
+  </data>
+  <data name="MainPage_QrNotUsable_Message" xml:space="preserve">
+    <value>Tätä QR-koodia ei voi käyttää. Yritä uudelleen.</value>
+  </data>
+  <data name="MainPage_UnexpectedError_Message" xml:space="preserve">
+    <value>Tapahtui odottamaton virhe.</value>
+  </data>
+  <data name="MainPage_TicketCloseError_Title" xml:space="preserve">
+    <value>Virhe ticketin sulkemisessa!</value>
+  </data>
+  <data name="MainPage_OpenWorkTicketStart_Message" xml:space="preserve">
+    <value>Töitä on vielä käynnissä. Ticketiä ei siksi voida aloittaa. Lopeta ensin käynnissä olevat työsi!</value>
+  </data>
+  <data name="MainPage_TicketUpdateFailed_Title" xml:space="preserve">
+    <value>TICKETIN PÄIVITYS EPÄONNISTUI!</value>
+  </data>
+  <data name="MainPage_TicketUpdateFailed_Message" xml:space="preserve">
+    <value>Ticketiä ei voitu päivittää. Sinulla ei todennäköisesti ole verkkoyhteyttä. Siirry alueelle, jossa sinulla on yhteys, ja yritä päivittää tämä ticket uudelleen.</value>
+  </data>
+  <data name="MainPage_NoTicketSelected_Message" xml:space="preserve">
+    <value>Ei valittua ticketiä</value>
+  </data>
+  <data name="MainPage_MessageNotSent_Message" xml:space="preserve">
+    <value>Viestiä ei voitu lähettää</value>
+  </data>
+  <data name="MainPage_PermissionRequired_Title" xml:space="preserve">
+    <value>Lupa vaaditaan</value>
+  </data>
+  <data name="MainPage_CameraPermissionDeniedSettings_Message" xml:space="preserve">
+    <value>Kameran käyttöoikeus evättiin. Ota kameran käyttöoikeus käyttöön sovelluksen asetuksissa.</value>
+  </data>
+  <data name="MainPage_NotAvailable_Title" xml:space="preserve">
+    <value>Ei saatavilla</value>
+  </data>
+  <data name="MainPage_CameraNotAvailableOnDevice_Message" xml:space="preserve">
+    <value>Kamera ei ole käytettävissä tällä laitteella</value>
+  </data>
+  <data name="MainPage_NotSupported_Title" xml:space="preserve">
+    <value>Ei tuettu</value>
+  </data>
+  <data name="MainPage_CameraNotSupported_Message" xml:space="preserve">
+    <value>Kameraa ei tueta tällä laitteella</value>
+  </data>
+  <data name="MainPage_CameraPermissionNeeded_Message" xml:space="preserve">
+    <value>Kameran käyttöoikeus vaaditaan</value>
+  </data>
+  <data name="MainPage_PhotoCaptureFailed_Message" xml:space="preserve">
+    <value>Kuvaa ei voitu ottaa: {0}</value>
+  </data>
+  <data name="MainPage_PhotoPermissionDeniedSettings_Message" xml:space="preserve">
+    <value>Kuvien käyttöoikeus evättiin. Ota kuvien käyttöoikeus käyttöön sovelluksen asetuksissa.</value>
+  </data>
+  <data name="MainPage_GalleryNotSupported_Message" xml:space="preserve">
+    <value>Galleriaa ei tueta tällä laitteella</value>
+  </data>
+  <data name="MainPage_PhotoPermissionNeeded_Message" xml:space="preserve">
+    <value>Kuvien käyttöoikeus vaaditaan</value>
+  </data>
+  <data name="MainPage_PhotoPickFailed_Message" xml:space="preserve">
+    <value>Kuvaa ei voitu valita: {0}</value>
+  </data>
+  <data name="MainPage_ImageProcessingFailed_Message" xml:space="preserve">
+    <value>Kuvaa ei voitu käsitellä: {0}</value>
+  </data>
+  <data name="MainPage_NotAllowed_Title" xml:space="preserve">
+    <value>Ei sallittu</value>
+  </data>
+  <data name="MainPage_OwnMessagesOnly_Message" xml:space="preserve">
+    <value>Voit poistaa vain omia viestejäsi</value>
+  </data>
+  <data name="MainPage_ConfirmDelete_Title" xml:space="preserve">
+    <value>Vahvista poisto</value>
+  </data>
+  <data name="MainPage_ConfirmDeleteMessage_Message" xml:space="preserve">
+    <value>Haluatko todella poistaa tämän viestin?</value>
+  </data>
+  <data name="MainPage_Yes" xml:space="preserve">
+    <value>Kyllä</value>
+  </data>
+  <data name="MainPage_No" xml:space="preserve">
+    <value>Ei</value>
+  </data>
+  <data name="MainPage_MessageDeleteFailedRetry_Message" xml:space="preserve">
+    <value>Viestiä ei voitu poistaa. Yritä myöhemmin uudelleen.</value>
+  </data>
+  <data name="MainPage_MessageDeleteFailed_Message" xml:space="preserve">
+    <value>Viestiä ei voitu poistaa</value>
+  </data>
+  <data name="MainPage_ImagePreviewFailed_Message" xml:space="preserve">
+    <value>Kuvan esikatselua ei voitu näyttää</value>
+  </data>
+  <data name="MainPage_TranslationError_Message" xml:space="preserve">
+    <value>Virhe käännöksessä: {0}</value>
+  </data>
+  <data name="MainPage_FetchNotPossible_Title" xml:space="preserve">
+    <value>Haku ei mahdollinen!</value>
+  </data>
+  <data name="MainPage_SelectObjectFirst_Message" xml:space="preserve">
+    <value>Valitse ensin kiinteistö ennen kuin voit jälkikirjata nimikkeitä.</value>
+  </data>
+  <data name="MainPage_ObjectHasNoOrders_Message" xml:space="preserve">
+    <value>Valitulla kiinteistöllä ei ole tilauksia.</value>
+  </data>
+  <data name="MainPage_RebookOpenFailed_Message" xml:space="preserve">
+    <value>Virhe jälkikirjauksen avaamisessa: {0}</value>
+  </data>
+  <data name="MainPage_NoObjectData_Message" xml:space="preserve">
+    <value>Ei kiinteistötietoja saatavilla. Valitse kiinteistö.</value>
+  </data>
+  <data name="MainPage_NoOrdersAvailable_Message" xml:space="preserve">
+    <value>Ei tilauksia saatavilla.</value>
+  </data>
+  <data name="MainPage_RebookListLoadFailed_Message" xml:space="preserve">
+    <value>Virhe jälkikirjauslistan latauksessa: {0}</value>
+  </data>
+  <data name="MainPage_NoOrderSelected_Message" xml:space="preserve">
+    <value>Ei valittua tilausta. Lataa tiedot uudelleen.</value>
+  </data>
+  <data name="MainPage_CategoriesLoadFailed_Message" xml:space="preserve">
+    <value>Virhe kategorioiden latauksessa: {0}</value>
+  </data>
+  <data name="MainPage_InvalidCategorySelected_Message" xml:space="preserve">
+    <value>Virheellinen kategoria valittu.</value>
+  </data>
+  <data name="MainPage_CategorySelectFailed_Message" xml:space="preserve">
+    <value>Virhe kategorian valinnassa: {0}</value>
+  </data>
+  <data name="MainPage_NoCategorySelected_Message" xml:space="preserve">
+    <value>Ei valittua kategoriaa.</value>
+  </data>
+  <data name="MainPage_PositionsLoadFailed_Message" xml:space="preserve">
+    <value>Virhe nimikkeiden latauksessa: {0}</value>
+  </data>
+  <data name="MainPage_ObjectCheckNotPossible_Title" xml:space="preserve">
+    <value>Kiinteistön tarkistus ei mahdollinen!</value>
+  </data>
+  <data name="MainPage_MustGoOnlineError_Message" xml:space="preserve">
+    <value>VIRHE: Täytyy mennä verkkoon, mutta ei onnistu!</value>
+  </data>
+  <data name="MainPage_OnlineConnectionNotPossible_Message" xml:space="preserve">
+    <value>VIRHE: Verkkoyhteys ei mahdollinen!</value>
+  </data>
+  <data name="MainPage_TicketOrder_Title" xml:space="preserve">
+    <value>TICKET-TILAUS!</value>
+  </data>
+  <data name="MainPage_TicketOrderLoadFailed_Message" xml:space="preserve">
+    <value>VIRHE: Verkkoyhteys ei mahdollinen!
+
+Yritä saada puhelimesi verkkoon ladataksesi tämän ticketin tilauksen.
+
+Paina sitten uudelleen 'Lataa uudelleen'.</value>
+  </data>
+  <data name="MainPage_Attention_Title" xml:space="preserve">
+    <value>HUOMIO!</value>
+  </data>
+  <data name="MainPage_WorkStillActive_SelectObject_Message" xml:space="preserve">
+    <value>Keskeneräisiä töitä on vielä aktiivisena. Lopeta nämä ensin, ennen kuin valitset toisen kiinteistön suoraan.</value>
+  </data>
+  <data name="MainPage_WorkStillActive_SelectObjectOrChecklist_Message" xml:space="preserve">
+    <value>Keskeneräisiä töitä on vielä aktiivisena. Lopeta nämä ensin, ennen kuin valitset toisen kiinteistön suoraan tai haluat muokata tarkistuslistaa.</value>
+  </data>
+  <data name="MainPage_TotalQuestions_Format" xml:space="preserve">
+    <value>Yhteensä {0} kysymystä</value>
+  </data>
+  <data name="MainPage_OnlyOptionalPositionsActive_Message" xml:space="preserve">
+    <value>Vain valinnaiset nimikkeet ja tuotteet aktiivisena!</value>
+  </data>
+  <data name="MainPage_OnlyPlannedPositionsActive_Message" xml:space="preserve">
+    <value>Vain suunnitellut nimikkeet ja tuotteet aktiivisena!</value>
+  </data>
+  <data name="MainPage_OnlyProductsSelectedSoFar_Message" xml:space="preserve">
+    <value>Toistaiseksi valittu vain tuotteita!</value>
+  </data>
+  <data name="MainPage_MyPlan" xml:space="preserve">
+    <value>Oma suunnitelma</value>
+  </data>
+  <data name="MainPage_OtherPlanListNotLoaded_Message" xml:space="preserve">
+    <value>Toinen suunnitelmalista: - Ei voitu ladata!</value>
+  </data>
+  <data name="MainPage_Reload" xml:space="preserve">
+    <value>Lataa uudelleen</value>
+  </data>
+  <data name="MainPage_Worker" xml:space="preserve">
+    <value>Työntekijä</value>
+  </data>
+  <data name="MainPage_MyPlanListNotLoadedYet_Message" xml:space="preserve">
+    <value>Oma suunnitelmalista: - Ei voitu vielä ladata uudelleen!</value>
+  </data>
+  <data name="MainPage_MyPlanListFromCache_Format" xml:space="preserve">
+    <value>Oma suunnitelmalista: ({0}) - haettu välimuistista!</value>
+  </data>
+  <data name="MainPage_MyPlanListNoData_Message" xml:space="preserve">
+    <value>Oma suunnitelmalista: EI TIETOJA!</value>
+  </data>
+  <data name="MainPage_PastOpen_Text" xml:space="preserve">
+    <value>Aiemmat
+Avoimet</value>
+  </data>
+  <data name="MainPage_TodayDone_Text" xml:space="preserve">
+    <value>Tänään
+Valmiit</value>
+  </data>
+  <data name="MainPage_Open_Text" xml:space="preserve">
+    <value>Avoin</value>
+  </data>
+  <data name="MainPage_TodayOpen_Text" xml:space="preserve">
+    <value>Tänään
+Avoin</value>
+  </data>
+  <data name="MainPage_OnDemand_Text" xml:space="preserve">
+    <value>Tarvittaessa</value>
+  </data>
+  <data name="MainPage_TodayDone2_Text" xml:space="preserve">
+    <value>Tänään valmistuneet</value>
+  </data>
+  <data name="MainPage_Open2_Text" xml:space="preserve">
+    <value>Avoimet</value>
+  </data>
+  <data name="MainPage_InProgress_Text" xml:space="preserve">
+    <value>Käynnissä</value>
+  </data>
+  <data name="MainPage_Paused_Text" xml:space="preserve">
+    <value>Pysäytetty</value>
+  </data>
+  <data name="MainPage_ServiceCommentCombined_Format" xml:space="preserve">
+    <value>PALVELU: {0} 
+HUOMAUTUS: {1}</value>
+  </data>
+  <data name="MainPage_ShowAll_Text" xml:space="preserve">
+    <value>Näytä kaikki</value>
+  </data>
+  <data name="MainPage_ConfirmRebookSelection_Message" xml:space="preserve">
+    <value>Haluatko todella jälkikirjata valintasi käynnissä olevaan suoritukseen nyt?</value>
+  </data>
+  <data name="MainPage_EndWork_Title" xml:space="preserve">
+    <value>Lopeta työ</value>
+  </data>
+  <data name="MainPage_ConfirmEndWork_Message" xml:space="preserve">
+    <value>Haluatko todella lopettaa käynnissä olevan työn?</value>
+  </data>
+  <data name="MainPage_EndNow_Upper" xml:space="preserve">
+    <value>LOPETA NYT</value>
+  </data>
+  <data name="MainPage_PauseWork_Title" xml:space="preserve">
+    <value>Keskeytä työ</value>
+  </data>
+  <data name="MainPage_ConfirmPauseWork_Message" xml:space="preserve">
+    <value>Haluatko todella keskeyttää käynnissä olevan työn?</value>
+  </data>
+  <data name="MainPage_PauseNow_Upper" xml:space="preserve">
+    <value>KESKEYTÄ NYT</value>
+  </data>
+  <data name="MainPage_SearchCraftsman_Label" xml:space="preserve">
+    <value>Etsi käsityöläinen:</value>
+  </data>
+  <data name="MainPage_SearchObject_Label" xml:space="preserve">
+    <value>Etsi kiinteistö:</value>
+  </data>
+  <data name="MainPage_SyncProgress_Format" xml:space="preserve">
+    <value>SYNKRONOINTI ({0}%)</value>
+  </data>
+  <data name="MainPage_Comment_Title" xml:space="preserve">
+    <value>Huomautus</value>
+  </data>
+  <data name="MainPage_AddImages_Title" xml:space="preserve">
+    <value>Lisää kuvia</value>
+  </data>
+  <data name="MainPage_ShowMine_Text" xml:space="preserve">
+    <value>Näytä omani</value>
+  </data>
+  <data name="MainPage_NoTickets_Text" xml:space="preserve">
+    <value>Ei ticketejä</value>
+  </data>
+  <data name="MainPage_ImportantInfo_Text" xml:space="preserve">
+    <value>Tärkeä tieto</value>
+  </data>
+  <data name="MainPage_NoTitle_Text" xml:space="preserve">
+    <value>Ei otsikkoa</value>
+  </data>
+  <data name="MainPage_NoInformation_Text" xml:space="preserve">
+    <value>Ei tietoja</value>
+  </data>
+  <data name="MainPage_Immediately_Text" xml:space="preserve">
+    <value>VÄLITTÖMÄSTI</value>
+  </data>
+  <data name="MainPage_NoData_Text" xml:space="preserve">
+    <value>EI TIETOJA</value>
+  </data>
+  <data name="MainPage_OrderNotFound_Format" xml:space="preserve">
+    <value>Tilausta #{0} ei löytynyt. Synkronoi.</value>
+  </data>
+  <data name="MainPage_Order_Title" xml:space="preserve">
+    <value>TILAUS</value>
+  </data>
+  <data name="MainPage_NoWork_Text" xml:space="preserve">
+    <value>EI TÖITÄ</value>
+  </data>
+  <data name="MainPage_NoCategoriesForOrder_Message" xml:space="preserve">
+    <value>Tälle tilaukselle ei ole kategorioita/töitä.</value>
+  </data>
+  <data name="MainPage_Start_Label" xml:space="preserve">
+    <value>ALKU: </value>
+  </data>
+  <data name="MainPage_End_Label" xml:space="preserve">
+    <value>LOPPU: </value>
+  </data>
+  <data name="MainPage_CountdownDays_Format" xml:space="preserve">
+    <value>({0} päivän kuluttua{1})</value>
+  </data>
+  <data name="MainPage_CountdownDaysPlural_Suffix" xml:space="preserve">
+    <value></value>
+  </data>
+  <data name="MainPage_CountdownHours_Format" xml:space="preserve">
+    <value>({0} t. kuluttua)</value>
+  </data>
+  <data name="MainPage_CountdownMinutes_Format" xml:space="preserve">
+    <value>({0} min. kuluttua)</value>
+  </data>
+  <data name="MainPage_MyPlanList_Format" xml:space="preserve">
+    <value>Oma suunnitelmalista: {0}</value>
+  </data>
+  <data name="MainPage_OtherPlanList_Format" xml:space="preserve">
+    <value>Toinen suunnitelmalista: {0}</value>
+  </data>
+  <data name="BuildingWSO_Select_Button" xml:space="preserve">
+    <value>Valitse</value>
+  </data>
+  <data name="BuildingWSO_Objects_Label" xml:space="preserve">
+    <value>Kiinteistöt: </value>
+  </data>
+  <data name="BuildingWSO_AsOf_Label" xml:space="preserve">
+    <value> - Tilanne: </value>
+  </data>
+  <data name="BuildingWSO_PermissionProblem_Title" xml:space="preserve">
+    <value>Käyttöoikeusongelma!</value>
+  </data>
+  <data name="BuildingWSO_GPS_Title" xml:space="preserve">
+    <value>GPS</value>
+  </data>
+  <data name="BuildingWSO_CurrentPositionNotDetermined_Message" xml:space="preserve">
+    <value>Nykyistä sijaintia ei voitu määrittää.</value>
+  </data>
+  <data name="SignatureModalPage_Clear_Label" xml:space="preserve">
+    <value>TyhjennÄ</value>
+  </data>
+  <data name="SignatureModalPage_Done_Upper" xml:space="preserve">
+    <value>VALMIS</value>
+  </data>
+  <data name="MainPage_Delete_Label" xml:space="preserve">
+    <value>Poista</value>
+  </data>
+  <data name="StartPage_ReadAndUnderstood_Upper" xml:space="preserve">
+    <value>LUETTU JA YMMÄRRETTY</value>
+  </data>
+  <data name="MainPage_Edit_Label" xml:space="preserve">
+    <value>Muokkaa</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_NoImage_Message" xml:space="preserve">
+    <value>Kuvaa ei ole saatavilla!</value>
+  </data>
+  <data name="NoticeModalPage_BemerkungColon_Label" xml:space="preserve">
+    <value>Huomautus:</value>
+  </data>
+  <data name="DayOverPage_Title" xml:space="preserve">
+    <value>Tauko / tyÖvuoron loppu</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_Title" xml:space="preserve">
+    <value>Kuva mittarista</value>
+  </data>
+  <data name="MainPage_OK_Label" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="MainPage_SampleDate_Label" xml:space="preserve">
+    <value>PÄivÄmÄÄrÄ: 28.4.2023</value>
+  </data>
+  <data name="DayOverPage_LastConfirmations_Message" xml:space="preserve">
+    <value>20 viimeisintÄ tyÖvuoron lopetusvahvistustasi:</value>
+  </data>
+  <data name="MainPage_Accept_Label" xml:space="preserve">
+    <value>HyvÄksy</value>
+  </data>
+  <data name="DayOverPage_LastEntry_Prefix" xml:space="preserve">
+    <value>Viimeksi:</value>
+  </data>
+  <data name="ScanModalPage_Title" xml:space="preserve">
+    <value>Skannaa QR-koodi</value>
+  </data>
+  <data name="SignatureModalPage_Clear_Upper" xml:space="preserve">
+    <value>TYHJENNÄ</value>
+  </data>
+  <data name="NoticeModalPage_Stoermeldung_Title" xml:space="preserve">
+    <value>Vikailmoitus</value>
+  </data>
+  <data name="MainPage_PriorityHigh_Label" xml:space="preserve">
+    <value>Prioriteetti: KORKEA</value>
+  </data>
+  <data name="DayOverPage_FeierabendForToday_Label" xml:space="preserve">
+    <value>Lopeta tyÖvuoro tÄltÄ pÄivÄltÄ</value>
+  </data>
+  <data name="NoticeModalPage_AddCommentForArea_Message" xml:space="preserve">
+    <value>LisÄÄ huomautus valitulle alueelle</value>
+  </data>
+  <data name="MainPage_NewMessages_Title" xml:space="preserve">
+    <value>Uudet viestit</value>
+  </data>
+  <data name="MainPage_Instruction_Label" xml:space="preserve">
+    <value>Ohje</value>
+  </data>
+  <data name="NoticeModalPage_InternalComment_Label" xml:space="preserve">
+    <value>SisÄinen huomautus</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_Cancel_Label" xml:space="preserve">
+    <value>Peruuta</value>
+  </data>
+  <data name="NoticeModalPage_AddNow_Upper" xml:space="preserve">
+    <value>LISÄÄ NYT</value>
+  </data>
+  <data name="NoticeModalPage_MaxPhotosAllowed_Format" xml:space="preserve">
+    <value>EnintÄÄn {0} kuvaa sallittu</value>
+  </data>
+  <data name="MainPage_Reject_Label" xml:space="preserve">
+    <value>HylkÄÄ</value>
+  </data>
+  <data name="SignatureModalPage_Title" xml:space="preserve">
+    <value>Allekirjoitus</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_TakePhoto_Title" xml:space="preserve">
+    <value>Ota kuva mittarista</value>
+  </data>
+  <data name="MainPage_Reply_Label" xml:space="preserve">
+    <value>Vastaa</value>
+  </data>
+  <data name="MainPage_LoadCompletedServiceError_Message" xml:space="preserve">
+    <value>Virhe ladattaessa valmista palvelua:</value>
+  </data>
+  <data name="NoticeModalPage_Intro_Message" xml:space="preserve">
+    <value>Luo ilmoitus kohteesta. LisÄÄ kuvia galleriasta tai kamerastasi.</value>
+  </data>
+  <data name="DayOverPage_Back_Upper" xml:space="preserve">
+    <value>TAKAISIN</value>
+  </data>
+  <data name="ScanModalPage_CancelScan_Label" xml:space="preserve">
+    <value>Peruuta skannaus</value>
+  </data>
+  <data name="NoticeModalPage_ForPosition_Message" xml:space="preserve">
+    <value>Huomautus lisÄtÄÄn seuraavaan sijaintiin:</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_SendNow_Label" xml:space="preserve">
+    <value>LÄhetÄ nyt</value>
+  </data>
+  <data name="SignatureModalPage_Back_Upper" xml:space="preserve">
+    <value>TAKAISIN</value>
+  </data>
+  <data name="NoticeModalPage_MaxFiveImages_Message" xml:space="preserve">
+    <value>EnintÄÄn 5 kuvaa</value>
+  </data>
+  <data name="DayOverPage_ConfirmInfo_Message" xml:space="preserve">
+    <value>TÄllÄ vahvistat pysÄyttÄvÄsi tyÖaikasi nyt. TÄmÄ luo pÄÄtepisteen aikajanallesi. Jos aloitat tyÖskentelyn uudelleen myÖhemmin tÄnÄÄn, aikajanallesi ilmestyy aukko.</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_Comment_Label" xml:space="preserve">
+    <value>Huomautus mittarista:</value>
+  </data>
+  <data name="ScanModalPage_Info_Message" xml:space="preserve">
+    <value>Skannaa yrityksen QR-koodi lisÄtÄksesi sen sovellukseen.</value>
+  </data>
+  <data name="TicketPage_Title" xml:space="preserve">
+    <value>Tiketit</value>
+  </data>
+  <data name="SignatureModalPage_PleaseSign_Label" xml:space="preserve">
+    <value>Allekirjoita</value>
+  </data>
+  <data name="ObjektDataWSO_Standort_Prefix" xml:space="preserve">
+    <value>Sijainti: </value>
+  </data>
+  <data name="ObjektDataWSO_Eichjahr_Prefix" xml:space="preserve">
+    <value>Kalibrointivuosi: </value>
+  </data>
+  <data name="ObjektDataWSO_Zuletzt_Prefix" xml:space="preserve">
+    <value>Viimeksi:  </value>
+  </data>
+  <data name="ObjektDataWSO_Jahresendablesung_Label" xml:space="preserve">
+    <value>Vuoden lopun lukema</value>
+  </data>
+  <data name="ObjektDataWSO_Ablesung_Label" xml:space="preserve">
+    <value>Lukema</value>
+  </data>
+  <data name="ObjektDataWSO_Erstablesung_Label" xml:space="preserve">
+    <value>Alkulukema</value>
+  </data>
+  <data name="ObjektDataWSO_Zwischenstand_Label" xml:space="preserve">
+    <value>V?liaikalukema</value>
+  </data>
+  <data name="ObjektDataWSO_Zaehlerwechsel_Label" xml:space="preserve">
+    <value>Mittarin vaihto</value>
+  </data>
+  <data name="ObjektDataWSO_Auffuellung_Label" xml:space="preserve">
+    <value>T?ytt?</value>
+  </data>
+  <data name="ObjektDataWSO_MieterNutzerwechsel_Label" xml:space="preserve">
+    <value>Vuokralaisen/k?ytt?j?n vaihto</value>
+  </data>
+  <data name="ObjektDataWSO_Kontrolle_Label" xml:space="preserve">
+    <value>Tarkastus</value>
+  </data>
+  <data name="ObjektDataWSO_JetztUebernehmen_Upper" xml:space="preserve">
+    <value>K?YT? NYT</value>
+  </data>
+  <data name="LeistungWSO_Direkterfassung_Prefix" xml:space="preserve">
+	<value>Direct recording: </value>
+  </data>
+  <data name="LeistungWSO_NotKnown_Text" xml:space="preserve">
+	<value>Not known!</value>
+  </data>
+  <data name="LeistungWSO_Zuletzt_Prefix" xml:space="preserve">
+	<value> --- Last: </value>
+  </data>
+  <data name="LeistungWSO_Remove_Text" xml:space="preserve">
+	<value>Remove</value>
+  </data>
+  <data name="LeistungWSO_Count_Prefix" xml:space="preserve">
+	<value>Count (</value>
+  </data>
+  <data name="LeistungWSO_Count_Suffix" xml:space="preserve">
+	<value>):</value>
+  </data>
+  <data name="LeistungWSO_CountInputHint_Text" xml:space="preserve">
+	<value>Enter the quantity when finishing!</value>
+  </data>
+  <data name="LeistungWSO_OnDemand_Text" xml:space="preserve">
+	<value>On demand!</value>
+  </data>
+  <data name="LeistungWSO_Change_Upper" xml:space="preserve">
+	<value>CHANGE</value>
+  </data>
+  <data name="LeistungWSO_NoPositionsInProgress_Text" xml:space="preserve">
+	<value>No positions in progress.</value>
+  </data>
+  <data name="LeistungWSO_NoOrder_Text" xml:space="preserve">
+	<value>Order: No order</value>
+  </data>
+  <data name="LeistungWSO_Order_Prefix" xml:space="preserve">
+	<value>Order: </value>
+  </data>
+  <data name="LeistungWSO_Category_Prefix" xml:space="preserve">
+	<value>Category: </value>
+  </data>
+  <data name="LeistungWSO_CountSimple_Prefix" xml:space="preserve">
+	<value>Count: </value>
+  </data>
+  <data name="LeistungWSO_CurrentlyInProgress_Text" xml:space="preserve">
+	<value>Currently in progress!</value>
+  </data>
+  <data name="LeistungWSO_Execution_Prefix" xml:space="preserve">
+	<value>Execution </value>
+  </data>
+  <data name="LeistungWSO_Optional_Suffix" xml:space="preserve">
+	<value> (Optional)</value>
+  </data>
+  <data name="LeistungWSO_NotExecutedYet_Text" xml:space="preserve">
+	<value>Has not been executed yet!</value>
+  </data>
+  <data name="LeistungWSO_Overdue_Prefix" xml:space="preserve">
+	<value>Overdue since (days): </value>
+  </data>
+  <data name="LeistungWSO_DueToday_Text" xml:space="preserve">
+	<value>Due today! </value>
+  </data>
+  <data name="LeistungWSO_DueInDays_Prefix" xml:space="preserve">
+	<value>Due in (days) </value>
+  </data>
+  <data name="KategorieWSO_NoCategorySync_Text" xml:space="preserve">
+	<value>No category - please synchronize manually!</value>
+  </data>
+  <data name="KategorieWSO_Direkterfassung_Text" xml:space="preserve">
+	<value>Direct recording</value>
+  </data>
+  <data name="KategorieWSO_Type_Prefix" xml:space="preserve">
+	<value>Type: </value>
+  </data>
+  <data name="KategorieWSO_Season_Summer_Text" xml:space="preserve">
+	<value>Season: Summer</value>
+  </data>
+  <data name="KategorieWSO_Season_Winter_Text" xml:space="preserve">
+	<value>Season: Winter</value>
+  </data>
+  <data name="KategorieWSO_Season_Custom_Text" xml:space="preserve">
+	<value>Season: Custom</value>
+  </data>
+  <data name="WSO_OrderNumber_Prefix" xml:space="preserve">
+	<value>No.: </value>
+  </data>
+  <data name="AuftragWSO_Type_Prefix" xml:space="preserve">
+	<value>Type: </value>
+  </data>
+  <data name="AuftragWSO_UpTo_Text" xml:space="preserve">
+	<value>to</value>
+  </data>
+  <data name="AuftragWSO_NoOrdersAvailable_Suffix" xml:space="preserve">
+	<value> :: No orders available. Please synchronize the data.</value>
+  </data>
+  <data name="AuftragWSO_NoOrdersNoBuilding_Text" xml:space="preserve">
+	<value>No object/orders available. Please synchronize the data.</value>
+  </data>
+  <data name="PersonWSO_Day_Label" xml:space="preserve">
+	<value>Day</value>
+  </data>
+  <data name="PersonWSO_Times_Label" xml:space="preserve">
+	<value>Times</value>
+  </data>
+  <data name="PersonWSO_Pause_Label" xml:space="preserve">
+	<value>Break</value>
+  </data>
+  <data name="Ticket_Priority_Low" xml:space="preserve">
+	<value>Low</value>
+  </data>
+  <data name="Ticket_Priority_Normal" xml:space="preserve">
+	<value>Normal</value>
+  </data>
+  <data name="Ticket_Priority_High" xml:space="preserve">
+	<value>High</value>
+  </data>
+  <data name="Ticket_Priority_Emergency" xml:space="preserve">
+	<value>EMERGENCY</value>
+  </data>
+  <data name="Ticket_Start_Prefix" xml:space="preserve">
+	<value>START: </value>
+  </data>
+  <data name="Ticket_End_Prefix" xml:space="preserve">
+	<value>END: </value>
+  </data>
+  <data name="PersonWSO_NoTimesRetrieved_Text" xml:space="preserve">
+	<value>No times could be retrieved!</value>
+  </data>
+  <data name="MainPage_Pause" xml:space="preserve">
+	<value>TAUKO</value>
+  </data>
+  <data name="MainPage_FinishNow" xml:space="preserve">
+	<value>LOPETA NYT</value>
+  </data>
+</root>

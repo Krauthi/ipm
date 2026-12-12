@@ -228,8 +228,8 @@ namespace iPMCloud.Mobile
                 stack.Children.Add(new Label
                 {
                     Text = model.LastBuilding != null ? "" + model.LastBuilding.plz + " " + model.LastBuilding.ort 
-                    + " " + model.LastBuilding.strasse + " " + model.LastBuilding.hsnr + " :: Keine Aufträge verfügbar. Bitte synchronisieren Sie die Daten." 
-                    : "Keine Objekt/Aufträge verfügbar. Bitte synchronisieren Sie die Daten.",
+                    + " " + model.LastBuilding.strasse + " " + model.LastBuilding.hsnr + Services.LocalizationResourceManager.Instance["AuftragWSO_NoOrdersAvailable_Suffix"] 
+                    : Services.LocalizationResourceManager.Instance["AuftragWSO_NoOrdersNoBuilding_Text"],
                     TextColor = Color.FromArgb("#ff0000"),
                     Margin = new Thickness(5, 5, 5, 5),
                     FontSize = 16,
@@ -295,7 +295,7 @@ namespace iPMCloud.Mobile
             };
             var typ = new Label
             {
-                Text = "Typ: " + order.typ,
+                Text = Services.LocalizationResourceManager.Instance["AuftragWSO_Type_Prefix"] + order.typ,
                 TextColor = Color.FromArgb("#999999"),
                 Margin = new Thickness(6, -1, 0, 0),
                 FontSize = 12,
@@ -423,7 +423,7 @@ namespace iPMCloud.Mobile
             };
             var typ = new Label
             {
-                Text = "Typ: " + order.typ,
+                Text = Services.LocalizationResourceManager.Instance["AuftragWSO_Type_Prefix"] + order.typ,
                 TextColor = Color.FromArgb("#999999"),
                 Margin = new Thickness(6, -1, 0, 0),
                 FontSize = 12,
@@ -636,7 +636,7 @@ namespace iPMCloud.Mobile
             };
             var id = new Label
             {
-                Text = "Nr.: " + order.id,
+                Text = Services.LocalizationResourceManager.Instance["WSO_OrderNumber_Prefix"] + order.id,
                 TextColor = Color.FromArgb("#999999"),
                 Margin = new Thickness(5, 0, 0, 0),
                 FontSize = 12,
@@ -944,7 +944,7 @@ namespace iPMCloud.Mobile
 
                 lbMax = new Label()
                 {
-                    Text = "bis",
+                    Text = Services.LocalizationResourceManager.Instance["AuftragWSO_UpTo_Text"],
                     TextColor = Color.FromArgb("#ffffff"),
                     Margin = new Thickness(5, 0, 5, 0),
                     FontSize = 12,

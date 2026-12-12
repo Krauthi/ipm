@@ -6,6 +6,7 @@
     xmlns:custom="clr-namespace:iPMCloud.Mobile.vo"
     xmlns:ios="clr-namespace:Microsoft.Maui.Controls.PlatformConfiguration.iOSSpecific;assembly=Microsoft.Maui.Controls"
     xmlns:zxing="clr-namespace:ZXing.Net.Maui.Controls;assembly=ZXing.Net.Maui.Controls"
+    xmlns:loc="clr-namespace:iPMCloud.Mobile.Services"
     Padding="0,0,0,0"
     BackgroundColor="Black"
     ClassId="StartPage">
@@ -161,7 +162,7 @@
                     FontSize="32"
                     HorizontalOptions="Fill"
                     HorizontalTextAlignment="Start"
-                    Text="Eine Lösung"
+                    Text="{loc:Translate Key=StartPage_Title1}"
                     TextColor="#ffffff">
                     <Label.Shadow>
                         <Shadow
@@ -180,7 +181,7 @@
                     FontSize="26"
                     HorizontalOptions="Fill"
                     HorizontalTextAlignment="End"
-                    Text="für Ihr Unternehmen"
+                    Text="{loc:Translate Key=StartPage_Title2}"
                     TextColor="#ffffff">
                     <Label.Shadow>
                         <Shadow
@@ -202,7 +203,7 @@
                         Padding="0"
                         FontSize="18"
                         HorizontalTextAlignment="Start"
-                        Text="Rund ums Objekt für den &#13;&#10;Hausmeisterservice &#13;&#10;Immobilienpflegedienst &#13;&#10;Gebäudereiniger &#13;&#10;Land- und Gartenbau &#13;&#10;Facility Management &#13;&#10;Dienstleister &#13;&#10;und noch viele mehr..."
+                        Text="{loc:Translate Key=StartPage_LeftBlock}"
                         TextColor="#eeeeee"
                         VerticalOptions="Start">
                         <Label.Shadow>
@@ -226,7 +227,7 @@
                         Padding="0"
                         FontSize="18"
                         HorizontalTextAlignment="End"
-                        Text="Mehr KONTROLLE &#13;&#10;schnelles HANDELN&#13;&#10;kleiner AUFWAND&#13;&#10;große WIRKUNG&#13;&#10;bessere PRÄSENZ&#13;&#10;alles aus einer HAND&#13;&#10;und ES kann noch &#13;&#10;einiges MEHR..."
+                        Text="{loc:Translate Key=StartPage_RightBlock}"
                         TextColor="#cccccc"
                         VerticalOptions="Start">
                         <Label.Shadow>
@@ -255,7 +256,7 @@
                             Padding="0"
                             FontSize="Large"
                             HorizontalTextAlignment="Start"
-                            Text="Danke für Ihr Interesse"
+                            Text="{loc:Translate Key=StartPage_ThankYouForInterest}"
                             TextColor="#50bafc"
                             VerticalOptions="Start">
                             <Label.Shadow>
@@ -270,7 +271,7 @@
                             Margin="0,5,0,0"
                             Padding="0"
                             FontSize="14"
-                            Text="Diese App ist nur in Verbindung mit Unserer Hauptanwendung zu vernwenden. Um diese App nutzen zu können brauchen Sie von uns einen Unternehmer QR-Code. Diesen QR-Code erhalten Sie nur als Mitglied der iPM-Cloud."
+                            Text="{loc:Translate Key=StartPage_AppUsageInfo}"
                             TextColor="#ffffff"
                             VerticalOptions="Start">
                             <Label.Shadow>
@@ -301,7 +302,7 @@
                                 Padding="0"
                                 FontSize="16"
                                 HorizontalTextAlignment="Start"
-                                Text="Mehr erfahren unter www.iPM-Cloud.de"
+                                Text="{loc:Translate Key=StartPage_LearnMore}"
                                 TextColor="#ffffff"
                                 VerticalOptions="Center">
                                 <Label.Shadow>
@@ -357,7 +358,7 @@
                                 Padding="0"
                                 FontSize="18"
                                 HorizontalTextAlignment="Start"
-                                Text="Jetzt Ihren QR-Code scannen"
+                                Text="{loc:Translate Key=StartPage_ScanQrCode}"
                                 TextColor="#ffffff"
                                 VerticalOptions="Center">
                                 <Label.Shadow>
@@ -419,7 +420,7 @@
                     Margin="0"
                     FontSize="24"
                     HorizontalTextAlignment="Start"
-                    Text="ANMELDEN"
+                    Text="{loc:Translate Key=LoginButton}"
                     TextColor="#ffffff"
                     VerticalOptions="Center" />
 
@@ -452,7 +453,7 @@
                     FontSize="12"
                     HorizontalOptions="Fill"
                     HorizontalTextAlignment="Start"
-                    Text="Registriert bei:"
+                    Text="{loc:Translate Key=RegisteredAt}"
                     TextColor="#aaaaaa"
                     VerticalOptions="Start" />
                 <Label
@@ -500,13 +501,13 @@
                                     Margin="0"
                                     Padding="0"
                                     FontSize="16"
-                                    Text="Unternehmen hinzufügen"
+                                    Text="{loc:Translate Key=AddCompany}"
                                     TextColor="#ffffff" />
                                 <Label
                                     Margin="0,-2,0,0"
                                     Padding="0"
                                     FontSize="11"
-                                    Text="Ein weiteres Unternehmen hinzufügen"
+                                    Text="{loc:Translate Key=AddAnotherCompany}"
                                     TextColor="#aaaaaa" />
                             </VerticalStackLayout>
                         </HorizontalStackLayout>
@@ -548,13 +549,13 @@
                                     Margin="0"
                                     Padding="0"
                                     FontSize="16"
-                                    Text="Unternehmen wechseln"
+                                    Text="{loc:Translate Key=SwitchCompany}"
                                     TextColor="#ffffff" />
                                 <Label
                                     Margin="0,-2,0,0"
                                     Padding="0"
                                     FontSize="11"
-                                    Text="Sie arbeiten für mehere Unternehmen"
+                                    Text="{loc:Translate Key=StartPage_MultipleCompanies}"
                                     TextColor="#cccccc" />
                             </VerticalStackLayout>
                         </HorizontalStackLayout>
@@ -605,14 +606,14 @@
                                     Padding="0,2,0,0"
                                     FontSize="18"
                                     HorizontalTextAlignment="Start"
-                                    Text="Es gibt offene Uploads!"
+                                    Text="{loc:Translate Key=StartPage_OpenUploadsWarning_Title}"
                                     TextColor="#ffffff" />
                                 <Label
                                     Margin="0,0,0,0"
                                     Padding="0"
                                     FontSize="12"
                                     HorizontalTextAlignment="Start"
-                                    Text="Vor einem Wechsel hochladen!"
+                                    Text="{loc:Translate Key=StartPage_OpenUploadsWarning_Description}"
                                     TextColor="#dddddd" />
                             </VerticalStackLayout>
                             <Image
@@ -658,7 +659,7 @@
                             FontSize="12"
                             HorizontalOptions="Fill"
                             HorizontalTextAlignment="Start"
-                            Text="Benutzername:"
+                            Text="{loc:Translate Key=Username}"
                             TextColor="#aaaaaa"
                             VerticalOptions="Start" />
                         <Entry
@@ -691,7 +692,7 @@
                             FontSize="12"
                             HorizontalOptions="Fill"
                             HorizontalTextAlignment="Start"
-                            Text="Passwort:"
+                            Text="{loc:Translate Key=Password}"
                             TextColor="#aaaaaa"
                             VerticalOptions="Start" />
 
@@ -748,7 +749,7 @@
                             FontSize="14"
                             HorizontalOptions="Start"
                             LineBreakMode="WordWrap"
-                            Text="Anmeldung merken"
+                            Text="{loc:Translate Key=RememberLogin}"
                             TextColor="#ffffff"
                             VerticalOptions="Center"
                             WidthRequest="110" />
@@ -785,7 +786,7 @@
                                 FontSize="18"
                                 HorizontalOptions="Start"
                                 HorizontalTextAlignment="Start"
-                                Text="Anmelden"
+                                Text="{loc:Translate Key=Login}"
                                 TextColor="#ffffff"
                                 VerticalOptions="Center" />
                         </HorizontalStackLayout>
@@ -809,7 +810,7 @@
                         FontSize="14"
                         HorizontalOptions="Start"
                         HorizontalTextAlignment="Start"
-                        Text="Anmeldung merken"
+                        Text="{loc:Translate Key=RememberLogin}"
                         TextColor="#ffffff"
                         VerticalOptions="Center" />
                     <Switch
@@ -883,7 +884,7 @@
                             HorizontalOptions="Fill"
                             HorizontalTextAlignment="Start"
                             LineBreakMode="TailTruncation"
-                            Text="ABBRECHEN"
+                            Text="{loc:Translate Key=Cancel}"
                             TextColor="#2f84bd"
                             VerticalOptions="Center" />
                     </HorizontalStackLayout>
@@ -917,7 +918,7 @@
                         FontSize="16"
                         HorizontalOptions="Fill"
                         HorizontalTextAlignment="Start"
-                        Text="Wählen Sie ein registriertes Unternehmen für den Sie jetzt aktuell arbeiten möchten oder fügen Sie noch ein Unternehmen hinzu."
+                        Text="{loc:Translate Key=StartPage_SwitchCompany_Description1}"
                         TextColor="#ffffff"
                         VerticalOptions="Start" />
                     <Label
@@ -926,7 +927,7 @@
                         FontSize="16"
                         HorizontalOptions="Fill"
                         HorizontalTextAlignment="Start"
-                        Text="Bevor Sie wechseln müssen alle Arbeiten abgelschlossen und hochgeladen sein!"
+                        Text="{loc:Translate Key=StartPage_SwitchCompany_Description2}"
                         TextColor="#ffffff"
                         VerticalOptions="Start" />
                     <Border
@@ -964,13 +965,13 @@
                                         Margin="0"
                                         Padding="0"
                                         FontSize="16"
-                                        Text="Unternehmen hinzufügen"
+                                        Text="{loc:Translate Key=AddCompany}"
                                         TextColor="#ffffff" />
                                     <Label
                                         Margin="0,-2,0,0"
                                         Padding="0"
                                         FontSize="11"
-                                        Text="Ein weiteres Unternehmen hinzufügen"
+                                        Text="{loc:Translate Key=AddAnotherCompany}"
                                         TextColor="#aaaaaa" />
                                 </VerticalStackLayout>
                             </HorizontalStackLayout>
@@ -985,7 +986,7 @@
                     BackgroundColor="Transparent"
                     FontSize="14"
                     HorizontalTextAlignment="Center"
-                    Text="Bereits registrierte Unternehmen in Ihrer App"
+                    Text="{loc:Translate Key=StartPage_RegisteredCompaniesInApp}"
                     TextColor="#ffffff" />
 
                 <ScrollView
@@ -1057,7 +1058,7 @@
                             FontSize="22"
                             HorizontalOptions="Fill"
                             HorizontalTextAlignment="Start"
-                            Text="Daten Import (Einmalig)"
+                            Text="{loc:Translate Key=StartPage_DataImport_Title}"
                             TextColor="#ffcc00"
                             VerticalOptions="Center" />
                     </HorizontalStackLayout>
@@ -1072,7 +1073,7 @@
                         FontSize="18"
                         HorizontalOptions="Fill"
                         HorizontalTextAlignment="Start"
-                        Text="Daten aus der vorherigen Version werden in die neue Version 3.x.x übernommen."
+                        Text="{loc:Translate Key=StartPage_DataImport_Description1}"
                         TextColor="#ffffff"
                         VerticalOptions="Center" />
                     <Label
@@ -1080,7 +1081,7 @@
                         FontSize="18"
                         HorizontalOptions="Fill"
                         HorizontalTextAlignment="Start"
-                        Text="Bitte warten Sie bis die Daten migriert wurden."
+                        Text="{loc:Translate Key=StartPage_DataImport_Description2}"
                         TextColor="#ffffff"
                         VerticalOptions="Center" />
                     <Border
@@ -1102,7 +1103,7 @@
                                 Margin="0"
                                 Padding="0"
                                 FontSize="17"
-                                Text="BITTE WARTEN - NICHT BEENDEN"
+                                Text="{loc:Translate Key=StartPage_PleaseWaitDoNotClose}"
                                 TextColor="#ffffff" />
                         </Border>
                     </Grid>
@@ -1111,7 +1112,7 @@
                         FontSize="16"
                         HorizontalOptions="Fill"
                         HorizontalTextAlignment="Center"
-                        Text="Wir schalten das Fenster frei sobald die Mirgation fertig ist"
+                        Text="{loc:Translate Key=StartPage_MigrationWillUnlock}"
                         TextColor="#ffffff"
                         VerticalOptions="Center" />
                 </VerticalStackLayout>
@@ -1166,7 +1167,7 @@
                             FontSize="22"
                             HorizontalOptions="Fill"
                             HorizontalTextAlignment="Start"
-                            Text="GPS Standort"
+                            Text="{loc:Translate Key=StartPage_GpsLocation_Title}"
                             TextColor="#ffffff"
                             VerticalOptions="Center" />
                     </HorizontalStackLayout>
@@ -1181,7 +1182,7 @@
                         FontSize="16"
                         HorizontalOptions="Fill"
                         HorizontalTextAlignment="Start"
-                        Text="Wir möchten Sie darauf hinweisen, das diese App GPS Standort -Daten abruft und diese Ihrem Unternehmen bereitstellt.&#x0a;&#x0a;Die GPS Standort -Daten werden abgerufen, wenn diese App immer in Gebrauch ist,  im Hintergrund wenn die App geschlossen ist bzw. wenn die App nicht verwendet wird.&#x0a;&#x0a;Ihr Unternehmen benötigt diese Daten zwecks Ihrer Einsatzfähigkeit in spontanen Einsatzgebieten in befindlicher Nähe.&#x0a;&#x0a;Die GPS-Daten dienen Ihnen auch zur Navigation zum Einsatzort aus der TODO-Liste.&#x0a;&#x0a;Diese Standort -Daten werden NICHT für Anzeigen oder Support-Werbung / Support-Anzeigen verwendet."
+                        Text="{loc:Translate Key=StartPage_GpsLocation_Description}"
                         TextColor="#ffffff"
                         VerticalOptions="Center" />
                     <Border
@@ -1204,7 +1205,7 @@
                                 Margin="0"
                                 Padding="0"
                                 FontSize="16"
-                                Text="GELESEN UND VERSTANDEN"
+                                Text="{loc:Translate Key=StartPage_ReadAndUnderstood_Upper}"
                                 TextColor="#ffffff" />
                         </Border>
                     </Grid>
@@ -1271,7 +1272,7 @@
                             Margin="0"
                             Padding="0"
                             FontSize="16"
-                            Text="OK"
+                            Text="{loc:Translate Key=OK}"
                             TextColor="#ffffff" />
                     </Border>
                 </Grid>

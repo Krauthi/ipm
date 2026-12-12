@@ -963,25 +963,25 @@ namespace iPMCloud.Mobile
 
                 if (ticket.prio == 0)
                 {
-                    prioText = "Gering";
+                    prioText = Services.LocalizationResourceManager.Instance["Ticket_Priority_Low"];
                     prioBackgroundColor = "#4472C4";
                     prioTextColor = "#FFFFFF";
                 }
                 else if (ticket.prio == 1)
                 {
-                    prioText = "Normal";
+                    prioText = Services.LocalizationResourceManager.Instance["Ticket_Priority_Normal"];
                     prioBackgroundColor = "#009900";
                     prioTextColor = "#ffffff";
                 }
                 else if (ticket.prio == 2)
                 {
-                    prioText = "Hoch";
+                    prioText = Services.LocalizationResourceManager.Instance["Ticket_Priority_High"];
                     prioBackgroundColor = "#aa5500";
                     prioTextColor = "#FFFFFF";
                 }
                 else
                 {
-                    prioText = "NOTFALL";
+                    prioText = Services.LocalizationResourceManager.Instance["Ticket_Priority_Emergency"];
                     prioBackgroundColor = "#990000";
                     prioTextColor = "#FFFFFF";
                 }
@@ -1098,11 +1098,11 @@ namespace iPMCloud.Mobile
 
                 if (ticket.startab == "0")
                 {
-                    startValueText = "Ohne Angaben";
+                    startValueText = Services.LocalizationResourceManager.Instance["MainPage_NoInformation_Text"];
                 }
                 else if (ticket.startab == "-1")
                 {
-                    startValueText = "SOFORT";
+                    startValueText = Services.LocalizationResourceManager.Instance["MainPage_Immediately_Text"];
                 }
                 else
                 {
@@ -1128,7 +1128,7 @@ namespace iPMCloud.Mobile
                         {
                             Spans =
                             {
-                                new Span { Text = "START: ", TextColor = Color.FromArgb("#ffffff"), FontAttributes = FontAttributes.Bold },
+                                new Span { Text = Services.LocalizationResourceManager.Instance["Ticket_Start_Prefix"], TextColor = Color.FromArgb("#ffffff"), FontAttributes = FontAttributes.Bold },
                                 new Span { Text = startValueText, TextColor = Color.FromArgb("#ffcc00") }
                             }
                         }
@@ -1178,11 +1178,11 @@ namespace iPMCloud.Mobile
 
                 if (ticket.endbis == "0")
                 {
-                    endValueText = "Ohne Angaben";
+                    endValueText = Services.LocalizationResourceManager.Instance["MainPage_NoInformation_Text"];
                 }
                 else if (ticket.endbis == "-1")
                 {
-                    endValueText = "SOFORT";
+                    endValueText = Services.LocalizationResourceManager.Instance["MainPage_Immediately_Text"];
                 }
                 else
                 {
@@ -1203,7 +1203,7 @@ namespace iPMCloud.Mobile
                         {
                             Spans =
                             {
-                                new Span { Text = "ENDE: ", TextColor = Color.FromArgb("#ffffff"), FontAttributes = FontAttributes.Bold },
+                                new Span { Text = Services.LocalizationResourceManager.Instance["Ticket_End_Prefix"], TextColor = Color.FromArgb("#ffffff"), FontAttributes = FontAttributes.Bold },
                                 new Span { Text = endValueText, TextColor = Color.FromArgb("#ffcc00") }
                             }
                         }

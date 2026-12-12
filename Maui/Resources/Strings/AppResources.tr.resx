@@ -1,0 +1,1466 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="OK" xml:space="preserve">
+    <value>Tamam</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>İptal</value>
+  </data>
+  <data name="Login" xml:space="preserve">
+    <value>Giriş</value>
+  </data>
+  <data name="LoginButton" xml:space="preserve">
+    <value>GİRİŞ</value>
+  </data>
+  <data name="Username" xml:space="preserve">
+    <value>Kullanıcı adı:</value>
+  </data>
+  <data name="Password" xml:space="preserve">
+    <value>Şifre:</value>
+  </data>
+  <data name="RememberLogin" xml:space="preserve">
+    <value>Girişi hatırla</value>
+  </data>
+  <data name="StartPage_Title1" xml:space="preserve">
+    <value>Tek çözüm</value>
+  </data>
+  <data name="StartPage_Title2" xml:space="preserve">
+    <value>Şirketiniz için</value>
+  </data>
+  <data name="RegisteredAt" xml:space="preserve">
+    <value>Kayıt tarihi:</value>
+  </data>
+  <data name="AddCompany" xml:space="preserve">
+    <value>Şirket ekle</value>
+  </data>
+  <data name="AddAnotherCompany" xml:space="preserve">
+    <value>Başka bir şirket ekle</value>
+  </data>
+  <data name="SwitchCompany" xml:space="preserve">
+    <value>Şirket değiştir</value>
+  </data>
+  <data name="Settings_Language" xml:space="preserve">
+    <value>Dil</value>
+  </data>
+  <data name="Settings_Back" xml:space="preserve">
+    <value>Geri</value>
+  </data>
+  <data name="Settings_Title" xml:space="preserve">
+    <value>Ayarlar</value>
+  </data>
+  <data name="Settings_OpenUploads_Title" xml:space="preserve">
+    <value>Henüz yüklenmemiş veriler</value>
+  </data>
+  <data name="Settings_Positionen" xml:space="preserve">
+    <value>Pozisyonlar: </value>
+  </data>
+  <data name="Settings_OpenUploads_Description" xml:space="preserve">
+    <value>Yetersiz ağ kapsamı nedeniyle henüz yüklenmemiş veriler burada manuel olarak yüklenebilir.</value>
+  </data>
+  <data name="Settings_UploadNow" xml:space="preserve">
+    <value>ŞİMDİ YÜKLE</value>
+  </data>
+  <data name="Settings_NoOpenUploads" xml:space="preserve">
+    <value>Veri yok</value>
+  </data>
+  <data name="Settings_SyncInterval_Title" xml:space="preserve">
+    <value>Senkronizasyon için zaman aralığı</value>
+  </data>
+  <data name="Settings_SyncInterval_Description" xml:space="preserve">
+    <value>Merkezi verilerin senkronizasyonu için zaman aralığını kendiniz belirleyin.</value>
+  </data>
+  <data name="Settings_Hours" xml:space="preserve">
+    <value>Saat</value>
+  </data>
+  <data name="Settings_Translation_Title" xml:space="preserve">
+    <value>Çeviri</value>
+  </data>
+  <data name="Settings_Translation_Description" xml:space="preserve">
+    <value>Kategori başlıklarını ve hizmet metinlerini aşağıdaki dile çevirin:</value>
+  </data>
+  <data name="Settings_Translation_ControlledByBackend" xml:space="preserve">
+    <value>Dil seçimi merkez ofisiniz tarafından belirlenmiştir!</value>
+  </data>
+  <data name="Settings_SendLog_Title" xml:space="preserve">
+    <value>Log verilerini destek ekibine gönder</value>
+  </data>
+  <data name="Settings_SendLog_Description" xml:space="preserve">
+    <value>Bir sorun olması durumunda, uygulama protokol verilerini bize gönderebilirsiniz. Bu veriler sayesinde sorunları analiz edip değerlendirebiliriz. Bu aynı zamanda mobil uygulamayı sizin için daha kararlı hale getirmemize yardımcı olur.</value>
+  </data>
+  <data name="Settings_SendLog_Now" xml:space="preserve">
+    <value>ŞİMDİ GÖNDER</value>
+  </data>
+  <data name="Settings_SendLog_IncludeCache" xml:space="preserve">
+    <value>Önbellek verilerini dahil et</value>
+  </data>
+  <data name="Settings_SendLog_ConfirmTitle" xml:space="preserve">
+    <value>Destek günlüğünü gönder</value>
+  </data>
+  <data name="Settings_SendLog_ConfirmMessage" xml:space="preserve">
+    <value>Log verilerini şimdi destek ekibine göndermek istiyor musunuz?</value>
+  </data>
+  <data name="Settings_SendLog_ConfirmAccept" xml:space="preserve">
+    <value>Gönder</value>
+  </data>
+  <data name="Settings_SendLog_ConfirmCancel" xml:space="preserve">
+    <value>İptal</value>
+  </data>
+  <data name="Settings_SendLog_Error" xml:space="preserve">
+    <value>Hata</value>
+  </data>
+  <data name="Settings_SendLog_ErrorMessage" xml:space="preserve">
+    <value>Log verileri gönderilemedi.</value>
+  </data>
+  <data name="StartPage_LeftBlock" xml:space="preserve">
+    <value>Mülk çevresinde
+Ev yönetim hizmeti
+Mülk bakım hizmeti
+Bina temizlikçileri
+Tarım ve bahçecilik
+Tesis yönetimi
+Hizmet sağlayıcılar
+ve çok daha fazlası...</value>
+  </data>
+  <data name="StartPage_RightBlock" xml:space="preserve">
+    <value>Daha fazla KONTROL
+daha hızlı HAREKET
+daha az ÇABA
+daha büyük ETKİ
+daha iyi ERİŞİLEBİLİRLİK
+hepsi TEK elden
+ve bu hala
+daha fazlasını yapabilir...</value>
+  </data>
+  <data name="StartPage_ThankYouForInterest" xml:space="preserve">
+    <value>İlginiz için teşekkür ederiz</value>
+  </data>
+  <data name="StartPage_AppUsageInfo" xml:space="preserve">
+    <value>Bu uygulama yalnızca ana uygulamamızla birlikte kullanılabilir. Bu uygulamayı kullanmak için bizden bir şirket QR kodu almanız gerekir. Bu QR kodunu yalnızca iPM-Cloud üyesi olarak alırsınız.</value>
+  </data>
+  <data name="StartPage_LearnMore" xml:space="preserve">
+    <value>www.iPM-Cloud.de adresinde daha fazla bilgi edinin</value>
+  </data>
+  <data name="StartPage_ScanQrCode" xml:space="preserve">
+    <value>QR kodunuzu şimdi tarayın</value>
+  </data>
+  <data name="StartPage_MultipleCompanies" xml:space="preserve">
+    <value>Birden fazla şirket için çalışıyorsunuz</value>
+  </data>
+  <data name="StartPage_OpenUploadsWarning_Title" xml:space="preserve">
+    <value>Açık yüklemeler var!</value>
+  </data>
+  <data name="StartPage_OpenUploadsWarning_Description" xml:space="preserve">
+    <value>Değiştirmeden önce yükleyin!</value>
+  </data>
+  <data name="StartPage_SwitchCompany_Description1" xml:space="preserve">
+    <value>Şimdi çalışmak istediğiniz kayıtlı şirketi seçin veya yeni bir şirket ekleyin.</value>
+  </data>
+  <data name="StartPage_SwitchCompany_Description2" xml:space="preserve">
+    <value>Değiştirmeden önce tüm işler tamamlanmış ve yüklenmiş olmalıdır!</value>
+  </data>
+  <data name="StartPage_RegisteredCompaniesInApp" xml:space="preserve">
+    <value>Uygulamanızda zaten kayıtlı şirketler</value>
+  </data>
+  <data name="StartPage_DataImport_Title" xml:space="preserve">
+    <value>Veri içe aktarma (Tek seferlik)</value>
+  </data>
+  <data name="StartPage_DataImport_Description1" xml:space="preserve">
+    <value>Önceki sürümün verileri 3.x.x sürümüne taşınacaktır.</value>
+  </data>
+  <data name="StartPage_DataImport_Description2" xml:space="preserve">
+    <value>Lütfen veriler taşınana kadar bekleyin.</value>
+  </data>
+  <data name="StartPage_PleaseWaitDoNotClose" xml:space="preserve">
+    <value>LÜTFEN BEKLEYİN - KAPATMAYIN</value>
+  </data>
+  <data name="StartPage_MigrationWillUnlock" xml:space="preserve">
+    <value>Taşıma tamamlandığında pencereyi açacağız</value>
+  </data>
+  <data name="StartPage_GpsLocation_Title" xml:space="preserve">
+    <value>GPS konumu</value>
+  </data>
+  <data name="StartPage_GpsLocation_Description" xml:space="preserve">
+    <value>Bu uygulamanın GPS konum verilerini topladığını ve bunu şirketinize sunduğunu bildirmek isteriz.
+
+GPS konum verileri uygulama kullanılırken toplanır, ayrıca uygulama kapalıyken veya kullanılmıyorken arka planda da toplanır.
+
+Bu veriler şirketinizin yakındaki acil iş yerlerinde bulunup bulunmadığınızı belirlemek için gereklidir.
+
+GPS verileri ayrıca TODO listesinden iş yerine yönlendirme için de kullanılır.
+
+Bu konum verileri reklam veya destek reklamı için kullanılmaz.</value>
+  </data>
+  <data name="StartPage_QrInvalid_Title" xml:space="preserve">
+    <value>QR kodu geçersiz!</value>
+  </data>
+  <data name="StartPage_QrInvalid_RegisterCompany" xml:space="preserve">
+    <value>Bu QR kodu iPM-Cloud uygulamasıyla bir şirketi kaydetmek için kullanılamaz.</value>
+  </data>
+  <data name="StartPage_QrInvalid_AddCompany" xml:space="preserve">
+    <value>Bu QR kodu iPM-Cloud uygulamasıyla başka bir şirketi kaydetmek için kullanılamaz.</value>
+  </data>
+  <data name="StartPage_QrNotRecognized_Title" xml:space="preserve">
+    <value>QR kodu tanınmadı!</value>
+  </data>
+  <data name="StartPage_QrNotRecognizedOrExists_Title" xml:space="preserve">
+    <value>QR kodu tanınmadı veya zaten mevcut!</value>
+  </data>
+  <data name="Common_OK" xml:space="preserve">
+    <value>Tamam</value>
+  </data>
+  <data name="Common_Cancel" xml:space="preserve">
+    <value>İptal</value>
+  </data>
+  <data name="StartPage_RemoveCompany_Title" xml:space="preserve">
+    <value>Şirket silinsin mi?</value>
+  </data>
+  <data name="StartPage_RemoveCompany_Message" xml:space="preserve">
+    <value>
+
+Seçilen şirketi uygulamanızdan gerçekten silmek istiyor musunuz?</value>
+  </data>
+  <data name="StartPage_RemoveCompany_Accept" xml:space="preserve">
+    <value>ŞİMDİ SİL</value>
+  </data>
+  <data name="StartPage_NoInternet_Title" xml:space="preserve">
+    <value>İNTERNET YOK!</value>
+  </data>
+  <data name="StartPage_NoInternet_Message" xml:space="preserve">
+    <value>Bu işlem için internet bağlantısına ihtiyacınız var!</value>
+  </data>
+  <data name="StartPage_LoginError_Title" xml:space="preserve">
+    <value>HATA!</value>
+  </data>
+  <data name="StartPage_LoginError_Message" xml:space="preserve">
+    <value>Girişte bir hata oluştu. Lütfen tekrar deneyin!</value>
+  </data>
+  <data name="StartPage_AddCompany_Title" xml:space="preserve">
+    <value>Şirket eklensin mi?</value>
+  </data>
+  <data name="StartPage_AddCompany_Message" xml:space="preserve">
+    <value>Başka bir şirketi gerçekten kaydetmek istiyor musunuz?
+
+Birden fazla kayıtlı şirketle, şu anda hangisi için çalıştığınızı seçebilirsiniz.
+
+Ancak bir şirketteki işlerin/hizmetlerin tamamlanmadan başka bir kayıtlı şirkette aktif olamayacağınızı unutmayın.</value>
+  </data>
+  <data name="StartPage_DeleteRegistration_Title" xml:space="preserve">
+    <value>Kayıt silinsin mi?</value>
+  </data>
+  <data name="StartPage_DeleteRegistration_Message" xml:space="preserve">
+    <value>Bu kaydı gerçekten silmek istediğinizden emin misiniz?
+
+</value>
+  </data>
+  <data name="StartPage_DeleteRegistration_Accept" xml:space="preserve">
+    <value>ŞİMDİ SİL</value>
+  </data>
+  <data name="StartPage_LoginFailed_Title" xml:space="preserve">
+    <value>Giriş yapılamıyor!</value>
+  </data>
+  <data name="StartPage_LoginFailed_MustGoOnline" xml:space="preserve">
+    <value>HATA: Çevrimiçi olması gerekiyor ama olmuyor!</value>
+  </data>
+  <data name="Common_Back" xml:space="preserve">
+    <value>Geri</value>
+  </data>
+  <data name="MainPage_TextColon" xml:space="preserve">
+    <value>Metin:</value>
+  </data>
+  <data name="MainPage_Orders" xml:space="preserve">
+    <value>Siparişler</value>
+  </data>
+  <data name="MainPage_LogFileSendFailedDetail" xml:space="preserve">
+    <value>iPM-Cloud desteğine log dosyası gönderme girişimi yapıldı. Maalesef bu başarısız oldu. Çevrimiçi olup olmadığınızı veya internete erişiminiz olup olmadığını kontrol edin.</value>
+  </data>
+  <data name="MainPage_MyTimes" xml:space="preserve">
+    <value>Zamanlarım</value>
+  </data>
+  <data name="MainPage_Max3Images" xml:space="preserve">
+    <value>Maksimum 3 resim</value>
+  </data>
+  <data name="MainPage_Todos" xml:space="preserve">
+    <value>Yapılacaklar</value>
+  </data>
+  <data name="MainPage_FinishOpenExecutionsQuestion" xml:space="preserve">
+    <value>Açık yürütmeleri şimdi bitirmek istiyor musunuz? </value>
+  </data>
+  <data name="MainPage_Checklists" xml:space="preserve">
+    <value>Kontrol listeleri</value>
+  </data>
+  <data name="MainPage_Synchronize" xml:space="preserve">
+    <value>Senkronize et</value>
+  </data>
+  <data name="MainPage_ChoosePositions" xml:space="preserve">
+    <value>Pozisyonları seçin</value>
+  </data>
+  <data name="MainPage_Select" xml:space="preserve">
+    <value>Seç</value>
+  </data>
+  <data name="MainPage_ViewSelection" xml:space="preserve">
+    <value>Seçimi görüntüle</value>
+  </data>
+  <data name="MainPage_StayInNetworkRange" xml:space="preserve">
+    <value>Lütfen ağ veya WLAN kapsama alanında kalın!</value>
+  </data>
+  <data name="MainPage_Since" xml:space="preserve">
+    <value>Beri</value>
+  </data>
+  <data name="MainPage_SelectPersonForPlannedWorks" xml:space="preserve">
+    <value>Planlanan işleri görmek istediğiniz kişiyi seçin:</value>
+  </data>
+  <data name="MainPage_PleaseMakeSelection" xml:space="preserve">
+    <value>Lütfen bir seçim yapın!</value>
+  </data>
+  <data name="MainPage_EndOfWork" xml:space="preserve">
+    <value>İş bitimi</value>
+  </data>
+  <data name="MainPage_Ticket_Upper" xml:space="preserve">
+    <value>BİLET</value>
+  </data>
+  <data name="MainPage_All" xml:space="preserve">
+    <value>Tümü</value>
+  </data>
+  <data name="MainPage_Paused" xml:space="preserve">
+    <value>Duraklatıldı</value>
+  </data>
+  <data name="MainPage_Apply_Upper" xml:space="preserve">
+    <value>UYGULA</value>
+  </data>
+  <data name="MainPage_SettingsAndMore" xml:space="preserve">
+    <value>Ayarlar ve daha fazlası</value>
+  </data>
+  <data name="MainPage_BookNow_Upper" xml:space="preserve">
+    <value>ŞİMDİ REZERVE ET</value>
+  </data>
+  <data name="MainPage_AboutIpmCloud" xml:space="preserve">
+    <value>iPM-Cloud(c) hakkında</value>
+  </data>
+  <data name="MainPage_DecideWhatToDo" xml:space="preserve">
+    <value>Burada gerçekten ne yapacağınıza karar verin.</value>
+  </data>
+  <data name="MainPage_Finish_Upper" xml:space="preserve">
+    <value>BİTİR</value>
+  </data>
+  <data name="MainPage_SubmitChecklist" xml:space="preserve">
+    <value>Kontrol listesini gönder</value>
+  </data>
+  <data name="MainPage_Login" xml:space="preserve">
+    <value>Giriş</value>
+  </data>
+  <data name="MainPage_Rebook" xml:space="preserve">
+    <value>Yeniden rezerve et</value>
+  </data>
+  <data name="MainPage_Done" xml:space="preserve">
+    <value>Tamamlandı</value>
+  </data>
+  <data name="MainPage_Complete" xml:space="preserve">
+    <value>Tamamla</value>
+  </data>
+  <data name="MainPage_ChooseCategory" xml:space="preserve">
+    <value>Kategori seç</value>
+  </data>
+  <data name="MainPage_AllMandatoryQuestionsRequired" xml:space="preserve">
+    <value>Tüm zorunlu sorular yanıtlanmalıdır!</value>
+  </data>
+  <data name="MainPage_MyBookedTimes" xml:space="preserve">
+    <value>Rezerve ettiğim zamanlar</value>
+  </data>
+  <data name="MainPage_More" xml:space="preserve">
+    <value>Daha fazla</value>
+  </data>
+  <data name="MainPage_DeleteChecklistQuestion" xml:space="preserve">
+    <value>Kontrol listesi silinsin mi?</value>
+  </data>
+  <data name="MainPage_AddPhotosFromGalleryOrCamera" xml:space="preserve">
+    <value>Buradan galeriden veya doğrudan kameradan fotoğraf ekleyin.</value>
+  </data>
+  <data name="MainPage_FinishExecutionsQuestion" xml:space="preserve">
+    <value>Yürütmelerinizi şimdi gerçekten bitirmek istiyor musunuz?</value>
+  </data>
+  <data name="MainPage_Craftsman" xml:space="preserve">
+    <value>Usta</value>
+  </data>
+  <data name="MainPage_SyncColon" xml:space="preserve">
+    <value>SENKRONİZASYON:</value>
+  </data>
+  <data name="MainPage_MayTakeMinutesDoNotTurnOff" xml:space="preserve">
+    <value>Bu birkaç dakika sürebilir! Lütfen kapatmayın!</value>
+  </data>
+  <data name="MainPage_Document_Upper" xml:space="preserve">
+    <value>BELGELE</value>
+  </data>
+  <data name="MainPage_StartExecutionQuestion" xml:space="preserve">
+    <value>Seçiminizin yürütülmesini gerçekten başlatmak istiyor musunuz?</value>
+  </data>
+  <data name="MainPage_FinishTicket_Upper" xml:space="preserve">
+    <value>BİLETİ BİTİR</value>
+  </data>
+  <data name="MainPage_Optional" xml:space="preserve">
+    <value>İsteğe bağlı</value>
+  </data>
+  <data name="MainPage_CurrentlyWorkingOn" xml:space="preserve">
+    <value>Şu anda üzerinde çalıştığınız</value>
+  </data>
+  <data name="MainPage_ScanQrCode" xml:space="preserve">
+    <value>QR kodunu tara</value>
+  </data>
+  <data name="MainPage_Last" xml:space="preserve">
+    <value>Son</value>
+  </data>
+  <data name="MainPage_Settings" xml:space="preserve">
+    <value>Ayarlar</value>
+  </data>
+  <data name="MainPage_Current" xml:space="preserve">
+    <value>Güncel</value>
+  </data>
+  <data name="MainPage_PointCameraAtQrCode" xml:space="preserve">
+    <value>Kamerayı QR koduna doğrultun.</value>
+  </data>
+  <data name="MainPage_OpenPlural" xml:space="preserve">
+    <value>Açık</value>
+  </data>
+  <data name="MainPage_Monday" xml:space="preserve">
+    <value>Pazartesi</value>
+  </data>
+  <data name="MainPage_DeleteNow_Upper" xml:space="preserve">
+    <value>ŞİMDİ SİL</value>
+  </data>
+  <data name="MainPage_OnDemand" xml:space="preserve">
+    <value>Talep üzerine</value>
+  </data>
+  <data name="MainPage_Positions" xml:space="preserve">
+    <value>Pozisyonlar</value>
+  </data>
+  <data name="MainPage_InProgress" xml:space="preserve">
+    <value>Devam ediyor</value>
+  </data>
+  <data name="MainPage_BackToLogin" xml:space="preserve">
+    <value>Girişe geri dön</value>
+  </data>
+  <data name="MainPage_OpenDue" xml:space="preserve">
+    <value>Açık/Gecikmiş</value>
+  </data>
+  <data name="MainPage_Open" xml:space="preserve">
+    <value>Açık</value>
+  </data>
+  <data name="MainPage_SelectPerson" xml:space="preserve">
+    <value>Kişi seç</value>
+  </data>
+  <data name="MainPage_WorksServices" xml:space="preserve">
+    <value>İşler/Hizmetler</value>
+  </data>
+  <data name="MainPage_OpenExecutionsWarning" xml:space="preserve">
+    <value>Henüz tamamlanmamış yürütmeleriniz var. Mülkten ayrılmadan önce bu mülkteki açık pozisyonları bitirmeniz önemlidir!</value>
+  </data>
+  <data name="MainPage_MyTour" xml:space="preserve">
+    <value>Turum</value>
+  </data>
+  <data name="MainPage_EditChecklist" xml:space="preserve">
+    <value>Kontrol listesini düzenle</value>
+  </data>
+  <data name="MainPage_LastObject" xml:space="preserve">
+    <value>Son mülk:</value>
+  </data>
+  <data name="MainPage_LeaveObject_Upper" xml:space="preserve">
+    <value>MÜLKTEN AYRIL</value>
+  </data>
+  <data name="MainPage_CounterReadings" xml:space="preserve">
+    <value>Sayaç okumaları</value>
+  </data>
+  <data name="MainPage_ControlTasks" xml:space="preserve">
+    <value>Kontrol görevleri</value>
+  </data>
+  <data name="MainPage_Products" xml:space="preserve">
+    <value>Ürünler</value>
+  </data>
+  <data name="MainPage_SendLogDataQuestion" xml:space="preserve">
+    <value>Bununla LOG verilerinizi sorunu analiz etmesi için iPM-Cloud desteğine gönderirsiniz. Bu LOG verilerini şimdi gerçekten göndermek istiyor musunuz?</value>
+  </data>
+  <data name="MainPage_Order_Upper" xml:space="preserve">
+    <value>SİPARİŞ</value>
+  </data>
+  <data name="MainPage_FinishNowQuestion" xml:space="preserve">
+    <value>Şimdi bitirilsin mi?</value>
+  </data>
+  <data name="MainPage_OneMomentPlease" xml:space="preserve">
+    <value>Bir an lütfen</value>
+  </data>
+  <data name="MainPage_AllAnswersLost" xml:space="preserve">
+    <value>Şu ana kadar yanıtlanan tüm sorular kaybolacak!</value>
+  </data>
+  <data name="MainPage_ReadToday" xml:space="preserve">
+    <value>Bugün okundu</value>
+  </data>
+  <data name="MainPage_FinishTicketQuestion" xml:space="preserve">
+    <value>Bu bileti şimdi gerçekten bitirmek istiyor musunuz?</value>
+  </data>
+  <data name="MainPage_PlannedTasks" xml:space="preserve">
+    <value>Planlanan görevler</value>
+  </data>
+  <data name="MainPage_Status0Of0" xml:space="preserve">
+    <value>DURUM: 0 / 0</value>
+  </data>
+  <data name="MainPage_PutOut_Upper" xml:space="preserve">
+    <value>DIŞARI ÇIKAR</value>
+  </data>
+  <data name="MainPage_TicketsTrailingSpace" xml:space="preserve">
+    <value>Biletler </value>
+  </data>
+  <data name="MainPage_ChecklistTimeTrackedInfo" xml:space="preserve">
+    <value>Kontrol listesini başlattığınızda çalışma süresi de ölçülür. Bu nedenle tek bir çalışma oturumunda tamamlanmalıdır.</value>
+  </data>
+  <data name="MainPage_SendToSupport" xml:space="preserve">
+    <value>Desteğe gönder (iPM-Cloud)</value>
+  </data>
+  <data name="MainPage_Categories" xml:space="preserve">
+    <value>Kategoriler</value>
+  </data>
+  <data name="MainPage_Close_Upper" xml:space="preserve">
+    <value>KAPAT</value>
+  </data>
+  <data name="MainPage_ChangeWastePosition_Upper" xml:space="preserve">
+    <value>ATIK POZİSYONUNU DEĞİŞTİR</value>
+  </data>
+  <data name="MainPage_DueWithin7Days" xml:space="preserve">
+    <value>7 gün içinde sona eriyor</value>
+  </data>
+  <data name="MainPage_PutIn_Upper" xml:space="preserve">
+    <value>İÇERİ KOY</value>
+  </data>
+  <data name="MainPage_EgWinterService" xml:space="preserve">
+    <value>Örneğin kış hizmeti</value>
+  </data>
+  <data name="MainPage_ChecklistColon" xml:space="preserve">
+    <value>Kontrol listesi:</value>
+  </data>
+  <data name="MainPage_PastOpen" xml:space="preserve">
+    <value>Geçmiş açık</value>
+  </data>
+  <data name="MainPage_ObjectSelection" xml:space="preserve">
+    <value>Mülk seçimi</value>
+  </data>
+  <data name="MainPage_Reload" xml:space="preserve">
+    <value>Yeniden yükle</value>
+  </data>
+  <data name="MainPage_StartNow_Upper" xml:space="preserve">
+    <value>ŞİMDİ BAŞLAT</value>
+  </data>
+  <data name="MainPage_CraftsmanListForObjects" xml:space="preserve">
+    <value>Mülkler için usta listesi</value>
+  </data>
+  <data name="MainPage_Object" xml:space="preserve">
+    <value>Mülk</value>
+  </data>
+  <data name="MainPage_ToSelectedObject" xml:space="preserve">
+    <value>Seçilen mülke</value>
+  </data>
+  <data name="MainPage_SelectDay" xml:space="preserve">
+    <value>Gün seç</value>
+  </data>
+  <data name="MainPage_SelectWorks" xml:space="preserve">
+    <value>İşleri seç</value>
+  </data>
+  <data name="MainPage_FinishNow_Upper" xml:space="preserve">
+    <value>ŞİMDİ BİTİR</value>
+  </data>
+  <data name="MainPage_CorrectWastePosition" xml:space="preserve">
+    <value>Atık pozisyonu beklenenden farklıysa, burada pozisyonu düzeltebilirsiniz.</value>
+  </data>
+  <data name="MainPage_EditChecklistNowQuestion" xml:space="preserve">
+    <value>Kontrol listesini şimdi düzenlemek istiyor musunuz?</value>
+  </data>
+  <data name="MainPage_PrivacyImprint" xml:space="preserve">
+    <value>Gizlilik bilgileri</value>
+  </data>
+  <data name="MainPage_AdditionalInformation" xml:space="preserve">
+    <value>Ek bilgi</value>
+  </data>
+  <data name="MainPage_Description" xml:space="preserve">
+    <value>Açıklama</value>
+  </data>
+  <data name="MainPage_UploadBeforeCompanySwitch" xml:space="preserve">
+    <value>Şirket değiştirmeden önce yükleyin!</value>
+  </data>
+  <data name="MainPage_DataSyncing" xml:space="preserve">
+    <value>Veriler senkronize ediliyor</value>
+  </data>
+  <data name="MainPage_Done_Upper" xml:space="preserve">
+    <value>TAMAMLANDI</value>
+  </data>
+  <data name="MainPage_DoNotCloseWaitForSync" xml:space="preserve">
+    <value>Kapatmayın, senkronizasyon işleminin tamamlanmasını bekleyin.</value>
+  </data>
+  <data name="MainPage_CounterColon" xml:space="preserve">
+    <value>Sayaç:</value>
+  </data>
+  <data name="MainPage_RebookNow_Upper" xml:space="preserve">
+    <value>ŞİMDİ YENİDEN REZERVE ET</value>
+  </data>
+  <data name="MainPage_CompletedToday" xml:space="preserve">
+    <value>Bugün tamamlandı</value>
+  </data>
+  <data name="MainPage_InfoNote" xml:space="preserve">
+    <value>Bilginize!</value>
+  </data>
+  <data name="MainPage_SyncFailed" xml:space="preserve">
+    <value>SENKRONİZASYON BAŞARISIZ OLDU!</value>
+  </data>
+  <data name="MainPage_ShowAll" xml:space="preserve">
+    <value>Tümünü göster</value>
+  </data>
+  <data name="MainPage_DirectBookWithoutScan_Upper" xml:space="preserve">
+    <value>TARAMADAN DOĞRUDAN REZERVE ET</value>
+  </data>
+  <data name="MainPage_CancelDeleteChecklistQuestion" xml:space="preserve">
+    <value>Açık kontrol listesini şimdi gerçekten iptal edip silmek istiyor musunuz?</value>
+  </data>
+  <data name="MainPage_BookDirectServiceInfo" xml:space="preserve">
+    <value>Burada mülkte giriş-çıkış taraması yapmadan doğrudan rezerve edilebilen bir hizmet rezerve edersiniz.</value>
+  </data>
+  <data name="MainPage_YourSelection_Upper" xml:space="preserve">
+    <value>SEÇİMİNİZ</value>
+  </data>
+  <data name="MainPage_PhotoNote" xml:space="preserve">
+    <value>Fotoğraf/Not</value>
+  </data>
+  <data name="MainPage_CurrentWorks" xml:space="preserve">
+    <value>Güncel işler</value>
+  </data>
+  <data name="MainPage_DoNotCloseAppDuringDownload" xml:space="preserve">
+    <value>Uygulamayı kapatmayın veya arka plana almayın! Bu indirme hatasız tamamlanmalıdır!</value>
+  </data>
+  <data name="MainPage_SendNow_Upper" xml:space="preserve">
+    <value>ŞİMDİ GÖNDER</value>
+  </data>
+  <data name="MainPage_CancelScan" xml:space="preserve">
+    <value>Taramayı iptal et</value>
+  </data>
+  <data name="MainPage_StartChecklistNowQuestion" xml:space="preserve">
+    <value>Kontrol listesi şimdi başlatılsın mı?</value>
+  </data>
+  <data name="MainPage_RestartNow_Upper" xml:space="preserve">
+    <value>ŞİMDİ YENİDEN BAŞLAT</value>
+  </data>
+  <data name="MainPage_SearchResultLimited30" xml:space="preserve">
+    <value>Mülk arama sonucu maksimum 30 mülk ile sınırlıdır</value>
+  </data>
+  <data name="MainPage_Cancel_Upper" xml:space="preserve">
+    <value>İPTAL</value>
+  </data>
+  <data name="MainPage_Next_Upper" xml:space="preserve">
+    <value>İLERİ</value>
+  </data>
+  <data name="MainPage_AndSave" xml:space="preserve">
+    <value>ve kaydet</value>
+  </data>
+  <data name="MainPage_Worker" xml:space="preserve">
+    <value>İşçi</value>
+  </data>
+  <data name="MainPage_DueTasks" xml:space="preserve">
+    <value>Gecikmiş görevler</value>
+  </data>
+  <data name="MainPage_AddedToQuestion" xml:space="preserve">
+    <value>Aşağıdaki soruya eklendi:</value>
+  </data>
+  <data name="MainPage_DataTranslating" xml:space="preserve">
+    <value>Veriler çevriliyor</value>
+  </data>
+  <data name="MainPage_CurrentTicket" xml:space="preserve">
+    <value>Güncel bilet</value>
+  </data>
+  <data name="MainPage_ToCurrentExecutions" xml:space="preserve">
+    <value>Güncel yürütmelere</value>
+  </data>
+  <data name="MainPage_Total" xml:space="preserve">
+    <value>Toplam</value>
+  </data>
+  <data name="MainPage_Counter" xml:space="preserve">
+    <value>Sayaç</value>
+  </data>
+  <data name="MainPage_Menu_Upper" xml:space="preserve">
+    <value>MENÜ</value>
+  </data>
+  <data name="MainPage_ScanObject" xml:space="preserve">
+    <value>Mülkü tara</value>
+  </data>
+  <data name="MainPage_SendToSupportFailed" xml:space="preserve">
+    <value>iPM-Cloud desteğine gönderme başarısız oldu!</value>
+  </data>
+  <data name="MainPage_ScanningAutomatic" xml:space="preserve">
+    <value>Tarama otomatik olarak gerçekleştirilir</value>
+  </data>
+  <data name="MainPage_TranslationColon" xml:space="preserve">
+    <value>ÇEVİRİ:</value>
+  </data>
+  <data name="MainPage_SearchObject" xml:space="preserve">
+    <value>Mülk ara:</value>
+  </data>
+  <data name="MainPage_OriginalObjectNotScanned" xml:space="preserve">
+    <value>Son yürütmeleri bitirmek için orijinal mülk taranmadı!</value>
+  </data>
+  <data name="MainPage_Signature" xml:space="preserve">
+    <value>İmza</value>
+  </data>
+  <data name="MainPage_OpenUploadsExist" xml:space="preserve">
+    <value>Açık yüklemeler var!</value>
+  </data>
+  <data name="MainPage_StartManualSync" xml:space="preserve">
+    <value>Manuel senkronizasyonu başlat</value>
+  </data>
+  <data name="MainPage_NoneAvailable" xml:space="preserve">
+    <value>Mevcut değil!</value>
+  </data>
+  <data name="MainPage_MyPlanListNotLoaded" xml:space="preserve">
+    <value>Plan listem: - Yüklenemedi!</value>
+  </data>
+  <data name="MainPage_RebookQuestion" xml:space="preserve">
+    <value>Yeniden rezerve edilsin mi?</value>
+  </data>
+  <data name="MainPage_Document" xml:space="preserve">
+    <value>Belgele</value>
+  </data>
+  <data name="Common_Back_Upper" xml:space="preserve">
+    <value>GERİ</value>
+  </data>
+  <data name="MainPage_GenericError_Title" xml:space="preserve">
+    <value>Hata!</value>
+  </data>
+  <data name="MainPage_GenericError_Message" xml:space="preserve">
+    <value>Bir hata oluştu! Sorunu analiz edebilmemiz için lütfen ayarlar üzerinden mobil LOG'u bize gönderin.</value>
+  </data>
+  <data name="MainPage_OpenWork_Title" xml:space="preserve">
+    <value>AÇIK İŞLER</value>
+  </data>
+  <data name="MainPage_ChecklistCannotBeEdited_Message" xml:space="preserve">
+    <value>Kontrol listesi düzenlenemiyor! Henüz açık işler aktif. Önce bunları bitirmelisiniz.</value>
+  </data>
+  <data name="MainPage_Checklist_Title" xml:space="preserve">
+    <value>KONTROL LİSTESİ</value>
+  </data>
+  <data name="MainPage_ChecklistInProgress_Message" xml:space="preserve">
+    <value>Bu kontrol listesi başlatılamıyor çünkü şu anda başka bir kontrol listesi yürütülüyor, önce onu bitirmelisiniz.</value>
+  </data>
+  <data name="MainPage_NotOnline_Title" xml:space="preserve">
+    <value>Çevrimiçi değilsiniz!</value>
+  </data>
+  <data name="MainPage_NotOnline_ChecklistMessage" xml:space="preserve">
+    <value>Kontrol listesini başlatmak için kontrol listesi verilerini indirmek üzere çevrimiçi olmanız gerekir!</value>
+  </data>
+  <data name="MainPage_ChecklistStartError_Title" xml:space="preserve">
+    <value>Kontrol listesi başlatma hatası!</value>
+  </data>
+  <data name="MainPage_ChecklistStartError_Message" xml:space="preserve">
+    <value>Kontrol listesi verileri indirilemedi! Lütfen ayarlara gidin ve mobil LOG'u bize gönderin. Sorunu analiz etmeye çalışacağız.</value>
+  </data>
+  <data name="MainPage_LimitReached_Title" xml:space="preserve">
+    <value>Sınıra ulaşıldı</value>
+  </data>
+  <data name="MainPage_MaxThreePhotos_Message" xml:space="preserve">
+    <value>Maksimum 3 fotoğrafa izin verilir</value>
+  </data>
+  <data name="MainPage_Error_Title" xml:space="preserve">
+    <value>Hata</value>
+  </data>
+  <data name="MainPage_PhotoNotCaptured_Message" xml:space="preserve">
+    <value>Fotoğraf çekilemedi.</value>
+  </data>
+  <data name="MainPage_CameraNotAvailable_Message" xml:space="preserve">
+    <value>Kamera mevcut değil</value>
+  </data>
+  <data name="MainPage_BackgroundDataUsage_Title" xml:space="preserve">
+    <value>Arka plan veri kullanımı</value>
+  </data>
+  <data name="MainPage_BackgroundDataUsage_Message" xml:space="preserve">
+    <value>iPM-Cloud için arka plan veri kullanımı devre dışı bırakıldı. Senkronizasyon ve bildirimlerin güvenilir çalışması için lütfen uygulama ayarlarında "Arka plan veri kullanımına izin ver" seçeneğini etkinleştirin.</value>
+  </data>
+  <data name="MainPage_OpenSettings" xml:space="preserve">
+    <value>Ayarları aç</value>
+  </data>
+  <data name="MainPage_Later" xml:space="preserve">
+    <value>Daha sonra</value>
+  </data>
+  <data name="MainPage_Hint_Title" xml:space="preserve">
+    <value>İpucu</value>
+  </data>
+  <data name="MainPage_DontAskAgainQuestion_Message" xml:space="preserve">
+    <value>Gelecekteki uygulama başlangıçlarında bu ayar hakkında tekrar hatırlatılmak istemiyor musunuz?</value>
+  </data>
+  <data name="MainPage_DontAskAgain" xml:space="preserve">
+    <value>Tekrar sorma</value>
+  </data>
+  <data name="MainPage_AskAgain" xml:space="preserve">
+    <value>Sormaya devam et</value>
+  </data>
+  <data name="MainPage_CameraPermissionDenied_Title" xml:space="preserve">
+    <value>Kamera erişimi reddedildi</value>
+  </data>
+  <data name="MainPage_CameraPermissionDenied_Message" xml:space="preserve">
+    <value>Lütfen ayarlarda kamera erişimine izin verin.</value>
+  </data>
+  <data name="MainPage_ScanError_Title" xml:space="preserve">
+    <value>Tarama hatası!</value>
+  </data>
+  <data name="MainPage_ScanError_Message" xml:space="preserve">
+    <value>QR kodu okunamadı.</value>
+  </data>
+  <data name="MainPage_SettingsNotLoaded_Message" xml:space="preserve">
+    <value>Ayarlar yüklenemedi.</value>
+  </data>
+  <data name="MainPage_QrNotRecognized_Title" xml:space="preserve">
+    <value>QR kodu tanınmadı!</value>
+  </data>
+  <data name="MainPage_QrWrongCompany_Message" xml:space="preserve">
+    <value>Bu QR kodu bir iPM-Cloud kodudur ama kayıtlı şirkete ait değildir! Lütfen tekrar deneyin veya merkez ofisinizle iletişime geçin.</value>
+  </data>
+  <data name="MainPage_QrNotUsable_Message" xml:space="preserve">
+    <value>Bu QR kodu kullanılamıyor. Lütfen tekrar deneyin.</value>
+  </data>
+  <data name="MainPage_UnexpectedError_Message" xml:space="preserve">
+    <value>Beklenmeyen bir hata oluştu.</value>
+  </data>
+  <data name="MainPage_TicketCloseError_Title" xml:space="preserve">
+    <value>Bilet kapatma hatası!</value>
+  </data>
+  <data name="MainPage_OpenWorkTicketStart_Message" xml:space="preserve">
+    <value>Şu anda henüz tamamlanmamış işler var. Bu nedenle bilet başlatılamıyor. Önce güncel işlerinizi bitirin!</value>
+  </data>
+  <data name="MainPage_TicketUpdateFailed_Title" xml:space="preserve">
+    <value>BİLET GÜNCELLEME BAŞARISIZ OLDU!</value>
+  </data>
+  <data name="MainPage_TicketUpdateFailed_Message" xml:space="preserve">
+    <value>Bilet güncellenemedi. Muhtemelen sinyaliniz/ağınız yok. Sinyalin olduğu bir bölgeye gidin ve bu bileti tekrar güncellemeyi deneyin.</value>
+  </data>
+  <data name="MainPage_NoTicketSelected_Message" xml:space="preserve">
+    <value>Bilet seçilmedi</value>
+  </data>
+  <data name="MainPage_MessageNotSent_Message" xml:space="preserve">
+    <value>Mesaj gönderilmedi</value>
+  </data>
+  <data name="MainPage_PermissionRequired_Title" xml:space="preserve">
+    <value>İzin gerekli</value>
+  </data>
+  <data name="MainPage_CameraPermissionDeniedSettings_Message" xml:space="preserve">
+    <value>Kamera erişimi reddedildi. Lütfen uygulama ayarlarında kamera iznini etkinleştirin.</value>
+  </data>
+  <data name="MainPage_NotAvailable_Title" xml:space="preserve">
+    <value>Mevcut değil</value>
+  </data>
+  <data name="MainPage_CameraNotAvailableOnDevice_Message" xml:space="preserve">
+    <value>Bu cihazda kamera mevcut değil</value>
+  </data>
+  <data name="MainPage_NotSupported_Title" xml:space="preserve">
+    <value>Desteklenmiyor</value>
+  </data>
+  <data name="MainPage_CameraNotSupported_Message" xml:space="preserve">
+    <value>Bu cihazda kamera desteklenmiyor</value>
+  </data>
+  <data name="MainPage_CameraPermissionNeeded_Message" xml:space="preserve">
+    <value>Kamera izni gerekli</value>
+  </data>
+  <data name="MainPage_PhotoCaptureFailed_Message" xml:space="preserve">
+    <value>Fotoğraf çekilemedi: {0}</value>
+  </data>
+  <data name="MainPage_PhotoPermissionDeniedSettings_Message" xml:space="preserve">
+    <value>Fotoğraf erişimi reddedildi. Lütfen uygulama ayarlarında fotoğraf iznini etkinleştirin.</value>
+  </data>
+  <data name="MainPage_GalleryNotSupported_Message" xml:space="preserve">
+    <value>Bu cihazda galeri desteklenmiyor</value>
+  </data>
+  <data name="MainPage_PhotoPermissionNeeded_Message" xml:space="preserve">
+    <value>Fotoğraf izni gerekli</value>
+  </data>
+  <data name="MainPage_PhotoPickFailed_Message" xml:space="preserve">
+    <value>Fotoğraf seçilemedi: {0}</value>
+  </data>
+  <data name="MainPage_ImageProcessingFailed_Message" xml:space="preserve">
+    <value>Görüntü işlenemedi: {0}</value>
+  </data>
+  <data name="MainPage_NotAllowed_Title" xml:space="preserve">
+    <value>İzin verilmiyor</value>
+  </data>
+  <data name="MainPage_OwnMessagesOnly_Message" xml:space="preserve">
+    <value>Yalnızca kendi mesajlarınızı silebilirsiniz</value>
+  </data>
+  <data name="MainPage_ConfirmDelete_Title" xml:space="preserve">
+    <value>Silmeyi onayla</value>
+  </data>
+  <data name="MainPage_ConfirmDeleteMessage_Message" xml:space="preserve">
+    <value>Bu mesajı gerçekten silmek istiyor musunuz?</value>
+  </data>
+  <data name="MainPage_Yes" xml:space="preserve">
+    <value>Evet</value>
+  </data>
+  <data name="MainPage_No" xml:space="preserve">
+    <value>Hayır</value>
+  </data>
+  <data name="MainPage_MessageDeleteFailedRetry_Message" xml:space="preserve">
+    <value>Mesaj silinemedi. Lütfen daha sonra tekrar deneyin.</value>
+  </data>
+  <data name="MainPage_MessageDeleteFailed_Message" xml:space="preserve">
+    <value>Mesaj silinemedi</value>
+  </data>
+  <data name="MainPage_ImagePreviewFailed_Message" xml:space="preserve">
+    <value>Görüntü önizlemesi gösterilemedi</value>
+  </data>
+  <data name="MainPage_TranslationError_Message" xml:space="preserve">
+    <value>Çeviri hatası: {0}</value>
+  </data>
+  <data name="MainPage_FetchNotPossible_Title" xml:space="preserve">
+    <value>Alınamıyor!</value>
+  </data>
+  <data name="MainPage_SelectObjectFirst_Message" xml:space="preserve">
+    <value>Pozisyonları yeniden rezerve etmek için lütfen önce bir mülk seçin.</value>
+  </data>
+  <data name="MainPage_ObjectHasNoOrders_Message" xml:space="preserve">
+    <value>Seçilen mülkte sipariş yok.</value>
+  </data>
+  <data name="MainPage_RebookOpenFailed_Message" xml:space="preserve">
+    <value>Yeniden rezervasyon açma hatası: {0}</value>
+  </data>
+  <data name="MainPage_NoObjectData_Message" xml:space="preserve">
+    <value>Mülk verisi yok. Lütfen bir mülk seçin.</value>
+  </data>
+  <data name="MainPage_NoOrdersAvailable_Message" xml:space="preserve">
+    <value>Sipariş yok.</value>
+  </data>
+  <data name="MainPage_RebookListLoadFailed_Message" xml:space="preserve">
+    <value>Yeniden rezervasyon listesi yükleme hatası: {0}</value>
+  </data>
+  <data name="MainPage_NoOrderSelected_Message" xml:space="preserve">
+    <value>Sipariş seçilmedi. Lütfen verileri yeniden yükleyin.</value>
+  </data>
+  <data name="MainPage_CategoriesLoadFailed_Message" xml:space="preserve">
+    <value>Kategoriler yüklenirken hata: {0}</value>
+  </data>
+  <data name="MainPage_InvalidCategorySelected_Message" xml:space="preserve">
+    <value>Geçersiz kategori seçildi.</value>
+  </data>
+  <data name="MainPage_CategorySelectFailed_Message" xml:space="preserve">
+    <value>Kategori seçme hatası: {0}</value>
+  </data>
+  <data name="MainPage_NoCategorySelected_Message" xml:space="preserve">
+    <value>Kategori seçilmedi.</value>
+  </data>
+  <data name="MainPage_PositionsLoadFailed_Message" xml:space="preserve">
+    <value>Pozisyonlar yüklenirken hata: {0}</value>
+  </data>
+  <data name="MainPage_ObjectCheckNotPossible_Title" xml:space="preserve">
+    <value>Mülk kontrolü mümkün değil!</value>
+  </data>
+  <data name="MainPage_MustGoOnlineError_Message" xml:space="preserve">
+    <value>HATA: Çevrimiçi olması gerekiyor ama olmuyor!</value>
+  </data>
+  <data name="MainPage_OnlineConnectionNotPossible_Message" xml:space="preserve">
+    <value>HATA: Çevrimiçi bağlantı mümkün değil!</value>
+  </data>
+  <data name="MainPage_TicketOrder_Title" xml:space="preserve">
+    <value>BİLET SİPARİŞİ!</value>
+  </data>
+  <data name="MainPage_TicketOrderLoadFailed_Message" xml:space="preserve">
+    <value>HATA: Çevrimiçi bağlantı mümkün değil!
+
+Bu bilet için siparişi yüklemek üzere mobil cihazınızla çevrimiçi olmayı deneyin.
+
+Ardından 'Yeniden yükle' düğmesine tekrar tıklayın.</value>
+  </data>
+  <data name="MainPage_Attention_Title" xml:space="preserve">
+    <value>DİKKAT!</value>
+  </data>
+  <data name="MainPage_WorkStillActive_SelectObject_Message" xml:space="preserve">
+    <value>Henüz tamamlanmamış işler aktif. Başka bir mülkü doğrudan seçmeden önce bunları bitirin.</value>
+  </data>
+  <data name="MainPage_WorkStillActive_SelectObjectOrChecklist_Message" xml:space="preserve">
+    <value>Henüz tamamlanmamış işler aktif. Başka bir mülkü doğrudan seçmeden veya kontrol listesini düzenlemeden önce bunları bitirin.</value>
+  </data>
+  <data name="MainPage_TotalQuestions_Format" xml:space="preserve">
+    <value>Toplam {0} soru</value>
+  </data>
+  <data name="MainPage_OnlyOptionalPositionsActive_Message" xml:space="preserve">
+    <value>Yalnızca isteğe bağlı pozisyonlar ve ürünler aktif!</value>
+  </data>
+  <data name="MainPage_OnlyPlannedPositionsActive_Message" xml:space="preserve">
+    <value>Yalnızca planlanan pozisyonlar ve ürünler aktif!</value>
+  </data>
+  <data name="MainPage_OnlyProductsSelectedSoFar_Message" xml:space="preserve">
+    <value>Şu ana kadar yalnızca ürünler seçildi!</value>
+  </data>
+  <data name="MainPage_MyPlan" xml:space="preserve">
+    <value>Planım</value>
+  </data>
+  <data name="MainPage_OtherPlanListNotLoaded_Message" xml:space="preserve">
+    <value>Diğer plan listesi: - Yüklenemedi!</value>
+  </data>
+  <data name="MainPage_Reload" xml:space="preserve">
+    <value>Yeniden yükle</value>
+  </data>
+  <data name="MainPage_Worker" xml:space="preserve">
+    <value>İşçi</value>
+  </data>
+  <data name="MainPage_MyPlanListNotLoadedYet_Message" xml:space="preserve">
+    <value>Plan listem: - Henüz yeniden yüklenemedi!</value>
+  </data>
+  <data name="MainPage_MyPlanListFromCache_Format" xml:space="preserve">
+    <value>Plan listem: ({0}) - Önbellekten alındı!</value>
+  </data>
+  <data name="MainPage_MyPlanListNoData_Message" xml:space="preserve">
+    <value>Plan listem: VERİ YOK!</value>
+  </data>
+  <data name="MainPage_PastOpen_Text" xml:space="preserve">
+    <value>Geçmiş
+Açık</value>
+  </data>
+  <data name="MainPage_TodayDone_Text" xml:space="preserve">
+    <value>Bugün
+Tamamlandı</value>
+  </data>
+  <data name="MainPage_Open_Text" xml:space="preserve">
+    <value>Açık</value>
+  </data>
+  <data name="MainPage_TodayOpen_Text" xml:space="preserve">
+    <value>Bugün
+Açık</value>
+  </data>
+  <data name="MainPage_OnDemand_Text" xml:space="preserve">
+    <value>Talep üzerine</value>
+  </data>
+  <data name="MainPage_TodayDone2_Text" xml:space="preserve">
+    <value>Bugün tamamlandı</value>
+  </data>
+  <data name="MainPage_Open2_Text" xml:space="preserve">
+    <value>Açık</value>
+  </data>
+  <data name="MainPage_InProgress_Text" xml:space="preserve">
+    <value>Devam ediyor</value>
+  </data>
+  <data name="MainPage_Paused_Text" xml:space="preserve">
+    <value>Duraklatıldı</value>
+  </data>
+  <data name="MainPage_ServiceCommentCombined_Format" xml:space="preserve">
+    <value>HİZMET: {0} 
+NOT: {1}</value>
+  </data>
+  <data name="MainPage_ShowAll_Text" xml:space="preserve">
+    <value>Tümünü göster</value>
+  </data>
+  <data name="MainPage_ConfirmRebookSelection_Message" xml:space="preserve">
+    <value>Seçiminizi şimdi yürütülmekte olan işe yeniden rezerve etmek istiyor musunuz?</value>
+  </data>
+  <data name="MainPage_EndWork_Title" xml:space="preserve">
+    <value>İşi bitir</value>
+  </data>
+  <data name="MainPage_ConfirmEndWork_Message" xml:space="preserve">
+    <value>Yürütülmekte olan işi gerçekten bitirmek istiyor musunuz?</value>
+  </data>
+  <data name="MainPage_EndNow_Upper" xml:space="preserve">
+    <value>ŞİMDİ BİTİR</value>
+  </data>
+  <data name="MainPage_PauseWork_Title" xml:space="preserve">
+    <value>İşi duraklat</value>
+  </data>
+  <data name="MainPage_ConfirmPauseWork_Message" xml:space="preserve">
+    <value>Yürütülmekte olan işi gerçekten duraklatmak istiyor musunuz?</value>
+  </data>
+  <data name="MainPage_PauseNow_Upper" xml:space="preserve">
+    <value>ŞİMDİ DURAKLAT</value>
+  </data>
+  <data name="MainPage_SearchCraftsman_Label" xml:space="preserve">
+    <value>Usta ara:</value>
+  </data>
+  <data name="MainPage_SearchObject_Label" xml:space="preserve">
+    <value>Mülk ara:</value>
+  </data>
+  <data name="MainPage_SyncProgress_Format" xml:space="preserve">
+    <value>SENKRONİZASYON (%{0})</value>
+  </data>
+  <data name="MainPage_Comment_Title" xml:space="preserve">
+    <value>Not</value>
+  </data>
+  <data name="MainPage_AddImages_Title" xml:space="preserve">
+    <value>Resim ekle</value>
+  </data>
+  <data name="MainPage_ShowMine_Text" xml:space="preserve">
+    <value>Benimkini göster</value>
+  </data>
+  <data name="MainPage_NoTickets_Text" xml:space="preserve">
+    <value>Bilet yok</value>
+  </data>
+  <data name="MainPage_ImportantInfo_Text" xml:space="preserve">
+    <value>Önemli bilgi</value>
+  </data>
+  <data name="MainPage_NoTitle_Text" xml:space="preserve">
+    <value>Başlıksız</value>
+  </data>
+  <data name="MainPage_NoInformation_Text" xml:space="preserve">
+    <value>Bilgi yok</value>
+  </data>
+  <data name="MainPage_Immediately_Text" xml:space="preserve">
+    <value>HEMEN</value>
+  </data>
+  <data name="MainPage_NoData_Text" xml:space="preserve">
+    <value>VERİ YOK</value>
+  </data>
+  <data name="MainPage_OrderNotFound_Format" xml:space="preserve">
+    <value>#{0} siparişi bulunamadı. Lütfen senkronize edin.</value>
+  </data>
+  <data name="MainPage_Order_Title" xml:space="preserve">
+    <value>SİPARİŞ</value>
+  </data>
+  <data name="MainPage_NoWork_Text" xml:space="preserve">
+    <value>İŞ YOK</value>
+  </data>
+  <data name="MainPage_NoCategoriesForOrder_Message" xml:space="preserve">
+    <value>Bu sipariş için kategori/iş yok.</value>
+  </data>
+  <data name="MainPage_Start_Label" xml:space="preserve">
+    <value>BAŞLANGIÇ: </value>
+  </data>
+  <data name="MainPage_End_Label" xml:space="preserve">
+    <value>BİTİŞ: </value>
+  </data>
+  <data name="MainPage_CountdownDays_Format" xml:space="preserve">
+    <value>({0} gün{1} içinde)</value>
+  </data>
+  <data name="MainPage_CountdownDaysPlural_Suffix" xml:space="preserve">
+    <value></value>
+  </data>
+  <data name="MainPage_CountdownHours_Format" xml:space="preserve">
+    <value>({0} saat içinde)</value>
+  </data>
+  <data name="MainPage_CountdownMinutes_Format" xml:space="preserve">
+    <value>({0} dakika içinde)</value>
+  </data>
+  <data name="MainPage_MyPlanList_Format" xml:space="preserve">
+    <value>Plan listem: {0}</value>
+  </data>
+  <data name="MainPage_OtherPlanList_Format" xml:space="preserve">
+    <value>Diğer plan listesi: {0}</value>
+  </data>
+  <data name="BuildingWSO_Select_Button" xml:space="preserve">
+    <value>Seç</value>
+  </data>
+  <data name="BuildingWSO_Objects_Label" xml:space="preserve">
+    <value>Mülkler: </value>
+  </data>
+  <data name="BuildingWSO_AsOf_Label" xml:space="preserve">
+    <value> - Beri: </value>
+  </data>
+  <data name="BuildingWSO_PermissionProblem_Title" xml:space="preserve">
+    <value>İzin sorunu!</value>
+  </data>
+  <data name="BuildingWSO_GPS_Title" xml:space="preserve">
+    <value>GPS</value>
+  </data>
+  <data name="BuildingWSO_CurrentPositionNotDetermined_Message" xml:space="preserve">
+    <value>Güncel konum belirlenemedi.</value>
+  </data>
+  <data name="SignatureModalPage_Clear_Label" xml:space="preserve">
+    <value>Temizle</value>
+  </data>
+  <data name="SignatureModalPage_Done_Upper" xml:space="preserve">
+    <value>TAMAM</value>
+  </data>
+  <data name="MainPage_Delete_Label" xml:space="preserve">
+    <value>Sil</value>
+  </data>
+  <data name="StartPage_ReadAndUnderstood_Upper" xml:space="preserve">
+    <value>OKUNDU VE ANLASILDI</value>
+  </data>
+  <data name="MainPage_Edit_Label" xml:space="preserve">
+    <value>Düzenle</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_NoImage_Message" xml:space="preserve">
+    <value>GÖrsel mevcut degil!</value>
+  </data>
+  <data name="NoticeModalPage_BemerkungColon_Label" xml:space="preserve">
+    <value>Not:</value>
+  </data>
+  <data name="DayOverPage_Title" xml:space="preserve">
+    <value>Mola / mesai sonu</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_Title" xml:space="preserve">
+    <value>Sayaç fotografi</value>
+  </data>
+  <data name="MainPage_OK_Label" xml:space="preserve">
+    <value>Tamam</value>
+  </data>
+  <data name="MainPage_SampleDate_Label" xml:space="preserve">
+    <value>Tarih: 28.04.2023</value>
+  </data>
+  <data name="DayOverPage_LastConfirmations_Message" xml:space="preserve">
+    <value>Son 20 mesai sonu onayiniz:</value>
+  </data>
+  <data name="MainPage_Accept_Label" xml:space="preserve">
+    <value>Kabul et</value>
+  </data>
+  <data name="DayOverPage_LastEntry_Prefix" xml:space="preserve">
+    <value>Son:</value>
+  </data>
+  <data name="ScanModalPage_Title" xml:space="preserve">
+    <value>QR kodu tara</value>
+  </data>
+  <data name="SignatureModalPage_Clear_Upper" xml:space="preserve">
+    <value>TEMIZLE</value>
+  </data>
+  <data name="NoticeModalPage_Stoermeldung_Title" xml:space="preserve">
+    <value>Ariza bildirimi</value>
+  </data>
+  <data name="MainPage_PriorityHigh_Label" xml:space="preserve">
+    <value>İncelik: YÖKSEK</value>
+  </data>
+  <data name="DayOverPage_FeierabendForToday_Label" xml:space="preserve">
+    <value>Bugün için mesaiyi bitir</value>
+  </data>
+  <data name="NoticeModalPage_AddCommentForArea_Message" xml:space="preserve">
+    <value>Seçilen alan için not ekle</value>
+  </data>
+  <data name="MainPage_NewMessages_Title" xml:space="preserve">
+    <value>Yeni mesajlar</value>
+  </data>
+  <data name="MainPage_Instruction_Label" xml:space="preserve">
+    <value>Talimat</value>
+  </data>
+  <data name="NoticeModalPage_InternalComment_Label" xml:space="preserve">
+    <value>Dahili not</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_Cancel_Label" xml:space="preserve">
+    <value>Iptal</value>
+  </data>
+  <data name="NoticeModalPage_AddNow_Upper" xml:space="preserve">
+    <value>SIMDI EKLE</value>
+  </data>
+  <data name="NoticeModalPage_MaxPhotosAllowed_Format" xml:space="preserve">
+    <value>En fazla {0} fotografa izin verilir</value>
+  </data>
+  <data name="MainPage_Reject_Label" xml:space="preserve">
+    <value>Reddet</value>
+  </data>
+  <data name="SignatureModalPage_Title" xml:space="preserve">
+    <value>Imza</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_TakePhoto_Title" xml:space="preserve">
+    <value>Sayacin fotografini çek</value>
+  </data>
+  <data name="MainPage_Reply_Label" xml:space="preserve">
+    <value>Yanitla</value>
+  </data>
+  <data name="MainPage_LoadCompletedServiceError_Message" xml:space="preserve">
+    <value>Tamamlanan hizmet yüklenirken hata olustu:</value>
+  </data>
+  <data name="NoticeModalPage_Intro_Message" xml:space="preserve">
+    <value>Nesne için bir bildirim olusturun. Galeriden veya kameranizdan fotograf ekleyin.</value>
+  </data>
+  <data name="DayOverPage_Back_Upper" xml:space="preserve">
+    <value>GERI</value>
+  </data>
+  <data name="ScanModalPage_CancelScan_Label" xml:space="preserve">
+    <value>Taramayi iptal et</value>
+  </data>
+  <data name="NoticeModalPage_ForPosition_Message" xml:space="preserve">
+    <value>Not asagidaki pozisyona eklenecek:</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_SendNow_Label" xml:space="preserve">
+    <value>Simdi gÖnder</value>
+  </data>
+  <data name="SignatureModalPage_Back_Upper" xml:space="preserve">
+    <value>GERI</value>
+  </data>
+  <data name="NoticeModalPage_MaxFiveImages_Message" xml:space="preserve">
+    <value>En fazla 5 gÖrsel</value>
+  </data>
+  <data name="DayOverPage_ConfirmInfo_Message" xml:space="preserve">
+    <value>Bununla çalisma sürenizi simdi durdurdugunuzu onaylarsiniz. Bu, zaman çizelgenizde bir son nokta olusturur. Bugün daha sonra tekrar çalismaya baslarsaniz, zaman çizelgenizde bir bosluk olusur.</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_Comment_Label" xml:space="preserve">
+    <value>Sayaç hakkinda not:</value>
+  </data>
+  <data name="ScanModalPage_Info_Message" xml:space="preserve">
+    <value>Uygulamaniza eklemek için sirketin QR kodunu tarayin.</value>
+  </data>
+  <data name="TicketPage_Title" xml:space="preserve">
+    <value>Biletler</value>
+  </data>
+  <data name="SignatureModalPage_PleaseSign_Label" xml:space="preserve">
+    <value>Lütfen imzalayin</value>
+  </data>
+  <data name="ObjektDataWSO_Standort_Prefix" xml:space="preserve">
+    <value>Konum: </value>
+  </data>
+  <data name="ObjektDataWSO_Eichjahr_Prefix" xml:space="preserve">
+    <value>Kalibrasyon yili: </value>
+  </data>
+  <data name="ObjektDataWSO_Zuletzt_Prefix" xml:space="preserve">
+    <value>Son:  </value>
+  </data>
+  <data name="ObjektDataWSO_Jahresendablesung_Label" xml:space="preserve">
+    <value>Yil sonu okumasi</value>
+  </data>
+  <data name="ObjektDataWSO_Ablesung_Label" xml:space="preserve">
+    <value>Okuma</value>
+  </data>
+  <data name="ObjektDataWSO_Erstablesung_Label" xml:space="preserve">
+    <value>Ilk okuma</value>
+  </data>
+  <data name="ObjektDataWSO_Zwischenstand_Label" xml:space="preserve">
+    <value>Ara okuma</value>
+  </data>
+  <data name="ObjektDataWSO_Zaehlerwechsel_Label" xml:space="preserve">
+    <value>Saya? degisimi</value>
+  </data>
+  <data name="ObjektDataWSO_Auffuellung_Label" xml:space="preserve">
+    <value>Doldurma</value>
+  </data>
+  <data name="ObjektDataWSO_MieterNutzerwechsel_Label" xml:space="preserve">
+    <value>Kiraci/kullanici degisimi</value>
+  </data>
+  <data name="ObjektDataWSO_Kontrolle_Label" xml:space="preserve">
+    <value>Kontrol</value>
+  </data>
+  <data name="ObjektDataWSO_JetztUebernehmen_Upper" xml:space="preserve">
+    <value>SIMDI UYGULA</value>
+  </data>
+  <data name="LeistungWSO_Direkterfassung_Prefix" xml:space="preserve">
+	<value>Dogrudan kayit: </value>
+  </data>
+  <data name="LeistungWSO_NotKnown_Text" xml:space="preserve">
+	<value>Bilinmiyor!</value>
+  </data>
+  <data name="LeistungWSO_Zuletzt_Prefix" xml:space="preserve">
+	<value> --- Son: </value>
+  </data>
+  <data name="LeistungWSO_Remove_Text" xml:space="preserve">
+	<value>Kaldir</value>
+  </data>
+  <data name="LeistungWSO_Count_Prefix" xml:space="preserve">
+	<value>Miktar (</value>
+  </data>
+  <data name="LeistungWSO_Count_Suffix" xml:space="preserve">
+	<value>):</value>
+  </data>
+  <data name="LeistungWSO_CountInputHint_Text" xml:space="preserve">
+	<value>Bitirirken miktari belirtin!</value>
+  </data>
+  <data name="LeistungWSO_OnDemand_Text" xml:space="preserve">
+	<value>Talep ?zerine!</value>
+  </data>
+  <data name="LeistungWSO_Change_Upper" xml:space="preserve">
+	<value>DEGISTIR</value>
+  </data>
+  <data name="LeistungWSO_NoPositionsInProgress_Text" xml:space="preserve">
+	<value>Devam eden pozisyon yok.</value>
+  </data>
+  <data name="LeistungWSO_NoOrder_Text" xml:space="preserve">
+	<value>Siparis: Siparis yok</value>
+  </data>
+  <data name="LeistungWSO_Order_Prefix" xml:space="preserve">
+	<value>Siparis: </value>
+  </data>
+  <data name="LeistungWSO_Category_Prefix" xml:space="preserve">
+	<value>Kategori: </value>
+  </data>
+  <data name="LeistungWSO_CountSimple_Prefix" xml:space="preserve">
+	<value>Miktar: </value>
+  </data>
+  <data name="LeistungWSO_CurrentlyInProgress_Text" xml:space="preserve">
+	<value>Su anda devam ediyor!</value>
+  </data>
+  <data name="LeistungWSO_Execution_Prefix" xml:space="preserve">
+	<value>Y?r?tme </value>
+  </data>
+  <data name="LeistungWSO_Optional_Suffix" xml:space="preserve">
+	<value> (Istege bagli)</value>
+  </data>
+  <data name="LeistungWSO_NotExecutedYet_Text" xml:space="preserve">
+	<value>Hen?z y?r?t?lmedi!</value>
+  </data>
+  <data name="LeistungWSO_Overdue_Prefix" xml:space="preserve">
+	<value>Gecikme (g?n): </value>
+  </data>
+  <data name="LeistungWSO_DueToday_Text" xml:space="preserve">
+	<value>Bug?n vadesi doluyor! </value>
+  </data>
+  <data name="LeistungWSO_DueInDays_Prefix" xml:space="preserve">
+	<value>Vade (g?n) </value>
+  </data>
+  <data name="KategorieWSO_NoCategorySync_Text" xml:space="preserve">
+	<value>Kategori yok - l?tfen manuel olarak senkronize edin!</value>
+  </data>
+  <data name="KategorieWSO_Direkterfassung_Text" xml:space="preserve">
+	<value>Dogrudan kayit</value>
+  </data>
+  <data name="KategorieWSO_Type_Prefix" xml:space="preserve">
+	<value>T?r: </value>
+  </data>
+  <data name="KategorieWSO_Season_Summer_Text" xml:space="preserve">
+	<value>Sezon: Yaz</value>
+  </data>
+  <data name="KategorieWSO_Season_Winter_Text" xml:space="preserve">
+	<value>Sezon: Kis</value>
+  </data>
+  <data name="KategorieWSO_Season_Custom_Text" xml:space="preserve">
+	<value>Sezon: ?zel</value>
+  </data>
+  <data name="WSO_OrderNumber_Prefix" xml:space="preserve">
+	<value>No.: </value>
+  </data>
+  <data name="AuftragWSO_Type_Prefix" xml:space="preserve">
+	<value>T?r: </value>
+  </data>
+  <data name="AuftragWSO_UpTo_Text" xml:space="preserve">
+	<value>kadar</value>
+  </data>
+  <data name="AuftragWSO_NoOrdersAvailable_Suffix" xml:space="preserve">
+	<value> :: Kullanilabilir siparis yok. Verileri senkronize edin.</value>
+  </data>
+  <data name="AuftragWSO_NoOrdersNoBuilding_Text" xml:space="preserve">
+	<value>Kullanilabilir nesne/siparis yok. Verileri senkronize edin.</value>
+  </data>
+  <data name="PersonWSO_Day_Label" xml:space="preserve">
+	<value>G?n</value>
+  </data>
+  <data name="PersonWSO_Times_Label" xml:space="preserve">
+	<value>Saatler</value>
+  </data>
+  <data name="PersonWSO_Pause_Label" xml:space="preserve">
+	<value>Mola</value>
+  </data>
+  <data name="Ticket_Priority_Low" xml:space="preserve">
+	<value>D?s?k</value>
+  </data>
+  <data name="Ticket_Priority_Normal" xml:space="preserve">
+	<value>Normal</value>
+  </data>
+  <data name="Ticket_Priority_High" xml:space="preserve">
+	<value>Y?ksek</value>
+  </data>
+  <data name="Ticket_Priority_Emergency" xml:space="preserve">
+	<value>ACIL DURUM</value>
+  </data>
+  <data name="Ticket_Start_Prefix" xml:space="preserve">
+	<value>BASLANGI?: </value>
+  </data>
+  <data name="Ticket_End_Prefix" xml:space="preserve">
+	<value>BITIS: </value>
+  </data>
+  <data name="PersonWSO_NoTimesRetrieved_Text" xml:space="preserve">
+	<value>Hi?bir saat alinamadi!</value>
+  </data>
+  <data name="MainPage_Pause" xml:space="preserve">
+	<value>DURAKLAT</value>
+  </data>
+  <data name="MainPage_FinishNow" xml:space="preserve">
+	<value>SIMDI BITIR</value>
+  </data>
+</root>

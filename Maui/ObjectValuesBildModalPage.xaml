@@ -3,6 +3,7 @@
     x:Class="iPMCloud.Mobile.ObjectValuesBildModalPage"
     xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
     xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:loc="clr-namespace:iPMCloud.Mobile.Services"
     xmlns:vo="clr-namespace:iPMCloud.Mobile.vo"
     BackgroundColor="#aa000000">
 
@@ -65,7 +66,7 @@
                         HorizontalOptions="Start"
                         HorizontalTextAlignment="Start"
                         LineBreakMode="TailTruncation"
-                        Text="ABBRECHEN"
+                        Text="{loc:Translate Key=Common_Cancel}"
                         TextColor="#3f94cd"
                         VerticalOptions="Center" />
                 </Grid>
@@ -77,7 +78,7 @@
                 HorizontalOptions="End"
                 HorizontalTextAlignment="End"
                 LineBreakMode="TailTruncation"
-                Text="Bild zum Zähler"
+                Text="{loc:Translate Key=ObjectValuesBildModalPage_Title}"
                 TextColor="#ffffff"
                 VerticalOptions="Center" />
         </Grid>
@@ -104,7 +105,7 @@
                 FontSize="24"
                 HorizontalOptions="Fill"
                 HorizontalTextAlignment="Start"
-                Text="Bild zum Zähler aufnehmen"
+                Text="{loc:Translate Key=ObjectValuesBildModalPage_TakePhoto_Title}"
                 TextColor="#ffffff"
                 VerticalOptions="Center" />
 
@@ -186,7 +187,7 @@
                     FontSize="12"
                     HorizontalOptions="Fill"
                     HorizontalTextAlignment="Start"
-                    Text="Bemerkung zum Zähler:"
+                    Text="{loc:Translate Key=ObjectValuesBildModalPage_Comment_Label}"
                     TextColor="#aaaaaa" />
                 <vo:CustomEditor
                     x:Name="editor_notice_bild"
@@ -210,7 +211,7 @@
                 HorizontalTextAlignment="Start"
                 IsVisible="True"
                 Opacity="0"
-                Text="Kein Bild vorhanden!"
+                Text="{loc:Translate Key=ObjectValuesBildModalPage_NoImage_Message}"
                 TextColor="#ff0000"
                 VerticalOptions="Center" />
 
@@ -236,7 +237,7 @@
                         FontSize="16"
                         HorizontalOptions="Fill"
                         HorizontalTextAlignment="Center"
-                        Text="Abbrechen"
+                        Text="{loc:Translate Key=ObjectValuesBildModalPage_Cancel_Label}"
                         TextColor="#ffffff" />
                 </HorizontalStackLayout>
                 <HorizontalStackLayout
@@ -253,7 +254,7 @@
                         FontSize="16"
                         HorizontalOptions="Fill"
                         HorizontalTextAlignment="Center"
-                        Text="Jetzt senden"
+                        Text="{loc:Translate Key=ObjectValuesBildModalPage_SendNow_Label}"
                         TextColor="#ffffff" />
                 </HorizontalStackLayout>
             </Grid>

@@ -70,7 +70,7 @@ namespace iPMCloud.Mobile.Views
                     {
                         new Label
                         {
-                            Text = "Zuletzt:   " + dt.ToString("dd.MM.yyyy") + "  -  " + dt.ToString("HH:mm"),
+                            Text = Services.LocalizationResourceManager.Instance["DayOverPage_LastEntry_Prefix"] + dt.ToString("dd.MM.yyyy") + "  -  " + dt.ToString("HH:mm"),
                             FontSize = 14,
                             Margin = new Thickness(0),
                             Padding = new Thickness(0),

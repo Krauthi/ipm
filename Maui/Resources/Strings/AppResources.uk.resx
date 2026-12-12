@@ -1,0 +1,1466 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<root>
+  <resheader name="resmimetype">
+	<value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+	<value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+	<value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+	<value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="OK" xml:space="preserve">
+	<value>OK</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+	<value>СКАСУВАТИ</value>
+  </data>
+  <data name="Login" xml:space="preserve">
+	<value>Увійти</value>
+  </data>
+  <data name="LoginButton" xml:space="preserve">
+	<value>УВІЙТИ</value>
+  </data>
+  <data name="Username" xml:space="preserve">
+	<value>Ім’я користувача:</value>
+  </data>
+  <data name="Password" xml:space="preserve">
+	<value>Пароль:</value>
+  </data>
+  <data name="RememberLogin" xml:space="preserve">
+	<value>Запам’ятати вхід</value>
+  </data>
+  <data name="StartPage_Title1" xml:space="preserve">
+	<value>Рішення</value>
+  </data>
+  <data name="StartPage_Title2" xml:space="preserve">
+	<value>для вашого підприємства</value>
+  </data>
+  <data name="RegisteredAt" xml:space="preserve">
+	<value>Зареєстровано в:</value>
+  </data>
+  <data name="AddCompany" xml:space="preserve">
+	<value>Додати підприємство</value>
+  </data>
+  <data name="AddAnotherCompany" xml:space="preserve">
+	<value>Додати ще одне підприємство</value>
+  </data>
+  <data name="SwitchCompany" xml:space="preserve">
+	<value>Змінити підприємство</value>
+  </data>
+  <data name="Settings_Language" xml:space="preserve">
+	<value>Мова</value>
+  </data>
+  <data name="Settings_Back" xml:space="preserve">
+	<value>НАЗАД</value>
+  </data>
+  <data name="Settings_Title" xml:space="preserve">
+	<value>Налаштування</value>
+  </data>
+  <data name="Settings_OpenUploads_Title" xml:space="preserve">
+	<value>Ще не передані дані</value>
+  </data>
+  <data name="Settings_Positionen" xml:space="preserve">
+	<value>Позиції: </value>
+  </data>
+  <data name="Settings_OpenUploads_Description" xml:space="preserve">
+	<value>Дані, які ще не передано через недостатнє покриття мережі, можна завантажити тут вручну.</value>
+  </data>
+  <data name="Settings_UploadNow" xml:space="preserve">
+	<value>ЗАВАНТАЖИТИ ЗАРАЗ</value>
+  </data>
+  <data name="Settings_NoOpenUploads" xml:space="preserve">
+	<value>Дані відсутні</value>
+  </data>
+  <data name="Settings_SyncInterval_Title" xml:space="preserve">
+	<value>Інтервал синхронізації</value>
+  </data>
+  <data name="Settings_SyncInterval_Description" xml:space="preserve">
+	<value>Самостійно встановіть інтервал синхронізації централізованих даних.</value>
+  </data>
+  <data name="Settings_Hours" xml:space="preserve">
+	<value>Години</value>
+  </data>
+  <data name="Settings_Translation_Title" xml:space="preserve">
+	<value>Переклад</value>
+  </data>
+  <data name="Settings_Translation_Description" xml:space="preserve">
+	<value>Перекладати назви категорій та описи послуг такою мовою:</value>
+  </data>
+  <data name="Settings_Translation_ControlledByBackend" xml:space="preserve">
+	<value>Мову визначено вашим головним офісом!</value>
+  </data>
+  <data name="Settings_SendLog_Title" xml:space="preserve">
+	<value>Надіслати журнали до служби підтримки</value>
+  </data>
+  <data name="Settings_SendLog_Description" xml:space="preserve">
+	<value>У разі виникнення проблеми ви можете надіслати нам журнали застосунку. Ці дані допоможуть нам проаналізувати проблеми та зробити мобільний застосунок стабільнішим для вас.</value>
+  </data>
+  <data name="Settings_SendLog_Now" xml:space="preserve">
+	<value>НАДІСЛАТИ ЗАРАЗ</value>
+  </data>
+  <data name="Settings_SendLog_IncludeCache" xml:space="preserve">
+	<value>Надіслати разом із даними кешу</value>
+  </data>
+  <data name="Settings_SendLog_ConfirmTitle" xml:space="preserve">
+	<value>Надіслати журнал до служби підтримки</value>
+  </data>
+  <data name="Settings_SendLog_ConfirmMessage" xml:space="preserve">
+	<value>Бажаєте зараз надіслати журнали до служби підтримки?</value>
+  </data>
+  <data name="Settings_SendLog_ConfirmAccept" xml:space="preserve">
+	<value>Надіслати</value>
+  </data>
+  <data name="Settings_SendLog_ConfirmCancel" xml:space="preserve">
+	<value>Скасувати</value>
+  </data>
+  <data name="Settings_SendLog_Error" xml:space="preserve">
+	<value>Помилка</value>
+  </data>
+  <data name="Settings_SendLog_ErrorMessage" xml:space="preserve">
+	<value>Не вдалося надіслати журнали.</value>
+  </data>
+  <data name="StartPage_LeftBlock" xml:space="preserve">
+	<value>Усе для обслуговування об’єктів&#13;
+Служби технічного обслуговування&#13;
+Догляд за нерухомістю&#13;
+Прибирання будівель&#13;
+Садівництво та озеленення&#13;
+Управління об’єктами&#13;
+Постачальники послуг&#13;
+та багато інших...</value>
+  </data>
+  <data name="StartPage_RightBlock" xml:space="preserve">
+	<value>Більше КОНТРОЛЮ&#13;
+швидкі ДІЇ&#13;
+менше ЗУСИЛЬ&#13;
+великий ЕФЕКТ&#13;
+краща ПРИСУТНІСТЬ&#13;
+усе в ОДНИХ РУКАХ&#13;
+і це ще далеко&#13;
+не ВСЕ...</value>
+  </data>
+  <data name="StartPage_ThankYouForInterest" xml:space="preserve">
+	<value>Дякуємо за ваш інтерес</value>
+  </data>
+  <data name="StartPage_AppUsageInfo" xml:space="preserve">
+	<value>Цей застосунок можна використовувати лише разом із нашим основним застосунком. Для користування потрібен QR-код підприємства, який ми надаємо лише учасникам iPM-Cloud.</value>
+  </data>
+  <data name="StartPage_LearnMore" xml:space="preserve">
+	<value>Дізнайтеся більше на www.iPM-Cloud.de</value>
+  </data>
+  <data name="StartPage_ScanQrCode" xml:space="preserve">
+	<value>Відскануйте свій QR-код зараз</value>
+  </data>
+  <data name="StartPage_MultipleCompanies" xml:space="preserve">
+	<value>Ви працюєте в кількох підприємствах</value>
+  </data>
+  <data name="StartPage_OpenUploadsWarning_Title" xml:space="preserve">
+	<value>Є незавантажені дані!</value>
+  </data>
+  <data name="StartPage_OpenUploadsWarning_Description" xml:space="preserve">
+	<value>Завантажте дані перед перемиканням!</value>
+  </data>
+  <data name="StartPage_SwitchCompany_Description1" xml:space="preserve">
+	<value>Виберіть зареєстроване підприємство, для якого бажаєте зараз працювати, або додайте ще одне.</value>
+  </data>
+  <data name="StartPage_SwitchCompany_Description2" xml:space="preserve">
+	<value>Перед перемиканням усі роботи мають бути завершені, а дані завантажені!</value>
+  </data>
+  <data name="StartPage_RegisteredCompaniesInApp" xml:space="preserve">
+	<value>Підприємства, вже зареєстровані у вашому застосунку</value>
+  </data>
+  <data name="StartPage_DataImport_Title" xml:space="preserve">
+	<value>Імпорт даних (одноразово)</value>
+  </data>
+  <data name="StartPage_DataImport_Description1" xml:space="preserve">
+	<value>Дані з попередньої версії переносяться до нової версії 3.x.x.</value>
+  </data>
+  <data name="StartPage_DataImport_Description2" xml:space="preserve">
+	<value>Зачекайте, поки дані буде перенесено.</value>
+  </data>
+  <data name="StartPage_PleaseWaitDoNotClose" xml:space="preserve">
+	<value>ЗАЧЕКАЙТЕ — НЕ ЗАКРИВАЙТЕ</value>
+  </data>
+  <data name="StartPage_MigrationWillUnlock" xml:space="preserve">
+	<value>Вікно стане доступним після завершення перенесення</value>
+  </data>
+  <data name="StartPage_GpsLocation_Title" xml:space="preserve">
+	<value>Місцезнаходження GPS</value>
+  </data>
+  <data name="StartPage_GpsLocation_Description" xml:space="preserve">
+	<value>Звертаємо вашу увагу, що цей застосунок отримує дані про місцезнаходження GPS і передає їх вашому підприємству.
+
+Дані GPS отримуються під час використання застосунку, а також у фоновому режимі, коли застосунок закритий або не використовується.
+
+Вашому підприємству ці дані потрібні для визначення можливості вашого залучення до термінових робіт поблизу.
+
+Дані GPS також допомагають вам прокласти маршрут до місця виконання завдання зі списку справ.
+
+Ці дані про місцезнаходження НЕ використовуються для реклами чи рекламних оголошень служби підтримки.</value>
+  </data>
+  <data name="StartPage_QrInvalid_Title" xml:space="preserve">
+	<value>Недійсний QR-код!</value>
+  </data>
+  <data name="StartPage_QrInvalid_RegisterCompany" xml:space="preserve">
+	<value>Цей QR-код не можна використовувати для реєстрації підприємства в застосунку iPM-Cloud.</value>
+  </data>
+  <data name="StartPage_QrInvalid_AddCompany" xml:space="preserve">
+	<value>Цей QR-код не можна використовувати для реєстрації додаткового підприємства в застосунку iPM-Cloud.</value>
+  </data>
+  <data name="StartPage_QrNotRecognized_Title" xml:space="preserve">
+	<value>QR-код не розпізнано!</value>
+  </data>
+  <data name="StartPage_QrNotRecognizedOrExists_Title" xml:space="preserve">
+	<value>QR-код не розпізнано або він уже існує!</value>
+  </data>
+  <data name="Common_OK" xml:space="preserve">
+	<value>OK</value>
+  </data>
+  <data name="Common_Cancel" xml:space="preserve">
+	<value>СКАСУВАТИ</value>
+  </data>
+  <data name="StartPage_RemoveCompany_Title" xml:space="preserve">
+	<value>Видалити підприємство?</value>
+  </data>
+  <data name="StartPage_RemoveCompany_Message" xml:space="preserve">
+	<value>
+
+Ви дійсно бажаєте видалити вибране підприємство зі свого застосунку?</value>
+  </data>
+  <data name="StartPage_RemoveCompany_Accept" xml:space="preserve">
+	<value>ВИДАЛИТИ ЗАРАЗ</value>
+  </data>
+  <data name="StartPage_NoInternet_Title" xml:space="preserve">
+	<value>НЕМАЄ ІНТЕРНЕТУ!</value>
+  </data>
+  <data name="StartPage_NoInternet_Message" xml:space="preserve">
+	<value>Для цієї дії потрібне підключення до Інтернету!</value>
+  </data>
+  <data name="StartPage_LoginError_Title" xml:space="preserve">
+	<value>ПОМИЛКА!</value>
+  </data>
+  <data name="StartPage_LoginError_Message" xml:space="preserve">
+	<value>Під час входу сталася помилка. Спробуйте ще раз!</value>
+  </data>
+  <data name="StartPage_AddCompany_Title" xml:space="preserve">
+	<value>Додати підприємство?</value>
+  </data>
+  <data name="StartPage_AddCompany_Message" xml:space="preserve">
+	<value>Ви дійсно бажаєте зареєструвати ще одне підприємство?
+
+Якщо зареєстровано кілька підприємств, ви можете вибрати, для якого працюєте зараз.
+
+Перед початком роботи в іншому зареєстрованому підприємстві необхідно завершити всі роботи та послуги в поточному.</value>
+  </data>
+  <data name="StartPage_DeleteRegistration_Title" xml:space="preserve">
+	<value>Видалити реєстрацію?</value>
+  </data>
+  <data name="StartPage_DeleteRegistration_Message" xml:space="preserve">
+	<value>Ви впевнені, що бажаєте видалити цю реєстрацію?
+
+</value>
+  </data>
+  <data name="StartPage_DeleteRegistration_Accept" xml:space="preserve">
+	<value>ВИДАЛИТИ ЗАРАЗ</value>
+  </data>
+  <data name="StartPage_LoginFailed_Title" xml:space="preserve">
+	<value>Вхід неможливий!</value>
+  </data>
+  <data name="StartPage_LoginFailed_MustGoOnline" xml:space="preserve">
+	<value>ПОМИЛКА: потрібне підключення до Інтернету, але воно недоступне!</value>
+  </data>
+  <data name="Common_Back" xml:space="preserve">
+	<value>Назад</value>
+  </data>
+  <data name="MainPage_TextColon" xml:space="preserve">
+	<value>Текст:</value>
+  </data>
+  <data name="MainPage_Orders" xml:space="preserve">
+	<value>Замовлення</value>
+  </data>
+  <data name="MainPage_LogFileSendFailedDetail" xml:space="preserve">
+	<value>Не вдалося надіслати файл журналу до служби підтримки iPM-Cloud. Перевірте підключення до Інтернету.</value>
+  </data>
+  <data name="MainPage_MyTimes" xml:space="preserve">
+	<value>Мій робочий час</value>
+  </data>
+  <data name="MainPage_Max3Images" xml:space="preserve">
+	<value>Максимум 3 зображення</value>
+  </data>
+  <data name="MainPage_Todos" xml:space="preserve">
+	<value>Завдання</value>
+  </data>
+  <data name="MainPage_FinishOpenExecutionsQuestion" xml:space="preserve">
+	<value>Бажаєте зараз завершити незакінчені роботи? </value>
+  </data>
+  <data name="MainPage_Checklists" xml:space="preserve">
+	<value>Контрольні списки</value>
+  </data>
+  <data name="MainPage_Synchronize" xml:space="preserve">
+	<value>Синхронізувати</value>
+  </data>
+  <data name="MainPage_ChoosePositions" xml:space="preserve">
+	<value>Вибрати позиції</value>
+  </data>
+  <data name="MainPage_Select" xml:space="preserve">
+	<value>Вибрати</value>
+  </data>
+  <data name="MainPage_ViewSelection" xml:space="preserve">
+	<value>Переглянути вибране</value>
+  </data>
+  <data name="MainPage_StayInNetworkRange" xml:space="preserve">
+	<value>Залишайтеся в зоні покриття мережі або Wi-Fi!</value>
+  </data>
+  <data name="MainPage_Since" xml:space="preserve">
+	<value>З</value>
+  </data>
+  <data name="MainPage_SelectPersonForPlannedWorks" xml:space="preserve">
+	<value>Виберіть працівника, заплановані роботи якого бажаєте переглянути:</value>
+  </data>
+  <data name="MainPage_PleaseMakeSelection" xml:space="preserve">
+	<value>Зробіть вибір!</value>
+  </data>
+  <data name="MainPage_EndOfWork" xml:space="preserve">
+	<value>Кінець робочого дня</value>
+  </data>
+  <data name="MainPage_Ticket_Upper" xml:space="preserve">
+	<value>ЗАЯВКА</value>
+  </data>
+  <data name="MainPage_All" xml:space="preserve">
+	<value>Усі</value>
+  </data>
+  <data name="MainPage_Paused" xml:space="preserve">
+	<value>Призупинено</value>
+  </data>
+  <data name="MainPage_Pause" xml:space="preserve">
+	<value>ПАУЗА</value>
+  </data>
+  <data name="MainPage_FinishNow" xml:space="preserve">
+	<value>ЗАВЕРШИТИ ЗАРАЗ</value>
+  </data>
+  <data name="MainPage_Apply_Upper" xml:space="preserve">
+	<value>ПІДТВЕРДИТИ</value>
+  </data>
+  <data name="MainPage_SettingsAndMore" xml:space="preserve">
+	<value>Налаштування та інше</value>
+  </data>
+  <data name="MainPage_BookNow_Upper" xml:space="preserve">
+	<value>ЗАРЕЄСТРУВАТИ ЗАРАЗ</value>
+  </data>
+  <data name="MainPage_AboutIpmCloud" xml:space="preserve">
+	<value>Про iPM-Cloud(c)</value>
+  </data>
+  <data name="MainPage_DecideWhatToDo" xml:space="preserve">
+	<value>Виберіть, що саме ви будете виконувати.</value>
+  </data>
+  <data name="MainPage_Finish_Upper" xml:space="preserve">
+	<value>ЗАВЕРШИТИ</value>
+  </data>
+  <data name="MainPage_SubmitChecklist" xml:space="preserve">
+	<value>Здати контрольний список</value>
+  </data>
+  <data name="MainPage_Login" xml:space="preserve">
+	<value>Вхід</value>
+  </data>
+  <data name="MainPage_Rebook" xml:space="preserve">
+	<value>Додаткова реєстрація</value>
+  </data>
+  <data name="MainPage_Done" xml:space="preserve">
+	<value>Виконано</value>
+  </data>
+  <data name="MainPage_Complete" xml:space="preserve">
+	<value>Виконати</value>
+  </data>
+  <data name="MainPage_ChooseCategory" xml:space="preserve">
+	<value>Вибрати категорію</value>
+  </data>
+  <data name="MainPage_AllMandatoryQuestionsRequired" xml:space="preserve">
+	<value>Необхідно відповісти на всі обов’язкові запитання!</value>
+  </data>
+  <data name="MainPage_MyBookedTimes" xml:space="preserve">
+	<value>Мій зареєстрований робочий час</value>
+  </data>
+  <data name="MainPage_More" xml:space="preserve">
+	<value>Інші</value>
+  </data>
+  <data name="MainPage_DeleteChecklistQuestion" xml:space="preserve">
+	<value>Видалити контрольний список?</value>
+  </data>
+  <data name="MainPage_AddPhotosFromGalleryOrCamera" xml:space="preserve">
+	<value>Додайте фотографії з галереї або безпосередньо з камери.</value>
+  </data>
+  <data name="MainPage_FinishExecutionsQuestion" xml:space="preserve">
+	<value>Ви дійсно бажаєте зараз завершити свої роботи?</value>
+  </data>
+  <data name="MainPage_Craftsman" xml:space="preserve">
+	<value>Майстри</value>
+  </data>
+  <data name="MainPage_SyncColon" xml:space="preserve">
+	<value>СИНХРОНІЗАЦІЯ:</value>
+  </data>
+  <data name="MainPage_MayTakeMinutesDoNotTurnOff" xml:space="preserve">
+	<value>Це може тривати кілька хвилин! Не вимикайте!</value>
+  </data>
+  <data name="MainPage_Document_Upper" xml:space="preserve">
+	<value>ЗАДОКУМЕНТУВАТИ</value>
+  </data>
+  <data name="MainPage_StartExecutionQuestion" xml:space="preserve">
+	<value>Ви дійсно бажаєте розпочати виконання вибраних робіт?</value>
+  </data>
+  <data name="MainPage_FinishTicket_Upper" xml:space="preserve">
+	<value>ЗАКРИТИ ЗАЯВКУ</value>
+  </data>
+  <data name="MainPage_Optional" xml:space="preserve">
+	<value>Необов’язкові</value>
+  </data>
+  <data name="MainPage_CurrentlyWorkingOn" xml:space="preserve">
+	<value>Ви зараз виконуєте це</value>
+  </data>
+  <data name="MainPage_ScanQrCode" xml:space="preserve">
+	<value>Зчитати QR-код</value>
+  </data>
+  <data name="MainPage_Last" xml:space="preserve">
+	<value>Останні</value>
+  </data>
+  <data name="MainPage_Settings" xml:space="preserve">
+	<value>Налаштування</value>
+  </data>
+  <data name="MainPage_Current" xml:space="preserve">
+	<value>Поточні</value>
+  </data>
+  <data name="MainPage_PointCameraAtQrCode" xml:space="preserve">
+	<value>Наведіть камеру на QR-код.</value>
+  </data>
+  <data name="MainPage_OpenPlural" xml:space="preserve">
+	<value>Невиконані</value>
+  </data>
+  <data name="MainPage_Monday" xml:space="preserve">
+	<value>Понеділок</value>
+  </data>
+  <data name="MainPage_DeleteNow_Upper" xml:space="preserve">
+	<value>ВИДАЛИТИ ЗАРАЗ</value>
+  </data>
+  <data name="MainPage_OnDemand" xml:space="preserve">
+	<value>За потреби</value>
+  </data>
+  <data name="MainPage_Positions" xml:space="preserve">
+	<value>Позиції</value>
+  </data>
+  <data name="MainPage_InProgress" xml:space="preserve">
+	<value>У роботі</value>
+  </data>
+  <data name="MainPage_BackToLogin" xml:space="preserve">
+	<value>Повернутися до входу</value>
+  </data>
+  <data name="MainPage_OpenDue" xml:space="preserve">
+	<value>Невиконані/термінові</value>
+  </data>
+  <data name="MainPage_Open" xml:space="preserve">
+	<value>Не виконано</value>
+  </data>
+  <data name="MainPage_SelectPerson" xml:space="preserve">
+	<value>Вибрати працівника</value>
+  </data>
+  <data name="MainPage_WorksServices" xml:space="preserve">
+	<value>Роботи/послуги</value>
+  </data>
+  <data name="MainPage_OpenExecutionsWarning" xml:space="preserve">
+	<value>У вас ще є незавершені роботи. Перед тим як залишити об’єкт, необхідно завершити всі відкриті позиції на цьому об’єкті!</value>
+  </data>
+  <data name="MainPage_MyTour" xml:space="preserve">
+	<value>Мій маршрут</value>
+  </data>
+  <data name="MainPage_EditChecklist" xml:space="preserve">
+	<value>Редагувати контрольний список</value>
+  </data>
+  <data name="MainPage_LastObject" xml:space="preserve">
+	<value>Останній об’єкт:</value>
+  </data>
+  <data name="MainPage_LeaveObject_Upper" xml:space="preserve">
+	<value>ЗАЛИШИТИ ОБ’ЄКТ</value>
+  </data>
+  <data name="MainPage_CounterReadings" xml:space="preserve">
+	<value>Показання лічильників</value>
+  </data>
+  <data name="MainPage_ControlTasks" xml:space="preserve">
+	<value>Контрольні завдання</value>
+  </data>
+  <data name="MainPage_Products" xml:space="preserve">
+	<value>Продукти</value>
+  </data>
+  <data name="MainPage_SendLogDataQuestion" xml:space="preserve">
+	<value>Ви надсилаєте журнали до служби підтримки iPM-Cloud для аналізу проблем. Дійсно бажаєте надіслати їх зараз?</value>
+  </data>
+  <data name="MainPage_Order_Upper" xml:space="preserve">
+	<value>ЗАМОВЛЕННЯ</value>
+  </data>
+  <data name="MainPage_FinishNowQuestion" xml:space="preserve">
+	<value>Завершити зараз?</value>
+  </data>
+  <data name="MainPage_OneMomentPlease" xml:space="preserve">
+	<value>Зачекайте хвилинку</value>
+  </data>
+  <data name="MainPage_AllAnswersLost" xml:space="preserve">
+	<value>Усі попередні відповіді буде втрачено!</value>
+  </data>
+  <data name="MainPage_ReadToday" xml:space="preserve">
+	<value>Зчитано сьогодні</value>
+  </data>
+  <data name="MainPage_FinishTicketQuestion" xml:space="preserve">
+	<value>Ви дійсно бажаєте закрити цю заявку?</value>
+  </data>
+  <data name="MainPage_PlannedTasks" xml:space="preserve">
+	<value>Заплановані завдання</value>
+  </data>
+  <data name="MainPage_Status0Of0" xml:space="preserve">
+	<value>СТАН: 0 з 0</value>
+  </data>
+  <data name="MainPage_PutOut_Upper" xml:space="preserve">
+	<value>ВИСТАВИТИ КОНТЕЙНЕРИ</value>
+  </data>
+  <data name="MainPage_TicketsTrailingSpace" xml:space="preserve">
+	<value>Заявки </value>
+  </data>
+  <data name="MainPage_ChecklistTimeTrackedInfo" xml:space="preserve">
+	<value>Після запуску контрольного списку також обліковується робочий час. Тому його слід виконати за один робочий цикл.</value>
+  </data>
+  <data name="MainPage_SendToSupport" xml:space="preserve">
+	<value>Надіслати до служби підтримки (iPM-Cloud)</value>
+  </data>
+  <data name="MainPage_Categories" xml:space="preserve">
+	<value>Категорії</value>
+  </data>
+  <data name="MainPage_Close_Upper" xml:space="preserve">
+	<value>ЗАКРИТИ</value>
+  </data>
+  <data name="MainPage_ChangeWastePosition_Upper" xml:space="preserve">
+	<value>ЗМІНИТИ РОЗТАШУВАННЯ КОНТЕЙНЕРІВ</value>
+  </data>
+  <data name="MainPage_DueWithin7Days" xml:space="preserve">
+	<value>Термін виконання протягом 7 днів</value>
+  </data>
+  <data name="MainPage_PutIn_Upper" xml:space="preserve">
+	<value>ПОВЕРНУТИ КОНТЕЙНЕРИ</value>
+  </data>
+  <data name="MainPage_EgWinterService" xml:space="preserve">
+	<value>Напр., зимове обслуговування</value>
+  </data>
+  <data name="MainPage_ChecklistColon" xml:space="preserve">
+	<value>Контрольний список:</value>
+  </data>
+  <data name="MainPage_PastOpen" xml:space="preserve">
+	<value>Прострочені невиконані</value>
+  </data>
+  <data name="MainPage_ObjectSelection" xml:space="preserve">
+	<value>Вибір об’єкта</value>
+  </data>
+  <data name="MainPage_Reload" xml:space="preserve">
+	<value>Оновити</value>
+  </data>
+  <data name="MainPage_StartNow_Upper" xml:space="preserve">
+	<value>РОЗПОЧАТИ ЗАРАЗ</value>
+  </data>
+  <data name="MainPage_CraftsmanListForObjects" xml:space="preserve">
+	<value>Список майстрів для об’єктів</value>
+  </data>
+  <data name="MainPage_Object" xml:space="preserve">
+	<value>Об’єкт</value>
+  </data>
+  <data name="MainPage_ToSelectedObject" xml:space="preserve">
+	<value>для вибраного об’єкта</value>
+  </data>
+  <data name="MainPage_SelectDay" xml:space="preserve">
+	<value>Вибрати день</value>
+  </data>
+  <data name="MainPage_SelectWorks" xml:space="preserve">
+	<value>Вибрати роботи</value>
+  </data>
+  <data name="MainPage_FinishNow_Upper" xml:space="preserve">
+	<value>ЗАВЕРШИТИ ЗАРАЗ</value>
+  </data>
+  <data name="MainPage_CorrectWastePosition" xml:space="preserve">
+	<value>Якщо розташування сміттєвих контейнерів відрізняється від очікуваного, ви можете виправити його тут.</value>
+  </data>
+  <data name="MainPage_EditChecklistNowQuestion" xml:space="preserve">
+	<value>Бажаєте зараз редагувати контрольний список?</value>
+  </data>
+  <data name="MainPage_PrivacyImprint" xml:space="preserve">
+	<value>GDPR та юридична інформація</value>
+  </data>
+  <data name="MainPage_AdditionalInformation" xml:space="preserve">
+	<value>Додаткова інформація</value>
+  </data>
+  <data name="MainPage_Description" xml:space="preserve">
+	<value>Опис</value>
+  </data>
+  <data name="MainPage_UploadBeforeCompanySwitch" xml:space="preserve">
+	<value>Завантажте дані перед зміною підприємства!</value>
+  </data>
+  <data name="MainPage_DataSyncing" xml:space="preserve">
+	<value>Дані синхронізуються</value>
+  </data>
+  <data name="MainPage_Done_Upper" xml:space="preserve">
+	<value>ГОТОВО</value>
+  </data>
+  <data name="MainPage_DoNotCloseWaitForSync" xml:space="preserve">
+	<value>Не закривайте, зачекайте завершення синхронізації.</value>
+  </data>
+  <data name="MainPage_CounterColon" xml:space="preserve">
+	<value>Лічильник:</value>
+  </data>
+  <data name="MainPage_RebookNow_Upper" xml:space="preserve">
+	<value>ДОДАТИ ДО ОБЛІКУ ЗАРАЗ</value>
+  </data>
+  <data name="MainPage_CompletedToday" xml:space="preserve">
+	<value>Виконані сьогодні</value>
+  </data>
+  <data name="MainPage_InfoNote" xml:space="preserve">
+	<value>До відома!</value>
+  </data>
+  <data name="MainPage_SyncFailed" xml:space="preserve">
+	<value>Помилка синхронізації!</value>
+  </data>
+  <data name="MainPage_ShowAll" xml:space="preserve">
+	<value>Показати всі</value>
+  </data>
+  <data name="MainPage_DirectBookWithoutScan_Upper" xml:space="preserve">
+	<value>ПРЯМА РЕЄСТРАЦІЯ БЕЗ СКАНУВАННЯ</value>
+  </data>
+  <data name="MainPage_CancelDeleteChecklistQuestion" xml:space="preserve">
+	<value>Ви дійсно бажаєте скасувати та видалити відкритий контрольний список?</value>
+  </data>
+  <data name="MainPage_BookDirectServiceInfo" xml:space="preserve">
+	<value>Тут можна зареєструвати послугу, для якої дозволено пряму реєстрацію без сканування входу та виходу на об’єкті.</value>
+  </data>
+  <data name="MainPage_YourSelection_Upper" xml:space="preserve">
+	<value>ВАШ ВИБІР</value>
+  </data>
+  <data name="MainPage_PhotoNote" xml:space="preserve">
+	<value>Фото/примітка</value>
+  </data>
+  <data name="MainPage_CurrentWorks" xml:space="preserve">
+	<value>Поточні роботи</value>
+  </data>
+  <data name="MainPage_DoNotCloseAppDuringDownload" xml:space="preserve">
+	<value>Не закривайте застосунок і не переводьте його у фоновий режим! Завантаження має завершитися без помилок!</value>
+  </data>
+  <data name="MainPage_SendNow_Upper" xml:space="preserve">
+	<value>НАДІСЛАТИ ЗАРАЗ</value>
+  </data>
+  <data name="MainPage_CancelScan" xml:space="preserve">
+	<value>Скасувати сканування</value>
+  </data>
+  <data name="MainPage_StartChecklistNowQuestion" xml:space="preserve">
+	<value>Розпочати контрольний список зараз?</value>
+  </data>
+  <data name="MainPage_RestartNow_Upper" xml:space="preserve">
+	<value>РОЗПОЧАТИ ЗНОВУ</value>
+  </data>
+  <data name="MainPage_SearchResultLimited30" xml:space="preserve">
+	<value>Результати пошуку обмежено 30 об’єктами</value>
+  </data>
+  <data name="MainPage_Cancel_Upper" xml:space="preserve">
+	<value>СКАСУВАТИ</value>
+  </data>
+  <data name="MainPage_Next_Upper" xml:space="preserve">
+	<value>ДАЛІ</value>
+  </data>
+  <data name="MainPage_AndSave" xml:space="preserve">
+	<value>і зберегти</value>
+  </data>
+  <data name="MainPage_Worker" xml:space="preserve">
+	<value>Працівник</value>
+  </data>
+  <data name="MainPage_DueTasks" xml:space="preserve">
+	<value>Завдання до виконання</value>
+  </data>
+  <data name="MainPage_AddedToQuestion" xml:space="preserve">
+	<value>Буде додано до такого запитання:</value>
+  </data>
+  <data name="MainPage_DataTranslating" xml:space="preserve">
+	<value>Дані перекладаються</value>
+  </data>
+  <data name="MainPage_CurrentTicket" xml:space="preserve">
+	<value>Поточна заявка</value>
+  </data>
+  <data name="MainPage_ToCurrentExecutions" xml:space="preserve">
+	<value>до поточних робіт</value>
+  </data>
+  <data name="MainPage_Total" xml:space="preserve">
+	<value>Усього</value>
+  </data>
+  <data name="MainPage_Counter" xml:space="preserve">
+	<value>Лічильник</value>
+  </data>
+  <data name="MainPage_Menu_Upper" xml:space="preserve">
+	<value>МЕНЮ</value>
+  </data>
+  <data name="MainPage_ScanObject" xml:space="preserve">
+	<value>Сканувати об’єкт</value>
+  </data>
+  <data name="MainPage_SendToSupportFailed" xml:space="preserve">
+	<value>Не вдалося надіслати дані до служби підтримки iPM-Cloud!</value>
+  </data>
+  <data name="MainPage_ScanningAutomatic" xml:space="preserve">
+	<value>Сканування відбувається автоматично</value>
+  </data>
+  <data name="MainPage_TranslationColon" xml:space="preserve">
+	<value>ПЕРЕКЛАД:</value>
+  </data>
+  <data name="MainPage_SearchObject" xml:space="preserve">
+	<value>Пошук об’єкта:</value>
+  </data>
+  <data name="MainPage_OriginalObjectNotScanned" xml:space="preserve">
+	<value>Для завершення останніх робіт відскановано не той об’єкт, на якому їх було розпочато!</value>
+  </data>
+  <data name="MainPage_Signature" xml:space="preserve">
+	<value>Підпис</value>
+  </data>
+  <data name="MainPage_OpenUploadsExist" xml:space="preserve">
+	<value>Є незавантажені дані!</value>
+  </data>
+  <data name="MainPage_StartManualSync" xml:space="preserve">
+	<value>Розпочати ручну синхронізацію</value>
+  </data>
+  <data name="MainPage_NoneAvailable" xml:space="preserve">
+	<value>Нічого немає!</value>
+  </data>
+  <data name="MainPage_MyPlanListNotLoaded" xml:space="preserve">
+	<value>Мій план: не завантажено!</value>
+  </data>
+  <data name="MainPage_RebookQuestion" xml:space="preserve">
+	<value>Додати до обліку?</value>
+  </data>
+  <data name="MainPage_Document" xml:space="preserve">
+	<value>Задокументувати</value>
+  </data>
+  <data name="Common_Back_Upper" xml:space="preserve">
+	<value>НАЗАД</value>
+  </data>
+  <data name="MainPage_GenericError_Title" xml:space="preserve">
+	<value>Помилка!</value>
+  </data>
+  <data name="MainPage_GenericError_Message" xml:space="preserve">
+	<value>Сталася помилка! Надішліть нам журнал мобільного застосунку через налаштування, щоб ми могли проаналізувати проблему.</value>
+  </data>
+  <data name="MainPage_OpenWork_Title" xml:space="preserve">
+	<value>НЕЗАВЕРШЕНІ РОБОТИ</value>
+  </data>
+  <data name="MainPage_ChecklistCannotBeEdited_Message" xml:space="preserve">
+	<value>Контрольний список неможливо редагувати! Ще є активні незавершені роботи. Спочатку завершіть їх.</value>
+  </data>
+  <data name="MainPage_Checklist_Title" xml:space="preserve">
+	<value>КОНТРОЛЬНИЙ СПИСОК</value>
+  </data>
+  <data name="MainPage_ChecklistInProgress_Message" xml:space="preserve">
+	<value>Цей контрольний список неможливо розпочати, оскільки ви ще працюєте з іншим контрольним списком. Спочатку завершіть його.</value>
+  </data>
+  <data name="MainPage_NotOnline_Title" xml:space="preserve">
+	<value>Ви не підключені до Інтернету!</value>
+  </data>
+  <data name="MainPage_NotOnline_ChecklistMessage" xml:space="preserve">
+	<value>Для запуску контрольного списку потрібне підключення до Інтернету, щоб завантажити його дані!</value>
+  </data>
+  <data name="MainPage_ChecklistStartError_Title" xml:space="preserve">
+	<value>Помилка запуску контрольного списку!</value>
+  </data>
+  <data name="MainPage_ChecklistStartError_Message" xml:space="preserve">
+	<value>Не вдалося завантажити дані контрольного списку! Перейдіть до налаштувань і надішліть нам журнал мобільного застосунку. Ми спробуємо проаналізувати проблему.</value>
+  </data>
+  <data name="MainPage_LimitReached_Title" xml:space="preserve">
+	<value>Досягнуто обмеження</value>
+  </data>
+  <data name="MainPage_MaxThreePhotos_Message" xml:space="preserve">
+	<value>Дозволено максимум 3 фото</value>
+  </data>
+  <data name="MainPage_Error_Title" xml:space="preserve">
+	<value>Помилка</value>
+  </data>
+  <data name="MainPage_PhotoNotCaptured_Message" xml:space="preserve">
+	<value>Не вдалося зробити фото.</value>
+  </data>
+  <data name="MainPage_CameraNotAvailable_Message" xml:space="preserve">
+	<value>Камера недоступна</value>
+  </data>
+  <data name="MainPage_BackgroundDataUsage_Title" xml:space="preserve">
+	<value>Використання даних у фоновому режимі</value>
+  </data>
+  <data name="MainPage_BackgroundDataUsage_Message" xml:space="preserve">
+	<value>Використання даних у фоновому режимі для iPM-Cloud вимкнено. Для надійної синхронізації та сповіщень увімкніть параметр «Дозволити використання даних у фоновому режимі» в налаштуваннях застосунку.</value>
+  </data>
+  <data name="MainPage_OpenSettings" xml:space="preserve">
+	<value>Відкрити налаштування</value>
+  </data>
+  <data name="MainPage_Later" xml:space="preserve">
+	<value>Пізніше</value>
+  </data>
+  <data name="MainPage_Hint_Title" xml:space="preserve">
+	<value>Примітка</value>
+  </data>
+  <data name="MainPage_DontAskAgainQuestion_Message" xml:space="preserve">
+	<value>Бажаєте більше не отримувати нагадування про це налаштування під час запуску застосунку?</value>
+  </data>
+  <data name="MainPage_DontAskAgain" xml:space="preserve">
+	<value>Більше не запитувати</value>
+  </data>
+  <data name="MainPage_AskAgain" xml:space="preserve">
+	<value>Продовжувати запитувати</value>
+  </data>
+  <data name="MainPage_CameraPermissionDenied_Title" xml:space="preserve">
+	<value>Доступ до камери заборонено</value>
+  </data>
+  <data name="MainPage_CameraPermissionDenied_Message" xml:space="preserve">
+	<value>Дозвольте доступ до камери в налаштуваннях.</value>
+  </data>
+  <data name="MainPage_ScanError_Title" xml:space="preserve">
+	<value>Помилка сканування!</value>
+  </data>
+  <data name="MainPage_ScanError_Message" xml:space="preserve">
+	<value>Не вдалося зчитати QR-код.</value>
+  </data>
+  <data name="MainPage_SettingsNotLoaded_Message" xml:space="preserve">
+	<value>Не вдалося завантажити налаштування.</value>
+  </data>
+  <data name="MainPage_QrNotRecognized_Title" xml:space="preserve">
+	<value>QR-код не розпізнано!</value>
+  </data>
+  <data name="MainPage_QrWrongCompany_Message" xml:space="preserve">
+	<value>Цей QR-код належить до iPM-Cloud, але не до зареєстрованого підприємства! Спробуйте ще раз або зверніться до головного офісу.</value>
+  </data>
+  <data name="MainPage_QrNotUsable_Message" xml:space="preserve">
+	<value>Цей QR-код не можна використовувати. Спробуйте ще раз.</value>
+  </data>
+  <data name="MainPage_UnexpectedError_Message" xml:space="preserve">
+	<value>Сталася неочікувана помилка.</value>
+  </data>
+  <data name="MainPage_TicketCloseError_Title" xml:space="preserve">
+	<value>Помилка закриття заявки!</value>
+  </data>
+  <data name="MainPage_OpenWorkTicketStart_Message" xml:space="preserve">
+	<value>Ще є активні роботи. Заявку неможливо розпочати. Спочатку завершіть поточні роботи!</value>
+  </data>
+  <data name="MainPage_TicketUpdateFailed_Title" xml:space="preserve">
+	<value>НЕ ВДАЛОСЯ ОНОВИТИ ЗАЯВКУ!</value>
+  </data>
+  <data name="MainPage_TicketUpdateFailed_Message" xml:space="preserve">
+	<value>Не вдалося оновити заявку. Ймовірно, немає сигналу мережі. Перейдіть у зону покриття та спробуйте оновити заявку ще раз.</value>
+  </data>
+  <data name="MainPage_NoTicketSelected_Message" xml:space="preserve">
+	<value>Заявку не вибрано</value>
+  </data>
+  <data name="MainPage_MessageNotSent_Message" xml:space="preserve">
+	<value>Не вдалося надіслати повідомлення</value>
+  </data>
+  <data name="MainPage_PermissionRequired_Title" xml:space="preserve">
+	<value>Потрібен дозвіл</value>
+  </data>
+  <data name="MainPage_CameraPermissionDeniedSettings_Message" xml:space="preserve">
+	<value>Доступ до камери заборонено. Надайте дозвіл на використання камери в налаштуваннях застосунку.</value>
+  </data>
+  <data name="MainPage_NotAvailable_Title" xml:space="preserve">
+	<value>Недоступно</value>
+  </data>
+  <data name="MainPage_CameraNotAvailableOnDevice_Message" xml:space="preserve">
+	<value>Камера недоступна на цьому пристрої</value>
+  </data>
+  <data name="MainPage_NotSupported_Title" xml:space="preserve">
+	<value>Не підтримується</value>
+  </data>
+  <data name="MainPage_CameraNotSupported_Message" xml:space="preserve">
+	<value>Камера не підтримується на цьому пристрої</value>
+  </data>
+  <data name="MainPage_CameraPermissionNeeded_Message" xml:space="preserve">
+	<value>Потрібен дозвіл на використання камери</value>
+  </data>
+  <data name="MainPage_PhotoCaptureFailed_Message" xml:space="preserve">
+	<value>Не вдалося зробити фото: {0}</value>
+  </data>
+  <data name="MainPage_PhotoPermissionDeniedSettings_Message" xml:space="preserve">
+	<value>Доступ до фотографій заборонено. Надайте дозвіл у налаштуваннях застосунку.</value>
+  </data>
+  <data name="MainPage_GalleryNotSupported_Message" xml:space="preserve">
+	<value>Галерея не підтримується на цьому пристрої</value>
+  </data>
+  <data name="MainPage_PhotoPermissionNeeded_Message" xml:space="preserve">
+	<value>Потрібен дозвіл на доступ до фотографій</value>
+  </data>
+  <data name="MainPage_PhotoPickFailed_Message" xml:space="preserve">
+	<value>Не вдалося вибрати фото: {0}</value>
+  </data>
+  <data name="MainPage_ImageProcessingFailed_Message" xml:space="preserve">
+	<value>Не вдалося обробити зображення: {0}</value>
+  </data>
+  <data name="MainPage_NotAllowed_Title" xml:space="preserve">
+	<value>Не дозволено</value>
+  </data>
+  <data name="MainPage_OwnMessagesOnly_Message" xml:space="preserve">
+	<value>Ви можете видаляти лише власні повідомлення</value>
+  </data>
+  <data name="MainPage_ConfirmDelete_Title" xml:space="preserve">
+	<value>Підтвердити видалення</value>
+  </data>
+  <data name="MainPage_ConfirmDeleteMessage_Message" xml:space="preserve">
+	<value>Ви дійсно бажаєте видалити це повідомлення?</value>
+  </data>
+  <data name="MainPage_Yes" xml:space="preserve">
+	<value>Так</value>
+  </data>
+  <data name="MainPage_No" xml:space="preserve">
+	<value>Ні</value>
+  </data>
+  <data name="MainPage_MessageDeleteFailedRetry_Message" xml:space="preserve">
+	<value>Не вдалося видалити повідомлення. Спробуйте пізніше.</value>
+  </data>
+  <data name="MainPage_MessageDeleteFailed_Message" xml:space="preserve">
+	<value>Не вдалося видалити повідомлення</value>
+  </data>
+  <data name="MainPage_ImagePreviewFailed_Message" xml:space="preserve">
+	<value>Не вдалося показати попередній перегляд зображення</value>
+  </data>
+  <data name="MainPage_TranslationError_Message" xml:space="preserve">
+	<value>Помилка перекладу: {0}</value>
+  </data>
+  <data name="MainPage_FetchNotPossible_Title" xml:space="preserve">
+	<value>Отримання даних неможливе!</value>
+  </data>
+  <data name="MainPage_SelectObjectFirst_Message" xml:space="preserve">
+	<value>Спочатку виберіть об’єкт, щоб додати позиції до обліку.</value>
+  </data>
+  <data name="MainPage_ObjectHasNoOrders_Message" xml:space="preserve">
+	<value>Вибраний об’єкт не має замовлень.</value>
+  </data>
+  <data name="MainPage_RebookOpenFailed_Message" xml:space="preserve">
+	<value>Помилка відкриття додаткової реєстрації: {0}</value>
+  </data>
+  <data name="MainPage_NoObjectData_Message" xml:space="preserve">
+	<value>Дані об’єкта недоступні. Виберіть об’єкт.</value>
+  </data>
+  <data name="MainPage_NoOrdersAvailable_Message" xml:space="preserve">
+	<value>Немає доступних замовлень.</value>
+  </data>
+  <data name="MainPage_RebookListLoadFailed_Message" xml:space="preserve">
+	<value>Помилка завантаження списку додаткової реєстрації: {0}</value>
+  </data>
+  <data name="MainPage_NoOrderSelected_Message" xml:space="preserve">
+	<value>Замовлення не вибрано. Оновіть дані.</value>
+  </data>
+  <data name="MainPage_CategoriesLoadFailed_Message" xml:space="preserve">
+	<value>Помилка завантаження категорій: {0}</value>
+  </data>
+  <data name="MainPage_InvalidCategorySelected_Message" xml:space="preserve">
+	<value>Вибрано недійсну категорію.</value>
+  </data>
+  <data name="MainPage_CategorySelectFailed_Message" xml:space="preserve">
+	<value>Помилка вибору категорії: {0}</value>
+  </data>
+  <data name="MainPage_NoCategorySelected_Message" xml:space="preserve">
+	<value>Категорію не вибрано.</value>
+  </data>
+  <data name="MainPage_PositionsLoadFailed_Message" xml:space="preserve">
+	<value>Помилка завантаження позицій: {0}</value>
+  </data>
+  <data name="MainPage_ObjectCheckNotPossible_Title" xml:space="preserve">
+	<value>Перевірка об’єкта неможлива!</value>
+  </data>
+  <data name="MainPage_MustGoOnlineError_Message" xml:space="preserve">
+	<value>ПОМИЛКА: потрібне підключення до Інтернету, але воно недоступне!</value>
+  </data>
+  <data name="MainPage_OnlineConnectionNotPossible_Message" xml:space="preserve">
+	<value>ПОМИЛКА: підключення до Інтернету неможливе!</value>
+  </data>
+  <data name="MainPage_TicketOrder_Title" xml:space="preserve">
+	<value>ЗАМОВЛЕННЯ ЗА ЗАЯВКОЮ!</value>
+  </data>
+  <data name="MainPage_TicketOrderLoadFailed_Message" xml:space="preserve">
+	<value>ПОМИЛКА: підключення до Інтернету неможливе!&#13;
+&#13;
+Підключіть мобільний пристрій до мережі, щоб завантажити замовлення для цієї заявки.&#13;
+&#13;
+Потім знову натисніть «Оновити».</value>
+  </data>
+  <data name="MainPage_Attention_Title" xml:space="preserve">
+	<value>УВАГА!</value>
+  </data>
+  <data name="MainPage_WorkStillActive_SelectObject_Message" xml:space="preserve">
+	<value>Ще є активні незавершені роботи. Спочатку завершіть їх, перш ніж вибрати інший об’єкт.</value>
+  </data>
+  <data name="MainPage_WorkStillActive_SelectObjectOrChecklist_Message" xml:space="preserve">
+	<value>Ще є активні незавершені роботи. Спочатку завершіть їх, перш ніж вибрати інший об’єкт або редагувати контрольний список.</value>
+  </data>
+  <data name="MainPage_TotalQuestions_Format" xml:space="preserve">
+	<value>Усього запитань: {0}</value>
+  </data>
+  <data name="MainPage_OnlyOptionalPositionsActive_Message" xml:space="preserve">
+	<value>Активні лише необов’язкові позиції та продукти!</value>
+  </data>
+  <data name="MainPage_OnlyPlannedPositionsActive_Message" xml:space="preserve">
+	<value>Активні лише заплановані позиції та продукти!</value>
+  </data>
+  <data name="MainPage_OnlyProductsSelectedSoFar_Message" xml:space="preserve">
+	<value>Поки що вибрано лише продукти!</value>
+  </data>
+  <data name="MainPage_MyPlan" xml:space="preserve">
+	<value>Мій план</value>
+  </data>
+  <data name="MainPage_OtherPlanListNotLoaded_Message" xml:space="preserve">
+	<value>Інший план: не вдалося завантажити!</value>
+  </data>
+  <data name="MainPage_Reload" xml:space="preserve">
+	<value>Оновити</value>
+  </data>
+  <data name="MainPage_Worker" xml:space="preserve">
+	<value>Працівник</value>
+  </data>
+  <data name="MainPage_MyPlanListNotLoadedYet_Message" xml:space="preserve">
+	<value>Мій план: ще не вдалося оновити!</value>
+  </data>
+  <data name="MainPage_MyPlanListFromCache_Format" xml:space="preserve">
+	<value>Мій план: ({0}) — отримано з кешу!</value>
+  </data>
+  <data name="MainPage_MyPlanListNoData_Message" xml:space="preserve">
+	<value>Мій план: НЕМАЄ ДАНИХ!</value>
+  </data>
+  <data name="MainPage_PastOpen_Text" xml:space="preserve">
+	<value>Прострочені&#13;
+невиконані</value>
+  </data>
+  <data name="MainPage_TodayDone_Text" xml:space="preserve">
+	<value>Сьогодні&#13;
+виконано</value>
+  </data>
+  <data name="MainPage_Open_Text" xml:space="preserve">
+	<value>Не виконано</value>
+  </data>
+  <data name="MainPage_TodayOpen_Text" xml:space="preserve">
+	<value>Сьогодні&#13;
+не виконано</value>
+  </data>
+  <data name="MainPage_OnDemand_Text" xml:space="preserve">
+	<value>За потреби</value>
+  </data>
+  <data name="MainPage_TodayDone2_Text" xml:space="preserve">
+	<value>Виконані сьогодні</value>
+  </data>
+  <data name="MainPage_Open2_Text" xml:space="preserve">
+	<value>Невиконані</value>
+  </data>
+  <data name="MainPage_InProgress_Text" xml:space="preserve">
+	<value>У роботі</value>
+  </data>
+  <data name="MainPage_Paused_Text" xml:space="preserve">
+	<value>Призупинено</value>
+  </data>
+  <data name="MainPage_ServiceCommentCombined_Format" xml:space="preserve">
+	<value>ПОСЛУГА: {0}&#13;
+ПРИМІТКА: {1}</value>
+  </data>
+  <data name="MainPage_ShowAll_Text" xml:space="preserve">
+	<value>Показати всі</value>
+  </data>
+  <data name="MainPage_ConfirmRebookSelection_Message" xml:space="preserve">
+	<value>Ви дійсно бажаєте додати вибране до поточної роботи?</value>
+  </data>
+  <data name="MainPage_EndWork_Title" xml:space="preserve">
+	<value>Завершити роботу</value>
+  </data>
+  <data name="MainPage_ConfirmEndWork_Message" xml:space="preserve">
+	<value>Ви дійсно бажаєте завершити поточну роботу?</value>
+  </data>
+  <data name="MainPage_EndNow_Upper" xml:space="preserve">
+	<value>ЗАВЕРШИТИ ЗАРАЗ</value>
+  </data>
+  <data name="MainPage_PauseWork_Title" xml:space="preserve">
+	<value>Призупинити роботу</value>
+  </data>
+  <data name="MainPage_ConfirmPauseWork_Message" xml:space="preserve">
+	<value>Ви дійсно бажаєте призупинити поточну роботу?</value>
+  </data>
+  <data name="MainPage_PauseNow_Upper" xml:space="preserve">
+	<value>ПРИЗУПИНИТИ ЗАРАЗ</value>
+  </data>
+  <data name="MainPage_SearchCraftsman_Label" xml:space="preserve">
+	<value>Пошук майстра:</value>
+  </data>
+  <data name="MainPage_SearchObject_Label" xml:space="preserve">
+	<value>Пошук об’єкта:</value>
+  </data>
+  <data name="MainPage_SyncProgress_Format" xml:space="preserve">
+	<value>СИНХРОНІЗАЦІЯ ({0}%)</value>
+  </data>
+  <data name="MainPage_Comment_Title" xml:space="preserve">
+	<value>Примітка</value>
+  </data>
+  <data name="MainPage_AddImages_Title" xml:space="preserve">
+	<value>Додати зображення</value>
+  </data>
+  <data name="MainPage_ShowMine_Text" xml:space="preserve">
+	<value>Показати мої</value>
+  </data>
+  <data name="MainPage_NoTickets_Text" xml:space="preserve">
+	<value>Немає заявок</value>
+  </data>
+  <data name="MainPage_ImportantInfo_Text" xml:space="preserve">
+	<value>Важлива інформація</value>
+  </data>
+  <data name="MainPage_NoTitle_Text" xml:space="preserve">
+	<value>Без назви</value>
+  </data>
+  <data name="MainPage_NoInformation_Text" xml:space="preserve">
+	<value>Без даних</value>
+  </data>
+  <data name="MainPage_Immediately_Text" xml:space="preserve">
+	<value>НЕГАЙНО</value>
+  </data>
+  <data name="MainPage_NoData_Text" xml:space="preserve">
+	<value>НЕМАЄ ДАНИХ</value>
+  </data>
+  <data name="MainPage_OrderNotFound_Format" xml:space="preserve">
+	<value>Замовлення №{0} не знайдено. Виконайте синхронізацію.</value>
+  </data>
+  <data name="MainPage_Order_Title" xml:space="preserve">
+	<value>ЗАМОВЛЕННЯ</value>
+  </data>
+  <data name="MainPage_NoWork_Text" xml:space="preserve">
+	<value>НЕМАЄ РОБІТ</value>
+  </data>
+  <data name="MainPage_NoCategoriesForOrder_Message" xml:space="preserve">
+	<value>Для цього замовлення немає категорій/робіт.</value>
+  </data>
+  <data name="MainPage_Start_Label" xml:space="preserve">
+	<value>ПОЧАТОК: </value>
+  </data>
+  <data name="MainPage_End_Label" xml:space="preserve">
+	<value>КІНЕЦЬ: </value>
+  </data>
+  <data name="MainPage_CountdownDays_Format" xml:space="preserve">
+	<value>(через {0} дн.{1})</value>
+  </data>
+  <data name="MainPage_CountdownDaysPlural_Suffix" xml:space="preserve">
+	<value></value>
+  </data>
+  <data name="MainPage_CountdownHours_Format" xml:space="preserve">
+	<value>(через {0} год.)</value>
+  </data>
+  <data name="MainPage_CountdownMinutes_Format" xml:space="preserve">
+	<value>(через {0} хв.)</value>
+  </data>
+  <data name="MainPage_MyPlanList_Format" xml:space="preserve">
+	<value>Мій план: {0}</value>
+  </data>
+  <data name="MainPage_OtherPlanList_Format" xml:space="preserve">
+	<value>Інший план: {0}</value>
+  </data>
+  <data name="BuildingWSO_Select_Button" xml:space="preserve">
+	<value>Вибрати</value>
+  </data>
+  <data name="BuildingWSO_Objects_Label" xml:space="preserve">
+	<value>Об’єкти: </value>
+  </data>
+  <data name="BuildingWSO_AsOf_Label" xml:space="preserve">
+	<value> — станом на: </value>
+  </data>
+  <data name="BuildingWSO_PermissionProblem_Title" xml:space="preserve">
+	<value>Проблема з дозволами!</value>
+  </data>
+  <data name="BuildingWSO_GPS_Title" xml:space="preserve">
+	<value>GPS</value>
+  </data>
+  <data name="BuildingWSO_CurrentPositionNotDetermined_Message" xml:space="preserve">
+	<value>Не вдалося визначити поточне місцезнаходження.</value>
+  </data>
+  <data name="NoticeModalPage_Stoermeldung_Title" xml:space="preserve">
+	<value>Повідомлення про несправність</value>
+  </data>
+  <data name="NoticeModalPage_Intro_Message" xml:space="preserve">
+	<value>Створіть повідомлення щодо об’єкта. Додайте фото з галереї або камери.</value>
+  </data>
+  <data name="NoticeModalPage_ForPosition_Message" xml:space="preserve">
+	<value>Примітку буде додано до такої позиції:</value>
+  </data>
+  <data name="NoticeModalPage_BemerkungColon_Label" xml:space="preserve">
+	<value>Примітка:</value>
+  </data>
+  <data name="NoticeModalPage_InternalComment_Label" xml:space="preserve">
+	<value>Внутрішня примітка</value>
+  </data>
+  <data name="NoticeModalPage_MaxFiveImages_Message" xml:space="preserve">
+	<value>Максимум 5 зображень</value>
+  </data>
+  <data name="NoticeModalPage_AddNow_Upper" xml:space="preserve">
+	<value>ДОДАТИ ЗАРАЗ</value>
+  </data>
+  <data name="NoticeModalPage_AddCommentForArea_Message" xml:space="preserve">
+	<value>Додати примітку до вибраної області</value>
+  </data>
+  <data name="NoticeModalPage_MaxPhotosAllowed_Format" xml:space="preserve">
+	<value>Дозволено максимум {0} фото</value>
+  </data>
+  <data name="DayOverPage_Back_Upper" xml:space="preserve">
+	<value>НАЗАД</value>
+  </data>
+  <data name="DayOverPage_Title" xml:space="preserve">
+	<value>Перерва/кінець робочого дня</value>
+  </data>
+  <data name="DayOverPage_ConfirmInfo_Message" xml:space="preserve">
+	<value>Цим ви підтверджуєте, що зараз припиняєте облік робочого часу. Це позначає кінець періоду роботи. Якщо ви знову розпочнете роботу сьогодні, в обліку робочого часу утвориться проміжок.</value>
+  </data>
+  <data name="DayOverPage_FeierabendForToday_Label" xml:space="preserve">
+	<value>Завершити робочий день</value>
+  </data>
+  <data name="DayOverPage_LastConfirmations_Message" xml:space="preserve">
+	<value>Ваші останні 20 підтверджень завершення робочого дня:</value>
+  </data>
+  <data name="DayOverPage_LastEntry_Prefix" xml:space="preserve">
+	<value>Останній раз:   </value>
+  </data>
+  <data name="ObjectValuesBildModalPage_Title" xml:space="preserve">
+	<value>Фото лічильника</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_TakePhoto_Title" xml:space="preserve">
+	<value>Зробити фото лічильника</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_Comment_Label" xml:space="preserve">
+	<value>Примітка до лічильника:</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_NoImage_Message" xml:space="preserve">
+	<value>Зображення відсутнє!</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_Cancel_Label" xml:space="preserve">
+	<value>Скасувати</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_SendNow_Label" xml:space="preserve">
+	<value>Надіслати зараз</value>
+  </data>
+  <data name="ScanModalPage_Title" xml:space="preserve">
+	<value>Сканувати QR-код</value>
+  </data>
+  <data name="ScanModalPage_CancelScan_Label" xml:space="preserve">
+	<value>Скасувати сканування</value>
+  </data>
+  <data name="ScanModalPage_Info_Message" xml:space="preserve">
+	<value>Відскануйте QR-код підприємства, щоб додати його до застосунку. </value>
+  </data>
+  <data name="SignatureModalPage_Back_Upper" xml:space="preserve">
+	<value>НАЗАД</value>
+  </data>
+  <data name="SignatureModalPage_Title" xml:space="preserve">
+	<value>Підпис</value>
+  </data>
+  <data name="SignatureModalPage_PleaseSign_Label" xml:space="preserve">
+	<value>Поставте підпис</value>
+  </data>
+  <data name="SignatureModalPage_Clear_Upper" xml:space="preserve">
+	<value>ВИДАЛИТИ</value>
+  </data>
+  <data name="SignatureModalPage_Done_Upper" xml:space="preserve">
+	<value>ГОТОВО</value>
+  </data>
+  <data name="SignatureModalPage_Clear_Label" xml:space="preserve">
+	<value>Видалити</value>
+  </data>
+  <data name="StartPage_ReadAndUnderstood_Upper" xml:space="preserve">
+	<value>ПРОЧИТАНО ТА ЗРОЗУМІЛО</value>
+  </data>
+  <data name="TicketPage_Title" xml:space="preserve">
+	<value>Заявки</value>
+  </data>
+  <data name="MainPage_OK_Label" xml:space="preserve">
+	<value>OK</value>
+  </data>
+  <data name="MainPage_NewMessages_Title" xml:space="preserve">
+	<value>Нові повідомлення</value>
+  </data>
+  <data name="MainPage_Instruction_Label" xml:space="preserve">
+	<value>Вказівка</value>
+  </data>
+  <data name="MainPage_Edit_Label" xml:space="preserve">
+	<value>Редагувати</value>
+  </data>
+  <data name="MainPage_Delete_Label" xml:space="preserve">
+	<value>Видалити</value>
+  </data>
+  <data name="MainPage_PriorityHigh_Label" xml:space="preserve">
+	<value>Пріоритет: ВИСОКИЙ</value>
+  </data>
+  <data name="MainPage_SampleDate_Label" xml:space="preserve">
+	<value>Дата: 28.04.2023</value>
+  </data>
+  <data name="MainPage_Reply_Label" xml:space="preserve">
+	<value>Відповісти</value>
+  </data>
+  <data name="MainPage_Accept_Label" xml:space="preserve">
+	<value>Прийняти</value>
+  </data>
+  <data name="MainPage_Reject_Label" xml:space="preserve">
+	<value>Відхилити</value>
+  </data>
+  <data name="MainPage_LoadCompletedServiceError_Message" xml:space="preserve">
+	<value>Помилка завантаження виконаної послуги: </value>
+  </data>
+  <data name="ObjektDataWSO_Standort_Prefix" xml:space="preserve">
+	<value>Місцезнаходження: </value>
+  </data>
+  <data name="ObjektDataWSO_Eichjahr_Prefix" xml:space="preserve">
+	<value>Рік повірки: </value>
+  </data>
+  <data name="ObjektDataWSO_Zuletzt_Prefix" xml:space="preserve">
+	<value>Останній раз:  </value>
+  </data>
+  <data name="ObjektDataWSO_Jahresendablesung_Label" xml:space="preserve">
+	<value>Зняття показань наприкінці року</value>
+  </data>
+  <data name="ObjektDataWSO_Ablesung_Label" xml:space="preserve">
+	<value>Зняття показань</value>
+  </data>
+  <data name="ObjektDataWSO_Erstablesung_Label" xml:space="preserve">
+	<value>Початкове зняття показань</value>
+  </data>
+  <data name="ObjektDataWSO_Zwischenstand_Label" xml:space="preserve">
+	<value>Проміжні показання</value>
+  </data>
+  <data name="ObjektDataWSO_Zaehlerwechsel_Label" xml:space="preserve">
+	<value>Заміна лічильника</value>
+  </data>
+  <data name="ObjektDataWSO_Auffuellung_Label" xml:space="preserve">
+	<value>Поповнення</value>
+  </data>
+  <data name="ObjektDataWSO_MieterNutzerwechsel_Label" xml:space="preserve">
+	<value>Зміна орендаря/користувача</value>
+  </data>
+  <data name="ObjektDataWSO_Kontrolle_Label" xml:space="preserve">
+	<value>Перевірка</value>
+  </data>
+  <data name="ObjektDataWSO_JetztUebernehmen_Upper" xml:space="preserve">
+	<value>ПІДТВЕРДИТИ ЗАРАЗ</value>
+  </data>
+  <data name="LeistungWSO_Direkterfassung_Prefix" xml:space="preserve">
+	<value>Пряме внесення: </value>
+  </data>
+  <data name="LeistungWSO_NotKnown_Text" xml:space="preserve">
+	<value>Невідомо!</value>
+  </data>
+  <data name="LeistungWSO_Zuletzt_Prefix" xml:space="preserve">
+	<value> --- Останній раз: </value>
+  </data>
+  <data name="LeistungWSO_Remove_Text" xml:space="preserve">
+	<value>Видалити</value>
+  </data>
+  <data name="LeistungWSO_Count_Prefix" xml:space="preserve">
+	<value>Кількість (</value>
+  </data>
+  <data name="LeistungWSO_Count_Suffix" xml:space="preserve">
+	<value>):</value>
+  </data>
+  <data name="LeistungWSO_CountInputHint_Text" xml:space="preserve">
+	<value>Кількість потрібно вказати під час завершення!</value>
+  </data>
+  <data name="LeistungWSO_OnDemand_Text" xml:space="preserve">
+	<value>За потреби!</value>
+  </data>
+  <data name="LeistungWSO_Change_Upper" xml:space="preserve">
+	<value>ЗМІНИТИ</value>
+  </data>
+  <data name="LeistungWSO_NoPositionsInProgress_Text" xml:space="preserve">
+	<value>Немає позицій у роботі.</value>
+  </data>
+  <data name="LeistungWSO_NoOrder_Text" xml:space="preserve">
+	<value>Замовлення: відсутнє</value>
+  </data>
+  <data name="LeistungWSO_Order_Prefix" xml:space="preserve">
+	<value>Замовлення: </value>
+  </data>
+  <data name="LeistungWSO_Category_Prefix" xml:space="preserve">
+	<value>Категорія: </value>
+  </data>
+  <data name="LeistungWSO_CountSimple_Prefix" xml:space="preserve">
+	<value>Кількість: </value>
+  </data>
+  <data name="LeistungWSO_CurrentlyInProgress_Text" xml:space="preserve">
+	<value>Зараз виконується!</value>
+  </data>
+  <data name="LeistungWSO_Execution_Prefix" xml:space="preserve">
+	<value>Виконання </value>
+  </data>
+  <data name="LeistungWSO_Optional_Suffix" xml:space="preserve">
+	<value> (необов’язково)</value>
+  </data>
+  <data name="LeistungWSO_NotExecutedYet_Text" xml:space="preserve">
+	<value>Ще жодного разу не виконувалося!</value>
+  </data>
+  <data name="LeistungWSO_Overdue_Prefix" xml:space="preserve">
+	<value>Прострочено на (днів): </value>
+  </data>
+  <data name="LeistungWSO_DueToday_Text" xml:space="preserve">
+	<value>Термін виконання сьогодні! </value>
+  </data>
+  <data name="LeistungWSO_DueInDays_Prefix" xml:space="preserve">
+	<value>Термін виконання через (днів) </value>
+  </data>
+  <data name="KategorieWSO_NoCategorySync_Text" xml:space="preserve">
+	<value>Немає категорії — виконайте ручну синхронізацію!</value>
+  </data>
+  <data name="KategorieWSO_Direkterfassung_Text" xml:space="preserve">
+	<value>Пряме внесення</value>
+  </data>
+  <data name="KategorieWSO_Type_Prefix" xml:space="preserve">
+	<value>Вид: </value>
+  </data>
+  <data name="KategorieWSO_Season_Summer_Text" xml:space="preserve">
+	<value>Сезон: літо</value>
+  </data>
+  <data name="KategorieWSO_Season_Winter_Text" xml:space="preserve">
+	<value>Сезон: зима</value>
+  </data>
+  <data name="KategorieWSO_Season_Custom_Text" xml:space="preserve">
+	<value>Сезон: користувацький</value>
+  </data>
+  <data name="WSO_OrderNumber_Prefix" xml:space="preserve">
+	<value>№: </value>
+  </data>
+  <data name="AuftragWSO_Type_Prefix" xml:space="preserve">
+	<value>Тип: </value>
+  </data>
+  <data name="AuftragWSO_UpTo_Text" xml:space="preserve">
+	<value>до</value>
+  </data>
+  <data name="AuftragWSO_NoOrdersAvailable_Suffix" xml:space="preserve">
+	<value> :: Немає доступних замовлень. Синхронізуйте дані.</value>
+  </data>
+  <data name="AuftragWSO_NoOrdersNoBuilding_Text" xml:space="preserve">
+	<value>Немає доступних об’єктів/замовлень. Синхронізуйте дані.</value>
+  </data>
+  <data name="PersonWSO_Day_Label" xml:space="preserve">
+	<value>День</value>
+  </data>
+  <data name="PersonWSO_Times_Label" xml:space="preserve">
+	<value>Час</value>
+  </data>
+  <data name="PersonWSO_Pause_Label" xml:space="preserve">
+	<value>Пауза</value>
+  </data>
+  <data name="PersonWSO_NoTimesRetrieved_Text" xml:space="preserve">
+	<value>Не вдалося отримати дані робочого часу!</value>
+  </data>
+  <data name="Ticket_Priority_Low" xml:space="preserve">
+	<value>Низький</value>
+  </data>
+  <data name="Ticket_Priority_Normal" xml:space="preserve">
+	<value>Звичайний</value>
+  </data>
+  <data name="Ticket_Priority_High" xml:space="preserve">
+	<value>Високий</value>
+  </data>
+  <data name="Ticket_Priority_Emergency" xml:space="preserve">
+	<value>АВАРІЙНА СИТУАЦІЯ</value>
+  </data>
+  <data name="Ticket_Start_Prefix" xml:space="preserve">
+	<value>ПОЧАТОК: </value>
+  </data>
+  <data name="Ticket_End_Prefix" xml:space="preserve">
+	<value>КІНЕЦЬ: </value>
+  </data>
+</root>

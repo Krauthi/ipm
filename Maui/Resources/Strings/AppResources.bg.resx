@@ -1,0 +1,1574 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<root>
+  <!--
+	Microsoft ResX Schema
+
+	Version 2.0
+
+	The primary goals of this format is to allow a simple XML format
+	that is mostly human readable. The generation and parsing of the
+	various data types are done through the TypeConverter classes
+	associated with the data types.
+
+	Example:
+
+	... ado.net/XML headers & schema ...
+	<resheader name="resmimetype">text/microsoft-resx</resheader>
+	<resheader name="version">2.0</resheader>
+	<resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+	<resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+	<data name="Color" type="System.Drawing.Color, System.Drawing">
+	  <value>Blue</value>
+	</data>
+	<data name="Font" type="System.Drawing.Font, System.Drawing">
+	  <value>Arial</value>
+	</data>
+	<data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+	  <value>[base64 mime encoded serialized .NET Framework object]</value>
+	</data>
+	<data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+	  <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+	  <comment>This is a comment</comment>
+	</data>
+
+	There are any number of "resheader" rows that contain simple
+	name/value pairs.
+
+	Each data row contains a name, and value. The row also contains a
+	type or mimetype. Type corresponds to a .NET class that support
+	a particular string syntax. Classes that don't support this are
+	serialized and stored with the mimetype set.
+
+	The mimetype is used for serialized objects, and tells the
+	ResXResourceReader how to depersist the object. This is currently not
+	extensible. For a given mimetype the value must be set accordingly:
+
+	Note - application/x-microsoft.net.object.binary.base64 is the format
+	that the ResXResourceWriter will generate, however the reader can
+	read any of the formats listed below.
+
+	mimetype: application/x-microsoft.net.object.binary.base64
+	value   : The object must be serialized with
+			: System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+			: and then encoded with base64 encoding.
+
+	mimetype: application/x-microsoft.net.object.soap.base64
+	value   : The object must be serialized with
+			: System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+			: and then encoded with base64 encoding.
+
+	mimetype: application/x-microsoft.net.object.bytearray.base64
+	value   : The object must be serialized into a byte array
+			: using a System.ComponentModel.TypeConverter
+			: and then encoded with base64 encoding.
+	-->
+  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
+	<xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
+	<xsd:element name="root" msdata:IsDataSet="true">
+	  <xsd:complexType>
+		<xsd:choice maxOccurs="unbounded">
+		  <xsd:element name="metadata">
+			<xsd:complexType>
+			  <xsd:sequence>
+				<xsd:element name="value" type="xsd:string" minOccurs="0"/>
+			  </xsd:sequence>
+			  <xsd:attribute name="name" use="required" type="xsd:string"/>
+			  <xsd:attribute name="type" type="xsd:string"/>
+			  <xsd:attribute name="mimetype" type="xsd:string"/>
+			  <xsd:attribute ref="xml:space"/>
+			</xsd:complexType>
+		  </xsd:element>
+		  <xsd:element name="assembly">
+			<xsd:complexType>
+			  <xsd:attribute name="alias" type="xsd:string"/>
+			  <xsd:attribute name="name" type="xsd:string"/>
+			</xsd:complexType>
+		  </xsd:element>
+		  <xsd:element name="data">
+			<xsd:complexType>
+			  <xsd:sequence>
+				<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
+				<xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
+			  </xsd:sequence>
+			  <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
+			  <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
+			  <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
+			  <xsd:attribute ref="xml:space"/>
+			</xsd:complexType>
+		  </xsd:element>
+		  <xsd:element name="resheader">
+			<xsd:complexType>
+			  <xsd:sequence>
+				<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
+			  </xsd:sequence>
+			  <xsd:attribute name="name" type="xsd:string" use="required"/>
+			</xsd:complexType>
+		  </xsd:element>
+		</xsd:choice>
+	  </xsd:complexType>
+	</xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+	<value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+	<value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+	<value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+	<value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="OK" xml:space="preserve">
+	<value>OK</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+	<value>ОТКАЗ</value>
+  </data>
+  <data name="Login" xml:space="preserve">
+	<value>Вход</value>
+  </data>
+  <data name="LoginButton" xml:space="preserve">
+	<value>ВХОД</value>
+  </data>
+  <data name="Username" xml:space="preserve">
+	<value>Потребителско име:</value>
+  </data>
+  <data name="Password" xml:space="preserve">
+	<value>Парола:</value>
+  </data>
+  <data name="RememberLogin" xml:space="preserve">
+	<value>Запомни входа</value>
+  </data>
+  <data name="StartPage_Title1" xml:space="preserve">
+	<value>Едно решение</value>
+  </data>
+  <data name="StartPage_Title2" xml:space="preserve">
+	<value>за Вашата компания</value>
+  </data>
+  <data name="RegisteredAt" xml:space="preserve">
+	<value>Регистриран в:</value>
+  </data>
+  <data name="AddCompany" xml:space="preserve">
+	<value>Добавяне на компания</value>
+  </data>
+  <data name="AddAnotherCompany" xml:space="preserve">
+	<value>Добавяне на друга компания</value>
+  </data>
+  <data name="SwitchCompany" xml:space="preserve">
+	<value>Смяна на компанията</value>
+  </data>
+  <data name="Settings_Language" xml:space="preserve">
+	<value>Език</value>
+  </data>
+  <data name="Settings_Back" xml:space="preserve">
+	<value>НАЗАД</value>
+  </data>
+  <data name="Settings_Title" xml:space="preserve">
+	<value>Настройки</value>
+  </data>
+  <data name="Settings_OpenUploads_Title" xml:space="preserve">
+	<value>Все още непредадени данни</value>
+  </data>
+  <data name="Settings_Positionen" xml:space="preserve">
+	<value>Позиции: </value>
+  </data>
+  <data name="Settings_OpenUploads_Description" xml:space="preserve">
+	<value>Данните, които все още не са предадени поради недостатъчно мрежово покритие, могат да бъдат качени ръчно тук.</value>
+  </data>
+  <data name="Settings_UploadNow" xml:space="preserve">
+	<value>КАЧВАНЕ СЕГА</value>
+  </data>
+  <data name="Settings_NoOpenUploads" xml:space="preserve">
+	<value>Няма налични данни</value>
+  </data>
+  <data name="Settings_SyncInterval_Title" xml:space="preserve">
+	<value>Интервал за синхронизация</value>
+  </data>
+  <data name="Settings_SyncInterval_Description" xml:space="preserve">
+	<value>Определете сами интервала за синхронизиране на централните данни.</value>
+  </data>
+  <data name="Settings_Hours" xml:space="preserve">
+	<value>Часове</value>
+  </data>
+  <data name="Settings_Translation_Title" xml:space="preserve">
+	<value>Превод</value>
+  </data>
+  <data name="Settings_Translation_Description" xml:space="preserve">
+	<value>Превод на заглавията на категориите и описанията на услугите на следния език:</value>
+  </data>
+  <data name="Settings_Translation_ControlledByBackend" xml:space="preserve">
+	<value>Езикът е определен от Вашия централен офис!</value>
+  </data>
+  <data name="Settings_SendLog_Title" xml:space="preserve">
+	<value>Изпращане на регистрационни данни до поддръжката</value>
+  </data>
+  <data name="Settings_SendLog_Description" xml:space="preserve">
+	<value>При проблем можете да ни изпратите регистрационните файлове на приложението. С тях можем да анализираме проблемите и да подобрим стабилността на мобилното приложение.</value>
+  </data>
+  <data name="Settings_SendLog_Now" xml:space="preserve">
+	<value>ИЗПРАЩАНЕ СЕГА</value>
+  </data>
+  <data name="Settings_SendLog_IncludeCache" xml:space="preserve">
+	<value>Изпращане и на кешираните данни</value>
+  </data>
+  <data name="Settings_SendLog_ConfirmTitle" xml:space="preserve">
+	<value>Изпращане на журнал до поддръжката</value>
+  </data>
+  <data name="Settings_SendLog_ConfirmMessage" xml:space="preserve">
+	<value>Желаете ли да изпратите регистрационните данни до поддръжката сега?</value>
+  </data>
+  <data name="Settings_SendLog_ConfirmAccept" xml:space="preserve">
+	<value>Изпращане</value>
+  </data>
+  <data name="Settings_SendLog_ConfirmCancel" xml:space="preserve">
+	<value>Отказ</value>
+  </data>
+  <data name="Settings_SendLog_Error" xml:space="preserve">
+	<value>Грешка</value>
+  </data>
+  <data name="Settings_SendLog_ErrorMessage" xml:space="preserve">
+	<value>Регистрационните данни не можаха да бъдат изпратени.</value>
+  </data>
+  <data name="StartPage_LeftBlock" xml:space="preserve">
+	<value>Всичко за обекта за &#13;
+поддръжка на сгради &#13;
+грижа за недвижими имоти &#13;
+почистване на сгради &#13;
+озеленяване и градинарство &#13;
+фасилити мениджмънт &#13;
+доставчици на услуги &#13;
+и много други...</value>
+  </data>
+  <data name="StartPage_RightBlock" xml:space="preserve">
+	<value>Повече КОНТРОЛ &#13;
+бързи ДЕЙСТВИЯ&#13;
+малко УСИЛИЯ&#13;
+голям ЕФЕКТ&#13;
+по-добро ПРИСЪСТВИЕ&#13;
+всичко на ЕДНО МЯСТО&#13;
+и още много &#13;
+ВЪЗМОЖНОСТИ...</value>
+  </data>
+  <data name="StartPage_ThankYouForInterest" xml:space="preserve">
+	<value>Благодарим за интереса Ви</value>
+  </data>
+  <data name="StartPage_AppUsageInfo" xml:space="preserve">
+	<value>Това приложение може да се използва само заедно с основното ни приложение. За да го използвате, Ви е необходим фирмен QR код от нас. Получавате този код само като член на iPM-Cloud.</value>
+  </data>
+  <data name="StartPage_LearnMore" xml:space="preserve">
+	<value>Научете повече на www.iPM-Cloud.de</value>
+  </data>
+  <data name="StartPage_ScanQrCode" xml:space="preserve">
+	<value>Сканирайте Вашия QR код сега</value>
+  </data>
+  <data name="StartPage_MultipleCompanies" xml:space="preserve">
+	<value>Работите за няколко компании</value>
+  </data>
+  <data name="StartPage_OpenUploadsWarning_Title" xml:space="preserve">
+	<value>Има чакащи качвания!</value>
+  </data>
+  <data name="StartPage_OpenUploadsWarning_Description" xml:space="preserve">
+	<value>Качете данните преди смяната!</value>
+  </data>
+  <data name="StartPage_SwitchCompany_Description1" xml:space="preserve">
+	<value>Изберете регистрирана компания, за която желаете да работите сега, или добавете друга компания.</value>
+  </data>
+  <data name="StartPage_SwitchCompany_Description2" xml:space="preserve">
+	<value>Преди смяната всички дейности трябва да бъдат приключени и качени!</value>
+  </data>
+  <data name="StartPage_RegisteredCompaniesInApp" xml:space="preserve">
+	<value>Вече регистрирани компании в приложението Ви</value>
+  </data>
+  <data name="StartPage_DataImport_Title" xml:space="preserve">
+	<value>Импортиране на данни (еднократно)</value>
+  </data>
+  <data name="StartPage_DataImport_Description1" xml:space="preserve">
+	<value>Данните от предишната версия се прехвърлят в новата версия 3.x.x.</value>
+  </data>
+  <data name="StartPage_DataImport_Description2" xml:space="preserve">
+	<value>Моля, изчакайте прехвърлянето на данните.</value>
+  </data>
+  <data name="StartPage_PleaseWaitDoNotClose" xml:space="preserve">
+	<value>МОЛЯ, ИЗЧАКАЙТЕ – НЕ ЗАТВАРЯЙТЕ</value>
+  </data>
+  <data name="StartPage_MigrationWillUnlock" xml:space="preserve">
+	<value>Ще отключим прозореца след приключване на миграцията</value>
+  </data>
+  <data name="StartPage_GpsLocation_Title" xml:space="preserve">
+	<value>GPS местоположение</value>
+  </data>
+  <data name="StartPage_GpsLocation_Description" xml:space="preserve">
+	<value>Уведомяваме Ви, че приложението извлича GPS данни за местоположението и ги предоставя на Вашата компания.
+
+GPS данните се извличат при използване на приложението, както и във фонов режим, когато то е затворено или не се използва.
+
+Вашата компания се нуждае от тези данни, за да Ви възлага спешни задачи в близост до Вас.
+
+GPS данните служат и за навигация до обекта от списъка със задачи.
+
+Тези данни НЕ се използват за реклами или рекламни съобщения на поддръжката.</value>
+  </data>
+  <data name="StartPage_QrInvalid_Title" xml:space="preserve">
+	<value>Невалиден QR код!</value>
+  </data>
+  <data name="StartPage_QrInvalid_RegisterCompany" xml:space="preserve">
+	<value>Този QR код не може да се използва за регистрация на компанията в приложението iPM-Cloud.</value>
+  </data>
+  <data name="StartPage_QrInvalid_AddCompany" xml:space="preserve">
+	<value>Този QR код не може да се използва за регистрация на друга компания в приложението iPM-Cloud.</value>
+  </data>
+  <data name="StartPage_QrNotRecognized_Title" xml:space="preserve">
+	<value>QR кодът не е разпознат!</value>
+  </data>
+  <data name="StartPage_QrNotRecognizedOrExists_Title" xml:space="preserve">
+	<value>QR кодът не е разпознат или вече съществува!</value>
+  </data>
+  <data name="Common_OK" xml:space="preserve">
+	<value>OK</value>
+  </data>
+  <data name="Common_Cancel" xml:space="preserve">
+	<value>ОТКАЗ</value>
+  </data>
+  <data name="StartPage_RemoveCompany_Title" xml:space="preserve">
+	<value>Премахване на компанията?</value>
+  </data>
+  <data name="StartPage_RemoveCompany_Message" xml:space="preserve">
+	<value>
+
+Наистина ли желаете да премахнете избраната компания от приложението си?</value>
+  </data>
+  <data name="StartPage_RemoveCompany_Accept" xml:space="preserve">
+	<value>ПРЕМАХВАНЕ СЕГА</value>
+  </data>
+  <data name="StartPage_NoInternet_Title" xml:space="preserve">
+	<value>НЯМА ИНТЕРНЕТ!</value>
+  </data>
+  <data name="StartPage_NoInternet_Message" xml:space="preserve">
+	<value>За това действие е необходима интернет връзка!</value>
+  </data>
+  <data name="StartPage_LoginError_Title" xml:space="preserve">
+	<value>ГРЕШКА!</value>
+  </data>
+  <data name="StartPage_LoginError_Message" xml:space="preserve">
+	<value>Възникна грешка при входа. Моля, опитайте отново!</value>
+  </data>
+  <data name="StartPage_AddCompany_Title" xml:space="preserve">
+	<value>Добавяне на компания?</value>
+  </data>
+  <data name="StartPage_AddCompany_Message" xml:space="preserve">
+	<value>Наистина ли желаете да регистрирате друга компания? 
+
+При няколко регистрирани компании можете да избирате за коя работите в момента. 
+
+Дейностите и услугите в едната компания трябва да бъдат приключени, преди да започнете работа в друга регистрирана компания.</value>
+  </data>
+  <data name="StartPage_DeleteRegistration_Title" xml:space="preserve">
+	<value>Изтриване на регистрацията?</value>
+  </data>
+  <data name="StartPage_DeleteRegistration_Message" xml:space="preserve">
+	<value>Сигурни ли сте, че желаете да изтриете тази регистрация?
+
+</value>
+  </data>
+  <data name="StartPage_DeleteRegistration_Accept" xml:space="preserve">
+	<value>ИЗТРИВАНЕ СЕГА</value>
+  </data>
+  <data name="StartPage_LoginFailed_Title" xml:space="preserve">
+	<value>Входът е невъзможен!</value>
+  </data>
+  <data name="StartPage_LoginFailed_MustGoOnline" xml:space="preserve">
+	<value>ГРЕШКА: Необходима е интернет връзка, но тя е недостъпна!</value>
+  </data>
+  <data name="Common_Back" xml:space="preserve">
+	<value>Назад</value>
+  </data>
+  <data name="MainPage_TextColon" xml:space="preserve">
+	<value>Текст:</value>
+  </data>
+  <data name="MainPage_Orders" xml:space="preserve">
+	<value>Поръчки</value>
+  </data>
+  <data name="MainPage_LogFileSendFailedDetail" xml:space="preserve">
+	<value>Направен е опит за изпращане на журнал до поддръжката на iPM-Cloud, но той е неуспешен. Проверете дали имате достъп до интернет.</value>
+  </data>
+  <data name="MainPage_MyTimes" xml:space="preserve">
+	<value>Моето работно време</value>
+  </data>
+  <data name="MainPage_Max3Images" xml:space="preserve">
+	<value>Максимум 3 снимки</value>
+  </data>
+  <data name="MainPage_Todos" xml:space="preserve">
+	<value>Задачи</value>
+  </data>
+  <data name="MainPage_FinishOpenExecutionsQuestion" xml:space="preserve">
+	<value>Желаете ли да приключите незавършените дейности сега? </value>
+  </data>
+  <data name="MainPage_Checklists" xml:space="preserve">
+	<value>Контролни списъци</value>
+  </data>
+  <data name="MainPage_Synchronize" xml:space="preserve">
+	<value>Синхронизиране</value>
+  </data>
+  <data name="MainPage_ChoosePositions" xml:space="preserve">
+	<value>Избор на позиции</value>
+  </data>
+  <data name="MainPage_Select" xml:space="preserve">
+	<value>Избор</value>
+  </data>
+  <data name="MainPage_ViewSelection" xml:space="preserve">
+	<value>Преглед на избора</value>
+  </data>
+  <data name="MainPage_StayInNetworkRange" xml:space="preserve">
+	<value>Моля, останете в обхвата на мобилна или Wi-Fi мрежа!</value>
+  </data>
+  <data name="MainPage_Since" xml:space="preserve">
+	<value>От</value>
+  </data>
+  <data name="MainPage_SelectPersonForPlannedWorks" xml:space="preserve">
+	<value>Изберете служителя, чиито планирани дейности желаете да видите:</value>
+  </data>
+  <data name="MainPage_PleaseMakeSelection" xml:space="preserve">
+	<value>Моля, направете избор!</value>
+  </data>
+  <data name="MainPage_EndOfWork" xml:space="preserve">
+	<value>Край на работния ден</value>
+  </data>
+  <data name="MainPage_Ticket_Upper" xml:space="preserve">
+	<value>ТИКЕТ</value>
+  </data>
+  <data name="MainPage_All" xml:space="preserve">
+	<value>Всички</value>
+  </data>
+  <data name="MainPage_Paused" xml:space="preserve">
+	<value>На пауза</value>
+  </data>
+  <data name="MainPage_Pause" xml:space="preserve">
+	<value>ПАУЗА</value>
+  </data>
+  <data name="MainPage_FinishNow" xml:space="preserve">
+	<value>ПРИКЛЮЧВАНЕ СЕГА</value>
+  </data>
+  <data name="MainPage_Apply_Upper" xml:space="preserve">
+	<value>ПРИЛАГАНЕ</value>
+  </data>
+  <data name="MainPage_SettingsAndMore" xml:space="preserve">
+	<value>Настройки и други</value>
+  </data>
+  <data name="MainPage_BookNow_Upper" xml:space="preserve">
+	<value>ОТЧИТАНЕ СЕГА</value>
+  </data>
+  <data name="MainPage_AboutIpmCloud" xml:space="preserve">
+	<value>За iPM-Cloud(c)</value>
+  </data>
+  <data name="MainPage_DecideWhatToDo" xml:space="preserve">
+	<value>Изберете какво действително ще извършите.</value>
+  </data>
+  <data name="MainPage_Finish_Upper" xml:space="preserve">
+	<value>ПРИКЛЮЧВАНЕ</value>
+  </data>
+  <data name="MainPage_SubmitChecklist" xml:space="preserve">
+	<value>Предаване на контролния списък</value>
+  </data>
+  <data name="MainPage_Login" xml:space="preserve">
+	<value>Вход</value>
+  </data>
+  <data name="MainPage_Rebook" xml:space="preserve">
+	<value>Допълнително отчитане</value>
+  </data>
+  <data name="MainPage_Done" xml:space="preserve">
+	<value>Изпълнено</value>
+  </data>
+  <data name="MainPage_Complete" xml:space="preserve">
+	<value>Изпълнение</value>
+  </data>
+  <data name="MainPage_ChooseCategory" xml:space="preserve">
+	<value>Избор на категория</value>
+  </data>
+  <data name="MainPage_AllMandatoryQuestionsRequired" xml:space="preserve">
+	<value>Всички задължителни въпроси трябва да получат отговор!</value>
+  </data>
+  <data name="MainPage_MyBookedTimes" xml:space="preserve">
+	<value>Моето отчетено работно време</value>
+  </data>
+  <data name="MainPage_More" xml:space="preserve">
+	<value>Други</value>
+  </data>
+  <data name="MainPage_DeleteChecklistQuestion" xml:space="preserve">
+	<value>Изтриване на контролния списък?</value>
+  </data>
+  <data name="MainPage_AddPhotosFromGalleryOrCamera" xml:space="preserve">
+	<value>Добавете снимки от галерията или директно от камерата.</value>
+  </data>
+  <data name="MainPage_FinishExecutionsQuestion" xml:space="preserve">
+	<value>Наистина ли желаете да приключите дейностите си сега?</value>
+  </data>
+  <data name="MainPage_Craftsman" xml:space="preserve">
+	<value>Техник</value>
+  </data>
+  <data name="MainPage_SyncColon" xml:space="preserve">
+	<value>СИНХРОНИЗАЦИЯ:</value>
+  </data>
+  <data name="MainPage_MayTakeMinutesDoNotTurnOff" xml:space="preserve">
+	<value>Това може да отнеме няколко минути! Моля, не изключвайте!</value>
+  </data>
+  <data name="MainPage_Document_Upper" xml:space="preserve">
+	<value>ДОКУМЕНТИРАНЕ</value>
+  </data>
+  <data name="MainPage_StartExecutionQuestion" xml:space="preserve">
+	<value>Наистина ли желаете да започнете изпълнението на избраните дейности?</value>
+  </data>
+  <data name="MainPage_FinishTicket_Upper" xml:space="preserve">
+	<value>ПРИКЛЮЧВАНЕ НА ТИКЕТА</value>
+  </data>
+  <data name="MainPage_Optional" xml:space="preserve">
+	<value>Незадължителни</value>
+  </data>
+  <data name="MainPage_CurrentlyWorkingOn" xml:space="preserve">
+	<value>В момента работите по това</value>
+  </data>
+  <data name="MainPage_ScanQrCode" xml:space="preserve">
+	<value>Сканиране на QR код</value>
+  </data>
+  <data name="MainPage_Last" xml:space="preserve">
+	<value>Последно</value>
+  </data>
+  <data name="MainPage_Settings" xml:space="preserve">
+	<value>Настройки</value>
+  </data>
+  <data name="MainPage_Current" xml:space="preserve">
+	<value>Текущи</value>
+  </data>
+  <data name="MainPage_PointCameraAtQrCode" xml:space="preserve">
+	<value>Насочете камерата към QR кода.</value>
+  </data>
+  <data name="MainPage_OpenPlural" xml:space="preserve">
+	<value>Отворени</value>
+  </data>
+  <data name="MainPage_Monday" xml:space="preserve">
+	<value>Понеделник</value>
+  </data>
+  <data name="MainPage_DeleteNow_Upper" xml:space="preserve">
+	<value>ИЗТРИВАНЕ СЕГА</value>
+  </data>
+  <data name="MainPage_OnDemand" xml:space="preserve">
+	<value>При необходимост</value>
+  </data>
+  <data name="MainPage_Positions" xml:space="preserve">
+	<value>Позиции</value>
+  </data>
+  <data name="MainPage_InProgress" xml:space="preserve">
+	<value>В процес на изпълнение</value>
+  </data>
+  <data name="MainPage_BackToLogin" xml:space="preserve">
+	<value>Обратно към входа</value>
+  </data>
+  <data name="MainPage_OpenDue" xml:space="preserve">
+	<value>Отворени/дължими</value>
+  </data>
+  <data name="MainPage_Open" xml:space="preserve">
+	<value>Отворено</value>
+  </data>
+  <data name="MainPage_SelectPerson" xml:space="preserve">
+	<value>Избор на служител</value>
+  </data>
+  <data name="MainPage_WorksServices" xml:space="preserve">
+	<value>Дейности/услуги</value>
+  </data>
+  <data name="MainPage_OpenExecutionsWarning" xml:space="preserve">
+	<value>Имате незавършени дейности. Важно е да приключите отворените позиции за съответния обект, преди да го напуснете!</value>
+  </data>
+  <data name="MainPage_MyTour" xml:space="preserve">
+	<value>Моят маршрут</value>
+  </data>
+  <data name="MainPage_EditChecklist" xml:space="preserve">
+	<value>Попълване на контролния списък</value>
+  </data>
+  <data name="MainPage_LastObject" xml:space="preserve">
+	<value>Последен обект:</value>
+  </data>
+  <data name="MainPage_LeaveObject_Upper" xml:space="preserve">
+	<value>НАПУСКАНЕ НА ОБЕКТА</value>
+  </data>
+  <data name="MainPage_CounterReadings" xml:space="preserve">
+	<value>Показания на измервателни уреди</value>
+  </data>
+  <data name="MainPage_ControlTasks" xml:space="preserve">
+	<value>Контролни задачи</value>
+  </data>
+  <data name="MainPage_Products" xml:space="preserve">
+	<value>Продукти</value>
+  </data>
+  <data name="MainPage_SendLogDataQuestion" xml:space="preserve">
+	<value>С това изпращате регистрационните си данни до поддръжката на iPM-Cloud за анализ на проблеми. Наистина ли желаете да ги изпратите сега?</value>
+  </data>
+  <data name="MainPage_Order_Upper" xml:space="preserve">
+	<value>ПОРЪЧКА</value>
+  </data>
+  <data name="MainPage_FinishNowQuestion" xml:space="preserve">
+	<value>Приключване сега?</value>
+  </data>
+  <data name="MainPage_OneMomentPlease" xml:space="preserve">
+	<value>Моля, изчакайте малко</value>
+  </data>
+  <data name="MainPage_AllAnswersLost" xml:space="preserve">
+	<value>Всички досега обработени въпроси ще бъдат загубени!</value>
+  </data>
+  <data name="MainPage_ReadToday" xml:space="preserve">
+	<value>Отчетени днес</value>
+  </data>
+  <data name="MainPage_FinishTicketQuestion" xml:space="preserve">
+	<value>Наистина ли желаете да приключите този тикет сега?</value>
+  </data>
+  <data name="MainPage_PlannedTasks" xml:space="preserve">
+	<value>Планирани задачи</value>
+  </data>
+  <data name="MainPage_Status0Of0" xml:space="preserve">
+	<value>СТАТУС: 0 от 0</value>
+  </data>
+  <data name="MainPage_PutOut_Upper" xml:space="preserve">
+	<value>ИЗНАСЯНЕ</value>
+  </data>
+  <data name="MainPage_TicketsTrailingSpace" xml:space="preserve">
+	<value>Тикети </value>
+  </data>
+  <data name="MainPage_ChecklistTimeTrackedInfo" xml:space="preserve">
+	<value>Когато стартирате контролния списък, се измерва и работното време. Затова той трябва да бъде изпълнен без прекъсване.</value>
+  </data>
+  <data name="MainPage_SendToSupport" xml:space="preserve">
+	<value>Изпращане до поддръжката (iPM-Cloud)</value>
+  </data>
+  <data name="MainPage_Categories" xml:space="preserve">
+	<value>Категории</value>
+  </data>
+  <data name="MainPage_Close_Upper" xml:space="preserve">
+	<value>ЗАТВАРЯНЕ</value>
+  </data>
+  <data name="MainPage_ChangeWastePosition_Upper" xml:space="preserve">
+	<value>ПРОМЯНА НА ПОЗИЦИЯТА НА КОНТЕЙНЕРА</value>
+  </data>
+  <data name="MainPage_DueWithin7Days" xml:space="preserve">
+	<value>Дължими в рамките на 7 дни</value>
+  </data>
+  <data name="MainPage_PutIn_Upper" xml:space="preserve">
+	<value>ПРИБИРАНЕ</value>
+  </data>
+  <data name="MainPage_EgWinterService" xml:space="preserve">
+	<value>Напр. зимна поддръжка</value>
+  </data>
+  <data name="MainPage_ChecklistColon" xml:space="preserve">
+	<value>Контролен списък:</value>
+  </data>
+  <data name="MainPage_PastOpen" xml:space="preserve">
+	<value>Просрочени отворени</value>
+  </data>
+  <data name="MainPage_ObjectSelection" xml:space="preserve">
+	<value>Избор на обект</value>
+  </data>
+  <data name="MainPage_Reload" xml:space="preserve">
+	<value>Презареждане</value>
+  </data>
+  <data name="MainPage_StartNow_Upper" xml:space="preserve">
+	<value>СТАРТИРАНЕ СЕГА</value>
+  </data>
+  <data name="MainPage_CraftsmanListForObjects" xml:space="preserve">
+	<value>Списък на техниците за обектите</value>
+  </data>
+  <data name="MainPage_Object" xml:space="preserve">
+	<value>Обект</value>
+  </data>
+  <data name="MainPage_ToSelectedObject" xml:space="preserve">
+	<value>за избрания обект</value>
+  </data>
+  <data name="MainPage_SelectDay" xml:space="preserve">
+	<value>Избор на ден</value>
+  </data>
+  <data name="MainPage_SelectWorks" xml:space="preserve">
+	<value>Избор на дейности</value>
+  </data>
+  <data name="MainPage_FinishNow_Upper" xml:space="preserve">
+	<value>ПРИКЛЮЧВАНЕ СЕГА</value>
+  </data>
+  <data name="MainPage_CorrectWastePosition" xml:space="preserve">
+	<value>Ако позицията на контейнера е различна от очакваната, можете да я коригирате тук.</value>
+  </data>
+  <data name="MainPage_EditChecklistNowQuestion" xml:space="preserve">
+	<value>Желаете ли да попълните контролния списък сега?</value>
+  </data>
+  <data name="MainPage_PrivacyImprint" xml:space="preserve">
+	<value>ОРЗД и правна информация</value>
+  </data>
+  <data name="MainPage_AdditionalInformation" xml:space="preserve">
+	<value>Допълнителна информация</value>
+  </data>
+  <data name="MainPage_Description" xml:space="preserve">
+	<value>Описание</value>
+  </data>
+  <data name="MainPage_UploadBeforeCompanySwitch" xml:space="preserve">
+	<value>Качете данните преди смяна на компанията!</value>
+  </data>
+  <data name="MainPage_DataSyncing" xml:space="preserve">
+	<value>Данните се синхронизират</value>
+  </data>
+  <data name="MainPage_Done_Upper" xml:space="preserve">
+	<value>ГОТОВО</value>
+  </data>
+  <data name="MainPage_DoNotCloseWaitForSync" xml:space="preserve">
+	<value>Не затваряйте, изчакайте синхронизацията да приключи.</value>
+  </data>
+  <data name="MainPage_CounterColon" xml:space="preserve">
+	<value>Измервателен уред:</value>
+  </data>
+  <data name="MainPage_RebookNow_Upper" xml:space="preserve">
+	<value>ДОПЪЛНИТЕЛНО ОТЧИТАНЕ СЕГА</value>
+  </data>
+  <data name="MainPage_CompletedToday" xml:space="preserve">
+	<value>Изпълнени днес</value>
+  </data>
+  <data name="MainPage_InfoNote" xml:space="preserve">
+	<value>За информация!</value>
+  </data>
+  <data name="MainPage_SyncFailed" xml:space="preserve">
+	<value>Синхронизацията е неуспешна!</value>
+  </data>
+  <data name="MainPage_ShowAll" xml:space="preserve">
+	<value>Показване на всички</value>
+  </data>
+  <data name="MainPage_DirectBookWithoutScan_Upper" xml:space="preserve">
+	<value>ДИРЕКТНО ОТЧИТАНЕ БЕЗ СКАНИРАНЕ</value>
+  </data>
+  <data name="MainPage_CancelDeleteChecklistQuestion" xml:space="preserve">
+	<value>Наистина ли желаете да прекратите и изтриете отворения контролен списък?</value>
+  </data>
+  <data name="MainPage_BookDirectServiceInfo" xml:space="preserve">
+	<value>Тук можете да отчетете услуга, за която е разрешено директно отчитане, без сканиране при влизане и излизане от обекта.</value>
+  </data>
+  <data name="MainPage_YourSelection_Upper" xml:space="preserve">
+	<value>ВАШИЯТ ИЗБОР</value>
+  </data>
+  <data name="MainPage_PhotoNote" xml:space="preserve">
+	<value>Снимка/забележка</value>
+  </data>
+  <data name="MainPage_CurrentWorks" xml:space="preserve">
+	<value>Текущи дейности</value>
+  </data>
+  <data name="MainPage_DoNotCloseAppDuringDownload" xml:space="preserve">
+	<value>Не затваряйте приложението и не го оставяйте във фонов режим! Изтеглянето трябва да приключи успешно!</value>
+  </data>
+  <data name="MainPage_SendNow_Upper" xml:space="preserve">
+	<value>ИЗПРАЩАНЕ СЕГА</value>
+  </data>
+  <data name="MainPage_CancelScan" xml:space="preserve">
+	<value>Отказ от сканирането</value>
+  </data>
+  <data name="MainPage_StartChecklistNowQuestion" xml:space="preserve">
+	<value>Стартиране на контролния списък сега?</value>
+  </data>
+  <data name="MainPage_RestartNow_Upper" xml:space="preserve">
+	<value>СТАРТИРАНЕ ОТНОВО СЕГА</value>
+  </data>
+  <data name="MainPage_SearchResultLimited30" xml:space="preserve">
+	<value>Резултатите от търсенето са ограничени до 30 обекта</value>
+  </data>
+  <data name="MainPage_Cancel_Upper" xml:space="preserve">
+	<value>ОТКАЗ</value>
+  </data>
+  <data name="MainPage_Next_Upper" xml:space="preserve">
+	<value>НАПРЕД</value>
+  </data>
+  <data name="MainPage_AndSave" xml:space="preserve">
+	<value>и запазване</value>
+  </data>
+  <data name="MainPage_Worker" xml:space="preserve">
+	<value>Работник</value>
+  </data>
+  <data name="MainPage_DueTasks" xml:space="preserve">
+	<value>Дължими задачи</value>
+  </data>
+  <data name="MainPage_AddedToQuestion" xml:space="preserve">
+	<value>Ще бъде добавено към следния въпрос:</value>
+  </data>
+  <data name="MainPage_DataTranslating" xml:space="preserve">
+	<value>Данните се превеждат</value>
+  </data>
+  <data name="MainPage_CurrentTicket" xml:space="preserve">
+	<value>Текущ тикет</value>
+  </data>
+  <data name="MainPage_ToCurrentExecutions" xml:space="preserve">
+	<value>към текущите дейности</value>
+  </data>
+  <data name="MainPage_Total" xml:space="preserve">
+	<value>Общо</value>
+  </data>
+  <data name="MainPage_Counter" xml:space="preserve">
+	<value>Измервателен уред</value>
+  </data>
+  <data name="MainPage_Menu_Upper" xml:space="preserve">
+	<value>МЕНЮ</value>
+  </data>
+  <data name="MainPage_ScanObject" xml:space="preserve">
+	<value>Сканиране на обект</value>
+  </data>
+  <data name="MainPage_SendToSupportFailed" xml:space="preserve">
+	<value>Изпращането до поддръжката на iPM-Cloud е неуспешно!</value>
+  </data>
+  <data name="MainPage_ScanningAutomatic" xml:space="preserve">
+	<value>Сканирането се извършва автоматично</value>
+  </data>
+  <data name="MainPage_TranslationColon" xml:space="preserve">
+	<value>ПРЕВОД:</value>
+  </data>
+  <data name="MainPage_SearchObject" xml:space="preserve">
+	<value>Търсене на обект:</value>
+  </data>
+  <data name="MainPage_OriginalObjectNotScanned" xml:space="preserve">
+	<value>За приключване на последните дейности не е сканиран първоначалният обект!</value>
+  </data>
+  <data name="MainPage_Signature" xml:space="preserve">
+	<value>Подпис</value>
+  </data>
+  <data name="MainPage_OpenUploadsExist" xml:space="preserve">
+	<value>Има чакащи качвания!</value>
+  </data>
+  <data name="MainPage_StartManualSync" xml:space="preserve">
+	<value>Стартиране на ръчна синхронизация</value>
+  </data>
+  <data name="MainPage_NoneAvailable" xml:space="preserve">
+	<value>Няма налични!</value>
+  </data>
+  <data name="MainPage_MyPlanListNotLoaded" xml:space="preserve">
+	<value>Моят списък с планирани задачи: – Не е зареден!</value>
+  </data>
+  <data name="MainPage_RebookQuestion" xml:space="preserve">
+	<value>Допълнително отчитане?</value>
+  </data>
+  <data name="MainPage_Document" xml:space="preserve">
+	<value>Документиране</value>
+  </data>
+  <data name="Common_Back_Upper" xml:space="preserve">
+	<value>НАЗАД</value>
+  </data>
+  <data name="MainPage_GenericError_Title" xml:space="preserve">
+	<value>Грешка!</value>
+  </data>
+  <data name="MainPage_GenericError_Message" xml:space="preserve">
+	<value>Възникна грешка! Изпратете ни журнала на мобилното приложение чрез настройките, за да анализираме проблема.</value>
+  </data>
+  <data name="MainPage_OpenWork_Title" xml:space="preserve">
+	<value>ОТВОРЕНИ ДЕЙНОСТИ</value>
+  </data>
+  <data name="MainPage_ChecklistCannotBeEdited_Message" xml:space="preserve">
+	<value>Контролният списък не може да бъде попълнен! Има активни незавършени дейности. Първо ги приключете.</value>
+  </data>
+  <data name="MainPage_Checklist_Title" xml:space="preserve">
+	<value>КОНТРОЛЕН СПИСЪК</value>
+  </data>
+  <data name="MainPage_ChecklistInProgress_Message" xml:space="preserve">
+	<value>Този контролен списък не може да бъде стартиран, защото в момента попълвате друг списък, който трябва първо да приключите.</value>
+  </data>
+  <data name="MainPage_NotOnline_Title" xml:space="preserve">
+	<value>Нямате интернет връзка!</value>
+  </data>
+  <data name="MainPage_NotOnline_ChecklistMessage" xml:space="preserve">
+	<value>За стартиране на контролен списък е необходима интернет връзка за изтегляне на данните!</value>
+  </data>
+  <data name="MainPage_ChecklistStartError_Title" xml:space="preserve">
+	<value>Грешка при стартиране на контролния списък!</value>
+  </data>
+  <data name="MainPage_ChecklistStartError_Message" xml:space="preserve">
+	<value>Данните на контролния списък не можаха да бъдат изтеглени! Отворете настройките и ни изпратете журнала на мобилното приложение. Ще се опитаме да анализираме проблема.</value>
+  </data>
+  <data name="MainPage_LimitReached_Title" xml:space="preserve">
+	<value>Достигнат лимит</value>
+  </data>
+  <data name="MainPage_MaxThreePhotos_Message" xml:space="preserve">
+	<value>Разрешени са максимум 3 снимки</value>
+  </data>
+  <data name="MainPage_Error_Title" xml:space="preserve">
+	<value>Грешка</value>
+  </data>
+  <data name="MainPage_PhotoNotCaptured_Message" xml:space="preserve">
+	<value>Снимката не можа да бъде заснета.</value>
+  </data>
+  <data name="MainPage_CameraNotAvailable_Message" xml:space="preserve">
+	<value>Камерата е недостъпна</value>
+  </data>
+  <data name="MainPage_BackgroundDataUsage_Title" xml:space="preserve">
+	<value>Използване на данни във фонов режим</value>
+  </data>
+  <data name="MainPage_BackgroundDataUsage_Message" xml:space="preserve">
+	<value>Използването на данни във фонов режим е изключено за iPM-Cloud. За надеждна синхронизация и известия активирайте „Разрешаване на използването на данни във фонов режим“ в настройките на приложението.</value>
+  </data>
+  <data name="MainPage_OpenSettings" xml:space="preserve">
+	<value>Отваряне на настройките</value>
+  </data>
+  <data name="MainPage_Later" xml:space="preserve">
+	<value>По-късно</value>
+  </data>
+  <data name="MainPage_Hint_Title" xml:space="preserve">
+	<value>Указание</value>
+  </data>
+  <data name="MainPage_DontAskAgainQuestion_Message" xml:space="preserve">
+	<value>Желаете ли да не получавате повече напомняне за тази настройка при стартиране на приложението?</value>
+  </data>
+  <data name="MainPage_DontAskAgain" xml:space="preserve">
+	<value>Не питай отново</value>
+  </data>
+  <data name="MainPage_AskAgain" xml:space="preserve">
+	<value>Продължавай да питаш</value>
+  </data>
+  <data name="MainPage_CameraPermissionDenied_Title" xml:space="preserve">
+	<value>Отказан достъп до камерата</value>
+  </data>
+  <data name="MainPage_CameraPermissionDenied_Message" xml:space="preserve">
+	<value>Моля, разрешете достъпа до камерата в настройките.</value>
+  </data>
+  <data name="MainPage_ScanError_Title" xml:space="preserve">
+	<value>Грешка при сканиране!</value>
+  </data>
+  <data name="MainPage_ScanError_Message" xml:space="preserve">
+	<value>QR кодът не можа да бъде прочетен.</value>
+  </data>
+  <data name="MainPage_SettingsNotLoaded_Message" xml:space="preserve">
+	<value>Настройките не можаха да бъдат заредени.</value>
+  </data>
+  <data name="MainPage_QrNotRecognized_Title" xml:space="preserve">
+	<value>QR кодът не е разпознат!</value>
+  </data>
+  <data name="MainPage_QrWrongCompany_Message" xml:space="preserve">
+	<value>Този QR код е код на iPM-Cloud, но не принадлежи на регистрираната компания! Опитайте отново или се свържете с централния си офис.</value>
+  </data>
+  <data name="MainPage_QrNotUsable_Message" xml:space="preserve">
+	<value>Този QR код не може да се използва. Моля, опитайте отново.</value>
+  </data>
+  <data name="MainPage_UnexpectedError_Message" xml:space="preserve">
+	<value>Възникна неочаквана грешка.</value>
+  </data>
+  <data name="MainPage_TicketCloseError_Title" xml:space="preserve">
+	<value>Грешка при приключване на тикета!</value>
+  </data>
+  <data name="MainPage_OpenWorkTicketStart_Message" xml:space="preserve">
+	<value>Все още има текущи дейности. Тикетът не може да бъде стартиран. Първо приключете текущите си дейности!</value>
+  </data>
+  <data name="MainPage_TicketUpdateFailed_Title" xml:space="preserve">
+	<value>АКТУАЛИЗИРАНЕТО НА ТИКЕТА Е НЕУСПЕШНО!</value>
+  </data>
+  <data name="MainPage_TicketUpdateFailed_Message" xml:space="preserve">
+	<value>Тикетът не можа да бъде актуализиран. Вероятно нямате мрежово покритие. Отидете на място с покритие и опитайте да актуализирате тикета отново.</value>
+  </data>
+  <data name="MainPage_NoTicketSelected_Message" xml:space="preserve">
+	<value>Няма избран тикет</value>
+  </data>
+  <data name="MainPage_MessageNotSent_Message" xml:space="preserve">
+	<value>Съобщението не можа да бъде изпратено</value>
+  </data>
+  <data name="MainPage_PermissionRequired_Title" xml:space="preserve">
+	<value>Необходимо е разрешение</value>
+  </data>
+  <data name="MainPage_CameraPermissionDeniedSettings_Message" xml:space="preserve">
+	<value>Достъпът до камерата е отказан. Активирайте разрешението за камерата в настройките на приложението.</value>
+  </data>
+  <data name="MainPage_NotAvailable_Title" xml:space="preserve">
+	<value>Недостъпно</value>
+  </data>
+  <data name="MainPage_CameraNotAvailableOnDevice_Message" xml:space="preserve">
+	<value>Камерата не е налична на това устройство</value>
+  </data>
+  <data name="MainPage_NotSupported_Title" xml:space="preserve">
+	<value>Не се поддържа</value>
+  </data>
+  <data name="MainPage_CameraNotSupported_Message" xml:space="preserve">
+	<value>Камерата не се поддържа на това устройство</value>
+  </data>
+  <data name="MainPage_CameraPermissionNeeded_Message" xml:space="preserve">
+	<value>Необходимо е разрешение за камерата</value>
+  </data>
+  <data name="MainPage_PhotoCaptureFailed_Message" xml:space="preserve">
+	<value>Снимката не можа да бъде заснета: {0}</value>
+  </data>
+  <data name="MainPage_PhotoPermissionDeniedSettings_Message" xml:space="preserve">
+	<value>Достъпът до снимките е отказан. Активирайте разрешението за снимки в настройките на приложението.</value>
+  </data>
+  <data name="MainPage_GalleryNotSupported_Message" xml:space="preserve">
+	<value>Галерията не се поддържа на това устройство</value>
+  </data>
+  <data name="MainPage_PhotoPermissionNeeded_Message" xml:space="preserve">
+	<value>Необходимо е разрешение за снимките</value>
+  </data>
+  <data name="MainPage_PhotoPickFailed_Message" xml:space="preserve">
+	<value>Снимката не можа да бъде избрана: {0}</value>
+  </data>
+  <data name="MainPage_ImageProcessingFailed_Message" xml:space="preserve">
+	<value>Изображението не можа да бъде обработено: {0}</value>
+  </data>
+  <data name="MainPage_NotAllowed_Title" xml:space="preserve">
+	<value>Не е разрешено</value>
+  </data>
+  <data name="MainPage_OwnMessagesOnly_Message" xml:space="preserve">
+	<value>Можете да изтривате само собствените си съобщения</value>
+  </data>
+  <data name="MainPage_ConfirmDelete_Title" xml:space="preserve">
+	<value>Потвърждение на изтриването</value>
+  </data>
+  <data name="MainPage_ConfirmDeleteMessage_Message" xml:space="preserve">
+	<value>Наистина ли желаете да изтриете това съобщение?</value>
+  </data>
+  <data name="MainPage_Yes" xml:space="preserve">
+	<value>Да</value>
+  </data>
+  <data name="MainPage_No" xml:space="preserve">
+	<value>Не</value>
+  </data>
+  <data name="MainPage_MessageDeleteFailedRetry_Message" xml:space="preserve">
+	<value>Съобщението не можа да бъде изтрито. Моля, опитайте отново по-късно.</value>
+  </data>
+  <data name="MainPage_MessageDeleteFailed_Message" xml:space="preserve">
+	<value>Съобщението не можа да бъде изтрито</value>
+  </data>
+  <data name="MainPage_ImagePreviewFailed_Message" xml:space="preserve">
+	<value>Визуализацията на изображението не можа да бъде показана</value>
+  </data>
+  <data name="MainPage_TranslationError_Message" xml:space="preserve">
+	<value>Грешка при превода: {0}</value>
+  </data>
+  <data name="MainPage_FetchNotPossible_Title" xml:space="preserve">
+	<value>Извличането е невъзможно!</value>
+  </data>
+  <data name="MainPage_SelectObjectFirst_Message" xml:space="preserve">
+	<value>Моля, първо изберете обект, преди да отчетете допълнителни позиции.</value>
+  </data>
+  <data name="MainPage_ObjectHasNoOrders_Message" xml:space="preserve">
+	<value>Избраният обект няма поръчки.</value>
+  </data>
+  <data name="MainPage_RebookOpenFailed_Message" xml:space="preserve">
+	<value>Грешка при отваряне на допълнителното отчитане: {0}</value>
+  </data>
+  <data name="MainPage_NoObjectData_Message" xml:space="preserve">
+	<value>Няма налични данни за обекта. Моля, изберете обект.</value>
+  </data>
+  <data name="MainPage_NoOrdersAvailable_Message" xml:space="preserve">
+	<value>Няма налични поръчки.</value>
+  </data>
+  <data name="MainPage_RebookListLoadFailed_Message" xml:space="preserve">
+	<value>Грешка при зареждане на списъка за допълнително отчитане: {0}</value>
+  </data>
+  <data name="MainPage_NoOrderSelected_Message" xml:space="preserve">
+	<value>Няма избрана поръчка. Моля, презаредете данните.</value>
+  </data>
+  <data name="MainPage_CategoriesLoadFailed_Message" xml:space="preserve">
+	<value>Грешка при зареждане на категориите: {0}</value>
+  </data>
+  <data name="MainPage_InvalidCategorySelected_Message" xml:space="preserve">
+	<value>Избрана е невалидна категория.</value>
+  </data>
+  <data name="MainPage_CategorySelectFailed_Message" xml:space="preserve">
+	<value>Грешка при избор на категория: {0}</value>
+  </data>
+  <data name="MainPage_NoCategorySelected_Message" xml:space="preserve">
+	<value>Няма избрана категория.</value>
+  </data>
+  <data name="MainPage_PositionsLoadFailed_Message" xml:space="preserve">
+	<value>Грешка при зареждане на позициите: {0}</value>
+  </data>
+  <data name="MainPage_ObjectCheckNotPossible_Title" xml:space="preserve">
+	<value>Проверката на обекта е невъзможна!</value>
+  </data>
+  <data name="MainPage_MustGoOnlineError_Message" xml:space="preserve">
+	<value>ГРЕШКА: Необходима е интернет връзка, но тя е недостъпна!</value>
+  </data>
+  <data name="MainPage_OnlineConnectionNotPossible_Message" xml:space="preserve">
+	<value>ГРЕШКА: Интернет връзката е невъзможна!</value>
+  </data>
+  <data name="MainPage_TicketOrder_Title" xml:space="preserve">
+	<value>ПОРЪЧКА КЪМ ТИКЕТ!</value>
+  </data>
+  <data name="MainPage_TicketOrderLoadFailed_Message" xml:space="preserve">
+	<value>ГРЕШКА: Интернет връзката е невъзможна!&#13;
+&#13;
+Свържете мобилното си устройство с интернет, за да заредите поръчката за този тикет.&#13;
+&#13;
+След това натиснете отново „Презареждане“.</value>
+  </data>
+  <data name="MainPage_Attention_Title" xml:space="preserve">
+	<value>ВНИМАНИЕ!</value>
+  </data>
+  <data name="MainPage_WorkStillActive_SelectObject_Message" xml:space="preserve">
+	<value>Все още има активни незавършени дейности. Приключете ги, преди да изберете директно друг обект.</value>
+  </data>
+  <data name="MainPage_WorkStillActive_SelectObjectOrChecklist_Message" xml:space="preserve">
+	<value>Все още има активни незавършени дейности. Приключете ги, преди да изберете директно друг обект или да попълните контролен списък.</value>
+  </data>
+  <data name="MainPage_TotalQuestions_Format" xml:space="preserve">
+	<value>Общо {0} въпроса</value>
+  </data>
+  <data name="MainPage_OnlyOptionalPositionsActive_Message" xml:space="preserve">
+	<value>Активни са само незадължителни позиции и продукти!</value>
+  </data>
+  <data name="MainPage_OnlyPlannedPositionsActive_Message" xml:space="preserve">
+	<value>Активни са само планирани позиции и продукти!</value>
+  </data>
+  <data name="MainPage_OnlyProductsSelectedSoFar_Message" xml:space="preserve">
+	<value>Досега са избрани само продукти!</value>
+  </data>
+  <data name="MainPage_MyPlan" xml:space="preserve">
+	<value>Моят план</value>
+  </data>
+  <data name="MainPage_OtherPlanListNotLoaded_Message" xml:space="preserve">
+	<value>Друг списък с планирани задачи: – Не можа да бъде зареден!</value>
+  </data>
+  <data name="MainPage_Reload" xml:space="preserve">
+	<value>Презареждане</value>
+  </data>
+  <data name="MainPage_Worker" xml:space="preserve">
+	<value>Работник</value>
+  </data>
+  <data name="MainPage_MyPlanListNotLoadedYet_Message" xml:space="preserve">
+	<value>Моят списък с планирани задачи: – Все още не можа да бъде презареден!</value>
+  </data>
+  <data name="MainPage_MyPlanListFromCache_Format" xml:space="preserve">
+	<value>Моят списък с планирани задачи: ({0}) – зареден от кеша!</value>
+  </data>
+  <data name="MainPage_MyPlanListNoData_Message" xml:space="preserve">
+	<value>Моят списък с планирани задачи: НЯМА ДАННИ!</value>
+  </data>
+  <data name="MainPage_PastOpen_Text" xml:space="preserve">
+	<value>Просрочени&#13;
+отворени</value>
+  </data>
+  <data name="MainPage_TodayDone_Text" xml:space="preserve">
+	<value>Днес&#13;
+изпълнени</value>
+  </data>
+  <data name="MainPage_Open_Text" xml:space="preserve">
+	<value>Отворено</value>
+  </data>
+  <data name="MainPage_TodayOpen_Text" xml:space="preserve">
+	<value>Днес&#13;
+отворени</value>
+  </data>
+  <data name="MainPage_OnDemand_Text" xml:space="preserve">
+	<value>При необходимост</value>
+  </data>
+  <data name="MainPage_TodayDone2_Text" xml:space="preserve">
+	<value>Изпълнени днес</value>
+  </data>
+  <data name="MainPage_Open2_Text" xml:space="preserve">
+	<value>Отворени</value>
+  </data>
+  <data name="MainPage_InProgress_Text" xml:space="preserve">
+	<value>В процес на изпълнение</value>
+  </data>
+  <data name="MainPage_Paused_Text" xml:space="preserve">
+	<value>На пауза</value>
+  </data>
+  <data name="MainPage_ServiceCommentCombined_Format" xml:space="preserve">
+	<value>УСЛУГА: {0} &#13;
+ЗАБЕЛЕЖКА: {1}</value>
+  </data>
+  <data name="MainPage_ShowAll_Text" xml:space="preserve">
+	<value>Показване на всички</value>
+  </data>
+  <data name="MainPage_ConfirmRebookSelection_Message" xml:space="preserve">
+	<value>Наистина ли желаете да отчетете допълнително избраните позиции към текущата дейност?</value>
+  </data>
+  <data name="MainPage_EndWork_Title" xml:space="preserve">
+	<value>Приключване на работа</value>
+  </data>
+  <data name="MainPage_ConfirmEndWork_Message" xml:space="preserve">
+	<value>Наистина ли желаете да приключите текущата работа?</value>
+  </data>
+  <data name="MainPage_EndNow_Upper" xml:space="preserve">
+	<value>ПРИКЛЮЧВАНЕ СЕГА</value>
+  </data>
+  <data name="MainPage_PauseWork_Title" xml:space="preserve">
+	<value>Пауза на работата</value>
+  </data>
+  <data name="MainPage_ConfirmPauseWork_Message" xml:space="preserve">
+	<value>Наистина ли желаете да поставите текущата работа на пауза?</value>
+  </data>
+  <data name="MainPage_PauseNow_Upper" xml:space="preserve">
+	<value>ПАУЗА СЕГА</value>
+  </data>
+  <data name="MainPage_SearchCraftsman_Label" xml:space="preserve">
+	<value>Търсене на техник:</value>
+  </data>
+  <data name="MainPage_SearchObject_Label" xml:space="preserve">
+	<value>Търсене на обект:</value>
+  </data>
+  <data name="MainPage_SyncProgress_Format" xml:space="preserve">
+	<value>СИНХРОНИЗАЦИЯ ({0}%)</value>
+  </data>
+  <data name="MainPage_Comment_Title" xml:space="preserve">
+	<value>Забележка</value>
+  </data>
+  <data name="MainPage_AddImages_Title" xml:space="preserve">
+	<value>Добавяне на снимки</value>
+  </data>
+  <data name="MainPage_ShowMine_Text" xml:space="preserve">
+	<value>Показване на моите</value>
+  </data>
+  <data name="MainPage_NoTickets_Text" xml:space="preserve">
+	<value>Няма тикети</value>
+  </data>
+  <data name="MainPage_ImportantInfo_Text" xml:space="preserve">
+	<value>Важна информация</value>
+  </data>
+  <data name="MainPage_NoTitle_Text" xml:space="preserve">
+	<value>Без заглавие</value>
+  </data>
+  <data name="MainPage_NoInformation_Text" xml:space="preserve">
+	<value>Без данни</value>
+  </data>
+  <data name="MainPage_Immediately_Text" xml:space="preserve">
+	<value>НЕЗАБАВНО</value>
+  </data>
+  <data name="MainPage_NoData_Text" xml:space="preserve">
+	<value>НЯМА ДАННИ</value>
+  </data>
+  <data name="MainPage_OrderNotFound_Format" xml:space="preserve">
+	<value>Поръчка №{0} не е намерена. Моля, синхронизирайте.</value>
+  </data>
+  <data name="MainPage_Order_Title" xml:space="preserve">
+	<value>ПОРЪЧКА</value>
+  </data>
+  <data name="MainPage_NoWork_Text" xml:space="preserve">
+	<value>НЯМА ДЕЙНОСТИ</value>
+  </data>
+  <data name="MainPage_NoCategoriesForOrder_Message" xml:space="preserve">
+	<value>Няма налични категории/дейности за тази поръчка.</value>
+  </data>
+  <data name="MainPage_Start_Label" xml:space="preserve">
+	<value>НАЧАЛО: </value>
+  </data>
+  <data name="MainPage_End_Label" xml:space="preserve">
+	<value>КРАЙ: </value>
+  </data>
+  <data name="MainPage_CountdownDays_Format" xml:space="preserve">
+	<value>(след {0} д.{1})</value>
+  </data>
+  <data name="MainPage_CountdownDaysPlural_Suffix" xml:space="preserve">
+	<value></value>
+  </data>
+  <data name="MainPage_CountdownHours_Format" xml:space="preserve">
+	<value>(след {0} ч.)</value>
+  </data>
+  <data name="MainPage_CountdownMinutes_Format" xml:space="preserve">
+	<value>(след {0} мин.)</value>
+  </data>
+  <data name="MainPage_MyPlanList_Format" xml:space="preserve">
+	<value>Моят списък с планирани задачи: {0}</value>
+  </data>
+  <data name="MainPage_OtherPlanList_Format" xml:space="preserve">
+	<value>Друг списък с планирани задачи: {0}</value>
+  </data>
+  <data name="BuildingWSO_Select_Button" xml:space="preserve">
+	<value>Избор</value>
+  </data>
+  <data name="BuildingWSO_Objects_Label" xml:space="preserve">
+	<value>Обекти: </value>
+  </data>
+  <data name="BuildingWSO_AsOf_Label" xml:space="preserve">
+	<value> - Актуално към: </value>
+  </data>
+  <data name="BuildingWSO_PermissionProblem_Title" xml:space="preserve">
+	<value>Проблем с разрешенията!</value>
+  </data>
+  <data name="BuildingWSO_GPS_Title" xml:space="preserve">
+	<value>GPS</value>
+  </data>
+  <data name="BuildingWSO_CurrentPositionNotDetermined_Message" xml:space="preserve">
+	<value>Текущото местоположение не можа да бъде определено.</value>
+  </data>
+  <data name="NoticeModalPage_Stoermeldung_Title" xml:space="preserve">
+	<value>Сигнал за неизправност</value>
+  </data>
+  <data name="NoticeModalPage_Intro_Message" xml:space="preserve">
+	<value>Създайте сигнал за обекта. Добавете снимки от галерията или от камерата.</value>
+  </data>
+  <data name="NoticeModalPage_ForPosition_Message" xml:space="preserve">
+	<value>Забележката ще бъде добавена към следната позиция:</value>
+  </data>
+  <data name="NoticeModalPage_BemerkungColon_Label" xml:space="preserve">
+	<value>Забележка:</value>
+  </data>
+  <data name="NoticeModalPage_InternalComment_Label" xml:space="preserve">
+	<value>Вътрешна забележка</value>
+  </data>
+  <data name="NoticeModalPage_MaxFiveImages_Message" xml:space="preserve">
+	<value>Максимум 5 снимки</value>
+  </data>
+  <data name="NoticeModalPage_AddNow_Upper" xml:space="preserve">
+	<value>ДОБАВЯНЕ СЕГА</value>
+  </data>
+  <data name="NoticeModalPage_AddCommentForArea_Message" xml:space="preserve">
+	<value>Добавяне на забележка към избраната област</value>
+  </data>
+  <data name="NoticeModalPage_MaxPhotosAllowed_Format" xml:space="preserve">
+	<value>Разрешени са максимум {0} снимки</value>
+  </data>
+  <data name="DayOverPage_Back_Upper" xml:space="preserve">
+	<value>НАЗАД</value>
+  </data>
+  <data name="DayOverPage_Title" xml:space="preserve">
+	<value>Прекъсване/край на работния ден</value>
+  </data>
+  <data name="DayOverPage_ConfirmInfo_Message" xml:space="preserve">
+	<value>С това потвърждавате, че спирате отчитането на работното си време. Така се отбелязва край на работния период. Ако започнете работа отново по-късно днес, ще има прекъсване в отчета на работното Ви време.</value>
+  </data>
+  <data name="DayOverPage_FeierabendForToday_Label" xml:space="preserve">
+	<value>Край на работния ден за днес</value>
+  </data>
+  <data name="DayOverPage_LastConfirmations_Message" xml:space="preserve">
+	<value>Последните Ви 20 потвърждения за край на работния ден:</value>
+  </data>
+  <data name="DayOverPage_LastEntry_Prefix" xml:space="preserve">
+	<value>Последно:   </value>
+  </data>
+  <data name="ObjectValuesBildModalPage_Title" xml:space="preserve">
+	<value>Снимка на измервателния уред</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_TakePhoto_Title" xml:space="preserve">
+	<value>Заснемане на измервателния уред</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_Comment_Label" xml:space="preserve">
+	<value>Забележка към измервателния уред:</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_NoImage_Message" xml:space="preserve">
+	<value>Няма налична снимка!</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_Cancel_Label" xml:space="preserve">
+	<value>Отказ</value>
+  </data>
+  <data name="ObjectValuesBildModalPage_SendNow_Label" xml:space="preserve">
+	<value>Изпращане сега</value>
+  </data>
+  <data name="ScanModalPage_Title" xml:space="preserve">
+	<value>Сканиране на QR код</value>
+  </data>
+  <data name="ScanModalPage_CancelScan_Label" xml:space="preserve">
+	<value>Отказ от сканирането</value>
+  </data>
+  <data name="ScanModalPage_Info_Message" xml:space="preserve">
+	<value>Сканирайте QR кода на компанията, за да я добавите към приложението си. </value>
+  </data>
+  <data name="SignatureModalPage_Back_Upper" xml:space="preserve">
+	<value>НАЗАД</value>
+  </data>
+  <data name="SignatureModalPage_Title" xml:space="preserve">
+	<value>Подпис</value>
+  </data>
+  <data name="SignatureModalPage_PleaseSign_Label" xml:space="preserve">
+	<value>Моля, подпишете се</value>
+  </data>
+  <data name="SignatureModalPage_Clear_Upper" xml:space="preserve">
+	<value>ИЗТРИВАНЕ</value>
+  </data>
+  <data name="SignatureModalPage_Done_Upper" xml:space="preserve">
+	<value>ГОТОВО</value>
+  </data>
+  <data name="SignatureModalPage_Clear_Label" xml:space="preserve">
+	<value>Изтриване</value>
+  </data>
+  <data name="StartPage_ReadAndUnderstood_Upper" xml:space="preserve">
+	<value>ПРОЧЕТЕНО И РАЗБРАНО</value>
+  </data>
+  <data name="TicketPage_Title" xml:space="preserve">
+	<value>Тикети</value>
+  </data>
+  <data name="MainPage_OK_Label" xml:space="preserve">
+	<value>OK</value>
+  </data>
+  <data name="MainPage_NewMessages_Title" xml:space="preserve">
+	<value>Нови съобщения</value>
+  </data>
+  <data name="MainPage_Instruction_Label" xml:space="preserve">
+	<value>Инструкция</value>
+  </data>
+  <data name="MainPage_Edit_Label" xml:space="preserve">
+	<value>Редактиране</value>
+  </data>
+  <data name="MainPage_Delete_Label" xml:space="preserve">
+	<value>Изтриване</value>
+  </data>
+  <data name="MainPage_PriorityHigh_Label" xml:space="preserve">
+	<value>Приоритет: ВИСОК</value>
+  </data>
+  <data name="MainPage_SampleDate_Label" xml:space="preserve">
+	<value>Дата: 28.04.2023</value>
+  </data>
+  <data name="MainPage_Reply_Label" xml:space="preserve">
+	<value>Отговор</value>
+  </data>
+  <data name="MainPage_Accept_Label" xml:space="preserve">
+	<value>Приемане</value>
+  </data>
+  <data name="MainPage_Reject_Label" xml:space="preserve">
+	<value>Отхвърляне</value>
+  </data>
+  <data name="MainPage_LoadCompletedServiceError_Message" xml:space="preserve">
+	<value>Грешка при зареждане на изпълнената услуга: </value>
+  </data>
+  <data name="ObjektDataWSO_Standort_Prefix" xml:space="preserve">
+	<value>Местоположение: </value>
+  </data>
+  <data name="ObjektDataWSO_Eichjahr_Prefix" xml:space="preserve">
+	<value>Година на метрологична проверка: </value>
+  </data>
+  <data name="ObjektDataWSO_Zuletzt_Prefix" xml:space="preserve">
+	<value>Последно:  </value>
+  </data>
+  <data name="ObjektDataWSO_Jahresendablesung_Label" xml:space="preserve">
+	<value>Годишно отчитане</value>
+  </data>
+  <data name="ObjektDataWSO_Ablesung_Label" xml:space="preserve">
+	<value>Отчитане</value>
+  </data>
+  <data name="ObjektDataWSO_Erstablesung_Label" xml:space="preserve">
+	<value>Първоначално отчитане</value>
+  </data>
+  <data name="ObjektDataWSO_Zwischenstand_Label" xml:space="preserve">
+	<value>Междинно показание</value>
+  </data>
+  <data name="ObjektDataWSO_Zaehlerwechsel_Label" xml:space="preserve">
+	<value>Смяна на измервателния уред</value>
+  </data>
+  <data name="ObjektDataWSO_Auffuellung_Label" xml:space="preserve">
+	<value>Допълване</value>
+  </data>
+  <data name="ObjektDataWSO_MieterNutzerwechsel_Label" xml:space="preserve">
+	<value>Смяна на наемател/ползвател</value>
+  </data>
+  <data name="ObjektDataWSO_Kontrolle_Label" xml:space="preserve">
+	<value>Проверка</value>
+  </data>
+  <data name="ObjektDataWSO_JetztUebernehmen_Upper" xml:space="preserve">
+	<value>ПРИЛАГАНЕ СЕГА</value>
+  </data>
+  <data name="LeistungWSO_Direkterfassung_Prefix" xml:space="preserve">
+	<value>Директно отчитане: </value>
+  </data>
+  <data name="LeistungWSO_NotKnown_Text" xml:space="preserve">
+	<value>Неизвестно!</value>
+  </data>
+  <data name="LeistungWSO_Zuletzt_Prefix" xml:space="preserve">
+	<value> --- Последно: </value>
+  </data>
+  <data name="LeistungWSO_Remove_Text" xml:space="preserve">
+	<value>Премахване</value>
+  </data>
+  <data name="LeistungWSO_Count_Prefix" xml:space="preserve">
+	<value>Количество (</value>
+  </data>
+  <data name="LeistungWSO_Count_Suffix" xml:space="preserve">
+	<value>):</value>
+  </data>
+  <data name="LeistungWSO_CountInputHint_Text" xml:space="preserve">
+	<value>Посочете количеството при приключване!</value>
+  </data>
+  <data name="LeistungWSO_OnDemand_Text" xml:space="preserve">
+	<value>При необходимост!</value>
+  </data>
+  <data name="LeistungWSO_Change_Upper" xml:space="preserve">
+	<value>ПРОМЯНА</value>
+  </data>
+  <data name="LeistungWSO_NoPositionsInProgress_Text" xml:space="preserve">
+	<value>Няма позиции в процес на изпълнение.</value>
+  </data>
+  <data name="LeistungWSO_NoOrder_Text" xml:space="preserve">
+	<value>Поръчка: Няма поръчка</value>
+  </data>
+  <data name="LeistungWSO_Order_Prefix" xml:space="preserve">
+	<value>Поръчка: </value>
+  </data>
+  <data name="LeistungWSO_Category_Prefix" xml:space="preserve">
+	<value>Категория: </value>
+  </data>
+  <data name="LeistungWSO_CountSimple_Prefix" xml:space="preserve">
+	<value>Количество: </value>
+  </data>
+  <data name="LeistungWSO_CurrentlyInProgress_Text" xml:space="preserve">
+	<value>В момента се изпълнява!</value>
+  </data>
+  <data name="LeistungWSO_Execution_Prefix" xml:space="preserve">
+	<value>Изпълнение </value>
+  </data>
+  <data name="LeistungWSO_Optional_Suffix" xml:space="preserve">
+	<value> (Незадължително)</value>
+  </data>
+  <data name="LeistungWSO_NotExecutedYet_Text" xml:space="preserve">
+	<value>Все още не е изпълнявано!</value>
+  </data>
+  <data name="LeistungWSO_Overdue_Prefix" xml:space="preserve">
+	<value>Просрочено от (дни): </value>
+  </data>
+  <data name="LeistungWSO_DueToday_Text" xml:space="preserve">
+	<value>Дължимо днес! </value>
+  </data>
+  <data name="LeistungWSO_DueInDays_Prefix" xml:space="preserve">
+	<value>Дължимо след (дни) </value>
+  </data>
+  <data name="KategorieWSO_NoCategorySync_Text" xml:space="preserve">
+	<value>Няма категория – Моля, синхронизирайте ръчно!</value>
+  </data>
+  <data name="KategorieWSO_Direkterfassung_Text" xml:space="preserve">
+	<value>Директно отчитане</value>
+  </data>
+  <data name="KategorieWSO_Type_Prefix" xml:space="preserve">
+	<value>Вид: </value>
+  </data>
+  <data name="KategorieWSO_Season_Summer_Text" xml:space="preserve">
+	<value>Сезон: Лято</value>
+  </data>
+  <data name="KategorieWSO_Season_Winter_Text" xml:space="preserve">
+	<value>Сезон: Зима</value>
+  </data>
+  <data name="KategorieWSO_Season_Custom_Text" xml:space="preserve">
+	<value>Сезон: Персонализиран</value>
+  </data>
+  <data name="WSO_OrderNumber_Prefix" xml:space="preserve">
+	<value>№: </value>
+  </data>
+  <data name="AuftragWSO_Type_Prefix" xml:space="preserve">
+	<value>Тип: </value>
+  </data>
+  <data name="AuftragWSO_UpTo_Text" xml:space="preserve">
+	<value>до</value>
+  </data>
+  <data name="AuftragWSO_NoOrdersAvailable_Suffix" xml:space="preserve">
+	<value> :: Няма налични поръчки. Моля, синхронизирайте данните.</value>
+  </data>
+  <data name="AuftragWSO_NoOrdersNoBuilding_Text" xml:space="preserve">
+	<value>Няма налични обекти/поръчки. Моля, синхронизирайте данните.</value>
+  </data>
+  <data name="PersonWSO_Day_Label" xml:space="preserve">
+	<value>Ден</value>
+  </data>
+  <data name="PersonWSO_Times_Label" xml:space="preserve">
+	<value>Работно време</value>
+  </data>
+  <data name="PersonWSO_Pause_Label" xml:space="preserve">
+	<value>Пауза</value>
+  </data>
+  <data name="PersonWSO_NoTimesRetrieved_Text" xml:space="preserve">
+	<value>Не можаха да бъдат извлечени данни за работното време!</value>
+  </data>
+  <data name="Ticket_Priority_Low" xml:space="preserve">
+	<value>Нисък</value>
+  </data>
+  <data name="Ticket_Priority_Normal" xml:space="preserve">
+	<value>Нормален</value>
+  </data>
+  <data name="Ticket_Priority_High" xml:space="preserve">
+	<value>Висок</value>
+  </data>
+  <data name="Ticket_Priority_Emergency" xml:space="preserve">
+	<value>СПЕШЕН СЛУЧАЙ</value>
+  </data>
+  <data name="Ticket_Start_Prefix" xml:space="preserve">
+	<value>НАЧАЛО: </value>
+  </data>
+  <data name="Ticket_End_Prefix" xml:space="preserve">
+	<value>КРАЙ: </value>
+  </data>
+</root>
